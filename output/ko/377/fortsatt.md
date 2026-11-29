@@ -1,0 +1,1 @@
+Fortsätt session 377 där den slutade: läs output/spec/377_ingen_bokstav_a.md och output/korningar/377/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

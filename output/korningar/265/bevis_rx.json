@@ -1,0 +1,115 @@
+{
+  "ui": {
+    "befintlig": {
+      "utanpa_display": "none",
+      "plan_checked": true,
+      "plan_synlig_i_viewport": false
+    },
+    "invandig": {
+      "utanpa_display": "none",
+      "plan_checked": true,
+      "plan_synlig_i_viewport": false
+    },
+    "utanpaliggande": {
+      "utanpa_display": "",
+      "plan_checked": true,
+      "plan_synlig_i_viewport": true
+    }
+  },
+  "resolver": {
+    "befintlig_detaljplan_True": {
+      "legal_type": "anmalan",
+      "documents": [
+        "situationsplan",
+        "planritning",
+        "kontrollplan",
+        "prestandadeklaration"
+      ],
+      "optional_documents": [
+        "sektionsritning",
+        "foto",
+        "konstruktionshandling"
+      ],
+      "inom_detaljplan": true
+    },
+    "befintlig_detaljplan_False": {
+      "legal_type": "anmalan",
+      "documents": [
+        "situationsplan",
+        "planritning",
+        "kontrollplan",
+        "prestandadeklaration"
+      ],
+      "optional_documents": [
+        "sektionsritning",
+        "foto",
+        "konstruktionshandling"
+      ],
+      "inom_detaljplan": false
+    },
+    "invandig_detaljplan_True": {
+      "legal_type": "anmalan",
+      "documents": [
+        "situationsplan",
+        "planritning",
+        "kontrollplan",
+        "prestandadeklaration"
+      ],
+      "optional_documents": [
+        "fasadritning",
+        "sektionsritning",
+        "foto",
+        "konstruktionshandling"
+      ],
+      "inom_detaljplan": true
+    },
+    "invandig_detaljplan_False": {
+      "legal_type": "anmalan",
+      "documents": [
+        "situationsplan",
+        "planritning",
+        "kontrollplan",
+        "prestandadeklaration"
+      ],
+      "optional_documents": [
+        "fasadritning",
+        "sektionsritning",
+        "foto",
+        "konstruktionshandling"
+      ],
+      "inom_detaljplan": false
+    },
+    "utanpaliggande_detaljplan_True": {
+      "legal_type": "bygglov",
+      "documents": [
+        "situationsplan",
+        "planritning",
+        "kontrollplan",
+        "prestandadeklaration",
+        "fasadritning",
+        "konstruktionshandling"
+      ],
+      "optional_documents": [
+        "sektionsritning",
+        "foto"
+      ],
+      "inom_detaljplan": true
+    },
+    "utanpaliggande_detaljplan_False": {
+      "legal_type": "anmalan",
+      "documents": [
+        "situationsplan",
+        "planritning",
+        "kontrollplan",
+        "prestandadeklaration",
+        "konstruktionshandling"
+      ],
+      "optional_documents": [
+        "fasadritning",
+        "sektionsritning",
+        "foto"
+      ],
+      "inom_detaljplan": false
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Fortsätt session 213 där du slutade. Läs om /Users/max/StartKlart/output/spec/213_deploy_211.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om JM redan är gjord), och rapportera under JL, JM, JN, JO, JP, JQ.

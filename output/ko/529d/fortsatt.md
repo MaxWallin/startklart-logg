@@ -1,0 +1,1 @@
+Fortsätt session 529d där den slutade: läs output/spec/529d_yttermatt_data.md och output/korningar/529d/ (claude.jsonl, k.log). Börja med git status. Kör aldrig --apply en andra gång om k.log visar att den körts. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

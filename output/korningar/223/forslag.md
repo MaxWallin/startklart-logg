@@ -1,0 +1,3 @@
+Lägg till `scripts/kor_svit.py` som pre-importerar `playwright.sync_api` + `startklart.db` + `startklart.storage` innan `pytest.main()` så att 6-dels-splitten blir stabil. Idag stubbar `test_e2e_prod_194.py` bort playwright för hela batchen i färsk interpreter om ingen tidigare test har importerat det.
+`test_knapp_efter_utskick::test_andrad_kundinfo_aktiverar_knappen` (`wait_until='networkidle'`) behöver fortfarande serverrestart för att gå igenom — flaky i 9+ sessioner; byt till `'load'` + explicit `wait_for_function`.
+Städa ospårade `scripts/kontroll_rokror_213.py` — rapporterad sedan session 214 utan åtgärd (session 222 upprepade samma förslag).

@@ -1,0 +1,46 @@
+PRESTANDADEKLARATION NVI 3000
+Nr: DOPSE-T450-CPR-265403
+Produkttypens identifikationskod:
+Flervaggig systemskorsten av metall, modell NVI3000: T450 - N1 - D - Vm - L50080 - G50
+Avsedd anvandning:
+Skorsten for att leda bort rokgaser fran eldstader som eldas med ved, pellets,
+torv och kol som avger maximal rokgastemperatur 450 C.
+Tillverkare:
+Naldens Varmeindustri AB
+Naldenvagen 40
+835 40 Nalden
+System for bedomning och fortlopande kontroll av prestanda:
+2+
+Harmoniserad standard:
+EN 1856-1:2009
+Tillverkningskontroll av godkant organ:
+RISE, NB 0402
+Rapportnummer: 0402-CPR-265403, 2021-12-17
+Deklarerad prestanda:
+Vasentlig egenskap    Prestanda                                  Harmonisk teknisk spec.
+Tryckhallfasthet      Max skorstenslangd: 10m
+Brandmotstand         T450-G50
+Gastathet/lackage     N1
+Flodesmotstand        0,15 mym
+Rordelar (flodesmotstandskoefficient)
+  - Boj 15 : 0.16
+  - Boj 30 : 0.17
+  - Boj 45 : 0,28                                                 EN 1856-1:2009
+  - Boj 90 : 0,5
+Varmemotstand          0,294 m2k/w beraknad vid T450
+Motstand mot termiskchock (Soteld)   Uppfyller
+Draghallfasthet        0,6kN
+Icke vertikal installation    Maximalt 1,5 m mellan fastpunkter 15 - 45
+Hallfasthet for vindlast      Maximalt 1,8 m fristaende over tak utan stag
+Resistens mot vatten och angdiffusion   Uppfyller
+Resistens mot kondensat                 Uppfyller
+Resistens mot korrosion                 Uppfyller, V2
+Resistens frysning/upptining            Uppfyller
+Prestandan for ovanstaende produkt overensstammer med den angivna prestandan. Denna prestandadeklaration
+har utfardats i enlighet med forordning (EU) nr 305/2001 pa eget ansvar av Naldens varmeindustri AB.
+Undertecknat for tillverkaren av:
+Nalden den 7 november 2022
+Maria Hallstrom
+VD Naldens Varmeindustri AB
+
+[Innerdiameter star INTE i denna DoP. Enligt spec: 125 mm i RISE 120-0264 far INTE anvandas.]

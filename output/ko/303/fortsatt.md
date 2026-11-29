@@ -1,0 +1,1 @@
+Fortsätt session 303 där den slutade: läs output/spec/303_parallell_svit.md och output/korningar/303/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

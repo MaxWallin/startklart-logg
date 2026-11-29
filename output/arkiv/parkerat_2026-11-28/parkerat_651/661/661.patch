@@ -1,0 +1,64 @@
+diff --git a/static/index.html b/static/index.html
+index 1ca580f..4987886 100644
+--- a/static/index.html
++++ b/static/index.html
+@@ -6,7 +6,7 @@
+ <title>StartKlart</title>
+ <link rel='stylesheet' href='/static/vendor/leaflet/1.9.4/leaflet.css'/>
+ <script src='/static/vendor/leaflet/1.9.4/leaflet.js'></script>
+-<link rel='stylesheet' href='css/main.css?v=20261127c'>
++<link rel='stylesheet' href='css/main.css?v=20261127e'>
+ </head>
+ <body>
+ 
+@@ -1408,16 +1408,16 @@
+   </div>
+ </div>
+ 
+-<script src='js/pilot.js?v=20261127c'></script>
+-<script src='js/ui.js?v=20261127c'></script>
+-<script src='js/api.js?v=20261127c'></script>
+-<script src='js/map.js?v=20261127c'></script>
+-<script src='js/kommuner.js?v=20261127c'></script>
+-<script src='js/wizard.js?v=20261127c'></script>
+-<script src='js/attefall.js?v=20261127c'></script>
+-<script src='js/eldstad.js?v=20261127c'></script>
+-<script src='js/byggval.js?v=20261127c'></script>
+-<script src='js/rivning.js?v=20261127c'></script>
+-<script src='js/solceller.js?v=20261127c'></script>
++<script src='js/pilot.js?v=20261127e'></script>
++<script src='js/ui.js?v=20261127e'></script>
++<script src='js/api.js?v=20261127e'></script>
++<script src='js/map.js?v=20261127e'></script>
++<script src='js/kommuner.js?v=20261127e'></script>
++<script src='js/wizard.js?v=20261127e'></script>
++<script src='js/attefall.js?v=20261127e'></script>
++<script src='js/eldstad.js?v=20261127e'></script>
++<script src='js/byggval.js?v=20261127e'></script>
++<script src='js/rivning.js?v=20261127e'></script>
++<script src='js/solceller.js?v=20261127e'></script>
+ </body>
+ </html>
+diff --git a/tests/test_frontend_eldstad_behavior.py b/tests/test_frontend_eldstad_behavior.py
+index df85035..e2fafb9 100644
+--- a/tests/test_frontend_eldstad_behavior.py
++++ b/tests/test_frontend_eldstad_behavior.py
+@@ -300,7 +300,7 @@ def test_kh_c6_byte_tillbaka_invandig_dold(page):
+ def test_kh_c6_tung_invandig_synlig(page):
+     _click_rokkanal(page, 'invandig')
+     _setup_register(page, True)
+-    assert _kh_synlig(page), 'KH ska synas: tung + invändig'
++    assert _vanta_kh(page, True), 'KH ska synas: tung + invändig'
+ 
+ 
+ @_SKIP
+@@ -346,8 +346,7 @@ def test_kh_c6_manuellt_450kg_synlig(page):
+     _click_rokkanal(page, 'invandig')
+     page.locator('#eld-vikt').fill('450')
+     page.locator('#eld-vikt').dispatch_event('blur')
+-    page.wait_for_timeout(100)
+-    assert _kh_synlig(page), 'KH ska synas: 450 kg > 400 kg'
++    assert _vanta_kh(page, True), 'KH ska synas: 450 kg > 400 kg'
+ 
+ 
+ @_SKIP

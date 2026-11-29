@@ -1,0 +1,6 @@
+kundguide.pdf
+1_Situationsplan.pdf
+2_Planritning.pdf
+3_Fasadritning.pdf
+4_Prestandadeklaration_eldstad.pdf
+5_Kontrollplan.pdf

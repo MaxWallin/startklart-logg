@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.askersund.se/images/18.7e9a28be187eafacbca3a87/1683564532577/Kamin.jpg"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1882",
+  "metod": "okand",
+  "namn": "Askersund",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "askersund",
+  "webb": "https://www.askersund.se/",
+  "webb_titel": "Askersunds kommun"
+}

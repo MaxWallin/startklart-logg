@@ -1,0 +1,23 @@
+{
+  "kod": "2580",
+  "fastighet": "ERSNÄS 18:22",
+  "zip": "eldstad_lulea_ersnas_18_22_59480861/lulea_ersnas_18_22_eldstad.zip",
+  "warnings": [
+    "Valfritt: Prestandadeklaration skorsten saknas"
+  ],
+  "fasad_skala_blad_1": 100,
+  "fasad_skala_blad_2": 100,
+  "bilder": {
+    "kundguide_txt": "output/korningar/596/guide_2580.txt",
+    "planritning": [
+      "output/korningar/596/bilder/planritning.png"
+    ],
+    "situationsplan": [
+      "output/korningar/596/bilder/situationsplan.png"
+    ],
+    "fasad": [
+      "output/korningar/596/bilder/fasad_blad1.png",
+      "output/korningar/596/bilder/fasad_blad2.png"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:png",
+      "url": "https://vanersborg.se/images/18.2d581ce4194cc4d26267bd14/1739198159901/eldstaden.png"
+    },
+    {
+      "skal": "filtyp:docx",
+      "url": "https://vanersborg.se/download/18.3d485edf191aec7ee715ebd3/1725624543046/Kontrollplan_eldstad_r%C3%B6kkanal.docx"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://vanersborg.se/download/18.33e30b4c18747d4da3726a4/1680594821710/Checklista%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41f2b0ca/1661850813876/Exempel%20p%C3%A5%20planritning%20vid%20installation%20av%20eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Om åtgärden däremot påverkar byggnadens yttre karaktärsdrag kan du i vissa fall behöva ansöka om bygglov för fasadändring.",
+      "rubrik": "fasadändring.",
+      "url": "https://vanersborg.se/bygga-bo-och-miljo/bygga-riva-forandra/vad-ska-du-bygga/andra-en-byggnads-yttre-utseende/fasadandring"
+    },
+    {
+      "citat": "Planritning som visar eldstadens placering (se exempelritning) pdf, 283.9 kB.",
+      "rubrik": "(se exempelritning)",
+      "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41f2b0ca/1661850813876/Exempel%20p%C3%A5%20planritning%20vid%20installation%20av%20eldstad.pdf"
+    },
+    {
+      "citat": "Fasadritningar som visar rökkanalens placering (se exempelritning) pdf, 217.7 kB.",
+      "rubrik": "(se exempelritning)",
+      "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41f2b0cb/1661850813919/Exempel%20p%C3%A5%20ritningar%20vid%20installation%20av%20ny%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "citat": "Teknisk broschyr/produktblad som beskriver vilken eldstad du ska installera",
+      "rubrik": "Teknisk broschyr/produktblad som beskriver vilken eldstad du ska installera",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://vanersborg.se/bygga-bo-och-miljo/bygga-riva-forandra/vad-ska-du-bygga/installationer/eldstad-eller-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1487",
+  "metod": "sitemap",
+  "namn": "Vänersborg",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "vanersborg",
+  "webb": "https://www.vanersborg.se/",
+  "webb_titel": "Vänersborgs kommun"
+}

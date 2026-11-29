@@ -1,0 +1,1 @@
+Fortsatt session 628 dar den slutade: las output/spec/628_merge_natt_2026-11-25.md och output/korningar/628/ (claude.jsonl, k.log). Borja med git status, git branch --show-current och git log --oneline -5. Gor inte om en merge som redan finns. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

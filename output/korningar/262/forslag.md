@@ -1,0 +1,2 @@
+Preflight i e2e_prod kan lägga till en kort retry med en annan variant (t.ex. `launch_persistent_context`) innan den rapporterar fel. Nytta: enstaka Chrome-nätstörning avbryter inte en annars grön körning. Risk: liten; döljer inte verkliga nätfel eftersom båda vägar skulle falla.
+`scripts/baslinje.py` saknar positional argument; CLI:n kan ge en tydligare felrad som nämner `--head`. Nytta: slipper fallet kommando i granskningsrapporten vid misstag. Risk: ingen.

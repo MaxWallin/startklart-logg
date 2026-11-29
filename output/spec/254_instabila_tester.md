@@ -1,0 +1,18 @@
+# Session 254 — Stabilisera instabila tester (väntan, inte förväntan). Ingen deploy.
+
+Max 2026-10-23 13:20: Godkänns — testernas väntan får ändras, förväntningarna får inte ändras. Testerna har fallit i hela sviten och passerat vid isolerad omkörning: tests/test_frontend_eldstad_behavior.py::test_a7_0115_hacksta_wizard_http200_och_nedladdninglankar, tests/test_rivning_default_223.py::test_forvalt_nej_ger_samma_resultat_som_tidigare_nej, tests/test_server_sh.py::test_stop_frigor_porten, tests/test_rokror_forifyllning_211.py::test_modell_utan_kalla_oforandrad, tests/test_kundinfo*.py::test_andrad_kundinfo_aktiverar_knappen (sök filen). Ingen produktkod (startklart/, static/, data/) ändras — visar orsaken att produktkoden har ett verkligt race: STOPP för den punkten, redovisa, ändra inte. Ingen deploy, inga mejl, inga kommandon mot servern, mot Neon bara SELECT. Inget test tas bort eller skippas, inga retries/flaky-markeringar, ingen förlängd timeout som enda åtgärd utan att väntan görs explicit.
+
+Läs om den här filen efter varje kontextsammanfattning. Rapportera under QB, QC, QD, exakt de och inga andra.
+
+## Regler
+Läs CLAUDE.md, STATUS.md och docs/ref/ko.md först (specmallens regler gäller). All körning via bash scripts/k.sh. Servern bara med bash scripts/k.sh bash scripts/server.sh start|stop. Ren ASCII-Python med unicode-escapes, enkla citattecken, inga kommentarer i try/except. Högst 60 rader per Write/Edit. Använd aldrig ScheduleWakeup eller Monitor; avsluta ALDRIG turen medan något kör. Döda aldrig processer utanför Playwrights egen Chromium. Stäng aldrig av TLS-verifiering. Radera inget. Commit aldrig en annan sessions ändringar; smutsig arbetskatalog eller opushade commits som inte är sessionens egna: STOPP. Status OK bara när det prövats, exakt 'Status: OK'. Delvis gjort = AVVIKELSE. Commit och push utan fråga på main. Avsluta utan frågor.
+
+## QB — baslinje och orsaker
+Kräv output/ko/253/KLAR. git switch main, git pull --ff-only, HEAD = origin/main (visa). Baslinje enligt CLAUDE.md. Skriv BASLINJE. För varje test: läs testet, sök i logs/k.log och output/korningar/24*/ och 25*/ efter felutskriften, och skriv den troliga orsaken (t.ex. networkidle, fast port, delad fil/katalog mellan tester, sleep i stället för väntan på villkor, ordningsberoende). Ingen gissning utan stöd: skriv 'orsaken är inte fastställd' när utdata saknas.
+
+## QC — stabilisering
+Ändra bara väntan och isolering: explicita villkor (expect/wait_for_selector/wait_for_function, väntan på HTTP-svar), unika portar/tmp-kataloger per test, bort med beroenden av körordning. Assertions och förväntade värden oförändrade (visa diff per test). Bevis: kör varje ändrat test 10 gånger i följd ('pytest <fil>::<test> --count' finns inte — använd en for-loop med 10 körningar) och redovisa 10/10; kör dessutom de fem testerna tillsammans med sina testfiler tre gånger.
+Nyckelord: 10/10.
+
+## QD — avslut
+Hela sviten: starta 'bash scripts/k.sh bash -c "python3 -m pytest tests/ -q > /tmp/svit_254.log 2>&1"' med Bash-verktygets run_in_background, vänta med upprepade förgrundskommandon 'bash scripts/k.sh python3 -c "import time; time.sleep(500)"' följt av tail på loggen tills slutraden finns. Mål 0 fel; ett test som faller redovisas med namn och isolerad omkörning (AVVIKELSE). Commit med STATUS.md i SAMMA commit ('## ⏳ Session 254 ...' överst, 'Senast uppdaterad: 2026-10-23 (session 254)'); STATUS.md under 20000 byte; test_docs_storlek passerar. Push main. spegla_docs.py. Servern stoppad. granska.py --session 254 --bas <HEAD från QB> sist; rapporten även till output/korningar/254/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.

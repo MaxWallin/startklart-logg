@@ -1,0 +1,24 @@
+{
+  "kod": "2321",
+  "fastighet": "MÖRVIKEN 2:37",
+  "zip": "eldstad_are_morviken_2_37_149ea5cb/are_morviken_2_37_eldstad.zip",
+  "warnings": [
+    "Prestandadeklaration skorsten saknas",
+    "Kundguide: öl följande steg ej verifierade för privatperson: Sökanderoll"
+  ],
+  "fasad_skala_blad_1": 50,
+  "fasad_skala_blad_2": 50,
+  "bilder": {
+    "kundguide_txt": "output/korningar/615/guide_2321.txt",
+    "situationsplan": [
+      "output/korningar/615/bilder/situationsplan.png"
+    ],
+    "planritning": [
+      "output/korningar/615/bilder/planritning.png"
+    ],
+    "fasad": [
+      "output/korningar/615/bilder/fasad_blad1.png",
+      "output/korningar/615/bilder/fasad_blad2.png"
+    ]
+  }
+}

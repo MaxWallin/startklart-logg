@@ -1,0 +1,1 @@
+Fortsatt session 641 dar den slutade: las output/spec/641_eldstad_invandig_syns_inte.md och output/korningar/641/ samt output/kartlaggning_641/. Borja med git status och git worktree list; ingen kod andras, ingen commit. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

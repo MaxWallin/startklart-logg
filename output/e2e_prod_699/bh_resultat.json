@@ -1,0 +1,10 @@
+{
+  "over_6m": {
+    "status": 400,
+    "detail": "A-m\u00e5ttet f\u00e5r vara h\u00f6gst 6,0 m"
+  },
+  "under_6m": {
+    "status": 200,
+    "a_matt_m": null
+  }
+}

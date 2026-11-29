@@ -1,0 +1,1 @@
+Fortsätt session 512c där den slutade: läs output/spec/512c_skorstenslista_ofiltrerad_omkorning.md och output/korningar/512c/ (claude.jsonl, k.log). Börja med git status/diff. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

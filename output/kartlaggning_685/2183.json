@@ -1,0 +1,27 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://bollnas.se/arkiv/nyheter/nyhetsarkiv/arkiverade-nyheter/2023-08-10-planerar-du-att-installera-en-eldstad-eller-rokkanal"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://bollnas.se/arkiv/nyheter/nyhetsarkiv/arkiverade-nyheter/2022-08-16-planerar-du-att-installera-eldstad-eller-rokkanal"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "https://bollnas.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/eldstad-eller-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2183",
+  "metod": "sitemap",
+  "namn": "Bollnäs",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "bollnas",
+  "webb": "https://www.bollnas.se/",
+  "webb_titel": "Bollnäs kommun"
+}

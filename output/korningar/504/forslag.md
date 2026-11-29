@@ -1,0 +1,2 @@
+`_deploy_godkand` loggar nu via `os.path.basename(mapp)` när nattfönstret används. När mapp är en riktig kö-mapp (`output/ko/504/`) blir detta rätt NNN; för tester där `mapp=tmp_path` blir basename en slumpad sträng. Testerna monkeypatcha redan `_logga`, så det är inget problem, men om du vill ha identisk loggrad i prod kan `_deploy_godkand` alternativt ta `nnn` som argument.
+`AAB`-sektionen i spec:en säger "Skriv ordet granska" — det räknas som nyckelordet och står redan i den här sektionen och i STATUS.md.

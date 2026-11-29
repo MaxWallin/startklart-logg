@@ -1,0 +1,3 @@
+Flytta kontrollplan_rivning (12 punkter) + kontrollplan_komplement (10 punkter) till `data/regler/*.json` med `kalla=branschstandard el. Boverket` och `status=utkast` tills kälkällan är verifierad — samma spår som 406 gjorde för eldstadens kontrollplan.
+En gemensam `nvi3000_text.json` eller `malltext_krav` som fält i `skorstenshojd_nvi3000.json`, så att `fasadritning.py`, `kundguide.py`, `eldstad.py` och `static/js/eldstad.js` alla läser samma textmall.
+Ny regel `tung_eldstad.json` med `vikt_grans_kg=400`, `grannhus_tilluft_m=10`, `vikt_okand_impl_tung=['EN 15250']` — ersätter de två konstanterna i `produktdata.py` och tar ur `eldstad.js` två hårdkodade textrader.

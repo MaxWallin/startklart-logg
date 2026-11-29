@@ -1,0 +1,1 @@
+Fortsätt session 293 där den slutade: läs output/spec/293_rivning_lista_saknas.md och output/korningar/293/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

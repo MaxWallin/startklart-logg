@@ -1,0 +1,3 @@
+Bygg vidare med Session B (405): låt `startklart/generators/fasadritning.py` läsa minsta mynningshöjd ur `startklart.rules.nvi3000.krav(...)` när `skorsten_over_nock_m` är `None`. Nytta: enhetlig skorstenshöjd per kommun/takform. Risk: måste uppdatera 14 fixturer.
+Komplettera registret med `A-punkten` (sneddragning) som egen parameter i data/regler/, så att nvi3000-modulen kan läsa standardoffset och testerna fångar den innan UI-ändring. Nytta: skiljer "går rakt upp" från "sned skorsten". Risk: ingen förrän UI ändras.
+Lägg till en registertest som misslyckas om `fall[*].berakning` saknas eller om `kalla` ändras (strängtest), så att framtida regler aldrig smyger in beräkningsfall utan källa. Nytta: försvarar registrets kontrakt. Risk: ingen.

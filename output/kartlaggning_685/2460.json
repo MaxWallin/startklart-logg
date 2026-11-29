@@ -1,0 +1,78 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:docx",
+      "url": "https://vannas.se/download/18.977349218042cc6bf7d2/1706109746714/kontrollplan_eldstad.docx"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://vannas.se/images/18.63a3ca3817647f4521946b8/1763731299737/kamin_eldstad%20500x250%20px.webp"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "En planritning som visar var i byggnaden installationen ska ske.",
+      "rubrik": "En planritning som visar var i byggnaden installationen ska ske.",
+      "url": ""
+    },
+    {
+      "citat": "Om fasaden påverkas, som till exempel av utanpåliggande rökkanal eller ny skorsten, krävs fasadritningar.",
+      "rubrik": "Om fasaden påverkas, som till exempel av utanpåliggande rökkanal eller ny skorst",
+      "url": ""
+    },
+    {
+      "citat": "Om det finns flera byggnader på fastigheten krävs en situationsplan som visar vilken byggnad som berörs av installationen.",
+      "rubrik": "Om det finns flera byggnader på fastigheten krävs en situationsplan som visar vi",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan.",
+      "rubrik": "Kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "I de fall att bärande konstruktion påverkas kan en konstruktionsritning krävas.",
+      "rubrik": "I de fall att bärande konstruktion påverkas kan en konstruktionsritning krävas.",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan och mall",
+      "rubrik": "Kontrollplan och mall",
+      "url": ""
+    },
+    {
+      "citat": "Alla ärenden kräver en kontrollplan enligt Plan- och bygglagen. Det är den sökande (byggherre) som ska upprätta ett förslag till kontrollplan och lämna in till kommunen som då fastställer kontrollplan",
+      "rubrik": "Alla ärenden kräver en kontrollplan enligt Plan- och bygglagen. Det är den sökan",
+      "url": ""
+    },
+    {
+      "citat": "När en kontrollplan blivit fastslagen i ett beslut om startbesked ska den användas för kontroll av åtgärden under byggtiden och när åtgärden är färdigställd ska en ifylld och signerad kontrollplan, me",
+      "rubrik": "När en kontrollplan blivit fastslagen i ett beslut om startbesked ska den använd",
+      "url": ""
+    },
+    {
+      "citat": "Nedan finns ett exempel på hur en kontrollplan kan vara utformad. Observera att det enbart är de punkter som är relevanta för ditt objekt som ska finnas med när du skickar in den till kommunen. Det ka",
+      "rubrik": "Nedan finns ett exempel på hur en kontrollplan kan vara utformad. Observera att ",
+      "url": ""
+    },
+    {
+      "citat": "Ladda hem en wordfil med exempel på en kontrollplan här docx, 26.2 kB.",
+      "rubrik": "Ladda hem en wordfil med exempel på en kontrollplan här",
+      "url": "https://vannas.se/download/18.977349218042cc6bf7d2/1706109746714/kontrollplan_eldstad.docx"
+    }
+  ],
+  "eldstad_url": "https://vannas.se/bygga-miljo-och-infrastruktur/energi-och-uppvarmning/eldstad-kamin-eller-branslepanna",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2460",
+  "metod": "sitemap",
+  "namn": "Vännäs",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "vannas",
+  "webb": "https://www.vannas.se/",
+  "webb_titel": "Vännäs kommun"
+}

@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Om installationen av rökkanalen görs utvändigt och det ändrar byggnadens yttre utseende kan bygglov krävas. Här hittar du mer information om bygglov för fasadändring.",
+      "rubrik": "Här hittar du mer information om bygglov för fasadändring.",
+      "url": "https://www.orebro.se/bygga-bo--trafik/bygglov/behover-jag-bygglov/fasadandring.html"
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": "https://www.orebro.se/bygga-bo--trafik/bygglov/ritningar--handlingar-for-bygglov/kontrollplan.html"
+    },
+    {
+      "citat": "Situationsplan om det finns flera byggnader på samma fastighet. Markera aktuell byggnad med ett X.",
+      "rubrik": "Situationsplan",
+      "url": "https://www.orebro.se/bygga-bo--trafik/bygglov/ritningar--handlingar-for-bygglov/situationsplan.html"
+    },
+    {
+      "citat": "Om ny skorsten ska installeras måste även planritning och fasadritning skickas in.",
+      "rubrik": "planritning",
+      "url": "https://www.orebro.se/bygga-bo--trafik/bygglov/ritningar--handlingar-for-bygglov/planritning.html"
+    },
+    {
+      "citat": "EU-försäkran om överensstämmelse med produkten. Det är inget krav på prestandadeklarationer längre, men en EU-försäkran behöver lämnas in.",
+      "rubrik": "EU-försäkran om överensstämmelse med produkten. Det är inget krav på prestandade",
+      "url": ""
+    },
+    {
+      "citat": "Efter installationsbesiktningen ska du signera i kontrollplanen att kontrollerna är gjorda. Den ifyllda kontrollplanen skickar du in till Bygg- och miljönämnden tillsammans med protokollet från instal",
+      "rubrik": "Efter installationsbesiktningen ska du signera i kontrollplanen att kontrollerna",
+      "url": ""
+    },
+    {
+      "citat": "Bygg- och miljönämnden fattar beslut om slutbesked utifrån den ifyllda kontrollplanen och protokollet från installationsbesiktningen.",
+      "rubrik": "Bygg- och miljönämnden fattar beslut om slutbesked utifrån den ifyllda kontrollp",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.orebro.se/bygga-bo--trafik/bygglov/behover-jag-bygglov/eldstad-kamin-eller-rokkanal.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1880",
+  "metod": "sitemap",
+  "namn": "Örebro",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "orebro",
+  "webb": "https://www.orebro.se/",
+  "webb_titel": "Välkommen till Örebro kommun - orebro.se"
+}

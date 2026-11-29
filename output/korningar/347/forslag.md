@@ -1,0 +1,3 @@
+Playwright-testerna i `test_faltordning_341.py` kontrollerar visuell ordning (bounding rect). Fler layoutändringar (fler fält, byten mellan 1- och 2-kolumn grid) ger falska fall. Övervåg att istället kontrollera `DOMRect`-strukturen eller DOM-ordning + CSS-grid-area.
+Validatorn `nummerValideraSok` har programmatisk bypass när hidden fält har värden. En kommentarsrad vid bypass eller en separat `nummerSok(prefix, {kravNummer: true})` kan göra avsikten tydligare om fler flöden adderas.
+Granska-skriptets lista över fallna kommandon innehåller nu även `lsof -i :8000` (exit 1 = ingen match). Övervåg att undanta `lsof` från "fallna"-listan i `scripts/granska.py` (eller använda `lsof -t -i :8000` + separat check på exitkod 0/1).

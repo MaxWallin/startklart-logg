@@ -1,0 +1,4 @@
+forhandsvisning: ok
+fv_tid1_s: 15,0
+fv_tid2_s: 5,1
+fv_forsok: 2

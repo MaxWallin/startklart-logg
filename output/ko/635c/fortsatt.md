@@ -1,0 +1,1 @@
+Fortsatt session 635c dar den slutade: las output/spec/635c_profillasare.md och output/korningar/635c/. Borja med git status och git log --oneline -5. Sviten kors inte om om den redan har ett SVIT RESULTAT. Gor inte om commits som redan finns. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

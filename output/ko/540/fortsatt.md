@@ -1,0 +1,1 @@
+Fortsätt session 540 där den slutade: läs output/spec/540_hornfall_etiketter.md och output/korningar/540/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

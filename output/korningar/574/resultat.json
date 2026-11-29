@@ -1,0 +1,44 @@
+{
+  "LAHALL_innervagg": {
+    "status": 200,
+    "tid": 2.78,
+    "zip_url": "eldstad_taby_lahall_12_9_c79fdc49/taby_lahall_12_9_eldstad.zip",
+    "zip_filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "LAHALL_genomforing": {
+    "status": 200,
+    "tid": 2.63,
+    "zip_url": "eldstad_taby_lahall_12_9_1d7661e5/taby_lahall_12_9_eldstad.zip",
+    "zip_filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "JARVEN": {
+    "status": 200,
+    "tid": 2.54,
+    "zip_url": "eldstad_lidingo_jarven_3_7c36b2c0/lidingo_jarven_3_eldstad.zip",
+    "zip_filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  }
+}

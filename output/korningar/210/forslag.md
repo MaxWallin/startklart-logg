@@ -1,0 +1,3 @@
+De 14 skorsten/stos-produkter (Contura 130/150/200 + Schiedel PERMETER SMOOTH) som har `rokror_diameter_mm` i specs skiljer sig fran eldstadsregistret logiskt — en flagga `produkttyp=skorsten` eller egen schema-separering skulle gora framtida eldstad-SELECT (och spec-ratter som denna) enklare att formulera.
+Nasta rokror-session bor hamta Jotul (72) och Schiedel-eldstader (5) via produktsidorna (Jotul JSON) + anvisningar (Schiedel PDF); `scripts/skriv_rokror_210.py` ar ett generellt monster for en csv-driven `--apply --bekrafta N` som kan ateranvandas.
+`inbox/dop/rokror_204.csv` kan nu flyttas till `inbox/dop/arkiv_rokror_204.csv` for att framtida sessioner inte tror att det ar en ny osparad korning.

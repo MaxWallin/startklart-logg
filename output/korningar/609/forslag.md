@@ -1,0 +1,3 @@
+ATL kräver att prompten innehåller `Regelandring godkand: _kanda_forekomster`. Specen för 609 angav `609-nvi3000-fasadtext` som id, vilket inte matchar hookens id-härledning för `_sparrar/<namn>.json` (returnerar `_<namn>`). Komplettera prompten i en ny körning med `Regelandring godkand: _kanda_forekomster` så att NVI 3000-fasadtexten (`startklart/routes/eldstad.py:1181` och `:1474`) kan läggas till i `data/regler/_sparrar/kanda_forekomster.json` och `tests/test_regelgaranti_434.py` köras grön.
+Alternativt: justera `_id_av_regelfil` så att specens id-format godkänns, men det är en regelhook-ändring och ligger utanför 609.
+SAMLAT: STOPP (ATL kvar att göra; ATM och commit/push levererade)

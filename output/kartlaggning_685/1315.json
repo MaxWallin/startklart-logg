@@ -1,0 +1,81 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hylte.se/download/18.3a2794281882286edb21a6/1684220150763/Checklista%20f%C3%B6r%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hylte.se/download/18.377d835618b5b512da67070/1698309455140/Kontrollplan-%20Eldstad%20och%20skorsten.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hylte.se/download/18.251c2d9418c8adae8321c08e/1705329615832/Exempel%20Riskbed%C3%B6mning-%20Eldstad%20och%20skorsten.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hylte.se/download/18.251c2d9418c8adae8321c071/1705329282422/Exempel%20riskbed%C3%B6mning-%20Eldstad%20och%20skorsten.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadritningar (skala 1:100): Ska visa skorstenens placering, höjd och utseende. (Gäller vid nyinstallation eller förändrad placering av skorstenen).",
+      "rubrik": "Fasadritningar (skala 1:100): Ska visa skorstenens placering, höjd och utseende.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning (skala 1:100): Markera eldstadens placering, våningsplan ska framgå på ritningen.",
+      "rubrik": "Planritning (skala 1:100): Markera eldstadens placering, våningsplan ska framgå ",
+      "url": ""
+    },
+    {
+      "citat": "Produktinformation, prestandadeklaration eller produktblad som redovisar CE-märkning, CO-utsläpp samt verkningsgrad.",
+      "rubrik": "Produktinformation, prestandadeklaration eller produktblad som redovisar CE-märk",
+      "url": ""
+    },
+    {
+      "citat": "Konstruktionshandling: För eldstäder över 300 kg. Om installationen påverkar den bärande konstruktionen.",
+      "rubrik": "Konstruktionshandling: För eldstäder över 300 kg. Om installationen påverkar den",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan. Karta till underlag beställs via e-tjänsten nedan. Markera på kartan vilken byggnad eldstaden ska placeras i.",
+      "rubrik": "Situationsplan. Karta till underlag beställs via e-tjänsten nedan. Markera på ka",
+      "url": ""
+    },
+    {
+      "citat": "Behöver du en kontrollansvarig eller kontrollplan?",
+      "rubrik": "Behöver du en kontrollansvarig eller kontrollplan?",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan Kontrollplan behövs sällan för eldstad. Det beror på hur omfattande byggåtgärden är. Är du osäker så hör handläggaren av sig om det krävs i ditt fall.",
+      "rubrik": "Kontrollplan Kontrollplan behövs sällan för eldstad. Det beror på hur omfattande",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollansvarig och kontrollplan",
+      "rubrik": "Kontrollansvarig och kontrollplan",
+      "url": "https://www.hylte.se/bygga-bo-och-miljo/bygglov-marklov-och-anmalan/kontrollansvarig-och-kontrollplan"
+    },
+    {
+      "citat": "När du har skickat in intyg från sakkunnig (till exempel sotare) för rökkanal och eldstad samt begärt slutbesked, och fått det godkänt av oss, får du börja använda din nya eldstad.",
+      "rubrik": "När du har skickat in intyg från sakkunnig (till exempel sotare) för rökkanal oc",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.hylte.se/bygga-bo-och-miljo/bygglov-marklov-och-anmalan/vad-ska-du-bygga-a-o-guide/kamin-och-eldstad-installera-eller-byta",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1315",
+  "metod": "sitemap",
+  "namn": "Hylte",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "hylte",
+  "webb": "https://www.hylte.se/",
+  "webb_titel": "Hylte kommun"
+}

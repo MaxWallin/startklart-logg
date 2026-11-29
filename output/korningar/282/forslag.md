@@ -1,0 +1,3 @@
+Lagga till `rokror`-nyckel i `startklart/data/byggr/0162.json:etjanst_falt` sa att forifyllt 150 mm hamnar i e-tjanst-underlaget/kundguiden. Nytta: handlingarna visar da vad kunden fyller i; risk: andringar i data/byggr kraver separat spec och Max OK (foll utanfor sessionens tillatna andringar).
+Lagga ett staende frontend-test som verifierar `rokror_endast_ytterdiameter`-flaggan speglas till DOM for alla 48 Contura. Nytta: upptacker om admin-godkannande maskar flaggan; risk: pass-liknande JSON-test kraver DB-fixtur som fryser 48 rader.
+Overvag att dolja Justera-knappen i KUNDFLODE=1 om stod for andrat varde inte onskas i kundflodet (idag ar bada flodena identiska enligt spec). Nytta: enklare kundflod; risk: forandring av UX kraver Max OK.

@@ -1,0 +1,41 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.emmaboda.se/bygga-bo--miljo/brandskydd-sotning/sotning/-----kaminer-och-eldstader.html"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.emmaboda.se/images/18.2566d402159ad99912a30bd/1485349132906/eldstad.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.emmaboda.se/images/18.35065bf1707dbb3f31763d/1583845292462/eldstad.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.emmaboda.se/images/18.43607547174260d3497422b/1599122688493/eldstad.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.emmaboda.se/images/18.13f6cf401840fbb3c3719e28/1668095292875/skorstenen.JPG"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0862",
+  "metod": "okand",
+  "namn": "Emmaboda",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "emmaboda",
+  "webb": "https://www.emmaboda.se/",
+  "webb_titel": "www.emmaboda.se - Startsida"
+}

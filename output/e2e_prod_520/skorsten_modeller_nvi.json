@@ -1,0 +1,42 @@
+{
+  "modeller": [
+    {
+      "produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+      "visningsnamn": "NVI 3000",
+      "ce_modell": "NVI 3000",
+      "ar_alias": false,
+      "varumarke": "NVI",
+      "tillverkare": "Näldens Värmeindustri AB",
+      "modell": "NVI 3000",
+      "en_standard": "EN 1856-1:2009",
+      "rokror_diameter_mm": 125,
+      "temperaturklasser": [
+        "T450"
+      ],
+      "max_temp_c": 450,
+      "benamning": "Flerväggig systemskorsten av metall, modell NVI3000",
+      "dop_nummer": "DOPSE-T450-CPR-265403",
+      "has_dop": true,
+      "id": "5d2268ef-2d06-467a-b86d-269decc8b6a1"
+    },
+    {
+      "produkt_id": "d9236cd2-7653-43ee-a8f5-d73ff740532b",
+      "visningsnamn": "NVI 3000 Combi",
+      "ce_modell": "NVI 3000 Combi",
+      "ar_alias": false,
+      "varumarke": "NVI",
+      "tillverkare": "Näldens Värmeindustri AB",
+      "modell": "NVI 3000 Combi",
+      "en_standard": "EN 1856-1:2009",
+      "rokror_diameter_mm": 125,
+      "temperaturklasser": [
+        "T450"
+      ],
+      "max_temp_c": 450,
+      "benamning": "Flerväggig systemskorsten av metall, modell NVI3000",
+      "dop_nummer": "DOPSE-T450-CPR-265403",
+      "has_dop": true,
+      "id": "d9236cd2-7653-43ee-a8f5-d73ff740532b"
+    }
+  ]
+}

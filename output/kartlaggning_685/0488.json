@@ -1,0 +1,34 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Nyinstallation eller ändring av eldstad och rökkanal kräver oftast bara en anmälan till kommunen. Bygglov behövs om skorstenen blir dominant, hög, eller om den placeras utanpå fasaden. Vad är en domin",
+      "rubrik": "Nyinstallation eller ändring av eldstad och rökkanal kräver oftast bara en anmäl",
+      "url": "#6b0b6003ecbe4"
+    },
+    {
+      "citat": "Till anmälan ska en planritning med placering av eldstaden bifogas och fasadritning om ny rökkanal, skorsten installeras.",
+      "rubrik": "Till anmälan ska en planritning med placering av eldstaden bifogas och fasadritn",
+      "url": ""
+    },
+    {
+      "citat": "Om det krävs bygglov ska alltid en fasadritning, planritning och en situationsplan inlämnas tillsammans med ansökan om bygglov.",
+      "rubrik": "Om det krävs bygglov ska alltid en fasadritning, planritning och en situationspl",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.trosa.se/bygga-bo-och-miljo/bo/eldstad-och-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0488",
+  "metod": "startsida",
+  "namn": "Trosa",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "trosa",
+  "webb": "https://www.trosa.se/",
+  "webb_titel": "Trosa kommun"
+}

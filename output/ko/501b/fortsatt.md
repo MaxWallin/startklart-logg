@@ -1,0 +1,1 @@
+Fortsätt session 501b där den slutade: läs output/spec/501b_fasadritning_layoutrattning.md och output/korningar/501b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

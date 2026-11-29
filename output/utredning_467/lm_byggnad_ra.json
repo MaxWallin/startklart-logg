@@ -1,0 +1,303 @@
+{
+  "kommuner": [
+    {
+      "kod": "0160",
+      "namn": "Taby",
+      "fastighet": "LAHALL 12:9",
+      "antal_byggnader": 2,
+      "byggnader": [
+        {
+          "objektidentitet": "c6de1651-b28f-4685-8ef5-d9daf3bc52c5",
+          "objekttyp": "Bostad",
+          "andamal1": "Bostad;Småhus friliggande",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "1",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.15",
+          "lagesosakerhethojd": "2.5"
+        },
+        {
+          "objektidentitet": "92bf90c9-f0ac-4e54-ad48-489252f32136",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "2",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.15",
+          "lagesosakerhethojd": null
+        }
+      ]
+    },
+    {
+      "kod": "0188",
+      "namn": "Norrtalje",
+      "fastighet": "MARUM 8:32",
+      "antal_byggnader": 1,
+      "byggnader": [
+        {
+          "objektidentitet": "2081a69b-182f-4828-abff-c56a9dae86f9",
+          "objekttyp": "Bostad",
+          "andamal1": "Bostad;Småhus friliggande",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "2.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.576",
+          "lagesosakerhethojd": "0.744"
+        }
+      ]
+    },
+    {
+      "kod": "0115",
+      "namn": "Vallentuna",
+      "fastighet": "HACKSTA 1:14",
+      "antal_byggnader": 6,
+      "byggnader": [
+        {
+          "objektidentitet": "88b13fa9-ffb8-4b7b-983f-f26b3d17f0a2",
+          "objekttyp": "Övrig byggnad",
+          "andamal1": "Övrig byggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "4.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.11",
+          "lagesosakerhethojd": null
+        },
+        {
+          "objektidentitet": "58c57f7b-7f32-403d-bba3-069d72239c40",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "2.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.11",
+          "lagesosakerhethojd": null
+        },
+        {
+          "objektidentitet": "c3cc47e6-de46-407d-b9d2-ecff9fffd714",
+          "objekttyp": "Övrig byggnad",
+          "andamal1": "Övrig byggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "6.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.11",
+          "lagesosakerhethojd": null
+        },
+        {
+          "objektidentitet": "45340230-df23-4edc-a753-e57df7cddd54",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "5.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.11",
+          "lagesosakerhethojd": null
+        },
+        {
+          "objektidentitet": "eba72fe3-1e0f-426d-8e13-8b2f003032b7",
+          "objekttyp": "Bostad",
+          "andamal1": "Bostad;Småhus friliggande",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "1.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.576",
+          "lagesosakerhethojd": "0.744"
+        },
+        {
+          "objektidentitet": "44dfde58-e946-441f-bb8d-2d3aa2fe915d",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "3.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.11",
+          "lagesosakerhethojd": null
+        }
+      ]
+    },
+    {
+      "kod": "0117",
+      "namn": "Osteraker",
+      "fastighet": "MARGRETELUND 13:4",
+      "antal_byggnader": 6,
+      "byggnader": [
+        {
+          "objektidentitet": "a02fe400-ab90-4e46-8071-b235a48757c4",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "5.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.2",
+          "lagesosakerhethojd": "0.3"
+        },
+        {
+          "objektidentitet": "467ad1f4-3abf-4e7b-b776-f3da0f941d89",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "4.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.2",
+          "lagesosakerhethojd": "0.3"
+        },
+        {
+          "objektidentitet": "ef839432-a8d2-41c0-950a-33655521fa2b",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "7.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.2",
+          "lagesosakerhethojd": "0.3"
+        },
+        {
+          "objektidentitet": "f8f3582e-5a5b-479e-96b2-af14960f8596",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "2.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.2",
+          "lagesosakerhethojd": "0.3"
+        },
+        {
+          "objektidentitet": "df873a4c-c369-4ae6-b357-939c6f826b00",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "6.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.2",
+          "lagesosakerhethojd": "0.3"
+        },
+        {
+          "objektidentitet": "f7bc3e7e-d0a7-47ec-88d7-d766c2446b60",
+          "objekttyp": "Bostad",
+          "andamal1": "Bostad;Småhus friliggande",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "3.0",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.2",
+          "lagesosakerhethojd": "0.3"
+        }
+      ]
+    },
+    {
+      "kod": "0162",
+      "namn": "Danderyd",
+      "fastighet": "MENJA :6",
+      "antal_byggnader": 2,
+      "byggnader": [
+        {
+          "objektidentitet": "d5f0b807-1571-4571-838f-3cd6cda384fb",
+          "objekttyp": "Bostad",
+          "andamal1": "Bostad;Småhus friliggande",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "1",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.25",
+          "lagesosakerhethojd": null
+        },
+        {
+          "objektidentitet": "0fa9f066-1b00-48d6-9f8d-6c071b969776",
+          "objekttyp": "Komplementbyggnad",
+          "andamal1": "Komplementbyggnad;",
+          "andamal2": null,
+          "andamal3": null,
+          "andamal4": null,
+          "andamal5": null,
+          "byggnadsnamn1": null,
+          "husnummer": "2",
+          "huvudbyggnad": "Nej",
+          "lagesosakerhetplan": "0.25",
+          "lagesosakerhethojd": "2.5"
+        }
+      ]
+    }
+  ],
+  "byggnadsgpkg_schema": {
+    "objektidentitet": "str",
+    "versiongiltigfran": "datetime",
+    "lagesosakerhetplan": "float",
+    "lagesosakerhethojd": "float",
+    "ursprunglig_organisation": "str",
+    "objektversion": "int32",
+    "objekttypnr": "int32",
+    "objekttyp": "str",
+    "insamlingslage": "str",
+    "byggnadsnamn1": "str",
+    "byggnadsnamn2": "str",
+    "byggnadsnamn3": "str",
+    "husnummer": "int32",
+    "huvudbyggnad": "str",
+    "andamal1": "str",
+    "andamal2": "str",
+    "andamal3": "str",
+    "andamal4": "str",
+    "andamal5": "str"
+  }
+}

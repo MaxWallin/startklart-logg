@@ -1,0 +1,197 @@
+{
+  "_meta": {
+    "datum": "2026-11-19",
+    "session": "595",
+    "kalla": "eservice.ostersund.se/oversikt/external/312 + minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL (Max BankID, kartlaggning 2026-11-19 — inga falt-id:n verifierade)",
+    "status": "kartlagd — eldstad privatperson",
+    "platform": "Sokigo ByggR",
+    "login_url": "https://eservice.ostersund.se/oversikt/external/312",
+    "blockpage_url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+    "service_id": "PBL",
+    "idp": "login.grandid.com",
+    "field_id_format": "PBL_{fieldDefId}_field"
+  },
+  "bilagelagen": {
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+        "citat": "PLANRITNING"
+      }
+    },
+    "fasadritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+        "citat": "FASADRITNING"
+      }
+    },
+    "foto_montage": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+        "citat": "FOTO/MONTAGE"
+      }
+    },
+    "karta": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+        "citat": "KARTA SOM REDOVISAR S\u00d6KT BYGGNAD/OMR\u00c5DE"
+      }
+    },
+    "produktbeskrivning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+        "citat": "PRODUKTBESKRIVNING"
+      }
+    },
+    "ovriga": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+        "citat": "\u00d6vriga filtyper"
+      }
+    },
+    "ovriga_upplysningar": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.ostersund.se/EServices/Common/BlockPage.aspx?eServiceName=PBL",
+        "citat": "\u00d6vriga upplysningar"
+      }
+    }
+  },
+  "steg": {
+    "0_info": {
+      "page_id": "InfoPage",
+      "progress": "2%",
+      "rubrik": "Information",
+      "obs": "Oversikt over stegen: Fastighet, Atgard, Ritningar/Handlingar, ev. kontrollansvarig, sokande, ev. fakturamottagare/medsokande, Signera."
+    },
+    "1_frivilligtlov": {
+      "page_id": "frivilligtLov",
+      "rubrik": "Typ av ans\u00f6kan/anm\u00e4lan",
+      "obs": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd | Frivillig ans\u00f6kan"
+    },
+    "2_fastighet": {
+      "page_id": "Fastighet",
+      "progress": "7%",
+      "rubrik": "V\u00e4lj fastighet",
+      "obs": "Egna fastigheter listas; 'Annan fastighet' / 'S\u00f6k fastighet'; max 5 fastigheter; autocomplete MASEN 6, OSTERSUND, eller adress, eller karta."
+    },
+    "3_fastighetsinfo": {
+      "page_id": "propertyinfo",
+      "progress": "10%",
+      "rubrik": "Information om fastigheten",
+      "obs": "Adressen INTE forkryssad: kryssa adressen eller skriv kommentar. 'Klicka pa aktuell byggnad/plats pa kartan med handen' (obligatorisk) eller kryssa 'Jag har inte mojlighet att ange punkt i kartan'."
+    },
+    "4_atgardval": {
+      "page_id": "choosetypeofaction",
+      "rubrik": "Vad ska du g\u00f6ra?",
+      "eldstad_text": "Eldstad",
+      "typ": "radio",
+      "obs": "Beskrivning: 'Nyinstallation eller andring av eldstad/rokror.'"
+    },
+    "5_eldstad": {
+      "page_id": "eldstad_typeOfBuilding",
+      "rubrik": "Eldstad",
+      "obs": "Byggnadstyper: Enbostadshus | Flerbostadshus | Fritidshus | Rad/kedjehus | Annan byggnad (+ lang rullista). Fritidshus FINNS (skiljer fran Danderyd). Falt for marke/modell (eldstad+rokkanal), vikt, konstruktion, installator, forbranningsluft, tilluftsintag — alla valfria. Kontrollpunkt (kryssruta): 'Jag kommer att skicka in ett godkant sotarprotokoll innan eldstaden tas i bruk.' Ingen kontrollplan-uppladdning."
+    },
+    "6_bilagor": {
+      "page_id": "attachments_page",
+      "rubrik": "Bilagor"
+    },
+    "7_sokanderoll": {
+      "page_id": "privatorforetag",
+      "progress": "68%",
+      "rubrik": "Ans\u00f6ker du som privatperson eller f\u00f6retag?",
+      "obs": "Privatperson | Ombud f\u00f6r privatperson | F\u00f6retag + Mina ombud Ja/Nej"
+    },
+    "8_sokande": {
+      "page_id": "DinaUppgifter",
+      "progress": "73%",
+      "rubrik": "Uppgifter om s\u00f6kande"
+    }
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf",
+      "gif",
+      "jpeg",
+      "jpg",
+      "png",
+      "tif",
+      "tiff",
+      "doc",
+      "docx"
+    ],
+    "obs": "Alla falt valfria i e-tjansten men kommunen kraver bifogad bilaga eller kommentar. PDF ska vara ensidiga, max 110 MB totalt. Field_def_id:n ej kartlagda.",
+    "falt": [
+      {
+        "label": "PLANRITNING",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "label": "FASADRITNING",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "label": "FOTO/MONTAGE",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": []
+      },
+      {
+        "label": "KARTA SOM REDOVISAR S\u00d6KT BYGGNAD/OMR\u00c5DE",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "situationsplan"
+        ]
+      },
+      {
+        "label": "Produktbeskrivning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten"
+        ]
+      },
+      {
+        "label": "\u00d6vriga filtyper",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "kontrollplan",
+          "konstruktionshandling"
+        ]
+      },
+      {
+        "label": "\u00d6vriga upplysningar",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": []
+      }
+    ]
+  }
+}

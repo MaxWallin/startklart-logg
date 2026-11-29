@@ -1,0 +1,1 @@
+Fortsatt session 282 dar den slutade: las output/spec/282_contura_stos150_forifyllning.md och output/korningar/282/ (claude.jsonl, k.log). Ingen ny commit av samma andring. Hela sviten med nohup + disown och sleep 500 + tail i forgrunden, avsluta aldrig turen medan nagot kor.

@@ -1,0 +1,92 @@
+{
+  "ar_utan_cookie": 401,
+  "ar_rader": [
+    {
+      "in": {
+        "inom": true,
+        "area": 49,
+        "lovfri": true,
+        "kulturhist": false
+      },
+      "svar_resultat": "fri",
+      "svar_docs": [],
+      "facit_legal": "fri",
+      "facit_docs": [],
+      "match": true
+    },
+    {
+      "in": {
+        "inom": false,
+        "area": 50.1,
+        "lovfri": true,
+        "kulturhist": false
+      },
+      "svar_resultat": "anm",
+      "svar_docs": [
+        "kontrollplan_rivning",
+        "rivningsplan"
+      ],
+      "facit_legal": "anm",
+      "facit_docs": [
+        "kontrollplan_rivning",
+        "rivningsplan"
+      ],
+      "match": true
+    },
+    {
+      "in": {
+        "inom": true,
+        "area": 49,
+        "lovfri": true,
+        "kulturhist": true
+      },
+      "svar_resultat": "lov",
+      "svar_docs": [
+        "situationsplan",
+        "kontrollplan_rivning",
+        "rivningsplan"
+      ],
+      "facit_legal": "lov",
+      "facit_docs": [
+        "situationsplan",
+        "kontrollplan_rivning",
+        "rivningsplan"
+      ],
+      "match": true
+    },
+    {
+      "in": {
+        "inom": true,
+        "area": null,
+        "lovfri": true,
+        "kulturhist": true
+      },
+      "svar_resultat": "okand",
+      "svar_docs": [],
+      "facit_legal": "okand",
+      "facit_docs": [],
+      "match": true
+    },
+    {
+      "in": {
+        "inom": true,
+        "area": null,
+        "lovfri": true,
+        "kulturhist": true
+      },
+      "svar_resultat": "okand",
+      "svar_docs": [],
+      "facit_legal": "okand",
+      "facit_docs": [],
+      "match": true
+    }
+  ],
+  "as": {
+    "cacheversion": "20261128a",
+    "bytes": 17454,
+    "has_api": true,
+    "no_50_0": true,
+    "no_rivningslov_kr": true,
+    "no_avgift_tas_ut": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning, skala 1:100 (markera eldstadens placering)",
+      "rubrik": "Planritning, skala 1:100 (markera eldstadens placering)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för vald eldstad eller rökkanal",
+      "rubrik": "Prestandadeklaration för vald eldstad eller rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan, skala 1:500 (markera aktuell byggnad)",
+      "rubrik": "Situationsplan, skala 1:500 (markera aktuell byggnad)",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning, skala 1:100, eller foto där du markerar rökkanalens placering eller höjd",
+      "rubrik": "Fasadritning, skala 1:100, eller foto där du markerar rökkanalens placering elle",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan för enskilt avlopp",
+      "rubrik": "Situationsplan för enskilt avlopp",
+      "url": "https://www.vimmerby.se/bygga-bo-och-miljo/vatten-och-avlopp/enskilda-avlopp/situationsplan-for-enskilt-avlopp"
+    },
+    {
+      "citat": "Bärande konstruktion - väsentligt ändra",
+      "rubrik": "Bärande konstruktion - väsentligt ändra",
+      "url": "https://www.vimmerby.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglov-eller-anmalan/barande-konstruktion---vasentligt-andra"
+    },
+    {
+      "citat": "Fasad, fönster eller tak - ändra (fasadändring)",
+      "rubrik": "Fasad, fönster eller tak - ändra (fasadändring)",
+      "url": "https://www.vimmerby.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglov-eller-anmalan/fasad-fonster-eller-tak---andra-fasadandring"
+    }
+  ],
+  "eldstad_url": "https://www.vimmerby.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglov-eller-anmalan/eldstad-eller-rokkanal---installera-eller-vasentligt-andra",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0884",
+  "metod": "startsida",
+  "namn": "Vimmerby",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "vimmerby",
+  "webb": "https://www.vimmerby.se/",
+  "webb_titel": "Startsida | Vimmerby kommun"
+}

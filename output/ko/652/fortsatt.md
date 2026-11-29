@@ -1,0 +1,1 @@
+Fortsatt session 652 dar den slutade: las output/spec/652_parkera_651.md och output/korningar/652/. Borja med git status och ls output/parkerat_651/. Aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

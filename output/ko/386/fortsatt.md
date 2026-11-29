@@ -1,0 +1,1 @@
+Fortsätt session 386 där den slutade: läs output/spec/386_deploy_data_rokror_contura.md och output/korningar/386/ (claude.jsonl, k.log). Kör inte skrivkommandot igen om k.log visar att det redan körts. Avsluta aldrig turen medan något kör.

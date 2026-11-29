@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 13,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0881",
+  "metod": "okand",
+  "namn": "Nybro",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "nybro",
+  "webb": "https://www.nybro.se/",
+  "webb_titel": "Nybro kommun"
+}

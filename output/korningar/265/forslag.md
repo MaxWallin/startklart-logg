@@ -1,0 +1,3 @@
+Lagg till `tests/test_rokror_forifyllning_211.py` pa en explicit `Tillåtna teständringar:`-rad i framtida prompts som andrar punkt 7-beteendet, sa att hooken slapper igenom assert-andringen i stallet for AVVIKELSE-rapportering.
+Lagg till e2e-test som faktiskt klickar Nasta med tomma falt och verifierar att eldp2 ar aktiv + ser rott-markerade falt, sa att regressionen fangas direkt om `eldValideraSteg2` tappar en falt-kontroll.
+Overvag att flytta `eld-plan`-rutan till en helt egen ruta i steg 2 (ovanfor rokkanal) med den dynamiska rubriken "Faller fasaden inom detaljplan?" — mer explicit for anvandare och gor samma check synlig for alla rokkanaltyper om framtida regelverk utokar.

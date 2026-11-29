@@ -1,0 +1,1 @@
+Fortsatt session 701: las output/spec/701_efterkontroll_699.md, output/korningar/701/ och output/e2e_prod_701/. Kor inget mot servern som redan gjorts. Inga mejl. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,94 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "situationsplan",
+      "rubrik": "situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "planritning",
+      "rubrik": "planritning",
+      "url": ""
+    },
+    {
+      "citat": "fasadritningar",
+      "rubrik": "fasadritningar",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration för eldstad",
+      "rubrik": "prestandadeklaration för eldstad",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration för rökkanal",
+      "rubrik": "prestandadeklaration för rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "förslag till kontrollplan",
+      "rubrik": "förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Ta fram kartunderlag till situationsplanen",
+      "rubrik": "Ta fram kartunderlag till situationsplanen",
+      "url": ""
+    },
+    {
+      "citat": "Skapa en kontrollplan",
+      "rubrik": "Skapa en kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Anmälan eller ansökan AppRegistry.registerBootstrapData('12.7cfa51c219ddcb7f64fee9f','12.7cfa51c219ddcb7f64fee9f','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.7cfa51c219ddcb7f64fee9f',{\"",
+      "rubrik": "Anmälan eller ansökan AppRegistry.registerBootstrapData('12.7cfa51c219ddcb7f64fe",
+      "url": ""
+    },
+    {
+      "citat": "En situationsplan visar placering och läge för det du vill bygga, sett ovanifrån. Du måste ha kartor från kommunen som underlag för din situationsplan.",
+      "rubrik": "En situationsplan visar placering och läge för det du vill bygga, sett ovanifrån",
+      "url": ""
+    },
+    {
+      "citat": "Använd tomtkartan som du laddade ner i steget innan för att göra din situationsplan. Markera ut den planerade åtgärden tydligt på kartan.",
+      "rubrik": "Använd tomtkartan som du laddade ner i steget innan för att göra din situationsp",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan är en plan för hur du säkerställer att bygget blir säkert, hållbart och följer alla lagar och regler. Du behöver alltid lämna in ett förslag på kontrollplan, oavsett om du ska ansöka o",
+      "rubrik": "En kontrollplan är en plan för hur du säkerställer att bygget blir säkert, hållb",
+      "url": ""
+    },
+    {
+      "citat": "En korrekt ifylld kontrollplan är nödvändig för att din bygglovsansökan eller anmälan ska gå igenom.",
+      "rubrik": "En korrekt ifylld kontrollplan är nödvändig för att din bygglovsansökan eller an",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplanen ska innehålla",
+      "rubrik": "Kontrollplanen ska innehålla",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.upplands-bro.se/bo-bygga-och-leva-hallbart/bygglov/vad-ska-du-bygga/installationer/eldstad-och-kamin.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "0139",
+  "metod": "sitemap",
+  "namn": "Upplands-Bro",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "upplands-bro",
+  "webb": "https://www.upplands-bro.se/",
+  "webb_titel": "Upplands-Bro - Upplands-Bro"
+}

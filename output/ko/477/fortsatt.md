@@ -1,0 +1,1 @@
+Fortsätt session 477 där den slutade: läs output/spec/477_tokenmanager_las.md och output/korningar/477/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,109 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://varberg.se/download/18.422bee8a193b41bff8d21927/1755702999047/Kontrollplan%20eldstad%202025%20ifyllningsbar.pdf"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://varberg.se/kommun-och-politik/overklaga-beslut-rattssakerhet/kommunens-anslagstavla/kungorelser-bygglov/2026-11-27-bygglov-for-nybyggnad-av-komplementbyggnad-samt-installation-av-eldstad"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Inom detaljplanerat område krävs även bygglov för ny skorsten på fasad/tak som vetter mot allmän plats. Detta gäller inte en- och tvåbostadshus och dess komplementbyggnader.",
+      "rubrik": "Inom detaljplanerat område krävs även bygglov för ny skorsten på fasad/tak som v",
+      "url": ""
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "En planritning visar själva byggnaden uppifrån så att det går att se hur byggnaden ska vara utformad och användas.",
+      "rubrik": "En planritning visar själva byggnaden uppifrån så att det går att se hur byggnad",
+      "url": ""
+    },
+    {
+      "citat": "Planritningarna ska vara skalenliga och redovisa utvändiga mått, samt vara möblerade och redovisa fönstrens och dörrarnas placering.",
+      "rubrik": "Planritningarna ska vara skalenliga och redovisa utvändiga mått, samt vara möble",
+      "url": ""
+    },
+    {
+      "citat": "Om det finns flera våningar ska det finnas en planritning för samtliga våningsplan.",
+      "rubrik": "Om det finns flera våningar ska det finnas en planritning för samtliga våningspl",
+      "url": ""
+    },
+    {
+      "citat": "Alla dörrar och fönster ska vara inritade skalenligt och stämma med fasadritningen.",
+      "rubrik": "Alla dörrar och fönster ska vara inritade skalenligt och stämma med fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Det ska finnas en markering som visar var snittet är taget för sektionsritningen.",
+      "rubrik": "Det ska finnas en markering som visar var snittet är taget för sektionsritningen",
+      "url": ""
+    },
+    {
+      "citat": "Planritning, nybyggnad pdf, 66.4 kB. (pdf, 66.4 kB)",
+      "rubrik": "Planritning, nybyggnad",
+      "url": "https://varberg.se/download/18.2b514d9b18a92e6fafc52449/1692705519001/Exempel%20planritning%20nybyggnation.pdf"
+    },
+    {
+      "citat": "Planritning, tillbyggnad pdf, 57.1 kB. (pdf, 57.1 kB)",
+      "rubrik": "Planritning, tillbyggnad",
+      "url": "https://varberg.se/download/18.2b514d9b18a92e6fafc5244e/1692705518770/exempel%20planritning%20tillbyggnad.pdf"
+    },
+    {
+      "citat": "Planritning, takkupa pdf, 69.6 kB. (pdf, 69.6 kB)",
+      "rubrik": "Planritning, takkupa",
+      "url": "https://varberg.se/download/18.2b514d9b18a92e6fafc52447/1692705519020/exempel%20planritning%20takkupa.pdf"
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "En fasadritning visar hur en byggnad ser ut utvändigt, det vill säga det du ser när du tittar på en av husets utsidor rakt framifrån.",
+      "rubrik": "En fasadritning visar hur en byggnad ser ut utvändigt, det vill säga det du ser ",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningen ska vara i skala 1:100 och innehålla en måttstock.",
+      "rubrik": "Fasadritningen ska vara i skala 1:100 och innehålla en måttstock.",
+      "url": ""
+    },
+    {
+      "citat": "Ritningen ska visa hela byggnaden från alla berörda väderstreck. Väderstrecken ska stå med på respektive fasadritning. Om din ansökan bara berör en eller enstaka fasader räcker det att du redovisar de",
+      "rubrik": "Ritningen ska visa hela byggnaden från alla berörda väderstreck. Väderstrecken s",
+      "url": ""
+    },
+    {
+      "citat": "Hela byggnaden ska vara med på fasadritningarna, och om du söker för en tillbyggnad, skylt eller fasadändring ska tillbyggnaden/förändringen tydligt markeras.",
+      "rubrik": "Hela byggnaden ska vara med på fasadritningarna, och om du söker för en tillbygg",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan Eldstad - Varbergs kommun pdf, 162.5 kB. Kontrollplan eldstad 2025 ifyllningsbar.pdf",
+      "kalla": "pdf",
+      "rubrik": "Kontrollplan Eldstad - Varbergs kommun pdf, 162.5 kB.",
+      "url": "https://varberg.se/download/18.422bee8a193b41bff8d21927/1755702999047/Kontrollplan%20eldstad%202025%20ifyllningsbar.pdf"
+    }
+  ],
+  "eldstad_url": "https://varberg.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1383",
+  "metod": "sitemap",
+  "namn": "Varberg",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "varberg",
+  "webb": "https://www.varberg.se/",
+  "webb_titel": "Varbergs kommun"
+}

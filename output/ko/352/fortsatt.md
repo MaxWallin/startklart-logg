@@ -1,0 +1,1 @@
+Fortsätt session 352 där den slutade: läs output/spec/352_kartlagg_tio_justeringar.md och output/korningar/352/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

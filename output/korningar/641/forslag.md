@@ -1,0 +1,3 @@
+Aktivera cache-brytande ETag eller `?v=<commit-sha>` pa png-base64-svar fran `/api/eldstad/fasad_forhandsvisning` om hypotes (1) stammer — eliminerar `befintlig`-default-tystnaden.
+Overvag att andra `eldstad.js:3104-3105` sa att saknad radio ger 400 fran backend i stallet for tyst fallback till `befintlig` — en explicit valdefault ("invandig") pa serverns sida gor felet omojligt.
+`_rita_invandig_rokkanal` tar ingen hansyn till `y_bot + 0.1 > y_top` — i det fallet ritas bara Eldstad-rutan, ingen stickchad linje. Lagg till en kort stickchad linje uppat (t.ex. 0,2 m) sa Eldstad-rutan alltid har en visuell "koppling" uppat, aven i degenererade fall. Inte en bugg, men gor felsokning lattare.

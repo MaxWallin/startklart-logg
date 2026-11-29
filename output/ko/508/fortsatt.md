@@ -1,0 +1,1 @@
+Fortsätt session 508 där den slutade: läs output/spec/508_deploy_499_507.md och output/korningar/508/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om AAQ redan gjort det — kontrollera k.log. Aldrig cd i Bash. Avsluta aldrig turen medan något kör.

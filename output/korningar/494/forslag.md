@@ -1,0 +1,3 @@
+Snabbare framtida klicktester om `scripts/e2e_prod.py` far ett `--viewport iphone` och exponerar skorstens-val som ett eget steg - nytta: aterbrukbar helper; risk: mer kod att underhalla.
+`las_stegmatare`-logiken ar duplicerad i flera helpers; en liten modul `scripts/ui_detekt.py` med `aktiv_wizard_panel(page)` som kanner till eldstadsflodets eldp1/eldp2/eldp3/eldp4f och rivningens egna panels - nytta: slut pa `wp1`-AVVIKELSEN; risk: ingen (lasande).
+Spararkod som ar producerad av Claude men bara fungerar i kundflodet (`#eld-barande-konstruktion`, `#eld-forbranningsluft`) ar sarbara for id-byten. Om de enterprise-fasta falten laggs i en namngiven konstant i `docs/ref/frontend.md` sparar det tid vid framtida klicktester.

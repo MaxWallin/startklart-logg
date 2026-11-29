@@ -1,0 +1,103 @@
+{
+  "dator": {
+    "viewport": "dator",
+    "steg1_text": "Klicka på byggnaden där eldstaden ska installeras. Byggnader på tomten visas i grått. +− Leaflet Vald byggnad Friliggande småhus — Byggnadsarea (BYA): ca 101 m² Byggnadsarea (BYA) är husets fotavtryck på marken, hämtad från Lantmäteriets byggnadsregister. Den skiljer sig från boarea, som är summan av våningsplanens ytor och normalt större. Värdet är beräknat ur kartpolygonen och kan avvika någon procent. Fastighetstyp: Villa/småhus Närmaste bostadshus på annan fastighet: ca 13,8 m Hämtat automat",
+    "lasrad_premodul_150": "Ur registret: innerdiameter 150 mm (passar eldstadens rökrör 150 mm) · T450/T600 · max rökgastemperatur 450 °C · EN 1856-1:2009 · DoP 150-CPR-130626",
+    "modeller_premodul": [
+      "130",
+      "130 AIR",
+      "150",
+      "150 TL",
+      "200",
+      "200 AIR"
+    ],
+    "bild_steg2_skorsten": "/Users/max/StartKlart/output/e2e_prod_494/steg2_skorsten.png",
+    "modeller_nvi": [
+      "NVI 3000 T450",
+      "NVI 3000 T450 Combi"
+    ],
+    "alla_modeller_per_brand": {
+      "NVI": [
+        "NVI 3000 T450",
+        "NVI 3000 T450 Combi"
+      ],
+      "Premodul": [
+        "130",
+        "130 AIR",
+        "150",
+        "150 TL",
+        "200",
+        "200 AIR"
+      ],
+      "Schiedel": [
+        "PERMETER SMOOTH 130",
+        "PERMETER SMOOTH 150",
+        "PERMETER SMOOTH 160",
+        "PERMETER SMOOTH 180",
+        "PERMETER SMOOTH 200"
+      ]
+    },
+    "bild_steg2_lista": "/Users/max/StartKlart/output/e2e_prod_494/steg2_lista.png",
+    "valt_nvi_t450": true,
+    "lasrad_nvi_t450": "Ur registret: innerdiameter 125 mm · T450 · max rökgastemperatur 450 °C · EN 1856-1:2009 · DoP DOPSE-T450-CPR-265403",
+    "steg3_stegmatare": {
+      "aktiva": [],
+      "aktiv_panel": "wp1"
+    },
+    "bild_steg3": "/Users/max/StartKlart/output/e2e_prod_494/steg3_placering.png",
+    "fasad_aktiv": true,
+    "fasad_text": "FASADRITNING Standardvärden är ifyllda. Klicka Justera om ditt hus avviker – ritningen till höger ändras direkt. VILKEN TAKFORM HAR HUSET? Sadeltak Pulpettak Valmat tak Platt tak Vägghöjd 2,7 m (standard) Justera Taklutning 27° (standard) Justera Nockhöjd 4,9 m (beräknad) Justera Skorstenens höjd över taket beräknas enligt branschstandard: 1,2 m över taktäckningen (fall 2). Justera Avstånd cc skorsten–nock 4,05 m Visa detaljer för branschstandard Jag har en egen fasadritning",
+    "bild_steg4": "/Users/max/StartKlart/output/e2e_prod_494/steg4_fasad.png",
+    "zip_href": "https://startklart.ai/files/eldstad_taby_lahall_12_9_5fbf8089/taby_lahall_12_9_eldstad.zip"
+  },
+  "iphone": {
+    "viewport": "iphone",
+    "steg1_text": "Klicka på byggnaden där eldstaden ska installeras. Byggnader på tomten visas i grått. +− Leaflet Vald byggnad Friliggande småhus — Byggnadsarea (BYA): ca 101 m² Byggnadsarea (BYA) är husets fotavtryck på marken, hämtad från Lantmäteriets byggnadsregister. Den skiljer sig från boarea, som är summan av våningsplanens ytor och normalt större. Värdet är beräknat ur kartpolygonen och kan avvika någon procent. Fastighetstyp: Villa/småhus Närmaste bostadshus på annan fastighet: ca 13,8 m Hämtat automat",
+    "lasrad_premodul_150": "Ur registret: innerdiameter 150 mm (passar eldstadens rökrör 150 mm) · T450/T600 · max rökgastemperatur 450 °C · EN 1856-1:2009 · DoP 150-CPR-130626",
+    "modeller_premodul": [
+      "130",
+      "130 AIR",
+      "150",
+      "150 TL",
+      "200",
+      "200 AIR"
+    ],
+    "bild_steg2_skorsten": "/Users/max/StartKlart/output/e2e_prod_494/steg2_skorsten_iphone.png",
+    "modeller_nvi": [
+      "NVI 3000 T450",
+      "NVI 3000 T450 Combi"
+    ],
+    "alla_modeller_per_brand": {
+      "NVI": [
+        "NVI 3000 T450",
+        "NVI 3000 T450 Combi"
+      ],
+      "Premodul": [
+        "130",
+        "130 AIR",
+        "150",
+        "150 TL",
+        "200",
+        "200 AIR"
+      ],
+      "Schiedel": [
+        "PERMETER SMOOTH 130",
+        "PERMETER SMOOTH 150",
+        "PERMETER SMOOTH 160",
+        "PERMETER SMOOTH 180",
+        "PERMETER SMOOTH 200"
+      ]
+    },
+    "bild_steg2_lista": "/Users/max/StartKlart/output/e2e_prod_494/steg2_lista_iphone.png",
+    "valt_nvi_t450": true,
+    "lasrad_nvi_t450": "Ur registret: innerdiameter 125 mm · T450 · max rökgastemperatur 450 °C · EN 1856-1:2009 · DoP DOPSE-T450-CPR-265403",
+    "steg3_stegmatare": {
+      "aktiva": [],
+      "aktiv_panel": "wp1"
+    },
+    "bild_steg3": "/Users/max/StartKlart/output/e2e_prod_494/steg3_iphone.png",
+    "fasad_aktiv": true,
+    "fasad_text": "FASADRITNING Standardvärden är ifyllda. Klicka Justera om ditt hus avviker – ritningen till höger ändras direkt. VILKEN TAKFORM HAR HUSET? Sadeltak Pulpettak Valmat tak Platt tak Vägghöjd 2,7 m (standard) Justera Taklutning 27° (standard) Justera Nockhöjd 4,9 m (beräknad) Justera Skorstenens höjd över taket beräknas enligt branschstandard: 1,2 m över taktäckningen (fall 2). Justera Avstånd cc skorsten–nock 4,05 m Visa detaljer för branschstandard Jag har en egen fasadritning",
+    "bild_steg4": "/Users/max/StartKlart/output/e2e_prod_494/steg4_iphone.png"
+  }
+}

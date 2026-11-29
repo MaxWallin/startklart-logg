@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.falkoping.se/samhallsskydd-mellersta-skaraborg/privatperson/brandskyddskontroll-och-sotning-av-eldstader"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Planritning i skala 1:100 som visar placeringen av eldstad och rökkanal/skorsten.",
+      "rubrik": "Planritning i skala 1:100 som visar placeringen av eldstad och rökkanal/skorsten",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning i skala 1:100. På fasadritningen ska skorstenens höjd vara måttsatt från takbeläggningen till skorstenens överkant. Om befintlig rökkanal/skorsten finns så räcker det med ett foto på huse",
+      "rubrik": "Fasadritning i skala 1:100. På fasadritningen ska skorstenens höjd vara måttsatt",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration av den eldstad du ska installera. Prestandadeklarationen ska redovisa att eldstaden är CE-märkt under ekodesign.",
+      "rubrik": "Prestandadeklaration av den eldstad du ska installera. Prestandadeklarationen sk",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan ( mall för kontrollplan pdf, 197.2 kB. ). Vid enklare ärende för rumsvärmare (t.ex. kamin) krävs normalt inte kontrollplan, i mer komplexa ärenden för t.ex. pannor kan en kon",
+      "rubrik": "mall för kontrollplan",
+      "url": "https://www.falkoping.se/download/18.126386df18adc128daf7a28/1702909083985/Mall%20Kontrollplan.pdf"
+    },
+    {
+      "citat": "Situationsplan i skala 1:500. En situationsplan ska lämnas in när det finns mer än en byggnad på fastigheten. Situationsplanen är en kartbild över fastigheten där fastighetsgräns och byggnader ska fin",
+      "rubrik": "Situationsplan i skala 1:500. En situationsplan ska lämnas in när det finns mer ",
+      "url": ""
+    },
+    {
+      "citat": "När installationen är klar behöver byggnadsnämnden få in ifylld kontrollplan samt ett godkänt besiktningsintyg från sotare för att kunna skriva ett slutbesked. Därefter avslutas ärendet.",
+      "rubrik": "När installationen är klar behöver byggnadsnämnden få in ifylld kontrollplan sam",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver planritning, fasadritning (eller foto), prestandadeklaration, ev. kontrollplan och situationsplan. Vad händer om du installerar innan startbesked?",
+      "rubrik": "Du behöver planritning, fasadritning (eller foto), prestandadeklaration, ev. kon",
+      "url": ""
+    },
+    {
+      "citat": "Om installationen påbörjas innan du fått startbesked kan byggnadsnämnden ta ut en sanktionsavgift. { \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\":\"Question\",\"name\":\"Va",
+      "rubrik": "Om installationen påbörjas innan du fått startbesked kan byggnadsnämnden ta ut e",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.falkoping.se/bygga--bo/bygga-andra-eller-riva/anmal-installation-av-kamin-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1499",
+  "metod": "sitemap",
+  "namn": "Falköping",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "falkoping",
+  "webb": "https://www.falkoping.se/",
+  "webb_titel": "Falköpings kommun"
+}

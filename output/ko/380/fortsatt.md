@@ -1,0 +1,1 @@
+Fortsätt session 380 där den slutade: läs output/spec/380_testrattning_376_377.md och output/korningar/380/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

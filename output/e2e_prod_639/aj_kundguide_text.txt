@@ -1,0 +1,100 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Täby kommun  ·  Lahäll 12:9
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Situationsplan.pdf
+2_Planritning.pdf
+3_Fasadritning.pdf
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+6_Kontrollplan.pdf
+Öppna e-tjänsten och logga in
+Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+Öppna e-tjänsten  ·  service.taby.se
+Skanna med mobilen
+Välj fastighet
+Din fastighet visas automatiskt när du loggat in. Klicka Nästa.
+Peka ut byggnad på kartan
+Peka ut byggnaden/området på kartan. Klicka Nästa.
+Välj åtgärd
+Välj Eldstad i listan. Klicka Nästa.
+Fyll i uppgifter
+Fyll i följande värden i formuläret:
+Fråga i e-tjänsten
+Skriv så här
+Vad vill du göra?
+Installation av eldstad eller rökkanal
+På vilken typ av byggnad ska ändringen utföras?
+Enbostadshus
+Märke och modell på eldstaden eller rökkanalen
+Testtillverkare Testmodell
+Vikt på eldstaden
+150 kg
+Vilken slags konstruktion eldstaden placeras på
+Betongplatta på mark
+Vem eller vilket företag som utför installationen
+Testfirma AB
+Hur förbränningsluft tillförs eldstaden
+Rumsluft (ingen separat tilluft)
+Om det finns några tilluftsintag på grannhus som kan störas av röken
+Nej – ingen bostadsbyggnad inom 10 m enligt Lantmäteriets byggnadsdata
+(beräknat avstånd 13,8 m)
+Påverkas fasad av installationen eller ändringen?
+Nej
+Ladda upp handlingar
+Ladda upp filerna i rätt bilagefält i e-tjänsten:
+Fält i e-tjänsten
+Fil i zip-filen
+Situationsplan
+1_Situationsplan.pdf
+Planritning
+2_Planritning.pdf
+Fasadritning
+3_Fasadritning.pdf
+Övriga filtyper
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+6_Kontrollplan.pdf
+Sökanderoll
+Välj Privatperson när frågan dyker upp. Kontrollera e-post och telefon och klicka Nästa.
+Granska och skicka in
+Kontrollera uppgifterna och klicka Skicka in. Du får en bekräftelse via e-post från kommunen.
+1
+2
+3
+4
+5
+6
+7
+8
+Bra att veta
+Vänta med installationen tills du fått startbesked.
+Kommunen ska ge besked inom fyra veckor från att anmälan är komplett, och tar ut en avgift enligt sin taxa.
+Elda inte förrän du har fått slutbesked.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen när installationen är klar.
+3
+Boka besiktning hos sotaren (brandskyddskontroll).
+4
+Skicka in kontrollplanen och sotarens intyg till kommunen i e-tjänsten.
+5
+Vänta på slutbeskedet innan du eldar.
+Vad händer sen?
+Anmälan inlämnad
+2
+Startbesked
+3
+Testfirma AB installerar
+4
+Sotaren besiktar
+5
+Slutbesked
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

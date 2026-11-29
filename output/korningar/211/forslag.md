@@ -1,0 +1,3 @@
+Nar modellen har *bade* `rokror_diameter_mm` och `stos_ytterdiameter_mm` visas idag bade forifyllningsraden och stos-ledtexten (`#eld-rok-hint`). Dolj ledtexten nar forifyllning sker sa kunden inte funderar over tva varden samtidigt.
+Lagg till konstantkallan i radtexten (t.ex. `anvisning` → `enligt installationsanvisningen`) i stallet for det generella `(tillverkarens uppgift)` nar `rokror_diameter_mm_kalla === 'anvisning'`. Samma pattern som rokgastemperaturens `kalla_falt`-hantering i `eldByggMattRuta`.
+Nasta session kan kora samma monster for ytterligare registervarden som har `kalla_falt`-stod (effekt, verkningsgrad) sa att alla registret-ur-fallen ser likadana ut och vikt + rokror inte lider av olika UI.

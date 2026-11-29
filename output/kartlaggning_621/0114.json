@@ -1,0 +1,46 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:docx",
+      "url": "https://www.upplandsvasby.se/download/18.55be6550170379caa92dca/1583093154035/KONTROLLPLAN%20Eldstad%20och%20skorsten%20%20OK.docx"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.upplandsvasby.se/download/18.513c337d187788b3992427/1682430657822/Eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Kontrollplan som beskriver vad som ska kontrolleras under installationen.",
+      "rubrik": "Kontrollplan som beskriver vad som ska kontrolleras under installationen.",
+      "url": ""
+    },
+    {
+      "citat": "Plan-, fasad- och sektionsritning där du visar var du vill placera eldstaden samt en ritning med gavelfasad som visar skorstenens höjd över taknock och taktäckningsmaterial.",
+      "rubrik": "Plan-, fasad- och sektionsritning där du visar var du vill placera eldstaden sam",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden och rökkanaler (beställs hos leverantör).",
+      "rubrik": "Prestandadeklaration för eldstaden och rökkanaler (beställs hos leverantör).",
+      "url": ""
+    },
+    {
+      "citat": "När du installerat en eldstad ska du skicka in ett godkänt besiktningsintyg från en skorstensfejarmästare och en verifierad kontrollplan.",
+      "rubrik": "När du installerat en eldstad ska du skicka in ett godkänt besiktningsintyg från",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.upplandsvasby.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/kaminer-och-eldstader",
+  "inskicksvag": "e-tjanst",
+  "kod": "0114",
+  "metod": "sitemap",
+  "namn": "Upplands Väsby",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "slug": "upplandsvasby",
+  "webb": "https://www.upplandsvasby.se/",
+  "webb_titel": "Upplands Väsby kommun - Upplands Väsby kommun"
+}

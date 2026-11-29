@@ -1,0 +1,159 @@
+{
+  "_meta": {
+    "datum": "2026-11-19",
+    "session": "569",
+    "kalla": "bygglov.jarfalla.se/JA-BYGG-PBL (Max BankID, kartlaggning 2026-11-19 — inga falt-id:n verifierade)",
+    "status": "kartlagd — eldstad privatperson",
+    "platform": "Sokigo ByggR (twoday/Sirius)",
+    "login_url": "https://bygglov.jarfalla.se/JA-BYGG-PBL",
+    "service_id": "JA-BYGG-PBL",
+    "idp": "login.grandid.com",
+    "field_id_format": "JA-BYGG-PBL_{fieldDefId}_field"
+  },
+  "bilagelagen": {
+    "situationsplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://bygglov.jarfalla.se/JA-BYGG-PBL",
+        "citat": "Situationsplan"
+      }
+    },
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://bygglov.jarfalla.se/JA-BYGG-PBL",
+        "citat": "Planritning"
+      }
+    },
+    "fasadritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://bygglov.jarfalla.se/JA-BYGG-PBL",
+        "citat": "Fasadritning"
+      }
+    },
+    "kontrollplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://bygglov.jarfalla.se/JA-BYGG-PBL",
+        "citat": "F\u00f6rslag till kontrollplan"
+      }
+    },
+    "ovriga": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://bygglov.jarfalla.se/JA-BYGG-PBL",
+        "citat": "\u00d6vriga filtyper (prestandadeklaration laggs har eftersom egen rubrik saknas)"
+      }
+    }
+  },
+  "steg": {
+    "0_frivilligtlov": {
+      "page_id": "frivilligtLov",
+      "progress": "5%",
+      "rubrik": "Typ av ans\u00f6kan/anm\u00e4lan",
+      "obs": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd | Frivillig ans\u00f6kan"
+    },
+    "1_fastighet": {
+      "page_id": "Fastighet",
+      "progress": "7%",
+      "rubrik": "V\u00e4lj fastighet",
+      "obs": "S\u00f6k p\u00e5 fastighetsbeteckning eller adress (ingen kartsokning). Autocomplete (VIKSJO 5:43, JARFALLA)."
+    },
+    "2_fastighetsinfo": {
+      "page_id": "propertyinfo",
+      "rubrik": "Information om fastigheten",
+      "obs": "Adressen INTE forkryssad. Lagfarna agare visas. INGET kartsteg."
+    },
+    "3_atgardval": {
+      "page_id": "choosetypeofaction",
+      "progress": "18%",
+      "rubrik": "Vad ska du g\u00f6ra?",
+      "eldstad_text": "Eldstad",
+      "typ": "radio"
+    },
+    "4_eldstad": {
+      "page_id": "eldstad_typeOfBuilding",
+      "progress": "39%",
+      "rubrik": "Eldstad",
+      "obs": "Byggnadstyper: Enbostadshus | Flerbostadshus | Annat (inget Tvabostadshus/Fritidshus). Falt for marke/modell, vikt, konstruktion, forbranningsluft, tilluftsintag — alla valfria (INGET installatorsfalt)."
+    },
+    "5_bilagor": {
+      "page_id": "attachments_page",
+      "rubrik": "Bilagor"
+    },
+    "6_sokanderoll": {
+      "page_id": "privatorforetag",
+      "progress": "68%",
+      "rubrik": "Ans\u00f6ker du som privatperson eller f\u00f6retag?"
+    },
+    "7_sokande": {
+      "page_id": "DinaUppgifter",
+      "rubrik": "Uppgifter om s\u00f6kande",
+      "obs": "Mobil obligatorisk (ej Telefon). Personnummer, Fornamn, Efternamn, Adress, Postnummer, Ort, E-post, Telefon, Mobil, Projektnummer, Fakturamottagare."
+    }
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf",
+      "gif",
+      "jpeg",
+      "jpg",
+      "png",
+      "tif",
+      "tiff",
+      "doc",
+      "docx"
+    ],
+    "obs": "Alla fault valfria i e-tjansten. Ingen separat rubrik for prestandadeklaration — laggs i Ovriga filtyper. Situationsplan som egen rubrik. Field_def_id:n ej kartlagda.",
+    "falt": [
+      {
+        "label": "Situationsplan",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "situationsplan"
+        ]
+      },
+      {
+        "label": "Planritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "label": "Fasadritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "label": "F\u00f6rslag till kontrollplan",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "kontrollplan"
+        ]
+      },
+      {
+        "label": "\u00d6vriga filtyper",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten",
+          "konstruktionshandling"
+        ]
+      }
+    ]
+  }
+}

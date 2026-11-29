@@ -1,0 +1,27 @@
+{
+  "fall": "lahall_sadeltak",
+  "polygon_azimut_langsida_grader_fran_norr": 168.69,
+  "byggnad_matt": [
+    12.4,
+    8.7,
+    101.3
+  ],
+  "vaderstreck_per_vagg": {
+    "lang_a": "öster",
+    "lang_b": "väster",
+    "gav_a": "norr",
+    "gav_b": "söder"
+  },
+  "fasad_vaderstreck_blad_1_langsida": "öster",
+  "fasad_vaderstreck_blad_2_gavel": "söder",
+  "nvi_fall": 2,
+  "nockhojd_m": 4.92,
+  "skorsten_topp_m": 4.32,
+  "skorsten_over_nock_m": -0.6,
+  "nvi_min_over_taktackning_m": 1.2,
+  "avstand_cc_nock_m": 3.66,
+  "sidor_png": [
+    "output/korningar/566/bilder/lahall_sadeltak_F-01.png",
+    "output/korningar/566/bilder/lahall_sadeltak_F-02.png"
+  ]
+}

@@ -1,0 +1,1 @@
+Fortsätt session 501c där den slutade: läs output/spec/501c_fasadritning_sista_finish.md och output/korningar/501c/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

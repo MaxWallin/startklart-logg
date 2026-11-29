@@ -1,0 +1,19 @@
+kommun_kod;fastighet;adress;godkand_av;datum
+0160;LAHÄLL 12:9;;max;2026-09-26
+0188;MARUM 8:32;;max;2026-09-27
+0162;MENJA 6;Fenjavägen 5;max;2026-10-01
+0117;MARGRETELUND 13:4;;max;2026-10-02
+0115;HACKSTA 1:14;;max;2026-10-02
+0163;EREMITEN 20;;max;2026-11-19
+0123;VIKSJÖ 5:43;;max;2026-11-19
+0186;JÄRVEN 3;;max;2026-11-19
+2380;MÅSEN 6;;max;2026-11-19
+2580;ERSNÄS 18:22;;max;2026-11-20
+2321;LIEN 3:18;;max BankID 2026-11-23;2026-11-23
+0191;SJUDARGÅRDEN 1:102;;max (Claude valde ur 694);2026-11-29
+0139;FINNSTA 1:232;;max (Claude valde ur 694);2026-11-29
+0184;PRÄSTKRAGEN 2;;max (Claude valde ur 694);2026-11-29
+0183;LÖVSÅNGAREN 6;;max (Claude valde ur 694);2026-11-29
+0114;GRIMSTA 26:6;;max (Claude valde ur 694);2026-11-29
+0187;SKARPÖ 1:86;;max (Claude valde ur 694);2026-11-29
+0380;STORVRETA 56:2;;max (Claude valde ur 694);2026-11-29

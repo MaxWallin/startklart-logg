@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1382",
+  "metod": "okand",
+  "namn": "Falkenberg",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "falkenberg",
+  "webb": "https://www.falkenberg.se/",
+  "webb_titel": "Upptäck Falkenberg och inspireras av en otrolig plats i Halland"
+}

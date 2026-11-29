@@ -1,0 +1,3 @@
+**Fler viewports i e2e_170**: komplettera med 320 px (iPhone SE) och 414 px (iPhone Max) för att täcka bredare mobilutbud. Nytta: fånga fler layoutproblem; risk: liten.
+**Visuell regressionstest för kortgrid**: lägg en snapshot-check (hashad PNG) av fasadsteget i 375/1280 i `tests/`. Nytta: fånga oavsiktliga CSS-regressioner på kortgridden; risk: snapshot-tester kräver förnyelse vid medvetna layoutändringar.
+**Audit av andra kortgrider i mobilt läge**: `.bygg-grid` och `.ruta-grid` har egna media-queries vid 420 px — kontrollera om 375 px faller mellan stolarna för någon komponent. Nytta: hitta fler mobil-layoutproblem; risk: liten.

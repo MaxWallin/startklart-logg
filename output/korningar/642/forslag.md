@@ -1,0 +1,1 @@
+Uppdatera prompten till 2880 bytes, eller atergardera specfilen till 2798 bytes (ex. om en osynlig redigering lagt till 82 bytes). Samma spec maste sedan koras om med korrekt angiven storlek i prompten.

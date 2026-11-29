@@ -1,0 +1,1 @@
+Undersok varfor spec forvantade 64 passed men tests/test_skordare_621.py levererar 53 i miljon. Ingen regression i grona tester, men diskrepansen bor forstas (ev. conditional collection eller spec-skrivet felaktigt).

@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1287",
+  "metod": "okand",
+  "namn": "Trelleborg",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "trelleborg",
+  "webb": "https://www.trelleborg.se/",
+  "webb_titel": "Trelleborgs kommun - Trelleborgs kommuns officiella webbplats"
+}

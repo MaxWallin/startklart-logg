@@ -1,0 +1,1 @@
+Fortsatt session 637 dar den slutade: las output/spec/637_skordare_11av11.md och output/korningar/637/ samt output/kartlaggning_621/. Borja med git status och git log --oneline -3. Gor inte om commits som redan finns. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,24 @@
+HORN:
+Planritning – Eldstad (skala 1:100)
+Täby Lahäll 12:9
+A
+VARDAGSRUM
+Ingen innervägg inom 1 m från eldstaden.
+Ytterväggens insida
+Brandavstånd 500 mm
+0,0 m
+0,0 m
+Skala 1:100 (A4)
+
+
+FV:
+Planritning – Eldstad (skala 1:100)
+Täby Lahäll 12:9
+A
+VARDAGSRUM
+Innervägg inom 1 m från eldstaden: framför, vänster (brännbar).
+Ytterväggens insida
+Brandavstånd 500 mm
+< 1 m
+< 1 m
+Skala 1:100 (A4)

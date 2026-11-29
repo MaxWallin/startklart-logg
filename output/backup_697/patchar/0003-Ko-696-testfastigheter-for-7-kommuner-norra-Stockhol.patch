@@ -1,0 +1,28 @@
+From b7752e0da9ecf876f53415aecdfa80f71677a121 Mon Sep 17 00:00:00 2001
+From: Max Wallin <max@Maxs-MBP.lan>
+Date: Sun, 29 Nov 2026 15:05:27 +0100
+Subject: [PATCH 3/3] Ko 696: testfastigheter for 7 kommuner (norra Stockholm +
+ Uppsala)
+
+---
+ config/testfastigheter.csv | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+diff --git a/config/testfastigheter.csv b/config/testfastigheter.csv
+index b80af0d..be89770 100644
+--- a/config/testfastigheter.csv
++++ b/config/testfastigheter.csv
+@@ -10,3 +10,10 @@ kommun_kod;fastighet;adress;godkand_av;datum
+ 2380;MÅSEN 6;;max;2026-11-19
+ 2580;ERSNÄS 18:22;;max;2026-11-20
+ 2321;LIEN 3:18;;max BankID 2026-11-23;2026-11-23
++0191;SJUDARGÅRDEN 1:102;;max (Claude valde ur 694);2026-11-29
++0139;FINNSTA 1:232;;max (Claude valde ur 694);2026-11-29
++0184;PRÄSTKRAGEN 2;;max (Claude valde ur 694);2026-11-29
++0183;LÖVSÅNGAREN 6;;max (Claude valde ur 694);2026-11-29
++0114;GRIMSTA 26:6;;max (Claude valde ur 694);2026-11-29
++0187;SKARPÖ 1:86;;max (Claude valde ur 694);2026-11-29
++0380;STORVRETA 56:2;;max (Claude valde ur 694);2026-11-29
+-- 
+2.39.2 (Apple Git-143)
+

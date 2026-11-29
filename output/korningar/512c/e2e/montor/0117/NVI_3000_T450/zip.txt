@@ -1,0 +1,6 @@
+kundguide.pdf
+1_Planritning.pdf
+2_Prestandadeklaration_eldstad.pdf
+3_Prestandadeklaration_skorsten.pdf
+4_Situationsplan.pdf
+5_Kontrollplan.pdf

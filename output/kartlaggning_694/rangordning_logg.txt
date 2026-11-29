@@ -1,0 +1,15 @@
+685: 290 kommuner
+BO0104T04: senaste ar = 2025, kommuner = 290
+BO0104T04 svar: 290 kommuner med data
+BefolkningCKM: senaste ar = 2025
+BefolkningCKM svar: 290 kommuner med data
+Unik kodmangd: 290
+CSV -> /Users/max/StartKlart/output/kartlaggning_694/rangordning.csv
+Rader: 271
+BO0104T04 ar=2025, BefolkningCKM ar=2025
+Topp 5 smahus:
+  1480 Göteborg - smahus=54778, folk=613278
+  1280 Malmö - smahus=28201, folk=367924
+  0580 Linköping - smahus=27164, folk=168714
+  0680 Jönköping - smahus=26150, folk=148152
+  1880 Örebro - smahus=25992, folk=160687

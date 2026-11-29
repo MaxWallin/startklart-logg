@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://berg.se/download/18.59bed6f8185ca0bc929d74/1674225513725/Exempel%20kontrollplan%20eldstad%20r%C3%B6kkanal.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Bygglov kan krävas för en fasadändring ifall skorstenen/rökkanalen väsentligt påverkar byggnadens yttre utformning. Det gäller inom detaljplanerat område för en- och tvåbostadshus. För andra byggnader",
+      "rubrik": "E-tjänst: Ansöka om bygglov, förhandsbesked och/eller anmäla en åtgärd",
+      "url": "https://eservice.berg.se/oversikt/overview/15"
+    },
+    {
+      "citat": "Prestandadeklaration på eldstaden/rökkanalen",
+      "rubrik": "Prestandadeklaration på eldstaden/rökkanalen",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning, skala 1:100",
+      "rubrik": "Fasadritning, skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Planritning, skala 1:100",
+      "rubrik": "Planritning, skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan, skala 1:400",
+      "rubrik": "Situationsplan, skala 1:400",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på kontrollplan ( Kontrollplan – berg.se , Kontrollplan – herjedalen.se )",
+      "rubrik": "Kontrollplan – berg.se",
+      "url": "https://berg.se/bygga-bo-och-miljo/bygga-nytt-andra-och-riva/ritningar-och-andra-handlingar/kontrollplan"
+    }
+  ],
+  "eldstad_url": "https://berg.se/bygga-bo-och-miljo/bygga-nytt-andra-och-riva/vad-ska-du-bygga/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2326",
+  "metod": "sitemap",
+  "namn": "Berg",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "berg",
+  "webb": "https://www.berg.se/",
+  "webb_titel": "Bergs kommun"
+}

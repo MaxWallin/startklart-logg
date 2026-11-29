@@ -1,0 +1,79 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Byte av befintlig eldstad till en tyngre om det kräver förstärkning av byggnadens bärande konstruktion",
+      "rubrik": "Byte av befintlig eldstad till en tyngre om det kräver förstärkning av byggnaden",
+      "url": ""
+    },
+    {
+      "citat": "Planritning* av huset där eldstaden ritas in. Lämplig skala är 1:100.",
+      "rubrik": "Planritning* av huset där eldstaden ritas in. Lämplig skala är 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning (gavel)** där skorstenen ritas in. Lämplig skala är 1:100.",
+      "rubrik": "Fasadritning (gavel)** där skorstenen ritas in. Lämplig skala är 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration/teknisk beskrivning**** för eldstaden och/eller skorstenen. För eldstaden ska bland annat verkningsgraden och värden för utsläpp av kolmonoxid (CO) framgå. För skorstenen ska blan",
+      "rubrik": "Prestandadeklaration/teknisk beskrivning**** för eldstaden och/eller skorstenen.",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan. Exempel på kontrollplan för installation av eldstad och/eller rökkanal som kan bifogas i anmälan finns tillsammans med e-tjänsten/blanketten.",
+      "rubrik": "Förslag till kontrollplan. Exempel på kontrollplan för installation av eldstad o",
+      "url": ""
+    },
+    {
+      "citat": "* Om du ska ansluta din eldstad till en befintlig skorsten kan du istället för en planritning bifoga ett foto över platsen där eldstaden ska placeras. ** Om du ska ansluta din eldstad till en befintli",
+      "rubrik": "* Om du ska ansluta din eldstad till en befintlig skorsten kan du istället för e",
+      "url": ""
+    },
+    {
+      "citat": "*** Om byggnaden där eldstaden/skorstenen ska installeras har en egen adress behöver ingen karta bifogas. **** Om anmälan avser en vedspis/köksspis främst avsedd för matlagning, kakelugn, öppen spis, ",
+      "rubrik": "*** Om byggnaden där eldstaden/skorstenen ska installeras har en egen adress beh",
+      "url": ""
+    },
+    {
+      "citat": "Du måste ha ett slutbesked för eldstaden. Slutbesked kan ges när installationen är helt godkänd och kontrollplanen är ifylld, signerad och inskickad till bygg- och miljöförvaltningen.",
+      "rubrik": "Du måste ha ett slutbesked för eldstaden. Slutbesked kan ges när installationen ",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": "https://www.bracke.se/bygga-bo--och-miljo/bygga-nytt-andra-eller-riva/kontrollplan"
+    },
+    {
+      "citat": "Ändrad användning AppRegistry.registerBootstrapData('12.580a91d619c2c38709e267e','4fdad89c-621b-2ec2-34f2-1504478daf8f','MenuItems',[],{\"items\":[{\"name\":\"Areor, våningar och höjder\",\"linkText\":\"Areor,",
+      "rubrik": "Ändrad användning",
+      "url": "https://www.bracke.se/bygga-bo--och-miljo/bygga-nytt-andra-eller-riva/andrad-anvandning"
+    },
+    {
+      "citat": "Vatten och avlopp AppRegistry.registerBootstrapData('12.580a91d619c2c38709e267e','2d85d1ae-c8a2-755a-0f2d-9c681b997c1f','MenuItems',[\"4fdad89c-621b-2ec2-34f2-1504478daf8f\"],{\"items\":[{\"name\":\"Avfall o",
+      "rubrik": "Vatten och avlopp",
+      "url": "https://www.bracke.se/bygga-bo--och-miljo/vatten-och-avlopp"
+    },
+    {
+      "citat": "Kommun och demokrati AppRegistry.registerBootstrapData('12.580a91d619c2c38709e267e','7c12ed93-48c4-8238-ec83-7f919a714c8e','MenuItems',[\"2d85d1ae-c8a2-755a-0f2d-9c681b997c1f\"],{\"items\":[{\"name\":\"Bygga",
+      "rubrik": "Kommun och demokrati",
+      "url": "https://www.bracke.se/kommun--och-demokrati"
+    }
+  ],
+  "eldstad_url": "https://www.bracke.se/bygga-bo--och-miljo/bygga-nytt-andra-eller-riva/kaminer-och-andra-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2305",
+  "metod": "sitemap",
+  "namn": "Bräcke",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "bracke",
+  "webb": "https://www.bracke.se/",
+  "webb_titel": "Bräcke kommun"
+}

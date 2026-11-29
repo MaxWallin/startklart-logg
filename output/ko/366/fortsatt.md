@@ -1,0 +1,1 @@
+Fortsätt session 366 där den slutade: läs output/spec/366_kartlagg_pilar_steg3_dator.md och output/korningar/366/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

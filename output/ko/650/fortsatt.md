@@ -1,0 +1,1 @@
+Fortsatt session 650 dar den slutade: las output/spec/650_parkera_647_648.md och output/korningar/650/. Borja med git status och ls output/parkerat_647_648/. Aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

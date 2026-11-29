@@ -1,0 +1,1 @@
+Fortsätt session 238 där den slutade: läs output/spec/238b_rivning_karta_rattning.md och output/korningar/238/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

@@ -1,0 +1,798 @@
+{
+  "_meta": {
+    "datum": "2026-09-27",
+    "kalla": "service.taby.se (Playwright MCP, live BankID-session)",
+    "status": "verifierad — eldstad+rivning ombudsflöde session 54; privatpersonsflöde session 59",
+    "platform": "Sokigo ByggR",
+    "login_url": "https://service.taby.se/TAB-BYGG-PBL",
+    "service_id": "TAB-BYGG-PBL",
+    "field_id_format": "TAB-BYGG-PBL_{fieldDefId}_field — kortform av ASP.NET ViewState-ID"
+  },
+  "bilagelagen": {
+    "splan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.taby.se/bygga-bo-och-miljo/bygga-riva-och-forandra/behover-jag-bygglov/eldstad-kamin-och-skorsten",
+        "citat": "Situationsplan"
+      }
+    },
+    "plan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.taby.se/bygga-bo-och-miljo/bygga-riva-och-forandra/behover-jag-bygglov/eldstad-kamin-och-skorsten",
+        "citat": "Planritning i skala 1:100"
+      }
+    },
+    "fasad": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.taby.se/bygga-bo-och-miljo/bygga-riva-och-forandra/behover-jag-bygglov/eldstad-kamin-och-skorsten",
+        "citat": "Fasadritning i skala 1:100"
+      }
+    },
+    "marksek": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "internt",
+        "url": "https://www.taby.se/bygga-bo-och-miljo/bygga-riva-och-forandra/behover-jag-bygglov/eldstad-kamin-och-skorsten",
+        "citat": "Marksektionsritning — genereras ej av StartKlart"
+      }
+    },
+    "ovriga": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.taby.se/bygga-bo-och-miljo/bygga-riva-och-forandra/behover-jag-bygglov/eldstad-kamin-och-skorsten",
+        "citat": "Övriga bilagor"
+      }
+    }
+  },
+  "etjanst_falt": {
+    "atgard": {
+      "falt_id": "TAB-BYGG-PBL_409_field",
+      "etikett": "Vad vill du göra?",
+      "alternativ": {
+        "installation": "Installation av eldstad eller rökkanal",
+        "vasentlig_andring": "Väsentlig ändring av eldstad eller rökkanal"
+      }
+    },
+    "byggnadstyp": {
+      "falt_id": "TAB-BYGG-PBL_411_field",
+      "etikett": "På vilken typ av byggnad ska ändringen utföras?",
+      "alternativ": {
+        "enbostadshus": "Enbostadshus",
+        "flerbostadshus": "Flerbostadshus",
+        "tvabostadshus": "Tvåbostadshus",
+        "annat": "Annan byggnad"
+      }
+    },
+    "fasad_paverkas": {
+      "falt_id": "TAB-BYGG-PBL_425_field",
+      "etikett": "Påverkas fasad av installationen eller ändringen?"
+    },
+    "marke_modell": {
+      "falt_id": "TAB-BYGG-PBL_482_field",
+      "etikett": "Märke och modell på eldstaden eller rökkanalen"
+    },
+    "vikt": {
+      "falt_id": "TAB-BYGG-PBL_483_field",
+      "etikett": "Vikt på eldstaden"
+    },
+    "konstruktion": {
+      "falt_id": "TAB-BYGG-PBL_484_field",
+      "etikett": "Vilken slags konstruktion eldstaden placeras på"
+    },
+    "installator": {
+      "falt_id": "TAB-BYGG-PBL_485_field",
+      "etikett": "Vem eller vilket företag som utför installationen"
+    },
+    "forbranningsluft": {
+      "falt_id": "TAB-BYGG-PBL_486_field",
+      "etikett": "Hur förbränningsluft tillförs eldstaden"
+    },
+    "tilluftsintag": {
+      "falt_id": "TAB-BYGG-PBL_487_field",
+      "etikett": "Om det finns några tilluftsintag på grannhus som kan störas av röken"
+    }
+  },
+  "steg": {
+    "1_fastighet": {
+      "page_id": "Fastighet",
+      "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=Fastighet",
+      "progress": "8%",
+      "rubrik": "Välj fastighet för ditt ärende",
+      "fastighetstabell": "table (radio per rad)",
+      "annan_fastighet": "checkbox 'Sök fastighet'",
+      "nasta": "link[name='Nästa ']",
+      "obs": "Förvald fastighet listas automatiskt för inloggad ägare"
+    },
+    "2_fastighetsinfo": {
+      "page_id": "propertyinfo",
+      "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=propertyinfo",
+      "progress": "11%",
+      "rubrik": "Information om fastigheten",
+      "karta_obligatorisk": true,
+      "karta_label": "Peka ut byggnaden/området på kartan *",
+      "karta_koordinat_ex": "59.42363357507507,18.07071268195924",
+      "nasta": "#LeftAndMainSection_MainSection_ServiceSection_ServicePageNavigationSection_NextAndBackButtons_NextButtonLabel"
+    },
+    "3_atgardval": {
+      "page_id": "choosetypeofaction",
+      "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=choosetypeofaction",
+      "progress": "17%",
+      "rubrik": "Vad ska du göra?",
+      "alternativ": [
+        "Bygga nytt",
+        "Bygga till",
+        "Inglasning av balkong/uteplats",
+        "Byggnadsändringar och installationer",
+        "Eldstad",
+        "Rivning av byggnad eller Marklov",
+        "Skyltar och reklamvepor",
+        "Förhandsbesked",
+        "Strandskyddsdispens",
+        "Mur och plank"
+      ]
+    },
+    "sokanderoll": {
+      "page_id": "privatorforetag",
+      "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=privatorforetag",
+      "obs_flode": "Privatpersonsflöde: visas vid 68% EFTER bilagor. Ombudsflöde: visas tidigt mellan atgardval och atgardssida. Samma page_id, samma falt-ID men olika rubrik och position.",
+      "privatperson_ej_verifierad": false,
+      "kalla": "session 59",
+      "ombud_flode": {
+        "progress": "okänd",
+        "rubrik": "Sökanderoll",
+        "valt_alternativ": 1,
+        "obs": "StartKlart väljer index 1 (Ombud för privatperson). Text: 'Här kan du som närstående, vän eller granne vara ombud för en privatperson. Som ombud skriver du in sökandes personuppgifter i nästa steg, du själv hamnar automatiskt som ombud på ärendet.'"
+      },
+      "privatperson_flode": {
+        "progress": "68%",
+        "rubrik": "Ansöker du som privatperson eller företag?",
+        "valt_alternativ": 0,
+        "nasta_sida": "DinaUppgifter"
+      },
+      "falt": [
+        {
+          "field_def_id": "TAB-BYGG-PBL_118_field",
+          "label": "Sökanderoll / Ansöker du som privatperson eller företag?",
+          "typ": "radio",
+          "obligatorisk": true,
+          "alternativ": [
+            {
+              "index": 0,
+              "text": "Privatperson"
+            },
+            {
+              "index": 1,
+              "text": "Ombud för privatperson"
+            },
+            {
+              "index": 2,
+              "text": "Företag"
+            }
+          ],
+          "kalla": "session 50 + session 59"
+        }
+      ]
+    },
+    "sokande_ombud": {
+      "obs": "Ombudsflöde (index 1 på sokanderoll). Privatpersonsflöde använder DinaUppgifter istället.",
+      "page_id": "copyDinaUppgifter",
+      "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=copyDinaUppgifter",
+      "progress": "74%",
+      "rubrik": "Uppgifter om sökande och ombud",
+      "sektioner": {
+        "sokande": {
+          "rubrik": "Personuppgifter och kontaktuppgifter till sökande",
+          "falt": [
+            {
+              "field_def_id": "TAB-BYGG-PBL_569_field",
+              "label": "Personnummer",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_570_field",
+              "label": "Förnamn",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_571_field",
+              "label": "Efternamn",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_572_field",
+              "label": "Adress",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_573_field",
+              "label": "Postnummer",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_577_field",
+              "label": "Ort",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_574_field",
+              "label": "E-post",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_575_field",
+              "label": "Telefon",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_576_field",
+              "label": "Mobil",
+              "typ": "text",
+              "obligatorisk": false
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_1095_field",
+              "label": "Projektnummer / Fakturareferens",
+              "typ": "text",
+              "obligatorisk": false
+            }
+          ]
+        },
+        "fakturamottagare": {
+          "field_def_id": "TAB-BYGG-PBL_566_field",
+          "typ": "radio",
+          "alternativ": [
+            "Samma person och adress som ovan",
+            "Annan fakturamottagare : privatperson",
+            "Annan fakturamottagare : företag"
+          ]
+        },
+        "medsokande": {
+          "field_def_id": "TAB-BYGG-PBL_567_field",
+          "typ": "radio",
+          "alternativ": [
+            "Ja, jag önskar registrera en medsökande",
+            "Nej"
+          ]
+        },
+        "ytterligare_sokande": {
+          "field_def_id": "TAB-BYGG-PBL_951_field",
+          "label": "Ange eventuellt antal ytterligare sökande",
+          "typ": "number",
+          "obligatorisk": true,
+          "obs": "Default 0"
+        },
+        "ombud": {
+          "rubrik": "Personuppgifter till dig som loggat in och signerar ansökan",
+          "obs": "Förifyllt från BankID. Personnummer disabled (skrivskyddat).",
+          "falt": [
+            {
+              "field_def_id": "TAB-BYGG-PBL_556_field",
+              "label": "Personnummer",
+              "typ": "text",
+              "disabled": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_557_field",
+              "label": "Förnamn",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_558_field",
+              "label": "Efternamn",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_559_field",
+              "label": "Adress",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_560_field",
+              "label": "Postnummer",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_561_field",
+              "label": "Ort",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_586_field",
+              "label": "E-post",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_587_field",
+              "label": "Telefon",
+              "typ": "text",
+              "obligatorisk": true
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_589_field",
+              "label": "Mobil",
+              "typ": "text",
+              "obligatorisk": false
+            }
+          ]
+        }
+      },
+      "kalla": "sokande_field_ids.json session 50"
+    },
+    "sokande_privatperson": {
+      "obs": "Privatpersonsflöde (index 0 på sokanderoll). Ny page_id DinaUppgifter — visas vid 71% efter sokanderollsidan (68%). Falt-IDn 1-9 (ej 556-577 som i ombud). Allt förifyllt från BankID.",
+      "page_id": "DinaUppgifter",
+      "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=DinaUppgifter",
+      "progress": "71%",
+      "rubrik": "Uppgifter om sökande",
+      "kalla": "browser_evaluate session 59",
+      "falt": [
+        {
+          "field_def_id": "TAB-BYGG-PBL_1_field",
+          "label": "Personnummer",
+          "typ": "text",
+          "disabled": true,
+          "obs": "Förifyllt + disabled från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_2_field",
+          "label": "Förnamn",
+          "typ": "text",
+          "obligatorisk": true,
+          "obs": "Förifyllt från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_3_field",
+          "label": "Efternamn",
+          "typ": "text",
+          "obligatorisk": true,
+          "obs": "Förifyllt från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_4_field",
+          "label": "Adress",
+          "typ": "text",
+          "obligatorisk": true,
+          "obs": "Förifyllt från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_5_field",
+          "label": "Postnummer",
+          "typ": "text",
+          "obligatorisk": true,
+          "obs": "Förifyllt från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_6_field",
+          "label": "Ort",
+          "typ": "text",
+          "obligatorisk": true,
+          "obs": "Förifyllt från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_7_field",
+          "label": "E-post",
+          "typ": "text",
+          "obligatorisk": true,
+          "obs": "Förifyllt från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_8_field",
+          "label": "Telefon",
+          "typ": "text",
+          "obligatorisk": true,
+          "obs": "Förifyllt från BankID"
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_9_field",
+          "label": "Mobil",
+          "typ": "text",
+          "obligatorisk": false
+        },
+        {
+          "field_def_id": "TAB-BYGG-PBL_1094_field",
+          "label": "Projektnummer / Fakturareferens",
+          "typ": "text",
+          "obligatorisk": false
+        }
+      ],
+      "fakturamottagare": {
+        "field_def_id": "TAB-BYGG-PBL_54_field",
+        "typ": "radio",
+        "alternativ": [
+          "Samma person och adress som ovan",
+          "Annan fakturamottagare : privatperson",
+          "Annan fakturamottagare : företag"
+        ]
+      },
+      "medsokande": {
+        "field_def_id": "TAB-BYGG-PBL_389_field",
+        "typ": "radio",
+        "alternativ": [
+          "Ja, jag önskar registrera en medsökande",
+          "Nej"
+        ]
+      }
+    },
+    "komplementbyggnad": {
+      "atkomst": "3_atgardval → 'Bygga nytt' → Byggnadstyp: Komplementbyggnad",
+      "4_byggnadstyp": {
+        "page_id": "typeOfBuilding",
+        "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=typeOfBuilding",
+        "progress": "40%",
+        "rubrik": "Byggnadstyp",
+        "falt": [
+          {
+            "field_def_id": "TAB-BYGG-PBL_119_field",
+            "label": "Byggnadstyp",
+            "typ": "radio",
+            "obligatorisk": true,
+            "alternativ": [
+              {
+                "index": 0,
+                "text": "Enbostadshus"
+              },
+              {
+                "index": 1,
+                "text": "Flerbostadshus"
+              },
+              {
+                "index": 2,
+                "text": "Fritidshus"
+              },
+              {
+                "index": 3,
+                "text": "Garage"
+              },
+              {
+                "index": 4,
+                "text": "Komplementbyggnad"
+              },
+              {
+                "index": 5,
+                "text": "Carport"
+              },
+              {
+                "index": 6,
+                "text": "Tvåbostadshus"
+              },
+              {
+                "index": 7,
+                "text": "Annan byggnad"
+              }
+            ],
+            "obs": "Index 4 = Komplementbyggnad — väljs av StartKlart"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_153_field",
+            "label": "Ange antal byggnader av typen du angett ovan",
+            "typ": "text",
+            "obligatorisk": true
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_331_field",
+            "label": "Ytor",
+            "typ": "grid",
+            "kolumner": [
+              "Antal",
+              "BYA (m²)",
+              "BTA (m²)",
+              "BOA (m²)"
+            ],
+            "obligatorisk": true,
+            "obs": "Alla 4 kolumner måste fyllas i, annars validering misslyckas. BOA=0 om ingen boyta."
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_332_field",
+            "label": "Material",
+            "typ": "grid",
+            "kolumner": [
+              "Fasad",
+              "Tak",
+              "Grund",
+              "Övrigt"
+            ],
+            "obligatorisk": false
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_336_field",
+            "label": "VA-anslutning",
+            "typ": "checkbox",
+            "obligatorisk": false,
+            "alternativ": [
+              "Egen avloppsanläggning",
+              "Egen dagvattenhantering",
+              "Eget vatten",
+              "Ingen anslutning",
+              "Kommunalt avlopp",
+              "Kommunalt dagvatten",
+              "Kommunalt vatten"
+            ]
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_337_field",
+            "label": "Komplementbyggnad (ja/nej-fråga)",
+            "typ": "radio",
+            "obligatorisk": true,
+            "alternativ": [
+              "Ja",
+              "Nej"
+            ]
+          }
+        ],
+        "kalla": "bygga_nytt_field_ids.json session 50"
+      }
+    },
+    "eldstad": {
+      "4_byggnadstyp": {
+        "page_id": "eldstad_typeOfBuilding",
+        "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=eldstad_typeOfBuilding",
+        "progress": "40%",
+        "rubrik": "Eldstad",
+        "kalla": "browser_evaluate session 54",
+        "falt": [
+          {
+            "field_def_id": "TAB-BYGG-PBL_409_field",
+            "label": "Vad vill du göra?",
+            "typ": "radio",
+            "obligatorisk": true,
+            "alternativ": [
+              "Installation av eldstad eller rökkanal",
+              "Väsentlig ändring av eldstad eller rökkanal"
+            ]
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_425_field",
+            "label": "Påverkas fasad av installationen eller ändringen?",
+            "typ": "radio",
+            "obligatorisk": true,
+            "alternativ": [
+              "Ja",
+              "Nej"
+            ],
+            "obs": "Påverkar INTE vilka bilagefält som visas — bilagor identiska oavsett val"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_410_field",
+            "label": "Beskriv ändring i fritext",
+            "typ": "textarea",
+            "obligatorisk": false
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_411_field",
+            "label": "På vilken typ av byggnad ska ändringen utföras?",
+            "typ": "radio",
+            "obligatorisk": true,
+            "alternativ": [
+              "Enbostadshus",
+              "Flerbostadshus",
+              "Tvåbostadshus",
+              "Annan byggnad"
+            ]
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_412_field",
+            "label": "Vid val av annan byggnad, ange vilken",
+            "typ": "select",
+            "obligatorisk": false,
+            "villkor": "Visas/krävs när 'Annan byggnad' valt"
+          }
+        ],
+        "sektion_eldstadsdata": {
+          "rubrik": "Uppgifter om eldstad eller rökkanalen",
+          "falt": [
+            {
+              "field_def_id": "TAB-BYGG-PBL_482_field",
+              "label": "Märke och modell på eldstaden eller rökkanalen",
+              "typ": "text",
+              "obligatorisk": false
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_483_field",
+              "label": "Vikt på eldstaden",
+              "typ": "text",
+              "obligatorisk": false
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_484_field",
+              "label": "Vilken slags konstruktion eldstaden placeras på",
+              "typ": "text",
+              "obligatorisk": false
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_485_field",
+              "label": "Vem eller vilket företag som utför installationen",
+              "typ": "text",
+              "obligatorisk": false
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_486_field",
+              "label": "Hur förbränningsluft tillförs eldstaden",
+              "typ": "textarea",
+              "obligatorisk": false
+            },
+            {
+              "field_def_id": "TAB-BYGG-PBL_487_field",
+              "label": "Om det finns några tilluftsintag på grannhus som kan störas av röken",
+              "typ": "textarea",
+              "obligatorisk": false
+            }
+          ]
+        }
+      },
+      "5_bilagor": {
+        "page_id": "attachments_page",
+        "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=attachments_page",
+        "progress": "57%",
+        "rubrik": "Bilagor",
+        "format": "separata",
+        "filtyper": [
+          "pdf",
+          "gif",
+          "jpeg",
+          "jpg",
+          "png",
+          "tif",
+          "tiff",
+          "doc",
+          "docx"
+        ],
+        "max_storlek_mb": null,
+        "kalla": "browser_evaluate session 54",
+        "falt": [
+          {
+            "field_def_id": "TAB-BYGG-PBL_1156_field",
+            "label": "Situationsplan",
+            "obligatorisk": false,
+            "roll": "Situationsplan"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1157_field",
+            "label": "Planritning",
+            "obligatorisk": false,
+            "roll": "Planritning"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1159_field",
+            "label": "Fasadritning",
+            "obligatorisk": false,
+            "roll": "Fasadritning"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1166_field",
+            "label": "Marksektionsritning",
+            "obligatorisk": false,
+            "roll": "Marksektionsritning",
+            "belagg_typ": "internt"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1121_field",
+            "label": "Övriga filtyper",
+            "obligatorisk": false,
+            "roll": "Ovrigt"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1152_field",
+            "label": "Övriga upplysningar",
+            "typ": "textarea",
+            "obligatorisk": false,
+            "roll": "OvrigaUpplysningar"
+          }
+        ],
+        "obs": "Alla bilagefält valfria. Fasadritning visas oavsett 'Påverkas fasad'-val. 1156/1121/1152 delade med rivningsflödet."
+      }
+    },
+    "rivning": {
+      "4_atgardtyp": {
+        "page_id": "ovriga_typeOfBuilding",
+        "url_pattern": "BlockPage.aspx?eServiceName=TAB-BYGG-PBL&PageId=ovriga_typeOfBuilding",
+        "progress": "42%",
+        "rubrik": "Rivning eller marklov",
+        "kalla": "browser_evaluate session 54",
+        "falt": [
+          {
+            "field_def_id": "TAB-BYGG-PBL_250_field",
+            "label": "Välj önskad åtgärd",
+            "typ": "radio",
+            "obligatorisk": true,
+            "alternativ": [
+              "Marklov för schaktning/fyllning",
+              "Marklov för trädfällning",
+              "Rivning"
+            ]
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_253_field",
+            "label": "Vid val av rivning ange vilken typ av byggnad som ska rivas",
+            "typ": "select",
+            "obligatorisk": true,
+            "villkor": "Visas/krävs när 'Rivning' valt",
+            "alternativ_count": 57
+          }
+        ]
+      },
+      "5_bilagor": {
+        "page_id": "attachments_page",
+        "progress": "57%",
+        "rubrik": "Bilagor",
+        "format": "separata",
+        "filtyper": [
+          "pdf",
+          "gif",
+          "jpeg",
+          "jpg",
+          "png",
+          "tif",
+          "tiff",
+          "doc",
+          "docx"
+        ],
+        "max_storlek_mb": null,
+        "kalla": "browser_evaluate session 54",
+        "falt": [
+          {
+            "field_def_id": "TAB-BYGG-PBL_1156_field",
+            "label": "Situationsplan",
+            "obligatorisk": false,
+            "roll": "Situationsplan"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1160_field",
+            "label": "Fotografi",
+            "obligatorisk": false,
+            "roll": "Fotografi"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1164_field",
+            "label": "Rivningsplan",
+            "obligatorisk": false,
+            "roll": "Rivningsplan"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1121_field",
+            "label": "Övriga filtyper",
+            "obligatorisk": false,
+            "roll": "Ovrigt"
+          },
+          {
+            "field_def_id": "TAB-BYGG-PBL_1152_field",
+            "label": "Övriga upplysningar",
+            "typ": "textarea",
+            "obligatorisk": false,
+            "roll": "OvrigaUpplysningar"
+          }
+        ]
+      }
+    }
+  },
+  "login": {
+    "idp_url": "https://eid-connect.funktionstjanster.se/",
+    "bankid_alternativ": [
+      "BankID samma enhet",
+      "BankID annan enhet",
+      "Freja eID+ samma enhet",
+      "Freja eID+ annan enhet"
+    ],
+    "utloggning_redirect": "https://idp2.taby.se/wa/_prelogout.html",
+    "obs_utloggning": "idp2.taby.se tillagd i allowedOrigins session 49b"
+  }
+}

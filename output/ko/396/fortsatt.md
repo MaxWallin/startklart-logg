@@ -1,0 +1,1 @@
+Fortsätt session 396 där den slutade: läs output/spec/396_fyra_andringar.md och output/korningar/396/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

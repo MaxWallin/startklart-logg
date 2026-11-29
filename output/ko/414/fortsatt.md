@@ -1,0 +1,1 @@
+Fortsätt session 414 där den slutade: läs output/spec/414_steg4_apunkt_cc_rader.md och output/korningar/414/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

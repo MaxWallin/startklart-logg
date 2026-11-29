@@ -1,0 +1,1 @@
+Fortsätt session 250 där den slutade: läs output/spec/250b_rattning_rivning_sista_sidan.md och output/korningar/250/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

@@ -1,0 +1,35 @@
+{
+  "pil": [
+    "< 1 m",
+    "< 1 m"
+  ],
+  "innerv": [
+    "Innervägg",
+    "Innervägg"
+  ],
+  "placement": {
+    "x": 2.756106973061553,
+    "y": 6.7970176334851065
+  },
+  "ex_canvas_px": [
+    280,
+    200
+  ],
+  "cv_rect": {
+    "x": 405,
+    "y": 250.21875,
+    "w": 557.984375,
+    "h": 398.5625,
+    "cvW": 560,
+    "cvH": 400
+  },
+  "fl_rect": {
+    "x": 673,
+    "y": 438.5,
+    "w": 22,
+    "h": 22
+  },
+  "naravagg": "✓Yttervägg inom 1 m: bakom 65 cmMätt på ritningen",
+  "px_per_meter": null,
+  "fraga": ""
+}

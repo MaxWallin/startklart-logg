@@ -1,0 +1,58 @@
+diff --git a/Dockerfile b/Dockerfile
+index 8a190a2..f3c9624 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -1,7 +1,12 @@
++FROM node:20-slim AS jsmin
++WORKDIR /b
++COPY static/js/ /b/js/
++RUN npx --yes esbuild@0.24.2 js/*.js --minify --outdir=/b/out --log-level=warning
+ FROM python:3.12-slim
+ RUN apt-get update && apt-get install -y --no-install-recommends gdal-bin libgdal-dev libgeos-dev libproj-dev && rm -rf /var/lib/apt/lists/*
+ WORKDIR /app
+ COPY requirements.txt .
+ RUN pip install --no-cache-dir -r requirements.txt
+ COPY . .
++COPY --from=jsmin /b/out/ /app/static/js/
+ CMD ["python3", "-m", "uvicorn", "startklart.server:app", "--host", "0.0.0.0", "--port", "10000"]
+diff --git a/static/index.html b/static/index.html
+index 8cb326a..be00f4e 100644
+--- a/static/index.html
++++ b/static/index.html
+@@ -6,7 +6,7 @@
+ <title>StartKlart</title>
+ <link rel='stylesheet' href='/static/vendor/leaflet/1.9.4/leaflet.css'/>
+ <script src='/static/vendor/leaflet/1.9.4/leaflet.js'></script>
+-<link rel='stylesheet' href='css/main.css?v=20261127k'>
++<link rel='stylesheet' href='css/main.css?v=20261128a'>
+ </head>
+ <body>
+ 
+@@ -1408,16 +1408,16 @@
+   </div>
+ </div>
+ 
+-<script src='js/pilot.js?v=20261127k'></script>
+-<script src='js/ui.js?v=20261127k'></script>
+-<script src='js/api.js?v=20261127k'></script>
+-<script src='js/map.js?v=20261127k'></script>
+-<script src='js/kommuner.js?v=20261127k'></script>
+-<script src='js/wizard.js?v=20261127k'></script>
+-<script src='js/attefall.js?v=20261127k'></script>
+-<script src='js/eldstad.js?v=20261127k'></script>
+-<script src='js/byggval.js?v=20261127k'></script>
+-<script src='js/rivning.js?v=20261127k'></script>
+-<script src='js/solceller.js?v=20261127k'></script>
++<script src='js/pilot.js?v=20261128a'></script>
++<script src='js/ui.js?v=20261128a'></script>
++<script src='js/api.js?v=20261128a'></script>
++<script src='js/map.js?v=20261128a'></script>
++<script src='js/kommuner.js?v=20261128a'></script>
++<script src='js/wizard.js?v=20261128a'></script>
++<script src='js/attefall.js?v=20261128a'></script>
++<script src='js/eldstad.js?v=20261128a'></script>
++<script src='js/byggval.js?v=20261128a'></script>
++<script src='js/rivning.js?v=20261128a'></script>
++<script src='js/solceller.js?v=20261128a'></script>
+ </body>
+ </html>

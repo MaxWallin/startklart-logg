@@ -1,0 +1,1 @@
+Fortsätt session 234 där den slutade: läs output/spec/234_rokror_jotul_29_in.md och output/korningar/234/ (claude.jsonl, k.log). Kör aldrig NC-kommandot en andra gång om SELECT visar att de 29 redan är skrivna. Vänta på sviten med sleep 500 + tail i förgrunden.

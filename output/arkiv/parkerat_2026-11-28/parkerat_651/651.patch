@@ -1,0 +1,150 @@
+diff --git a/startklart/routes/eldstad.py b/startklart/routes/eldstad.py
+index 6b1685b..622dfd3 100644
+--- a/startklart/routes/eldstad.py
++++ b/startklart/routes/eldstad.py
+@@ -6,6 +6,7 @@ import traceback
+ from pathlib import Path
+ from typing import Optional, List
+ from fastapi import APIRouter, HTTPException, Form, UploadFile, File, Request
++from pydantic import BaseModel
+ from ..deps import lm, OUTPUT_DIR, fetch_ortofoto, fetch_vagar
+ from ..paths import proj_slug, run_dir
+ from ..api.lantmateriet import _to_poly
+@@ -1626,6 +1627,18 @@ def _forvarm_bakgrund(kommun_kod, trakt, block, enhet):
+     _threading.Thread(target=_kor, daemon=True).start()
+ 
+ 
++class KonstruktionshandlingRequest(BaseModel):
++    vikt_kg: Optional[float] = None
++    rokkanal_typ: Optional[str] = None
++    tung_eldstad: Optional[bool] = None
++
++
++@router.post('/eldstad/konstruktionshandling')
++def api_eldstad_konstruktionshandling(req: KonstruktionshandlingRequest):
++    from ..rules.konstruktionshandling import berakna
++    return berakna(req.vikt_kg, req.rokkanal_typ, req.tung_eldstad)
++
++
+ @router.post('/eldstad/forvarm', status_code=202)
+ async def api_eldstad_forvarm(
+     kommun_kod: str = Form(...),
+diff --git a/static/index.html b/static/index.html
+index 4d49a94..ffca5ab 100644
+--- a/static/index.html
++++ b/static/index.html
+@@ -6,7 +6,7 @@
+ <title>StartKlart</title>
+ <link rel='stylesheet' href='/static/vendor/leaflet/1.9.4/leaflet.css'/>
+ <script src='/static/vendor/leaflet/1.9.4/leaflet.js'></script>
+-<link rel='stylesheet' href='css/main.css?v=20261125b'>
++<link rel='stylesheet' href='css/main.css?v=20261126a'>
+ </head>
+ <body>
+ 
+@@ -1408,16 +1408,16 @@
+   </div>
+ </div>
+ 
+-<script src='js/pilot.js?v=20261125b'></script>
+-<script src='js/ui.js?v=20261125b'></script>
+-<script src='js/api.js?v=20261125b'></script>
+-<script src='js/map.js?v=20261125b'></script>
+-<script src='js/kommuner.js?v=20261125b'></script>
+-<script src='js/wizard.js?v=20261125b'></script>
+-<script src='js/attefall.js?v=20261125b'></script>
+-<script src='js/eldstad.js?v=20261125b'></script>
+-<script src='js/byggval.js?v=20261125b'></script>
+-<script src='js/rivning.js?v=20261125b'></script>
+-<script src='js/solceller.js?v=20261125b'></script>
++<script src='js/pilot.js?v=20261126a'></script>
++<script src='js/ui.js?v=20261126a'></script>
++<script src='js/api.js?v=20261126a'></script>
++<script src='js/map.js?v=20261126a'></script>
++<script src='js/kommuner.js?v=20261126a'></script>
++<script src='js/wizard.js?v=20261126a'></script>
++<script src='js/attefall.js?v=20261126a'></script>
++<script src='js/eldstad.js?v=20261126a'></script>
++<script src='js/byggval.js?v=20261126a'></script>
++<script src='js/rivning.js?v=20261126a'></script>
++<script src='js/solceller.js?v=20261126a'></script>
+ </body>
+ </html>
+diff --git a/static/js/eldstad.js b/static/js/eldstad.js
+index fc950b2..1c18461 100644
+--- a/static/js/eldstad.js
++++ b/static/js/eldstad.js
+@@ -4,8 +4,8 @@
+ 
+ var eldData = null;
+ var ELD_KOMMUNKRAV = null;
+-var ELD_TUNG_ELDSTAD_KG = 400;
+ var _viktBlurrad = false;
++var _eldKhTimer = null;
+ 
+ function eldKundflodeSidtexter() {
+   fetch(API + '/api/mejl/status')
+@@ -464,24 +464,35 @@ function eldUpdateKonstruktionshandling() {
+   var sec = document.getElementById('eld-konstruktionshandling-sec');
+   if (!sec) return;
+   if (_KUNDFLODE === true) { sec.style.display = 'none'; return; }
++  if (_eldKhTimer) clearTimeout(_eldKhTimer);
++  _eldKhTimer = setTimeout(_eldKhHamta, 200);
++}
++
++function _eldKhHamta() {
++  var sec = document.getElementById('eld-konstruktionshandling-sec');
++  if (!sec) return;
+   var rokkanalEl = document.querySelector('input[name="rokkanal"]:checked');
+-  var rokkanal = rokkanalEl ? rokkanalEl.value : 'befintlig';
+-  var utan = rokkanal === 'utanpaliggande';
+-  var tung = false;
++  var body = { rokkanal_typ: rokkanalEl ? rokkanalEl.value : 'befintlig' };
+   var pid = document.getElementById('eld-produkt-id').value;
+   if (pid) {
+     var idx = document.getElementById('eld-mod-sel').value;
+     var mod = (idx !== '') ? ELD_MODELLER[parseInt(idx, 10)] : null;
+-    tung = mod ? mod.tung_eldstad : false;
++    body.tung_eldstad = mod ? !!mod.tung_eldstad : false;
+   } else {
+     var viktel = document.getElementById('eld-vikt');
+     if (viktel) {
+       var vikt = parseFloat(viktel.value);
+-      if (isNaN(vikt)) { tung = false; }
+-      else { tung = vikt > (ELD_TUNG_ELDSTAD_KG || 400); }
++      if (!isNaN(vikt)) body.vikt_kg = vikt;
+     }
+   }
+-  sec.style.display = (utan || tung) ? '' : 'none';
++  fetch(API + '/api/eldstad/konstruktionshandling', {
++    method: 'POST', headers: { 'Content-Type': 'application/json' },
++    body: JSON.stringify(body)
++  }).then(function(r) { return r.ok ? r.json() : null; })
++    .then(function(d) {
++      if (!d) { sec.style.display = 'none'; return; }
++      sec.style.display = d.visa ? '' : 'none';
++    }).catch(function() { sec.style.display = 'none'; });
+ }
+ 
+ function eldViktBlur() {
+@@ -2655,7 +2666,7 @@ function eldGenerate() {
+       } else if (_KUNDFLODE === true
+                  && resolveBody.vikt_kg == null
+                  && (resolveBody.rokkanal_typ || '') !== 'utanpaliggande') {
+-        var _trosk = parseInt(ELD_TUNG_ELDSTAD_KG || 400, 10);
++        var _trosk = 400;
+         konstrEl.textContent = 'Om eldstaden v\u00e4ger mer \u00e4n ' + _trosk
+           + ' kg m\u00e5ste du bifoga en konstruktionshandling till din ans\u00f6kan till kommunen.';
+         show('eld-banner-konstruktion');
+@@ -4016,11 +4027,6 @@ function eldLaddaVarumarken() {
+     })
+     .then(function(data) {
+       ELD_VARUMARKEN = data.varumarken || [];
+-      if (data.tung_eldstad_kg) {
+-        ELD_TUNG_ELDSTAD_KG = data.tung_eldstad_kg;
+-        var khHint = document.getElementById('eld-kh-hint');
+-        if (khHint) khHint.textContent = 'Kr\u00e4vs vid utanp\u00e5liggande skorsten, n\u00e4r eldstaden v\u00e4ger mer \u00e4n ' + data.tung_eldstad_kg + '\u00a0kg eller n\u00e4r en kakelugn eller annan v\u00e4rmelagrande eldstad saknar viktuppgift';
+-      }
+       var grid = document.getElementById('eld-brand-grid');
+       if (!grid) return;
+       grid.innerHTML = '';

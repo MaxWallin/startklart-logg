@@ -1,0 +1,1 @@
+{"selected": true, "sub": "Friliggande sm\u00e5hus  \u2014  Byggnadsarea (BYA): ca 101 m\u00b2", "har_byggnader": true}

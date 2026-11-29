@@ -1,0 +1,11 @@
+Archive:  output/e2e_prod_301/efter/0188/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    51138  10-27-2026 20:26   kundguide.pdf
+    11878  10-27-2026 20:26   1_Situationsplan.pdf
+    11299  10-27-2026 20:26   2_Planritning.pdf
+    14814  10-27-2026 20:26   3_Fasadritning.pdf
+   537334  10-27-2026 20:26   4_Prestandadeklaration_eldstad.pdf
+     2783  10-27-2026 20:26   5_Kontrollplan.pdf
+---------                     -------
+   629246                     6 files

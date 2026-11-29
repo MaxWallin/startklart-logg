@@ -1,0 +1,21 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2462",
+  "metod": "okand",
+  "namn": "Vilhelmina",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "vilhelmina",
+  "webb": "https://www.vilhelmina.se/",
+  "webb_titel": "Hem"
+}

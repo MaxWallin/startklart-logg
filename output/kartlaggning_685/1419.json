@@ -1,0 +1,44 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration/produktblad",
+      "rubrik": "Prestandadeklaration/produktblad",
+      "url": ""
+    },
+    {
+      "citat": "Enkel kontrollplan pdf, 528 kB.",
+      "rubrik": "Enkel kontrollplan",
+      "url": "https://www.tjorn.se/download/18.f49a1f1a09afb8821702d0/1789388160035/Kontrollplan%20enkla%20%C3%A5tg%C3%A4rder.pdf"
+    },
+    {
+      "citat": "Söka bygglov och andra åtgärder Enkel kontrollplan pdf, 528 kB.",
+      "rubrik": "Söka bygglov och andra åtgärder",
+      "url": "https://bygg.tjorn.se/Serviceintroduction.aspx?Service=TJO-BYGG-PBL"
+    }
+  ],
+  "eldstad_url": "https://www.tjorn.se/bygga-bo-miljo-och-trafik/energi-och-uppvarmning/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1419",
+  "metod": "startsida",
+  "namn": "Tjörn",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "tjorn",
+  "webb": "https://www.tjorn.se/",
+  "webb_titel": "Tjörns kommun - Tjörns kommun"
+}

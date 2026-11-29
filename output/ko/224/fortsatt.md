@@ -1,0 +1,1 @@
+Fortsätt session 224 där du slutade. Läs om /Users/max/StartKlart/output/spec/224_utredning_rivning_vs_eldstad.md och logs/k.log, kör inget som redan är klart. Använd aldrig ScheduleWakeup, Monitor eller bakgrundskommandon. Rapportera under LK, LL, LM.

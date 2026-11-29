@@ -1,0 +1,19 @@
+AMNE: Handlingar till din anmälan om eldstad
+AVSANDARE: Testfirma via StartKlart <handlingar@startklart.ai>
+LEVERANSSATT: bilagor
+BYTES_TOTAL: 627947
+
+MEDDELANDE:
+Hej Anna,
+
+Här kommer underlaget till din anmälan om eldstad tillsammans med en steg-för-steg-guide. Du lämnar in anmälan själv i Vallentuna kommuns e-tjänst med BankID. Det tar ungefär 10–15 minuter.
+
+Hör av dig om du undrar över något.
+Test Montör, Testfirma
+
+BILAGOR:
+  -  (49464 bytes)
+  -  (18428 bytes)
+  -  (19940 bytes)
+  -  (537334 bytes)
+  -  (2781 bytes)

@@ -1,0 +1,1 @@
+Fortsätt session 502 där den slutade: läs output/spec/502_nvi_dop_ur_visaren.md och output/korningar/502/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

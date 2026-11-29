@@ -1,0 +1,3 @@
+Lagg till en Playwright-fixture som startar server pa slumpad port + health-poll (idag startar varje testfil egen playwright-kontext med upprepat `_server_up` + hardkodad localhost:8000). Minskar risken for 404 nar sviten korer parallellt och snabbar upp body-steget.
+Rensa den stora rad-grid-strangen i `rvMaterialInit`: nar `box.innerHTML = html` ar byggd lagger session 264 till `ruta-grid-rad` via classList pa alla barn. Overvag att flytta hela ruta-genereringen till en createElement-loop sa stiltvang (klasser + CSS-variabler) inte spraks mellan HTML-strang och efterbearbetning.
+Lagg till ett rapporttest som verifierar att ingen fil i `static/js/` har `filter: blur` i inline-stilar (undvik att blur sakta kommer tillbaka pa nagon annan "coming soon"-ruta).

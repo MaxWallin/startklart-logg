@@ -1,0 +1,6 @@
+sadeltak_a: avstand_till_nock=0.18 m (sy=4.17, bredd=8.70)
+sadeltak_b: avstand_till_nock=2.44 m (sy=6.79, bredd=8.70)
+valmat_b: avstand_till_nock=2.44 m (sy=6.79, bredd=8.70)
+pulpettak_b: avstand_till_nock=2.45 m (sy=6.25, bredd=8.70)
+platt_b: avstand_till_nock=0.00 m (sy=6.79, bredd=8.70)
+utanpa: skorsten pa fasad

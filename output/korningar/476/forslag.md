@@ -1,0 +1,2 @@
+`TokenManager` saknar lock. Enkel forbattring: `threading.Lock` runt uppdateringen av `self._token` och `self._expires_at` for att undvika att tva samtidiga 401 vid cold start startar tva token-byten parallellt. Idag verkar oskadligt, men blir prydligare och spar en requests.post vid race.
+Cold-start-tiden for forsta genereringen (1,48 s max `/health` innan varmup) beror troligen pa lazy imports + matplotlib-font-init. En valfri varmup pa server-startup (en dummy fasadritning) skulle ge < 1 s aven for allra forsta requesten.

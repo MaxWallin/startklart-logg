@@ -1,0 +1,1 @@
+Fortsätt session 341 där den slutade: läs output/spec/341_faltordning_enhet_block.md och output/korningar/341/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

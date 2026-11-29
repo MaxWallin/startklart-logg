@@ -1,0 +1,14 @@
+{
+  "head": "868537ce6befb2371a9f0d6e22ba1bab0a3eb54a",
+  "tot_fore": 62,
+  "rader": [
+    {"id": "2987a5c3-2007-48dc-a4b5-4d232edb8dc5", "varumarke": "J\u00f8tul", "modell": "F 305 B",   "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null},
+    {"id": "3e7006d6-f1b8-43e5-916c-cbef3d9575f0", "varumarke": "J\u00f8tul", "modell": "F 305 B",   "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null},
+    {"id": "6d5c4d13-d551-485e-a623-577c72994095", "varumarke": "J\u00f8tul", "modell": "F 305 LL",  "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null},
+    {"id": "e0a0d150-458a-424c-936f-6a2223a09dee", "varumarke": "J\u00f8tul", "modell": "F 305 LL",  "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null},
+    {"id": "0d4b8b1a-16b7-4039-8149-1be0b20bdaf6", "varumarke": "J\u00f8tul", "modell": "F 305 R B",  "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null},
+    {"id": "388da82f-de3d-4148-9ee5-fead624e3e7a", "varumarke": "J\u00f8tul", "modell": "F 305 R LL", "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null},
+    {"id": "6f0e0d2b-6047-4281-a208-f0de01bed05b", "varumarke": "J\u00f8tul", "modell": "F 305 R SL", "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null},
+    {"id": "736063c7-c8ab-4bd5-a4b9-343554baf6ab", "varumarke": "J\u00f8tul", "modell": "F 305 SL",   "rokror_diameter_mm": null, "kalla_rokror": "dop", "stos_ytterdiameter_mm": null}
+  ]
+}

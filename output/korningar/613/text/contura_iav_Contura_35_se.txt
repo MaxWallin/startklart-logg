@@ -1,0 +1,765 @@
+SE
+
+Installationsanvisning 
+
+DE
+
+Installationsanleitung 
+
+NO
+
+Installasjonsanvisning 
+
+FR
+
+Guide d’installation   
+
+GB
+
+Installation instruction 
+
+DK
+
+Monteringsvejledning 
+
+FI
+
+IT
+
+Asennusohje 
+
+Istruzioni di montaggio 
+
+NL
+
+Installatie instructies  
+
+2
+
+17
+
+33
+
+49
+
+65
+
+81
+
+97
+
+113
+
+129
+
+Installations-
+anvisning
+
+www.contura.eu
+
+C 35
+
+ 
+2
+
+CERTIFIKAT
+
+PRESTANDADEKLARATION
+Nr. C35-CPR-130618-SE-1
+
+PRODUKT
+Produkttyp 
+Typbeteckning 
+Tillverkningsnummer 
+Avsedd användning 
+Bränsle 
+
+TILLVERKARE
+Namn 
+Adress 
+
+KONTROLL
+Enligt AVCP 
+Europastandard 
+Testinstitut 
+
+Kamin eldad med fasta biobränslen 
+Contura 35 
+Se märkskylt på kaminen 
+Rumsuppvärmning i bostadsbyggnader 
+Ved
+
+NIBE AB / Contura 
+Box 134, Skulptörvägen 10 
+SE-285 23 Markaryd, Sverige
+
+System 3 
+EN 13240:2001 / A2:2004   
+Rein-Ruhr Feuerstätten Prüfstelle, NB 1625,
+har utfört kontroll av deklarerad prestanda och utfärdat testrapport nr. RRF-40 12 3071  
+
+Harmoniserad teknisk
+specifikation
+
+EN 13240:2001 / A2:2004
+
+DEKLARERAD PRESTANDA
+
+Väsentliga egenskaper
+
+Prestanda
+
+Reaktion vid brandpåverkan
+
+A1 WT
+
+Minsta avstånd till brännbart material
+
+Risk för utfallande glöd
+
+Emissioner från förbränningen
+
+100 mm till rygg
+415 mm till sidan  
+Övriga säkerhetsavstånd enligt 
+installationsanvisningen
+
+Godkänd
+
+CO           0,05% 
+NOx         106 mg/m3 
+OGC         53 mg/m3 
+PM           27 mg/m3
+
+Yttemperaturer
+
+Rengöringsmöjligheter
+
+Mekanisk hållfasthet
+
+Utsläpp av farliga ämnen
+
+Nominell effekt
+
+Verkningsgrad
+
+Rökgastemperatur i anslutningsstos vid nominell 
+effekt
+
+Godkänd
+
+Godkänd
+
+Godkänd
+
+Godkänd
+
+5 kW
+
+80%
+
+300°C
+
+Undertecknad ansvarar för tillverkning och överensstämmelse med deklarerad prestanda.
+
+Niklas Gunnarsson, Affärsområdeschef NIBE STOVES 
+Markaryd den 1 juli 2013
+
+SE 
+ 
+INNEHÅLL
+
+3
+
+Välkommen till Contura.
+
+Välkommen till Contura-familjen! Vi hoppas att du 
+
+kommer att få mycket glädje av din nya kamin. Som 
+
+nybliven ägare till en kamin från Contura har du 
+
+försäkrat dig om en kamin med tidlös design och lång 
+
+livslängd. Contura har också en förbränning som är 
+
+både miljövänlig och effektiv för bästa värmeutbyte.
+
+Läs igenom installationsanvisningen noga innan 
+
+installationen påbörjas. Hur du eldar på bästa sätt 
+
+kan du läsa om i bruks anvis ningen för eldning.
+
+Innehållsförteckning 
+
+Tekniska fakta 
+Installationsavstånd till väggar och tak   
+Tillförsel av förbränningsluft   
+Anslutning till skorsten 
+Montering av omramning 
+
+4
+5
+6
+8
+10
+
+OBS!
+Installation av eldstad ska anmälas till 
+den lokala byggnadsmyndigheten
+Husägaren står själv ansvarig för att föreskrivna 
+säkerhetskrav är uppfyllda och för att installationen 
+blir inspekterad av en kvalificerad kontrollant.
+Skorstensfejarmästaren ska informeras om installationen 
+eftersom den medför ändrat sotningsbehov.
+
+VARNING!
+Kaminen blir mycket varm
+I drift blir vissa ytor på kaminen mycket varma och 
+kan förorsaka brännskador vid beröring. Var också 
+uppmärksam på den kraftiga värmestrålningen genom 
+luckglaset. Om brännbart material placeras närmare 
+än angivet säkerhetsavstånd kan brand förorsakas. 
+Pyreldning kan orsaka hastig gasantändning med risk för 
+både materiella skador och personskador som följd.
+
+SE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4
+
+FAKTA
+
+Tekniska fakta
+
+Viktigt att komma ihåg!
+
+Effekt 
+Nominell effekt 
+Verkningsgrad  
+
+Modell 
+Vikt (kg)   
+Bredd (mm) 
+Djup (mm) 
+Höjd (mm) 
+Värmemagasin (kg)  
+
+3-7 kW
+5 kW
+80 %
+
+C35
+140
+550
+430
+1600
+70
+
+Typgodkänd i enlighet med:
+Europeisk standard EN-13240 
+Svenskt godkännande,
+P-märkt cert. nr.0112/07
+Norsk standard NS 3059, SINTEF 110-0275 
+Tysk standard DIN Plus, RRF-40 09 1955
+
+Montering av fackman 
+Denna anvisning innehåller instruktioner 
+om hur kaminerna ska monteras och 
+installeras. För att kaminens funktion 
+och säkerhet ska kunna garanteras 
+rekommenderar vi att installationen 
+utförs av en fackman. Kontakta 
+någon av våra återförsäljare som kan 
+rekommendera lämpliga montörer. 
+
+Bygganmälan
+För installation av eldstad och 
+uppförande av skorsten fordras att en 
+bygganmälan inlämnas till vederbörande 
+byggnadsnämnd. För råd och anvisningar 
+angående bygganmälan rekommenderar 
+vi er att rådfråga byggnadsnämnden i er 
+kommun.
+
+Bärande underlag
+Kontrollera att träbjälklaget har tillräcklig 
+bärighet för kamin med skorsten. 
+Kaminen och skorstenen kan normalt 
+placeras på ett vanligt träbjälklag i 
+ett enfamiljshus om totalvikten inte 
+överstiger 400 kg.
+
+Eldstadsplan
+På grund av risken för utfallande glöd 
+måste ett brännbart golv skyddas av ett 
+eldstadsplan. Det ska sträcka sig 300 
+mm framför eldstaden och 100 mm på 
+vardera sida om eldstaden, eller ha 200 
+mm tillägg på vardera sida om öppningen.
+Eldstadsplanet kan bestå av till exempel 
+natursten, betong, plåt eller glas. 
+Eldstadsplan av lackerad plåt samt av glas 
+säljs som tillbehör till dessa modeller. 
+
+Brasbegränsare
+
+Brasbegränsare
+
+Eldstadsbeklädnad
+Eldstadsbeklädnad
+
+Rosterreglage
+Rosterreglage
+
+Märkskylt
+
+Asklåda
+Asklåda
+
+Förbränningsluftsreglage
+
+Förbränningsluftsreglage
+
+SE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Installationsavstånd till väggar och tak
+
+C 35
+
+Brännbart tak
+
+550
+
+430
+
+167
+
+INSTALLATIONSAVSTÅND
+
+5
+
+Minsta avstånd framför 
+kaminöppningen till brännbar 
+byggnadsdel eller inredning ska 
+vara 1 m.
+
+Måttskisserna visar endast 
+minsta tillåtna installationsav-
+stånd för kaminen. Vid anslutning 
+till stålskorsten skall även skor-
+stenens krav på säkerhetsavstånd 
+beaktas. Säkerhetsavståndet 
+från ett oisolerat skorstensrör till 
+brännbar byggnadsdel skall vara 
+minst 300 mm.
+
+0
+0
+3
+2
+n
+m
+
+i
+
+0
+0
+6
+1
+
+Tilluftsstos
+Ø64
+
+1
+2
+2
+
+6
+0
+1
+
+Brännbar vägg
+
+0
+5
+1
+
+8
+6
+3
+
+9
+2
+7
+
+0
+5
+
+8
+6
+2
+
+9
+2
+6
+
+781
+
+900
+
+Brandmur
+
+0
+0
+9
+
+640
+
+0
+4
+1
+1
+
+0
+5
+0
+1
+
+0
+3
+4
+
+120
+
+Hål i fotplatta Ø120
+
+Tillåtet område för
+brännbar byggnadsdel
+
+435
+
+Brännbar vägg
+
+5
+3
+4
+
+7
+6
+2
+
+0
+0
+1
+
+415
+
+690
+
+700
+
+Brandmur
+
+**
+
+0
+5
+
+7
+1
+2
+
+0
+0
+1
+1
+
+50*
+
+325*
+
+* För att undvika missfärgning av målad brandmur rekommenderar vi samma sidoavstånd som till brännbar vägg.
+
+** Exempel på godkänd brandmur är 120 mm massivtegel med följande värden: (Värmeledningstal (λ) = 0,6-0,7 W/m *K, Densitet = 1500-1700 kg/m³, samt Specifik värmekapacitet (c) = 840 J/kg *K).
+
+SE 
+6
+
+TILLUFT/TILLBEHÖR
+
+Tillförsel av förbränningsluft
+
+Förbränningsluften kan tillföras direkt via en kanal utifrån, eller 
+indirekt via en ventil i ytterväggen i det rum där kaminen är 
+placerad. Mängden förbränningsluft som åtgår till förbränningen 
+är ca 20 m3/h.
+
+Anslutning av uteluft kan göras genom golvplåten eller på två olika 
+höjder genom de dubbla plåtarna i kaminens rygg. Slå ut brytlocket 
+med hammare. Anslutningsstosen på kaminen har en utvändig 
+diameter på Ø64 mm. 
+
+I varma utrymmen skall kanalen kondensisoleras med 30 mm 
+mineralull som utvändigt förses med fuktspärr (byggplast). I 
+genomföringen är det viktigt att täta mellan röret och väggen (alt. 
+golvet) med tätningsmassa. Vid längre rördragning än 1 m skall 
+rördiametern ökas till 100 mm och motsvarande större väggventil 
+väljas.
+
+Som tillbehör finns 1 m kondensisolerad för bränningsluftsslang.
+
+m
+m
+0
+4
+
+HK
+
+HK
+
+m
+m
+0
+4
+
+m
+m
+0
+4
+
+HK
+
+HK
+
+SE 
+ 
+ 
+TILLUFT/TILLBEHÖR
+
+7
+
+Självstängande lucka
+Kaminen är utrustad med en fjäder för automatisk 
+stängning av luckan. Denna fjäder sitter ovanför 
+strålningsskyddet. Stängningskraften på luckan 
+kan justeras genom att flytta fjädern mellan de tre 
+hacken som finns på hävarmen. Kaminens lutning 
+påverkar också fjäderns stängningskraft.
+
+Om fjäderns kraft känns svag trots att 
+fjädern monterats ytterst på hävarmen 
+bör kaminens lutning kontrolleras. Justera 
+eventuellt med de ställbara fötterna.
+
+SESE
+
+8
+
+SKORSTEN
+
+Anslutning till skorsten
+
+•  Kaminen uppfyller kraven för anslutning till skorsten 
+
+•  En rökkanal med skarpa böjar och horisontell dragning 
+
+dimensionerad för 350°C rökgastemperatur. 
+
+•  Anslutningsstosens diameter mäter 150 mm utvändigt. 
+•  Kaminen erfordrar ett skorstensdrag på minst  –12 Pa. 
+
+Draget påverkas främst av längden och arean på skorstenen, 
+men även av hur trycktät den är. Minsta rekommenderade 
+skorstenslängd är 3,5 m och lämplig tvärsnittsarea är 150-200 
+cm² (140-160 mm i diameter). 
+
+reducerar draget i skorstenen. Maximal horisontell rökkanal är 
+1 m, förutsatt att den vertikala rökkanalslängden är minst 5 m. 
+
+•  Rökkanalen ska kunna sotas i hela sin längd, och sotluckorna 
+
+ska vara lätta att komma åt.
+
+•  Var noga med att kontrollera att skorstenen är tät och att inga 
+läckage förekommer runt sotluckor och vid röranslutningar.
+
+Bakåtanslutning till murad skorsten
+Ryggplåten måste vara monterad innan kaminen ansluts bakåt.
+
+I påsen med denna installationsanvisning
+ligger två vingskruvar till locket.
+
+Ø ca 180 mm
+1
+
+Ø ca 180 mm
+
+2
+
+4
+
+5
+
+3
+
+6
+
+!
+
+Se till att stosens packning 
+inte flyttas ur sitt läge när 
+anslutningsröret förs på stosen. 
+Om ytterligare tätning erfordras 
+kan pannkitt användas.
+
+Anslutning till skorsten
+
+Toppanslutning till skorsten
+
+Varmluftsgallret måste vara monterat innan skorstenen 
+toppansluts.
+
+SKORSTEN
+
+9
+
+Sotning
+Vid sotning skall rökhyllan demonteras, på Contura 30-serien görs 
+detta enkelt genom att lyfta rökyllan och ta bort sidobiten. Lyft 
+därefter ner rökhyllan och plocka sedan ur återstående delar. 
+Hantera delarna med varsamhet.
+
+SESE
+
+10
+
+MONTERING
+
+Montering av omramning
+
+2
+
+1
+
+3
+
+4
+
+5
+
+7
+
+SE
+
+MONTERING
+
+11
+
+6
+
+0
+1
+
+M
+DIU
+
+A
+
+N
+
+A
+V
+
+E
+M
+
+O
+
+R
+
+H
+
+C
+
+o. 7
+N
+
+0
+1
+
+SE
+
+12
+
+MONTERING
+
+8
+
+Värmemagasin 
+(Tillval)
+
+9
+
+!
+
+Rengör inre och yttre 
+sidoglas innan vidare 
+montering.
+
+10
+
+SE
+
+MONTERING
+
+13
+
+11
+
+12
+
+Värmemagasin 
+(Tillval)
+
+Slutbesiktning av installationen
+
+Det är mycket viktigt att installationen besikti gas av behörig skorstensfejarmästare innan kaminen 
+tas i bruk. Läs också igenom ”Bruksanvisning för Eldning”, innan första eldningen. 
+
+811183 IAV SE-EX C35-4
+2015-10-01
+
+NIBE AB · Box 134 · 285 23 Markaryd · Sweden
+www.contura.eu
+
+Contura förbehåller sig rätten att ändra angivna mått 
+och beskrivna förfaranden i denna anvisning utan särskilt 
+meddelande. Den aktuella utgåvan kan laddas ner från 
+www.contura.eu  
+
+

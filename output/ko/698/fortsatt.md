@@ -1,0 +1,1 @@
+Fortsatt session 698: las output/spec/698_push_ny_token.md och output/korningar/698/. Har push redan forsokts: forsok INTE igen, skriv rapporten. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

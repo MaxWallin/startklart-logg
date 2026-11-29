@@ -1,0 +1,1 @@
+Fortsatt session 697: las output/spec/697_backup_forberedelse.md, output/korningar/697/ och output/backup_697/. Fortsatt dar du slutade. Inga commits. Las aldrig hemliga filer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,1 @@
+Fortsätt session 283 där den slutade: läs output/spec/283b_deploy_282_284.md och output/korningar/283/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka US-kommandon som redan körts. Avsluta aldrig turen medan något kör.

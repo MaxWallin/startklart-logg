@@ -1,0 +1,1 @@
+Fortsätt session 453 där den slutade: läs output/spec/453_egen_ritning_skorstenshojd.md och output/korningar/453/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

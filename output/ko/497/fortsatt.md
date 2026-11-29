@@ -1,0 +1,1 @@
+Fortsätt session 497 där den slutade: läs output/spec/497_deploy_492_496b.md och output/korningar/497/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om YV redan gjort det — kontrollera k.log. Avsluta aldrig turen medan något kör.

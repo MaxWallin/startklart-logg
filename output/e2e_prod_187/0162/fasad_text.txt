@@ -1,0 +1,27 @@
+Skorsten
+Fasad mot söder (långsida) (A)
+Vägg 2,70 m
+Nock 5,38 m
+Skorstenens topp 6,38 m
+Skorsten över nock 1,00 m
+13,0 m
+Skorsten
+Fasad mot öster (gavel) (B)
+Vägg 2,70 m
+Nock 5,38 m
+Skorstenens topp 6,38 m
+Skorsten över nock 1,00 m
+10,5 m
+0 1 2 3 4 5
+Skala 1:100 (0-5 m)
+N
+Planskiss 1:200
+A
+B
+Fasadritning
+Danderyds kommun
+Menja 6
+Skala 1:100 (A4)
+2026-10-18
+Ritad av StartKlart utifrån Lantmäteriets
+byggnadsdata och angivna mått.

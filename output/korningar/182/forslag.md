@@ -1,0 +1,3 @@
+(1) Uppdatera `scripts/hooks/sparra_kommando.py:_tillatna_tester` sa den ocksa accepterar `Tillatna testandringar: tests/<fil>::<test>, ...`-syntax (plockar ut filnamnet fran `::`), sa Max kan skriva de godkanda testerna med sitt vanliga namn-format utan att behova hitta pa en bar fil-rad.
+(2) Lagg till ett nytt `tests/test_hook_rapport.py`-fall for `rel in tillatna` nar prompten anvander `och` i stallet for `,` — den nuvarande hookens testlista fangar inte den vanliga manskliga listsyntaxen.
+(3) Nar bolaget bildas och OMBUDSMODELL=startklart aktiveras: lagg PILOTKOMMUNER-kontrollen aven i `/api/mejl/skicka` sa att 422-fallet syns tidigt i hela kedjan (idag kollas den bara i generate och fasad_forhandsvisning).

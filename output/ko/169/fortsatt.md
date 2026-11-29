@@ -1,0 +1,1 @@
+Fortsätt session 169 där du slutade. Läs om /Users/max/StartKlart/output/spec/169_deploy_163_167.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om DB redan är gjord), och rapportera under DA, DB, DC, DD, DE, DF.

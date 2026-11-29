@@ -1,0 +1,186 @@
+{
+  "preview_cc": 3.66,
+  "pdf_cc": 3.66,
+  "diff_m": 0.0,
+  "preview_png_w": 2480,
+  "preview_png_h": 3506,
+  "generate_tid_s": 5.119570443988778,
+  "health_svar_antal": 10,
+  "health_min_s": 0.12541658998816274,
+  "health_max_s": 0.409197575005237,
+  "zip_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "zip_g_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Prestandadeklaration_skorsten.pdf",
+    "6_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "v_server": "20261123c",
+  "nvi3000_yttermatt_bredd_m": 0.224,
+  "dop_skorsten_sha256_zip": "106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6",
+  "dop_skorsten_sha256_reg": null,
+  "j_uppfyllt_10": true,
+  "j_uppfyllt_095": false,
+  "i_status": 400,
+  "k_status": "AVVIKELSE",
+  "l_status": "OK",
+  "m_nvi_fall": 2,
+  "m_skorsten_topp_m": 4.33,
+  "m_nockhojd_m": 4.92,
+  "m_skorsten_over_takbelaggning_m": 1.2,
+  "m_cc": 3.64,
+  "n_status": 400,
+  "n_avvikelse": null,
+  "o_a_matt_m": 1.5,
+  "o_nvi_fall": 1,
+  "o_over_tak_m": 1.0,
+  "o_over_nock_m": 0.81,
+  "o_topp_m": 5.73,
+  "p_nvi_fall": 2,
+  "p_over_tak_m": 1.2,
+  "s_topp_m": 4.33,
+  "t_topp_m": null,
+  "v_blad1_vaderstreck": "VÄSTER",
+  "v_blad2_vaderstreck": "SÖDER",
+  "v_inga_ab": true,
+  "v_ingen_vyriktning": true,
+  "w_kommuner": {
+    "0115": {
+      "status": 200,
+      "fillista": [
+        "1_Fasadritning.pdf",
+        "2_Planritning.pdf",
+        "3_Situationsplan.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "5_Prestandadeklaration_skorsten.pdf",
+        "6_Kontrollplan.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "HACKSTA 1:14"
+    },
+    "0117": {
+      "status": 200,
+      "fillista": [
+        "1_Planritning.pdf",
+        "2_Fasadritning.pdf",
+        "3_Prestandadeklaration_eldstad.pdf",
+        "4_Prestandadeklaration_skorsten.pdf",
+        "5_Situationsplan.pdf",
+        "6_Kontrollplan.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "MARGRETELUND 13:4"
+    },
+    "0160": {
+      "status": 200,
+      "fillista": [
+        "1_Situationsplan.pdf",
+        "2_Planritning.pdf",
+        "3_Fasadritning.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "5_Prestandadeklaration_skorsten.pdf",
+        "6_Kontrollplan.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "LAHÄLL 12:9"
+    },
+    "0162": {
+      "status": 200,
+      "fillista": [
+        "1_Planritning.pdf",
+        "2_Fasadritning.pdf",
+        "3_Kontrollplan.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "MENJA 6"
+    },
+    "0188": {
+      "status": 200,
+      "fillista": [
+        "1_Situationsplan.pdf",
+        "2_Planritning.pdf",
+        "3_Fasadritning.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "5_Prestandadeklaration_skorsten.pdf",
+        "6_Kontrollplan.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "MARUM 8:32"
+    }
+  },
+  "x_status": 422,
+  "x_pilotext_utdrag": "{\"detail\":\"StartKlart finns i piloten bara för Danderyd, Järfälla, Lidingö, Luleå, Norrtälje, Sollentuna, Täby, Vallentuna, Åre, Östersund och Österåker.\"}",
+  "y_kommuner": {
+    "0163": {
+      "status": 200,
+      "fillista": [
+        "1_Planritning.pdf",
+        "2_Fasadritning.pdf",
+        "3_Kontrollplan.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "5_Situationsplan.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "EREMITEN 20",
+      "kommun": "Sollentuna",
+      "planritning_pdf": "1_Planritning.pdf"
+    },
+    "0123": {
+      "status": 200,
+      "fillista": [
+        "1_Situationsplan.pdf",
+        "2_Planritning.pdf",
+        "3_Fasadritning.pdf",
+        "4_Kontrollplan.pdf",
+        "5_Prestandadeklaration_eldstad.pdf",
+        "6_Prestandadeklaration_skorsten.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "VIKSJÖ 5:43",
+      "kommun": "Järfälla",
+      "planritning_pdf": "2_Planritning.pdf"
+    },
+    "0186": {
+      "status": 200,
+      "fillista": [
+        "1_Situationsplan.pdf",
+        "2_Planritning.pdf",
+        "3_Fasadritning.pdf",
+        "4_Kontrollplan.pdf",
+        "5_Prestandadeklaration_eldstad.pdf",
+        "kundguide.pdf"
+      ],
+      "beteckning": "JÄRVEN 3",
+      "kommun": "Lidingö",
+      "planritning_pdf": "2_Planritning.pdf",
+      "rubrik_skala": "skala 1:125",
+      "namnruta_skala": "1:125 (A3)"
+    }
+  },
+  "z_cacheversion": "20261123c",
+  "z_eld_kommun_antal": 11,
+  "z_eld_kommun_options": [
+    "0115",
+    "0117",
+    "0123",
+    "0160",
+    "0162",
+    "0163",
+    "0186",
+    "0188",
+    "2321",
+    "2380",
+    "2580"
+  ]
+}

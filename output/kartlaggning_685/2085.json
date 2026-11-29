@@ -1,0 +1,44 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "förslag till kontrollplan",
+      "rubrik": "förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "planritning i skala 1:100 som visar eldstadens placering",
+      "rubrik": "planritning i skala 1:100 som visar eldstadens placering",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration som visar utsläpp och verkningsgrad på nya eldstaden",
+      "rubrik": "prestandadeklaration som visar utsläpp och verkningsgrad på nya eldstaden",
+      "url": ""
+    },
+    {
+      "citat": "När eldstaden är monterad och sotaren har besiktat den, ska du skicka in sotarens besiktningsprotokoll tillsammans med underskriven kontrollplan till miljö- och byggnadsnämnden. Om alla handlingar fin",
+      "rubrik": "När eldstaden är monterad och sotaren har besiktat den, ska du skicka in sotaren",
+      "url": ""
+    },
+    {
+      "citat": "Anmäl installation av eldstad/rökkanal i småhus (inklusive kontrollplan) Länk till annan webbplats.",
+      "rubrik": "Anmäl installation av eldstad/rökkanal i småhus (inklusive kontrollplan)",
+      "url": "https://bygga.ludvika.se/LU-PBL"
+    }
+  ],
+  "eldstad_url": "https://www.ludvika.se/bygga-bo-och-miljo/bygga-nytt-bygga-om-bygga-till-eller-andra/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2085",
+  "metod": "startsida",
+  "namn": "Ludvika",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ludvika",
+  "webb": "https://www.ludvika.se/",
+  "webb_titel": "Startsida - Ludvika kommun"
+}

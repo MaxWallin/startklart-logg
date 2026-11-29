@@ -1,0 +1,1 @@
+Fortsätt session 549 där den slutade: läs output/spec/549_deploy_matpunkt_amne.md och output/korningar/549/ (claude.jsonl, k.log). Börja med git status. Kör aldrig deploy-kommandon (AHF) en andra gång om k.log visar att de körts. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

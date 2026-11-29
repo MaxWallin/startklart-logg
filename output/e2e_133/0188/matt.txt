@@ -1,0 +1,10 @@
+polygon horn (SWEREF 99 TM):
+  725012.06 6640099.14
+  725008.93 6640106.57
+  724995.79 6640101.04
+  724998.92 6640093.61
+langd: 14.3 m
+bredd: 8.1 m
+vinkel: 22.8 grader
+nockhojd: 4.66 m
+sidformat: A4

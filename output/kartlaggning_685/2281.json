@@ -1,0 +1,61 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-07-31-bygglov-for-nybyggnad-av-enbostadshus-inkl.-garage-stodmurar-samt-installation-av-eldstad-rokkanal"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-08-25-bygglov-for-nybyggnad-av-enbostadshus-inkl.-garage-stodmurar-samt-installation-av-eldstad-rokkanal"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-09-25-bygglov-for-nybyggnad-av-enbostadshus-samt-anmalan-eldstad-rokkanal"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-06-01-bygglov-for-tillbyggnad-av-enbostadshus-samt-anmalan-av-eldstad-rokkanal"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-06-08-bygglov-for-nybyggnad-av-kombinerat-inglasat-uterum-gaststuga-och-kallforrad-samt-installation-av-eldstad-rokkanal"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-06-23-bygglov-for-nybyggnad-av-garage-med-carport-nybyggnad-av-forrad-bastu-omfargning-av-komplementbostadshus-samt-installation-av-eldstad-rokkanal"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommunalservice/kommunochpolitik/overklagabeslutrattssakerhet/sundsvallskommunsofficiellaanslagstavla/anslagsarkiv/bygglovfornybyggnadavgaragemedcarportnybyggnadavforradbastuomfargningavkomplementbostadshussamtinstallationaveldstadrokkanal.26380.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-06-26-bygglov-for-tillbyggnad-av-fritidshus-samt-anmalan-eldstad-rokkanal"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-06-30-rivningslov-for-rivning-av-skorsten"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://sundsvall.se/kommun/kommun-och-politik/overklaga-beslut-rattssakerhet/sundsvalls-kommuns-officiella-anslagstavla/anslagsarkiv/2026-08-14-bygglov-for-tillbyggnad-av-enbostadshus-samt-installation-av-eldstad-rokkanal"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2281",
+  "metod": "okand",
+  "namn": "Sundsvall",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "sundsvall",
+  "webb": "https://www.sundsvall.se/",
+  "webb_titel": "Sundsvalls kommun"
+}

@@ -1,0 +1,4 @@
+vagghojd: Vägghöjd 2,7 m (standard)
+taklutning: Taklutning 27° (standard)
+nockhojd: Nockhöjd 4,9 m (beräknad)
+skorsten: Skorstenens höjd över nock 1,0 m (standard)

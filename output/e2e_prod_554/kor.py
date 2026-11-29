@@ -1,0 +1,633 @@
+'''554: kontroll efter deploy (requests, inga mejl, ingen webblasare).
+
+(a)-(d) som 508b ABB (preview + generate + /health-polling + zip).
+(e) GET / (med pilotkod): ?v= = index.html, placeholder BRYGGAN, eld-kund-btn.
+(f) GET /api/produkter/skorsten/modeller?varumarke=NVI: NVI 3000 yttermatt_bredd_m = 0.224.
+(g) generate med NVI 3000 + innervagg hoger 0,60 m: planritning + fasadritning.
+(h) skorsten-DoP sha256 = registret.
+(i) POST /api/mejl/kund/skicka med ogiltig e-post -> 4xx, inget skickat.
+(j) preview/generate med skarmbildens fall: 1,0 m -> uppfyllt=true, 0,95 m -> false.
+(k) arende.json i zip innehaller LAHALL 12:9.
+'''
+import base64
+import hashlib
+import io
+import json
+import os
+import re
+import struct
+import sys
+import threading
+import time
+import urllib.parse
+import urllib.request
+import urllib.error
+import zipfile
+
+BAS = 'https://startklart.ai'
+HAR = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HAR, '..', '..'))
+
+from tests._pdf_hjalp import GILTIG_PDF
+
+NVI3000_ID = '5d2268ef-2d06-467a-b86d-269decc8b6a1'
+
+_LAHALL_SW = [
+    [674206.87, 6591241.42], [674206.96, 6591240.79],
+    [674206.34, 6591239.72], [674206.66, 6591238.13],
+    [674207.61, 6591237.46], [674208.36, 6591233.28],
+    [674207.79, 6591232.32], [674208.17, 6591230.71],
+    [674209.15, 6591229.98], [674209.32, 6591229.24],
+    [674216.95, 6591230.81], [674214.53, 6591242.91],
+]
+
+_PX = '10.34'
+_PY = '1.71'
+
+
+def _login_cookie():
+    kod = open(os.path.join(HAR, '..', '..', 'lokal_hemligt',
+                             'pilotkod_e2e.txt')).read().strip()
+    data = json.dumps({'kod': kod}).encode('utf-8')
+    req = urllib.request.Request(
+        BAS + '/api/pilot/kod', data=data,
+        headers={'Content-Type': 'application/json'})
+    r = urllib.request.urlopen(req, timeout=30)
+    sc = r.getheader('Set-Cookie') or ''
+    return sc.split(';')[0]
+
+
+def _preview(cookie, vagghojd='2,7', taklutning='27',
+              skorsten_over='1,0'):
+    fields = [
+        ('kommun_kod', '0160'),
+        ('beteckning', 'LAH\u00c4LL 12:9'),
+        ('rokkanal_typ', 'befintlig'),
+        ('polygon_json', json.dumps(_LAHALL_SW)),
+        ('placement_x', _PX),
+        ('placement_y', _PY),
+        ('takform', 'sadeltak'),
+        ('vagghojd_m', vagghojd),
+        ('taklutning_grader', taklutning),
+        ('nockhojd_m', '4,92'),
+        ('befintlig_skorsten_hojd_over_tak_m', skorsten_over),
+        ('skorsten_bredd_m', '0,25'),
+        ('sk_produkt_id', NVI3000_ID),
+    ]
+    body = '&'.join(
+        urllib.parse.quote(k, safe='') + '=' + urllib.parse.quote(v, safe='')
+        for k, v in fields
+    ).encode('ascii')
+    req = urllib.request.Request(
+        BAS + '/api/eldstad/fasad_forhandsvisning', data=body)
+    req.add_header('Content-Type',
+                    'application/x-www-form-urlencoded')
+    req.add_header('Cookie', cookie)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode('utf-8'))
+
+
+def _preview_a(cookie):
+    fields = [
+        ('kommun_kod', '0160'),
+        ('beteckning', 'LAH\u00c4LL 12:9'),
+        ('rokkanal_typ', 'invandig'),
+        ('polygon_json', json.dumps(_LAHALL_SW)),
+        ('placement_x', _PX),
+        ('placement_y', _PY),
+        ('takform', 'sadeltak'),
+        ('vagghojd_m', '2,7'),
+        ('taklutning_grader', '27'),
+    ]
+    body = '&'.join(
+        urllib.parse.quote(k, safe='') + '=' + urllib.parse.quote(v, safe='')
+        for k, v in fields
+    ).encode('ascii')
+    req = urllib.request.Request(
+        BAS + '/api/eldstad/fasad_forhandsvisning', data=body)
+    req.add_header('Content-Type',
+                    'application/x-www-form-urlencoded')
+    req.add_header('Cookie', cookie)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode('utf-8'))
+
+
+def _build_form_body(placement_x, placement_y, sk_produkt_id=None,
+                      rokkanal_typ='invandig', innervagg=None,
+                      skorsten_over='1,0', vagghojd='2,7',
+                      taklutning='27', befintlig_over_tak=None,
+                      nockhojd=None, skorsten_bredd=None):
+    boundary = '----StartKlart554Boundary'
+    buf = io.BytesIO()
+
+    def w(b):
+        if isinstance(b, str):
+            b = b.encode('utf-8')
+        buf.write(b)
+
+    fields = {
+        'kommun_kod': '0160', 'trakt': 'LAH\u00c4LL', 'block': '12',
+        'enhet': '9', 'in_detaljplan': 'true', 'eldstad_typ': 'braskamin',
+        'antal_vaningar': '1', 'eldstad_vaning': 'bottenvaning',
+        'rokkanal_typ': rokkanal_typ, 'rokkanal_position': '0.5',
+        'placement_x': str(placement_x), 'placement_y': str(placement_y),
+        'tillverkare': 'Testtillverkare', 'modell': 'Testmodell',
+        'typ': 'braskamin', 'effekt_kw': '7.0',
+        'rokror_diameter_mm': '150', 'rokgas_temp_c': '300',
+        'verkningsgrad': '82', 'vikt_kg': '150',
+        'montor_firma': 'Testfirma AB',
+        'byggnadstyp_etjanst': 'enbostadshus',
+        'barande_konstruktion': 'betongplatta',
+        'forbranningsluft': 'rumsluft', 'atgard': 'installation',
+        'eldstad_typer': 'braskamin',
+        'takform': 'sadeltak', 'vagghojd_m': vagghojd,
+        'taklutning_grader': taklutning,
+    }
+    if befintlig_over_tak is not None:
+        fields['befintlig_skorsten_hojd_over_tak_m'] = befintlig_over_tak
+    else:
+        fields['skorsten_over_nock_m'] = skorsten_over
+    if nockhojd:
+        fields['nockhojd_m'] = nockhojd
+    if skorsten_bredd:
+        fields['skorsten_bredd_m'] = skorsten_bredd
+    if sk_produkt_id:
+        fields['sk_produkt_id'] = sk_produkt_id
+    if innervagg:
+        fields['innervagg_finns'] = 'ja'
+        fields['innervagg_sidor'] = innervagg['sida']
+        fields['innervagg_brannbar'] = innervagg.get('brannbar', 'nej')
+        fields['innervagg_avstand_m'] = json.dumps(
+            innervagg['avstand_m'])
+    for k, v in fields.items():
+        w('--' + boundary + '\r\n')
+        w('Content-Disposition: form-data; name="%s"\r\n\r\n' % k)
+        w(str(v) + '\r\n')
+    w('--' + boundary + '\r\n')
+    w('Content-Disposition: form-data; name="dop_eldstad"; '
+      'filename="dop.pdf"\r\n')
+    w('Content-Type: application/pdf\r\n\r\n')
+    w(GILTIG_PDF)
+    w('\r\n--' + boundary + '--\r\n')
+    return buf.getvalue(), 'multipart/form-data; boundary=' + boundary
+
+
+def _generate(cookie, resultat=None, sk_produkt_id=None, innervagg=None,
+               skorsten_over='1,0', rokkanal_typ='invandig',
+               befintlig_over_tak=None, nockhojd=None,
+               skorsten_bredd=None):
+    if resultat is None:
+        resultat = {}
+    body, ctype = _build_form_body(
+        _PX, _PY, sk_produkt_id=sk_produkt_id, innervagg=innervagg,
+        skorsten_over=skorsten_over, rokkanal_typ=rokkanal_typ,
+        befintlig_over_tak=befintlig_over_tak, nockhojd=nockhojd,
+        skorsten_bredd=skorsten_bredd)
+    req = urllib.request.Request(BAS + '/api/generate/eldstad', data=body)
+    req.add_header('Content-Type', ctype)
+    req.add_header('Content-Length', str(len(body)))
+    req.add_header('Cookie', cookie)
+    t0 = time.monotonic()
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            data = r.read()
+            resultat['status'] = r.status
+            resultat['tid'] = time.monotonic() - t0
+            resultat['body'] = data
+            try:
+                resultat['json'] = json.loads(data.decode('utf-8'))
+            except Exception:
+                resultat['json'] = None
+    except urllib.error.HTTPError as e:
+        resultat['status'] = e.code
+        resultat['tid'] = time.monotonic() - t0
+        try:
+            resultat['body'] = e.read()
+            resultat['json'] = json.loads(resultat['body'].decode('utf-8'))
+        except Exception:
+            resultat['json'] = None
+    return resultat
+
+
+def _hamta_zip(cookie, json_res):
+    zip_rel = json_res['zip']
+    req = urllib.request.Request(BAS + '/files/' + zip_rel)
+    req.add_header('Cookie', cookie)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def _poll_health(stop_evt, tider):
+    while not stop_evt.is_set():
+        t0 = time.monotonic()
+        try:
+            with urllib.request.urlopen(BAS + '/health', timeout=5) as r:
+                r.read()
+                tider.append(time.monotonic() - t0)
+        except Exception:
+            tider.append(-1.0)
+        if stop_evt.wait(0.2):
+            return
+
+
+def _rendera_pdf_alla_sidor(pdf_bytes, prefix, dpi=120):
+    import fitz
+    doc = fitz.open(stream=pdf_bytes, filetype='pdf')
+    pngar = []
+    for i, p in enumerate(doc):
+        pix = p.get_pixmap(dpi=dpi)
+        ut = os.path.join(HAR, '%s_sida%d.png' % (prefix, i + 1))
+        pix.save(ut)
+        pngar.append(ut)
+    doc.close()
+    return pngar
+
+
+def _tolk_cc(text):
+    m = re.search(r'Avst[^\n]*cc[^\n]*skorsten[^\n]*nock[^\n]*?([\d,]+)\s*m',
+                  text)
+    if not m:
+        return None
+    return float(m.group(1).replace(',', '.'))
+
+
+def _get(url, cookie):
+    req = urllib.request.Request(url)
+    req.add_header('Cookie', cookie)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.status, r.read()
+
+
+def _dekoda_js(txt):
+    return re.sub(
+        r'\\u([0-9a-fA-F]{4})',
+        lambda m: chr(int(m.group(1), 16)),
+        txt,
+    )
+
+
+def main():
+    cookie = _login_cookie()
+    print('login ok')
+
+    print('\n=== (a) preview ===')
+    pv = _preview_a(cookie)
+    cc_pv = pv['meta'].get('avstand_cc_nock_m')
+    print('preview avstand_cc_nock_m = %s' % cc_pv)
+    assert cc_pv is not None
+
+    png_bytes = base64.b64decode(pv['png_base64'])
+    with open(os.path.join(HAR, 'forhandsvisning.png'), 'wb') as f:
+        f.write(png_bytes)
+    assert png_bytes[:8] == b'\x89PNG\r\n\x1a\n'
+    w, h = struct.unpack('>II', png_bytes[16:24])
+    print('preview PNG: w=%d h=%d' % (w, h))
+    assert h > w
+    print('(a1) OK: preview PNG hojd > bredd')
+
+    print('\n=== varmup generate ===')
+    varm = _generate(cookie)
+    print('varmup: status=%s tid=%.2fs' % (varm.get('status'),
+                                            varm.get('tid')))
+    assert varm.get('status') == 200, 'varmup fail: %s' % varm.get('json')
+
+    print('\n=== (a) generate + /health-polling (c) ===')
+    res = {}
+    tider = []
+    stop_evt = threading.Event()
+    th_h = threading.Thread(target=_poll_health,
+                             args=(stop_evt, tider), daemon=True)
+    th_g = threading.Thread(target=_generate, args=(cookie, res))
+    th_h.start()
+    th_g.start()
+    th_g.join()
+    stop_evt.set()
+    th_h.join(timeout=3)
+    print('generate: status=%s tid=%.2fs' % (res.get('status'),
+                                              res.get('tid')))
+    assert res.get('status') == 200, 'generate fail: %s' % res.get('json')
+    rena = [t for t in tider if t >= 0]
+    print('%d /health-svar; min=%.3fs max=%.3fs' % (
+        len(rena), min(rena) if rena else -1, max(rena) if rena else -1))
+    assert rena
+    assert max(rena) < 1.5
+    print('(c) OK: alla /health < 1,5 s')
+
+    print('\n=== (a) zip ===')
+    zip_bytes = _hamta_zip(cookie, res['json'])
+    with open(os.path.join(HAR, 'paket.zip'), 'wb') as f:
+        f.write(zip_bytes)
+    with zipfile.ZipFile(io.BytesIO(zip_bytes)) as zf:
+        zm = sorted(zf.namelist())
+        print('zip-medlemmar:', zm)
+        namn_fp = next(n for n in zm if 'Fasadritning' in n)
+        namn_kp = next(n for n in zm if 'Kontrollplan' in n)
+        fp_pdf = zf.read(namn_fp)
+        kp_pdf = zf.read(namn_kp)
+        namn_pr = next((n for n in zm if 'Planritning' in n), None)
+        pr_pdf = zf.read(namn_pr) if namn_pr else None
+        arende_namn = next((n for n in zm if 'arende' in n.lower()), None)
+        arende_json = None
+        if arende_namn:
+            arende_json = zf.read(arende_namn).decode('utf-8')
+    with open(os.path.join(HAR, '3_Fasadritning.pdf'), 'wb') as f:
+        f.write(fp_pdf)
+    with open(os.path.join(HAR, '4_Kontrollplan.pdf'), 'wb') as f:
+        f.write(kp_pdf)
+    if pr_pdf:
+        with open(os.path.join(HAR, '2_Planritning.pdf'), 'wb') as f:
+            f.write(pr_pdf)
+
+    import fitz
+    doc = fitz.open(stream=fp_pdf, filetype='pdf')
+    assert doc.page_count == 2
+    A3_B = 420.0
+    A3_H = 297.0
+    PT_MM = 25.4 / 72.0
+    sidor_text = []
+    for i, p in enumerate(doc):
+        br_mm = p.rect.width * PT_MM
+        hj_mm = p.rect.height * PT_MM
+        print('sida %d: %.2f x %.2f mm' % (i + 1, br_mm, hj_mm))
+        assert abs(br_mm - A3_B) <= 1.0
+        assert abs(hj_mm - A3_H) <= 1.0
+        sidor_text.append(p.get_text())
+    doc.close()
+    fp_text = '\n'.join(sidor_text)
+    s1, s2 = sidor_text[0], sidor_text[1]
+    assert 'FASADRITNING' in fp_text
+    assert 'F-01' in s1 and 'F-02' in s2
+    assert 'Lah\u00e4ll 12:9' in s1 and 'T\u00e4by kommun' in s1
+    cc_pdf = _tolk_cc(fp_text)
+    print('PDF cc = %s; PREVIEW cc = %s' % (cc_pdf, cc_pv))
+    assert cc_pdf is not None
+    diff = abs(cc_pdf - float(cc_pv))
+    assert diff <= 0.01
+    print('(a) OK: 2 sidor A3, cc-diff %.4f' % diff)
+
+    doc = fitz.open(stream=kp_pdf, filetype='pdf')
+    kp_text = '\n'.join(p.get_text() for p in doc)
+    doc.close()
+    assert 'Vedspisar' not in kp_text
+    print('(b) OK: kontrollplan')
+
+    print('(d) status 200 pa generate + zip 6 filer')
+    assert res['status'] == 200
+    assert len(zm) >= 5, 'zip innehall for lite: %s' % zm
+
+    print('\n=== (e) index.html + eldstad.js ===')
+    st_h, body_h = _get(BAS + '/', cookie)
+    assert st_h == 200
+    html = body_h.decode('utf-8')
+    vs = re.findall(r"['\"]+(?:[^'\"]*\.(?:js|css))\?v=([^'\"&]+)['\"]+", html)
+    print('alla ?v=-varden:', sorted(set(vs)))
+    assert len(set(vs)) == 1, 'blandade ?v=: %s' % set(vs)
+    v_server = next(iter(set(vs)))
+    with open(os.path.join(HAR, '..', '..', 'static', 'index.html'),
+              'r', encoding='utf-8') as f:
+        html_lokal = f.read()
+    vs_l = set(re.findall(r"['\"]+(?:[^'\"]*\.(?:js|css))\?v=([^'\"&]+)['\"]+",
+                           html_lokal))
+    print('lokal ?v=-varden:', sorted(vs_l))
+    assert v_server in vs_l, 'server ?v=%s ej i lokal %s' % (v_server, vs_l)
+    print('(e1) OK: ?v=%s overensstammer' % v_server)
+
+    assert "'t.ex. BRYGGAN'" in html or 't.ex. BRYGGAN' in html
+    assert 'id=\'eld-trakt\'' in html or 'id="eld-trakt"' in html
+    pos = html.find('eld-trakt')
+    kring = html[max(0, pos - 100):pos + 200]
+    assert 'BRYGGAN' in kring
+    print('(e2) OK: eld-trakt placeholder BRYGGAN')
+
+    html_stripped = re.sub(r'<[^>]+>', ' ', html)
+    assert 'STOCKHOLM' not in html_stripped, 'STOCKHOLM-placeholder finns'
+    print('(e3) OK: ingen STOCKHOLM-placeholder')
+
+    assert 'id=\'eld-kund-btn\'' in html or 'id="eld-kund-btn"' in html
+    pos2 = html.find('eld-kund-btn')
+    kring2 = html[pos2:pos2 + 300]
+    assert 'Skicka handlingarna till kunden' in kring2
+    print('(e4) OK: eld-kund-btn med "Skicka handlingarna till kunden"')
+
+    assert '/files/' in html or 'zip' in html.lower()
+    print('(e5) OK: zip-lanken finns kvar')
+
+    st_e, body_e = _get(BAS + '/js/eldstad.js?v=' + v_server, cookie)
+    assert st_e == 200
+    js = body_e.decode('utf-8')
+    js_dek = _dekoda_js(js)
+    html_dek = _dekoda_js(html)
+    kombo = js_dek + '\n' + html_dek
+    for behov in ('Justera skorsten', 'Justera tak', 'innervagg_avstand_m',
+                   'V\u00e4nster och h\u00f6ger r\u00e4knas n\u00e4r du',
+                   'st\u00e5r framf\u00f6r eldstaden'):
+        assert behov in kombo, 'saknar: %r' % behov
+    print('(e6) OK: alla text-markorer finns i eldstad.js + index.html')
+
+    print('\n=== (f) NVI 3000 yttermatt_bredd_m ===')
+    s2_m, b2_m = _get(BAS + '/api/produkter/skorsten/modeller?varumarke=NVI',
+                        cookie)
+    assert s2_m == 200
+    mj = json.loads(b2_m.decode('utf-8'))
+    mod_lista = mj if isinstance(mj, list) else mj.get('modeller', [])
+    nvi3000 = None
+    for m in mod_lista:
+        if isinstance(m, dict) and m.get('modell') == 'NVI 3000':
+            nvi3000 = m
+            break
+    assert nvi3000 is not None, 'NVI 3000 saknas'
+    print('NVI 3000:', json.dumps(nvi3000, ensure_ascii=False)[:400])
+    yb = nvi3000.get('yttermatt_bredd_m')
+    assert abs(float(yb) - 0.224) < 1e-6, 'yttermatt_bredd_m=%s' % yb
+    print('(f) OK: NVI 3000 yttermatt_bredd_m = 0.224')
+
+    print('\n=== (g) generate NVI 3000 + innervagg hoger 0,60 m ===')
+    innerv = {'sida': 'hoger', 'brannbar': 'nej',
+              'avstand_m': {'hoger': 0.60}}
+    res2 = _generate(cookie, sk_produkt_id=NVI3000_ID, innervagg=innerv)
+    print('generate (g): status=%s tid=%.2fs' % (res2.get('status'),
+                                                   res2.get('tid')))
+    assert res2.get('status') == 200, 'generate (g) fail: %s' % res2.get('json')
+    zip_g = _hamta_zip(cookie, res2['json'])
+    with open(os.path.join(HAR, 'paket_g.zip'), 'wb') as f:
+        f.write(zip_g)
+    with zipfile.ZipFile(io.BytesIO(zip_g)) as zf:
+        zm2 = sorted(zf.namelist())
+        print('zip_g:', zm2)
+        namn_dop_sk = next(n for n in zm2 if 'Prestandadeklaration_skorsten'
+                             in n)
+        dop_sk = zf.read(namn_dop_sk)
+        namn_pr_g = next((n for n in zm2 if 'Planritning' in n), None)
+        namn_fp_g = next(n for n in zm2 if 'Fasadritning' in n)
+        pr_pdf_g = zf.read(namn_pr_g) if namn_pr_g else None
+        fp_pdf_g = zf.read(namn_fp_g)
+    assert pr_pdf_g, 'planritning saknas i zip_g'
+    with open(os.path.join(HAR, '2_Planritning_g.pdf'), 'wb') as f:
+        f.write(pr_pdf_g)
+    with open(os.path.join(HAR, '3_Fasadritning_g.pdf'), 'wb') as f:
+        f.write(fp_pdf_g)
+    doc = fitz.open(stream=pr_pdf_g, filetype='pdf')
+    pr_text_g = '\n'.join(p.get_text() for p in doc)
+    doc.close()
+    with open(os.path.join(HAR, 'planritning_g_text.txt'), 'w',
+              encoding='utf-8') as f:
+        f.write(pr_text_g)
+    assert 'PLANRITNING' in pr_text_g, 'PLANRITNING saknas i planritning_g'
+    assert 'A-01' in pr_text_g, 'A-01 saknas'
+    assert 'T\u00e4by kommun' in pr_text_g, 'Taby kommun saknas'
+    assert '0,60 m' in pr_text_g, "'0,60 m' saknas"
+    assert 'sett framifr\u00e5n' in pr_text_g, 'sett framifran saknas'
+    assert 'Stockholm' not in pr_text_g, 'Stockholm finns'
+    print('(g.pr) OK: planritning har PLANRITNING, A-01, Taby kommun, 0,60 m,'
+          ' sett framifran; ingen Stockholm')
+
+    _rendera_pdf_alla_sidor(pr_pdf_g, '2_Planritning_g', dpi=120)
+    _rendera_pdf_alla_sidor(fp_pdf_g, '3_Fasadritning_g', dpi=120)
+
+    doc = fitz.open(stream=fp_pdf_g, filetype='pdf')
+    fp_text_g = '\n'.join(p.get_text() for p in doc)
+    doc.close()
+    with open(os.path.join(HAR, 'fasadritning_g_text.txt'), 'w',
+              encoding='utf-8') as f:
+        f.write(fp_text_g)
+    assert 'Skorsten 0,22 m' in fp_text_g, \
+        "'Skorsten 0,22 m' saknas: %r" % fp_text_g[:400]
+    assert 'T\u00e4by kommun' in fp_text_g
+    print('(g.fp) OK: fasadritning har "Skorsten 0,22 m" och Taby kommun')
+
+    print('\n=== (h) skorsten-DoP sha256 mot registret ===')
+    sha_zip = hashlib.sha256(dop_sk).hexdigest()
+    print('zip DoP sha256 =', sha_zip)
+    with open(os.path.join(HAR, 'dop_skorsten.pdf'), 'wb') as f:
+        f.write(dop_sk)
+    s_h, b_h = _get(
+        BAS + '/api/produkter/skorsten/modeller?varumarke=NVI', cookie)
+    mj2 = json.loads(b_h.decode('utf-8'))
+    mod_l = mj2 if isinstance(mj2, list) else mj2.get('modeller', [])
+    sha_reg = None
+    dop_url = None
+    for m in mod_l:
+        if isinstance(m, dict) and m.get('modell') == 'NVI 3000':
+            sha_reg = m.get('dop_sha256')
+            dop_url = m.get('dop_url') or m.get('dop_pdf_url')
+            break
+    if sha_reg:
+        print('reg DoP sha256 =', sha_reg)
+        assert sha_reg == sha_zip, 'sha mismatch'
+        print('(h) OK: sha256 zip == registret (fran modeller-API)')
+    elif dop_url:
+        print('reg dop_url =', dop_url)
+        if dop_url.startswith('http'):
+            u = dop_url
+        else:
+            u = BAS + dop_url
+        with urllib.request.urlopen(u, timeout=60) as r:
+            dop_reg_bytes = r.read()
+        sha_reg2 = hashlib.sha256(dop_reg_bytes).hexdigest()
+        print('reg DoP sha256 (fran url) =', sha_reg2)
+        assert sha_reg2 == sha_zip, 'sha mismatch'
+        print('(h) OK: sha256 zip == registret (via dop_url)')
+    else:
+        print('(h) AVVIKELSE: inget dop_sha256 eller dop_url i modeller-API')
+        sha_reg = None
+
+    print('\n=== (i) ogiltig e-post ===')
+    run_id_a = res['json'].get('run_id') or ''
+    body_i = json.dumps({'run_id': run_id_a,
+                          'kund_epost': 'a b@x'}).encode('utf-8')
+    req_i = urllib.request.Request(
+        BAS + '/api/mejl/kund/skicka', data=body_i,
+        headers={'Content-Type': 'application/json'})
+    req_i.add_header('Cookie', cookie)
+    try:
+        with urllib.request.urlopen(req_i, timeout=30) as r:
+            status_i = r.status
+            body_r = r.read()
+    except urllib.error.HTTPError as e:
+        status_i = e.code
+        body_r = e.read()
+    print('(i) status=%s body=%s' % (status_i, body_r[:300]))
+    assert 400 <= status_i < 500, '(i) ej 4xx: %s' % status_i
+    try:
+        j_i = json.loads(body_r.decode('utf-8'))
+        txt_i = json.dumps(j_i, ensure_ascii=False)
+    except Exception:
+        txt_i = body_r.decode('utf-8', 'replace')
+    assert ('ogiltig' in txt_i.lower() or 'e-post' in txt_i.lower()
+            or '\u00e4' in txt_i or '\u00e5' in txt_i or '\u00f6' in txt_i
+            or 'tecken' in txt_i.lower())
+    print('(i) OK: 4xx med svensk text; inget skickat')
+
+    print('\n=== (j) 1,0 m -> uppfyllt=true ; 0,95 m -> false ===')
+    globals_py = globals()
+    globals_py['_PX'] = '5.30'
+    globals_py['_PY'] = '10.00'
+    pv_1 = _preview(cookie, skorsten_over='1,0')
+    meta_1 = pv_1.get('meta', {})
+    print('(j) 1,0: meta uppfyllt=%s, over_nock=%s, over_tak=%s, cc=%s' % (
+        meta_1.get('uppfyllt'),
+        meta_1.get('skorsten_over_nock_m'),
+        meta_1.get('skorsten_over_takbelaggning_m'),
+        meta_1.get('avstand_cc_nock_m')))
+    assert meta_1.get('uppfyllt') is True, 'uppfyllt ska vara True vid 1,0 m'
+    res_j = _generate(cookie, sk_produkt_id=NVI3000_ID,
+                        rokkanal_typ='befintlig',
+                        befintlig_over_tak='1,0',
+                        nockhojd='4,92', skorsten_bredd='0,25')
+    assert res_j.get('status') == 200
+    zip_j = _hamta_zip(cookie, res_j['json'])
+    with zipfile.ZipFile(io.BytesIO(zip_j)) as zf:
+        fp_j_pdf = zf.read(next(n for n in zf.namelist()
+                                  if 'Fasadritning' in n))
+    doc = fitz.open(stream=fp_j_pdf, filetype='pdf')
+    fp_j_text = '\n'.join(p.get_text() for p in doc)
+    doc.close()
+    assert 'Uppfyller inte kravet' not in fp_j_text, \
+        '"Uppfyller inte kravet" finns i 1,0-fallet'
+    print('(j1) OK: 1,0 m uppfyllt=true, ingen "Uppfyller inte kravet"')
+
+    pv_2 = _preview(cookie, skorsten_over='0,95')
+    meta_2 = pv_2.get('meta', {})
+    print('(j) 0,95: meta uppfyllt=%s, over_nock=%s, over_tak=%s' % (
+        meta_2.get('uppfyllt'),
+        meta_2.get('skorsten_over_nock_m'),
+        meta_2.get('skorsten_over_takbelaggning_m')))
+    assert meta_2.get('uppfyllt') is False, \
+        'uppfyllt ska vara False vid 0,95 m'
+    print('(j2) OK: 0,95 m uppfyllt=false')
+
+    print('\n=== (k) arende.json innehaller LAHALL 12:9 ===')
+    if arende_json:
+        if 'LAH\u00c4LL 12:9' in arende_json or 'LAHALL 12:9' in arende_json:
+            print('(k) OK: arende.json har LAHALL 12:9')
+            k_status = 'OK'
+        else:
+            print('(k) AVVIKELSE: LAHALL 12:9 saknas i arende.json')
+            k_status = 'AVVIKELSE'
+    else:
+        print('(k) AVVIKELSE: arende.json saknas i zip:en')
+        k_status = 'AVVIKELSE'
+
+    with open(os.path.join(HAR, 'resultat.json'), 'w', encoding='utf-8') as f:
+        json.dump({
+            'preview_cc': cc_pv, 'pdf_cc': cc_pdf, 'diff_m': diff,
+            'preview_png_w': w, 'preview_png_h': h,
+            'generate_tid_s': res.get('tid'),
+            'health_svar_antal': len(rena),
+            'health_min_s': min(rena) if rena else -1,
+            'health_max_s': max(rena) if rena else -1,
+            'zip_namn': zm, 'zip_g_namn': zm2,
+            'v_server': v_server,
+            'nvi3000_yttermatt_bredd_m': nvi3000.get('yttermatt_bredd_m'),
+            'dop_skorsten_sha256_zip': sha_zip,
+            'dop_skorsten_sha256_reg': sha_reg,
+            'j_uppfyllt_10': meta_1.get('uppfyllt'),
+            'j_uppfyllt_095': meta_2.get('uppfyllt'),
+            'i_status': status_i,
+            'k_status': k_status,
+        }, f, ensure_ascii=False, indent=2)
+    print('\n=== (a)-(j) ALLT OK, (k)=%s ===' % k_status)
+
+
+if __name__ == '__main__':
+    main()

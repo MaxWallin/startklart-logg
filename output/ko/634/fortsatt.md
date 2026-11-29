@@ -1,0 +1,1 @@
+Fortsatt session 634 dar den slutade: las output/spec/634_backlog_klassning.md, output/korningar/634/ och output/backlog_634/. Gor inte om klassning som redan finns i klassning.json. Las-bara utanfor output/backlog_634/. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

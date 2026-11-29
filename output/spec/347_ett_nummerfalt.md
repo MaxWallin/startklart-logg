@@ -1,0 +1,25 @@
+# Session 347 — Steg 1: ETT falt 'Nummer' (t.ex. '3:68' eller '9') i stallet for Block + Enhet i eld/rv/kb/sol. Dagtid pa main. Ingen deploy.
+
+Max 2026-10-31 (klickval 'Ett falt'): kunden ska inte behova veta vad som ar block och enhet; 'Norrtälje Rävsnäs 68:3' skrivet vanster till hoger blev Enhet 68 / Block 3 med 341:s ordning. Kartlaggning: output/spec/346_kartlaggning_resultat.md (las den forst, hela). Serverns API, fd.append-raderna och 339-fallbacken andras INTE.
+
+Las om den har filen efter varje kontextsammanfattning. Rapportera under DG, DH, DI, exakt de och inga andra.
+
+## Regler
+Las CLAUDE.md, STATUS.md och 346_kartlaggning_resultat.md forst. All korning via bash scripts/k.sh. Servern bara med bash scripts/k.sh bash scripts/server.sh start|stop. Ren ASCII i Python, enkla citattecken, unicode-escapes; nya kundtexter med a/a/o (å ä ö), och testa stavningen. Hogst 60 rader per Write/Edit. kundguide_layout.py andras inte. Tillatna testandringar (bara dessa, och bara for att fylla/kontrollera det nya faltet i stallet for Block/Enhet med samma avsikt; inga borttagna kontroller, inga nya skip): tests/test_block_enhet_heltal_185.py, tests/test_frontend_eldstad_behavior.py, tests/test_frontend_klick.py, tests/test_rivning_heltal_snurra_227.py, tests/test_faltordning_341.py. Kraver annan testfil andring: STOPP och lista. Hela sviten kors INTE. Ingen deploy, inga mejl, inga kommandon mot servern startklart.ai, mot Neon bara SELECT. Anvand aldrig ScheduleWakeup, Monitor eller run_in_background. Dod aldrig processer utanfor Playwrights egen Chromium. Status OK bara nar det provats, exakt 'Status: OK'. Commit och push utan fraga pa main. Avsluta utan fragor.
+
+## DG — andring
+git switch main, git pull --ff-only, HEAD = origin/main (visa). Baslinje enligt CLAUDE.md.
+1. static/index.html, alla fyra fastighetsformular (eld, rv, kb, sol): ersatt de tva div.field Enhet och Block med ETT div.field: label 'Nummer', input id '<p>-nummer' (type text, autocomplete off, placeholder 't.ex. 3:68 eller 9'), under den en kort hjalptext 'Siffrorna efter traktnamnet, som i fastighetsbeteckningen.' Behall inputs '<p>-block' och '<p>-enhet' med samma id men type='hidden' (inga andra attribut kravs). Ordning: Kommun, Trakt, Nummer.
+2. JS: EN gemensam funktion i den fil dar filtreraHeltal finns (eller annan fil som laddas pa alla vyer; motivera): tolkning av texten: trimma; tillat bara siffror, ':' och mellanslag vid inmatning (filtrera bort ovrigt som filtreraHeltal gor); 'a:b' eller 'a b' (siffror, mellanslag runt ':' tillats) -> block a, enhet b; 'a' -> block '', enhet a; tomt eller annat -> ogiltigt. Pa input-handelsen och fore varje sok (eldSok, rvSearch, attefall-sok, solceller-sok) fylls de dolda faltena. Ogiltigt vid sok: faltet markeras som ogiltigt (samma stil som ovriga tvingande falt) med texten 'Skriv siffrorna som i fastighetsbeteckningen, t.ex. 3:68 eller 9.' och ingen fetch. Inga andra JS-andringar.
+3. scripts/e2e_prod.py rad ca 219-220: fyll '#eld-nummer' med block + ':' + enhet (bara enhet om block saknas) i stallet for de tva falten. Ovriga engangsskript andras inte.
+4. Uppdatera de tillatna testfilerna enligt kartlaggningen (typ a: fyll '#eld-nummer'/'#rv-nummer'; typ b: samma kontroll pa det nya faltet, t.ex. Trakt fore Nummer i DOM och visuellt, inputmode/filter pa nummer-faltet).
+Skriv NUMMERFALT.
+Nyckelord: NUMMERFALT.
+
+## DH — tester och bilder
+Nytt test tests/test_nummerfalt_347.py (Playwright mot lokal server, 1280x900 och 390x844): '3:68' -> dolda block '3', enhet '68'; '9' -> '' och '9'; ' 12 : 9 ' -> '12','9'; '12 9' -> '12','9'; 'ab' filtreras bort; tomt vid sok -> texten ovan, ingen request; inga synliga label 'Block' eller 'Enhet' i de fyra formularen; Nummer efter Trakt. Sok via UI mot lokal server: 0160 LAHÄLL '12:9' och 0162 MENJA '6' -> fastigheten hittas (steg 2 visas med ratt beteckning). Berorda tester med lokal server, -q -rs: test_nummerfalt_347.py, de fem tillatna, test_fastighet_utan_block_339.py, test_frontend_kontrakt.py, test_byggval_272.py, test_fasad_forhandsvisning.py, test_karta_byggnader_255.py, test_rivning_karta_236.py, test_rivning_karta_238.py, test_rivning_karttext_260.py, test_docs_storlek.py. Mal 0 failed; skipped bara de redan kanda (KARTBAKGRUND=flygbild i 238/260 och @_SKIP i 227) — visa -rs, nya skip = AVVIKELSE. Bilder till output/e2e_347/: steg1_eld_iphone.png, steg1_rv_iphone.png, steg1_eld_dator.png, fel_tomt_iphone.png; oppna med Read och beskriv. Skriv BILDER.
+Nyckelord: BILDER.
+
+## DI — avslut
+STATUS.md: '## Session 347 (2026-10-31) — Ett nummerfält i steg 1 (3:68 eller 9)' overst, 'Senast uppdaterad: 2026-10-31 (session 347)', under 20000 byte (rotera aldsta till docs/status_arkiv.md vid behov). Commit 'feat(session347): ett nummerfalt i steg 1' + push main. spegla_docs.py. Servern stoppad. granska.py --session 347 --bas <HEAD vid start, alla 40 tecken> sist; rapporten aven till output/korningar/347/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.
+Nyckelord: granska.

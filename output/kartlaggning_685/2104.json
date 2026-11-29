@@ -1,0 +1,71 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hofors.se/download/18.3c0e28b31a0b484b4dd6c3/1791509108104/Eldstad_Situationsplan.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hofors.se/download/18.3c0e28b31a0b484b4dd6ca/1791509109330/Eldstad_Planritning.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hofors.se/download/18.3c0e28b31a0b484b4dd6ce/1791509109683/Eldstad_Fasadritning.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hofors.se/download/18.3c0e28b31a0b484b4dd6d4/1791509110329/VGS%2520Exempelritningar_Eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Ändra byggnadens utsida, fasad, tak eller fönster",
+      "rubrik": "Ändra byggnadens utsida, fasad, tak eller fönster",
+      "url": "https://www.hofors.se/boende--miljo/vgs/bygga-nytt-andra-eller-riva/behover-jag-bygglov/andra-byggnadens-utsida-fasad-tak-eller-fonster.html"
+    },
+    {
+      "citat": "Kontrollplan för byggprojekt",
+      "rubrik": "Kontrollplan för byggprojekt",
+      "url": "https://www.hofors.se/boende--miljo/vgs/bygga-nytt-andra-eller-riva/kontrollplan-for-byggprojekt.html"
+    },
+    {
+      "citat": "Vad kostar bygglov och anmälan? AppRegistry.registerBootstrapData('12.4241340f19bfdca55088b6','12.4241340f19bfdca55088b6','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.4241340f19bfdca5508",
+      "rubrik": "Vad kostar bygglov och anmälan?",
+      "url": "https://www.hofors.se/boende--miljo/vgs/bygga-nytt-andra-eller-riva/vad-kostar-bygglov-och-anmalan.html"
+    },
+    {
+      "citat": "Situationsplan* I vilken byggnad på fastigheten ska kaminen installeras? Ska skickas in även om det bara finns en byggnad. Markera på en karta vilken byggnad det gäller.",
+      "rubrik": "Situationsplan*",
+      "url": "https://www.hofors.se/boende--miljo/vgs/bygga-nytt-andra-eller-riva/ritningar-och-ansokan-i-byggarenden.html"
+    },
+    {
+      "citat": "Planritning* I vilket rum och var i rummet ska kaminen installeras?",
+      "rubrik": "Planritning*",
+      "url": "https://www.hofors.se/boende--miljo/vgs/bygga-nytt-andra-eller-riva/ritningar-och-ansokan-i-byggarenden.html"
+    },
+    {
+      "citat": "Fasadritning Behövs endast om om ny skorsten installeras i samband med installationen. Ska ny skorsten installeras så är det viktigt att den syns på ritningen och är måttsatt. Monteras den längs med f",
+      "rubrik": "Fasadritning",
+      "url": "https://www.hofors.se/boende--miljo/vgs/bygga-nytt-andra-eller-riva/ritningar-och-ansokan-i-byggarenden.html"
+    },
+    {
+      "citat": "Produktinformation/prestandadeklaration* Ska visa att kamin följer miljökraven och har en säkerhetsklassning likt CE märkning. Den informationen krävs även för rökkanalen om ny skorstensmodul installe",
+      "rubrik": "Produktinformation/prestandadeklaration* Ska visa att kamin följer miljökraven o",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.hofors.se/boende--miljo/vgs/bygga-nytt-andra-eller-riva/behover-jag-bygglov/installera-eldstad-eller-kamin.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2104",
+  "metod": "sitemap",
+  "namn": "Hofors",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "hofors",
+  "webb": "https://www.hofors.se/",
+  "webb_titel": "Hofors kommun"
+}

@@ -1,0 +1,1 @@
+Fortsatt session 654 dar den slutade: las output/spec/654_natt_utredning_avbruten.md och output/korningar/654/ samt output/utredning_654/. Las-bara utom output/utredning_654/ och output/korningar/654/. Klockan 04:30 UTC: avsluta med det som finns. Aldrig cd i Bash, aldrig git stash/reset/clean/checkout. Doda aldrig processer. Avsluta aldrig turen medan nagot kors.

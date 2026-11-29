@@ -1,0 +1,1 @@
+Fortsätt session 246 där den slutade: läs output/spec/246_rattning_guide_rivning.md och output/korningar/246/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

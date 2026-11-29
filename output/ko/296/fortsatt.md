@@ -1,0 +1,1 @@
+Fortsätt session 296 där den slutade: läs output/spec/296_rokror_jotul_11_in.md och output/korningar/296/ (claude.jsonl, k.log). Kör inget Neon-kommando två gånger: kontrollera i k.log om skrivningen redan körts. Avsluta aldrig turen medan något kör.

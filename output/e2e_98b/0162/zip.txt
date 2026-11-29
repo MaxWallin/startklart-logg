@@ -1,0 +1,9 @@
+Archive:  /Users/max/StartKlart/scripts/../output/eldstad_danderyd_menja_6_90b7eb5b/danderyd_menja_6_eldstad.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    49582  10-07-2026 12:08   kundguide.pdf
+    19049  10-07-2026 12:08   1_Planritning.pdf
+     2776  10-07-2026 12:08   2_Kontrollplan.pdf
+   537334  10-07-2026 12:08   3_Prestandadeklaration_eldstad.pdf
+---------                     -------
+   608741                     4 files

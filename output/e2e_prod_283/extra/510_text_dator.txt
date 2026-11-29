@@ -1,0 +1,6 @@
+wrap_dold=False
+text=RÖKRÖRDIAMETER (MM) *
+Rökrörsdiameter 150 mm (anslutningsstos 150 mm utvändigt enligt tillverkaren)
+Justera
+label={'t': 1514.296875, 'l': 343, 'w': 594, 'h': 20.140625, 'text': 'RÖKRÖRDIAMETER (MM) *'}
+hint=None

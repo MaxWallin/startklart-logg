@@ -1,0 +1,1 @@
+Fortsätt session 194 där du slutade. Läs om /Users/max/StartKlart/output/spec/194_natt_prio2_dagtid.md och logs/k.log, kör inget som redan är klart, stanna på grenen natt/2026-10-19b, och rapportera under GY, GZ, HA, HB, HC.

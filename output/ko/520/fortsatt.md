@@ -1,0 +1,1 @@
+Fortsätt session 520 där den slutade: läs output/spec/520_deploy_519.md och output/korningar/520/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om ACS redan gjort det — kontrollera k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

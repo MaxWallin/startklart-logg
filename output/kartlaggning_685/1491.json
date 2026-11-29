@@ -1,0 +1,84 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ulricehamn.se/download/18.63cb04eb197a2053a89239a1/1750917052498/Fasadritning%20f%C3%B6r%20eldstad,%20nordost.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ulricehamn.se/download/18.63cb04eb197a2053a89239a2/1750917052564/Fasadritning%20f%C3%B6r%20eldstad,%20nordv%C3%A4st.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ulricehamn.se/download/18.63cb04eb197a2053a89239a3/1750917052639/Planritning%20f%C3%B6r%20eldstad,%20plan%20tv%C3%A5.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ulricehamn.se/download/18.63cb04eb197a2053a89239a4/1750917052734/Planritning%20f%C3%B6r%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.ulricehamn.se/images/18.4b24d4e19753bee473b8f7/1746691447782/Skorsten.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ulricehamn.se/download/18.5eaa47619e635b4cb73f78a/1783425297754/Enkel%20kontrollplan,%20eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Om du ska göra någon annan väsentlig ändring, till exempel byta braskamin till kakelugn eller installera en tyngre eldstad som påverkar byggnadens konstruktion.",
+      "rubrik": "Om du ska göra någon annan väsentlig ändring, till exempel byta braskamin till k",
+      "url": ""
+    },
+    {
+      "citat": "Om du byter till en likvärdig eldstad med samma prestanda, utan att ändra skorsten eller rökkanal eller påverka byggnadens konstruktion.",
+      "rubrik": "Om du byter till en likvärdig eldstad med samma prestanda, utan att ändra skorst",
+      "url": ""
+    },
+    {
+      "citat": "I många fall behövs inget bygglov för att sätta upp en skorsten eller rökkanal, eftersom det ofta räknas som en mindre fasadändring. I vissa situationer kan bygglov ändå krävas.",
+      "rubrik": "I många fall behövs inget bygglov för att sätta upp en skorsten eller rökkanal, ",
+      "url": ""
+    },
+    {
+      "citat": "Om skorstenen placeras på en fasad som vetter mot allmän plats, till exempel gata, park eller torg, och innebär en tydlig förändring av byggnadens utseende.",
+      "rubrik": "Om skorstenen placeras på en fasad som vetter mot allmän plats, till exempel gat",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration för eldstaden",
+      "rubrik": "prestandadeklaration för eldstaden",
+      "url": ""
+    },
+    {
+      "citat": "enkel kontrollplan",
+      "rubrik": "enkel kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "planritning",
+      "rubrik": "planritning",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning, om skorstenen ska gå utvändigt längs fasaden. Anmäl installation av eldstad (länk till annan webbplats, öppnas i nytt fönster) AppRegistry.registerApp({applicationId:'se.soleilit.actionL",
+      "rubrik": "fasadritning, om skorstenen ska gå utvändigt längs fasaden. Anmäl installation a",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.ulricehamn.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/guide-for-lov-och-anmalan/eldstad-och-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1491",
+  "metod": "sitemap",
+  "namn": "Ulricehamn",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "ulricehamn",
+  "webb": "https://www.ulricehamn.se/",
+  "webb_titel": "Ulricehamns kommun"
+}

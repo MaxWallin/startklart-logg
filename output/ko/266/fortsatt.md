@@ -1,0 +1,1 @@
+Fortsätt session 266 där den slutade: läs output/spec/266b_bara_pdf.md och output/korningar/266/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

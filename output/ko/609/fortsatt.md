@@ -1,0 +1,1 @@
+Fortsatt session 609 dar den slutade: las output/spec/609_regel_rivning_namn.md och output/korningar/609/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (main). Hela sviten kors inte. Inget mot Neon eller servern. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

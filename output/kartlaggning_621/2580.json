@@ -1,0 +1,136 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.691eab51887c47824e2899/1685953676763/Skorsten%20exempelritning.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.2b7bdc7f183d5df682e4461c/1648813032353/Skorsten%20exempelritning.JPG"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.7e565568195849a17e8fdc/1741774550981/Br%C3%A4nd%C3%B6sk%C3%A4r_liten_h%C3%B6st_H%C3%A5kan%20Stenlund_kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.2a7f190a192472d974dad3/1727875999763/Br%C3%A4nd%C3%B6sk%C3%A4r_liten_h%C3%B6st_H%C3%A5kan%20Stenlund_kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.2a7f190a192472d974dad6/1727876021088/Br%C3%A4nd%C3%B6sk%C3%A4r_liten_h%C3%B6st_H%C3%A5kan%20Stenlund_kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.2a7f190a192472d974dae1/1727876205354/Br%C3%A4nd%C3%B6sk%C3%A4r_liten_h%C3%B6st_H%C3%A5kan%20Stenlund_kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.2a7f190a192472d974da3e/1727874042137/Br%C3%A4nd%C3%B6sk%C3%A4r_liten_h%C3%B6st_H%C3%A5kan%20Stenlund_kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.lulea.se/images/18.2a7f190a192472d974da52/1727874712559/Br%C3%A4nd%C3%B6sk%C3%A4r_liten_h%C3%B6st_H%C3%A5kan%20Stenlund_kamin.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.lulea.se/download/18.2b7bdc7f183d5df682e8cb0c/1580747756477/2019-12-18%20%C2%A7%20251%20Utd%C3%B6mande%20av%20byggsanktionsavgift%20f%C3%B6r%20installation%20av%20eldstad%20och%20r%C3%B6kkanal%20utan%20startbesked,%20Xxxxx%20XX.pdf"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.lulea.se/kommun--politik/insyn-och-rattssakerhet/anslagstavla/kungorelser-om-bygglov/anslagstavla-bygglov/2026-11-02-kungorelse-beviljat----bygglov-for-nybyggnad-av-enbostadshus-samt-installation-av-eldstad---pa-fastigheten-alvik-1510.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Vad är altan och trädäck? Med altan avses en öppen uteplats med en upphöjd konstruktion, oftast i trä. Det innebär att en uteplats av trädgårdsplattor direkt på mark inte är att betrakta som en altan.",
+      "rubrik": "Vad är altan och trädäck? Med altan avses en öppen uteplats med en upphöjd konst",
+      "url": ""
+    },
+    {
+      "citat": "Att glasa in en befintlig balkong som redan har tak eller montera räcke/balkongfront är däremot en fasadändring. Läs mer om när fasadändring kräver lov .",
+      "rubrik": "Läs mer om när fasadändring kräver lov",
+      "url": "https://www.lulea.se/boende--gator/bygglov---bygga-nytt-andra-riva/vanliga-typer-av-byggprojekt.html#Fasadandring"
+    },
+    {
+      "citat": "Situationsplan i skala 1:500",
+      "rubrik": "Situationsplan i skala 1:500",
+      "url": ""
+    },
+    {
+      "citat": "Planritningar i skala 1:100",
+      "rubrik": "Planritningar i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritningar i skala 1:100",
+      "rubrik": "Sektionsritningar i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar i skala 1:100",
+      "rubrik": "Fasadritningar i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till riskbedömning, kontrollplan och anmäla certifierad kontrollansvarig Läs mer på sidan Riskbedömning, kontrollplan och kontrollansvarig",
+      "rubrik": "Läs mer på sidan Riskbedömning, kontrollplan och kontrollansvarig",
+      "url": "https://www.lulea.se/boende--gator/bygglov---bygga-nytt-andra-riva/riskbedomning-kontrollplan-och-kontrollansvarig.html"
+    },
+    {
+      "citat": "Planritning i skala 1:100",
+      "rubrik": "Planritning i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritning i skala 1:100",
+      "rubrik": "Sektionsritning i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "planritning i skala 1:100 där eldstadens placering tydligt ska framgå",
+      "rubrik": "planritning i skala 1:100 där eldstadens placering tydligt ska framgå",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning i skala 1:100 där skorstenens placering är inritad samt visar skorstenens höjd över taknock.",
+      "rubrik": "fasadritning i skala 1:100 där skorstenens placering är inritad samt visar skors",
+      "url": ""
+    },
+    {
+      "citat": "teknisk beskrivning av eldstadens och rökkanalens prestanda (produkt-/prestandadeklaration)",
+      "rubrik": "teknisk beskrivning av eldstadens och rökkanalens prestanda (produkt-/prestandad",
+      "url": ""
+    },
+    {
+      "citat": "För att få börja använda din eldstad måste du ha ett slutbesked. När eldstaden är installerad ska du därför skicka in ett godkänt sotningsintyg. Slutbesked är ett kvitto på att åtgärden utförts enligt",
+      "rubrik": "För att få börja använda din eldstad måste du ha ett slutbesked. När eldstaden ä",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till riskbedömning, kontrollplan och anmäla certifierad kontrollansvarig",
+      "rubrik": "Förslag till riskbedömning, kontrollplan och anmäla certifierad kontrollansvarig",
+      "url": ""
+    },
+    {
+      "citat": "Fasadändring (måla om, markis, byta tak, fönster, dörr, mm) function addHash(name) { const element = document.getElementById(name); if (element.getAttribute('aria-expanded') == 'false') { history.repl",
+      "rubrik": "Fasadändring (måla om, markis, byta tak, fönster, dörr, mm) function addHash(nam",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://sjalvservice.lulea.se/eldstad",
+  "eldstadsspecifik": true,
+  "info_url": "https://www.lulea.se/boende--gator/bygglov---bygga-nytt-andra-riva/vanliga-typer-av-byggprojekt.html#eldstad/rC3B6kkanal",
+  "inskicksvag": "okand",
+  "kod": "2580",
+  "metod": "websearch+info",
+  "namn": "Luleå",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "lulea",
+  "webb": "https://www.lulea.se/",
+  "webb_titel": "Luleå kommun - Luleå kommun"
+}

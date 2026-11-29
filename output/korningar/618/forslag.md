@@ -1,0 +1,2 @@
+Pilot-kundguiden placerar for nuvarande `_kundguide_noter` i en samlad not-sektion, inte strikt under skorstensavsnittet. Om Max vill att monteringsanvisning-raden syns direkt under skorstensradden i guiden behovs en egen anchor i kundguide_layout.py (rors inte av mig per CLAUDE.md).
+Ren upp overflodiga poster i `kanda_forekomster.json` for eldstad.py-rader som inte langre finns i koden, nar nasta sesion andrar text dar.

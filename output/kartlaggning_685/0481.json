@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.oxelosund.se/images/18.11c8c0ff19319cec008aab2a/1732545410511/eldning-kamin.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Beställning av betyg och intyg",
+      "rubrik": "Beställning av betyg och intyg",
+      "url": "https://www.oxelosund.se/forskola-skola-och-utbildning/vuxenutbildning---campus/infor-dina-studier/bestallning-av-betyg-och-intyg"
+    },
+    {
+      "citat": "Du behöver till anmälan bifoga prestandadeklaration för eldstad och rökkanal om du ska installera någon av åtgärderna. Prestandadeklaration får du av återförsäljaren. Har du något produktblad skicka m",
+      "rubrik": "Du behöver till anmälan bifoga prestandadeklaration för eldstad och rökkanal om ",
+      "url": ""
+    },
+    {
+      "citat": "När sotaren har varit och inspekterat anläggningen behöver du skicka in sotarintyget till oss för att få slutbesked utfärdat. Du skickar då även in din signerade kontrollplan. Du får inte börja elda f",
+      "rubrik": "När sotaren har varit och inspekterat anläggningen behöver du skicka in sotarint",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.oxelosund.se/bygga-bo-trafik-och-miljo/bygga-nytt-andra-eller-riva/behover-jag-bygglov/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0481",
+  "metod": "sitemap",
+  "namn": "Oxelösund",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "oxelosund",
+  "webb": "https://www.oxelosund.se/",
+  "webb_titel": "Oxelösund - Oxelösunds kommun"
+}

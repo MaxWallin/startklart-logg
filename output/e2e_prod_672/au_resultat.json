@@ -1,0 +1,12 @@
+{
+  "befintlig": {
+    "status": 200,
+    "tid": 5.723998486995697,
+    "png_befintlig_f02": "/Users/max/StartKlart/output/e2e_prod_672/3_Fasadritning_au_befintlig_sida2.png"
+  },
+  "invandig": {
+    "status": 200,
+    "tid": 4.823900987015804,
+    "png_befintlig_f02": null
+  }
+}

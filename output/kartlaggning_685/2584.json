@@ -1,0 +1,33 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://kiruna.se/download/18.15f826f517451451be7a50c/1599133995197/Kontrollplan%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://kiruna.se/download/18.2e7f09811a1ce3e893f14165/1794842771603/MALL%20-%20Kontrollplan%20-%20ELDSTAD%20-%20Boverkets%20NYA%20byggregler%20-%20blankett.pdf"
+    },
+    {
+      "skal": "innehall",
+      "url": "https://kiruna.se/kommun--demokrati/vara-minoritetssprak/suomeksi/rakentaminen-asuminen-ja-ymparisto/rakentaminen-purkaminen-ja-maanmuokkaus.html"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2584",
+  "metod": "okand",
+  "namn": "Kiruna",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "kiruna",
+  "webb": "https://www.kiruna.se/",
+  "webb_titel": "Kiruna kommun - Kiruna kommun"
+}

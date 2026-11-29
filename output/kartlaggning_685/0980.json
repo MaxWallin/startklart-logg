@@ -1,0 +1,44 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning i skala 1:100. Visa var i byggnaden installationen ska ske.",
+      "rubrik": "Planritning i skala 1:100. Visa var i byggnaden installationen ska ske.",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan i skala 1:400 eller 1:500. Markera vilken byggnad som berörs av installationen.",
+      "rubrik": "Situationsplan i skala 1:400 eller 1:500. Markera vilken byggnad som berörs av i",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan.",
+      "rubrik": "Kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "För nyinstallation av rökkanal/skorsten: fasadritning i skala 1:100",
+      "rubrik": "För nyinstallation av rökkanal/skorsten: fasadritning i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "För nyinstallation av rökkanal/skorsten: sektionsritning i skala 1:100",
+      "rubrik": "För nyinstallation av rökkanal/skorsten: sektionsritning i skala 1:100",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://gotland.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/eldstad-kassett-eller-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0980",
+  "metod": "sitemap",
+  "namn": "Gotland",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "gotland",
+  "webb": "https://www.gotland.se/",
+  "webb_titel": "Region Gotland"
+}

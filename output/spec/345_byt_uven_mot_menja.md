@@ -1,0 +1,14 @@
+# Session 345 — Byt testfastigheten Norrtälje UVEN 3 mot Danderyd MENJA :6 i tester, skript, config och aktuella docs. Dagtid pa main. Ingen deploy.
+
+Max 2026-10-31: 'Ta bort Uven 3' (fastigheten tillhor en person vi moter) + 'Ja gor det' (byt till annan fastighet utan block). MENJA :6 (0162) saknar block (block '', enhet '6') och finns redan som testfastighet. Las om den har filen efter varje kontextsammanfattning. Rapportera under DC, DD, exakt de och inga andra.
+
+## Regler
+Las CLAUDE.md och STATUS.md forst. All korning via bash scripts/k.sh. Servern bara med bash scripts/k.sh bash scripts/server.sh start|stop. Ren ASCII, enkla citattecken, unicode-escapes. Hogst 60 rader per Write/Edit. Tillatna testandringar: bara de testfiler som DC listar efter grep (byte Uven -> Menja, samma kontroller, inga borttagna asserts, inga nya skip). Hela sviten kors INTE. Ingen deploy, inga mejl, inga kommandon mot servern startklart.ai, mot Neon bara SELECT. RADERA INGA FILER (aven inte output/e2e_* med uven i namnet; lista dem bara). Andra inte output/beslutslogg.md, output/korningar/, output/granskning/ eller docs/status_arkiv.md (historik). Anvand aldrig ScheduleWakeup, Monitor eller run_in_background. Status OK bara nar det provats, exakt 'Status: OK'. Commit och push utan fraga pa main. Avsluta utan fragor.
+
+## DC — byte
+git switch main, git pull --ff-only, HEAD = origin/main (visa). Baslinje enligt CLAUDE.md. grep -rniI 'uven' i startklart/ static/ scripts/ tests/ config/ data/ docs/ CLAUDE.md STATUS.md (visa alla traffar). Byt varje forekomst i kod, tester, skript, config och STATUS.md/CLAUDE.md/docs/ref (inte docs/status_arkiv.md) till Danderyd 0162 trakt MENJA, block '', enhet '6' (testfallet 'siffran i Block' blir block '6', enhet ''). Kontrollera att MENJA :6 finns i config/testfastigheter.csv; skippar test_faltordning_341.py:134 fortfarande: anpassa sa att det anvander MENJA :6 (raden finns) och inte skippar. Ingen andring av startklart/ utover testdata, om nagon kod namner Uven: STOPP och lista. Berorda tester (lista dem) + test_faltordning_341.py, test_fastighet_utan_block_339.py, test_frontend_kontrakt.py, test_docs_storlek.py med lokal server, -q -rs. Mal 0 failed, 0 skipped. grep -rniI 'uven' igen pa samma kataloger: bara docs/status_arkiv.md far ha traffar (visa). Lista filer under output/ vars namn innehaller uven (find output -iname '*uven*'), radera inget. Skriv BYTE.
+Nyckelord: BYTE.
+
+## DD — avslut
+STATUS.md: '## Session 345 (2026-10-31) — Testfastighet MENJA :6 i stället för UVEN 3' overst, 'Senast uppdaterad: 2026-10-31 (session 345)', under 20000 byte. Commit 'test(session345): testfastighet menja i stallet for uven' + push main. spegla_docs.py. Servern stoppad. granska.py --session 345 --bas <HEAD vid start, alla 40 tecken> sist; rapporten aven till output/korningar/345/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.
+Nyckelord: granska.

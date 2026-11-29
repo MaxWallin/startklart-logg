@@ -1,0 +1,1 @@
+Fortsätt session 312 där den slutade: läs output/spec/312_natt_hook_utokad.md och output/korningar/312/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

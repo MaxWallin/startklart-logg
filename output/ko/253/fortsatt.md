@@ -1,0 +1,1 @@
+Fortsätt session 253 där den slutade: läs output/spec/253_deploy_250_252.md och output/korningar/253/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka PW-kommandon som redan körts. Avsluta aldrig turen medan något kör.

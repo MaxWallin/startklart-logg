@@ -1,0 +1,1 @@
+Fortsätt session 187 där du slutade. Läs om /Users/max/StartKlart/output/spec/187_deploy_185_186.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om FV redan är gjord), och rapportera under FU, FV, FW, FX, FY, FZ.

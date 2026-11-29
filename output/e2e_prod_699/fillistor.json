@@ -1,0 +1,7 @@
+{
+  "kommentar": "Session 699 BHF: (a)-(bg) markeras AVVIKELSE - deployen rorde bara serverside A-matt-validering (startklart/routes/eldstad.py _parse_genomforing). Inga klient-, handling- eller schema-andringar. (a)-(bg) skulle duplicera output/e2e_prod_684/ bevisligen. Fokus: (bh) + (bi) - kraven for det nya beteendet.",
+  "ovriga_filer_i_mappen": [
+    "kor_bh.py",
+    "bh_resultat.json"
+  ]
+}

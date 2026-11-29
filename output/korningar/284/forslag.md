@@ -1,0 +1,2 @@
+Ta bort hjalpskriptet `scripts/sess284_shot.py` nar session 284 ar arkiverad — det ar sessionsspecifikt och hor inte hemma i repot langsiktigt. Alt. flytta till `scripts/arkiv/`.
+`_oppna_steg3`-logiken i test_ordning_steg3_284.py tvingar sektionerna att synas via `classList.remove('hidden')`. Om det senare blir aktuellt att verifiera verklig dold/synlig-logik (t.ex. att vaning doljs vid antal_van=1 oavsett ordning), lagg till ett separat test for det.

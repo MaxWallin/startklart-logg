@@ -1,0 +1,1 @@
+Fortsätt session 508b där den slutade: läs output/spec/508b_deploy_499_509b.md och output/korningar/508b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om ABA redan gjort det — kontrollera k.log. Aldrig cd i Bash. Avsluta aldrig turen medan något kör.

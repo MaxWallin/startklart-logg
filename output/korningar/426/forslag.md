@@ -1,0 +1,3 @@
+`tests/test_handlingar_spinner_kundflode_186.py` har varit kand vacklig i Chrome/Playwright — overvag att omringa den med retry eller lagga @pytest.mark.flaky; alternativt harda eventlogiken (spin-knapp cls/disabled satts synkront fore async-anropet).
+Trosket for svit (3380) ar en handrakning per deploy; overvag att lagga trosket automatiskt ur `git log --oneline` + testfils-andringar istallet for att redigera siffran i spec.
+Logg-arkivering infor varje ny deploy: `bash scripts/k.sh --ny` kordes aldrig vid sessionsstart ikvall vilket gor att `FALLNA KOMMANDON` innehaller radnoteringar fran 424/425-utveckling. Overvag att bevakaren kor `--ny` vid KOR -> PAGAR.

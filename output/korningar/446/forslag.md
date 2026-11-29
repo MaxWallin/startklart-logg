@@ -1,0 +1,3 @@
+RE4: Chrome-preflighten faller konsekvent mot `example.com` pa den har Mac:en. Prod-trafiken (RE1-RE3) gick via `requests` utan problem. Forslag: nasta deploy-session kor preflighten som en separat process i tidigt skede (eller byter till en annan testadress som t.ex. `https://startklart.ai/`) sa den inte blockerar e2e-steget.
+433 `_sparrar/kanda_forekomster.json` har 544 tillkomna rader; hooken `scripts/hooks/sparra_kommando.py` ar nu aktiv — bra att den har lagts in ti deploy.
+Det fore-taggade bildnamnet `startklart-web:fore446` ligger pa servern — rensa manuellt efter avslutad roktestperiod.

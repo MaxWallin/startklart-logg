@@ -1,0 +1,13 @@
+{
+  "langd_m": 12.4,
+  "bredd_m": 8.7,
+  "skorsten_x_m": 12.19,
+  "skorsten_y_m": 0.24,
+  "rokkanal_typ": "invandig",
+  "_a_matt_m": null,
+  "flaggor_sida2": {
+    "rokkanal_label": true,
+    "eldstad_label": true,
+    "a_matt": false
+  }
+}

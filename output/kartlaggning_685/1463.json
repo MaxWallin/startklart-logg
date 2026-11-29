@@ -1,0 +1,18 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "https://www.mark.se/e-tjanster/2026-10-02-bygganmalan-for-installation-av-eldstad-och-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1463",
+  "metod": "sitemap",
+  "namn": "Mark",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "mark",
+  "webb": "https://www.mark.se/",
+  "webb_titel": "Marks kommun"
+}

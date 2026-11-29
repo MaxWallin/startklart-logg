@@ -1,0 +1,3 @@
+2 Playwright-tester i `tests/test_rattning_416.py` (nockhojd-tester) misslyckas med Chrome Page.wait_for_selector timeout for `#eldp4f.active`. Tester som forlitar sig pa UI-navigering genom alla eldsteg innan assertion ar brora; stabilisera via mock-flode eller direktvisning av steget.
+Spec 415 forutsatte att sviten skulle passera innan MQ. Nock-rattningen i 416 testade inte den Chrome-korda testen i session 416 sjalv (den torde har fallit redan da). Overvag preflight-kontroll i ko:n som kor relevant Chrome-test fore merge av session.
+Chrome-flakhet bevisas av att `test_rokror_forifyllning_211` passerade vid aterkorning men inte i stora sviten; overvag att markera brora Chrome-tester med `flaky` pragma eller kora dem seriellt i svit.sh.

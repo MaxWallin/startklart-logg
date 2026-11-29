@@ -1,0 +1,100 @@
+{
+  "_meta": {
+    "datum": "2026-11-23",
+    "session": "615c",
+    "kalla": "Åre kommun kravsida + Åre blankett 'Ansökan om bygglov, anmälan m.m.' + output/spec/kartlaggning_2321_2026-11-23.md (Max BankID 2026-11-23: e-tjänsten saknar eldstadsval, anmälan görs på blankett).",
+    "status": "verifierad_blankett — e-tjänsten saknar eldstadsval; anmälan skickas som blankett till byggenheten@are.se",
+    "inskicksvag": "blankett",
+    "blankettlank": "https://e-tjanster.are.se/oversikt/getflowform/897/344",
+    "blankettnamn": "Ansökan om bygglov, anmälan m.m.",
+    "inskick_epost": "byggenheten@are.se",
+    "login_url": null,
+    "notering": "Blankett-baserad anmälan: 'Ärendet avser' kryss 'Eldstad/rökkanal', 'Bifogade handlingar' kryss för Situationsplan/Planritning/Fasadritning/Prestandadeklaration. Skickas som PDF-bilaga via e-post."
+  },
+  "bilagelagen": {
+    "situationsplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.are.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/installation-eller-andring-av-eldstad-kamin",
+        "citat": "situationsplan/översiktskarta som visar vilken byggnad åtgärden avser"
+      }
+    },
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.are.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/installation-eller-andring-av-eldstad-kamin",
+        "citat": "planritning"
+      }
+    },
+    "fasadritning": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.are.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/installation-eller-andring-av-eldstad-kamin",
+        "citat": "fasadritning om det handlar om installation av ny skorsten"
+      }
+    },
+    "prestandadeklaration": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.are.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/installation-eller-andring-av-eldstad-kamin",
+        "citat": "prestandadeklaration för eldstad och rökrör"
+      }
+    }
+  },
+  "steg": {},
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf"
+    ],
+    "obs": "E-tjänstens field_def_id:n inte kartlagda. Bilagerubriker enligt kravsidan.",
+    "falt": [
+      {
+        "label": "Situationsplan",
+        "obligatorisk": true,
+        "multipel": true,
+        "logiska_nycklar": [
+          "situationsplan"
+        ]
+      },
+      {
+        "label": "Planritning",
+        "obligatorisk": true,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "label": "Fasadritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "label": "Prestandadeklaration för eldstad och rökrör",
+        "obligatorisk": true,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten"
+        ]
+      },
+      {
+        "label": "Konstruktionshandling",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "konstruktionshandling"
+        ]
+      }
+    ]
+  }
+}

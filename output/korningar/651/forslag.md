@@ -1,0 +1,3 @@
+Maxs beslut behovs: de tio befintliga testerna (test_frontend_sektioner 2st, test_frontend_eldstad_behavior 7st, test_kh_kundflode_522 1st) ar konstruerade for synkron klientregel. Antingen (a) Max godkanner uppdatering av dessa till att vanta pa fetch-svaret/kontrollera serverdata, eller (b) C2a-flytten rullas tillbaka. Utan beslutet lagger vi en saknad commit.
+Om nyckeln `tung_eldstad_kg` i `/api/produkter/eldstad/varumarken` plockas bort (spec BBW.2 villkorligt), faller 3 tester i test_produkter_api.py — bor hanteras i samma beslut.
+`output/korningar/651/gen_facit.js` dokumenterar klientlogiken fore flytten och kan sparas som referens till facit.

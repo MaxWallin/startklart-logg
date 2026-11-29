@@ -1,0 +1,1 @@
+Fortsätt session 511 där den slutade: läs output/spec/511_deploy_510.md och output/korningar/511/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om ABH redan gjort det — kontrollera k.log. Aldrig cd i Bash. Avsluta aldrig turen medan något kör.

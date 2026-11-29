@@ -1,0 +1,3 @@
+Lägg `!data/regler/` i `.dockerignore` (följer samma mönster som `.gitignore` efter 406). Utan det följer `data/regler/*.json` aldrig med in i Docker-image, och 406-regelregistret kan inte laddas i produktion.
+Lägg till NL-regel som läser själva `.dockerignore`-filen (inte bara diffen) och kontrollerar att varken `docs/` eller `data/` utesluts. Nuvarande regel om "diff tom" missade att pre-existerande rad `data/` redan uteslöt det nya `data/regler/`.
+Lägg till sanity-check på serverside efter bygge: `docker compose exec -T web ls data/regler` innan `/health`-kontroll, så att tomma regelkatalogen upptäcks tidigt istället för först under e2e.

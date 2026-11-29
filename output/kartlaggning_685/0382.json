@@ -1,0 +1,41 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "situationsplan (tomtkarta) d&auml;r du markerar den byggnad d&auml;r du ska installera eldstad",
+      "rubrik": "situationsplan (tomtkarta) d&auml;r du markerar den byggnad d&auml;r du ska inst",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning i skala 1:100 med skortensh&ouml;jd angiven",
+      "rubrik": "fasadritning i skala 1:100 med skortensh&ouml;jd angiven",
+      "url": ""
+    },
+    {
+      "citat": "planritning i skala 1:100 med rumsindelning d&auml;r du ritar in eldstaden d&auml;r den ska placeras",
+      "rubrik": "planritning i skala 1:100 med rumsindelning d&auml;r du ritar in eldstaden d&aum",
+      "url": ""
+    },
+    {
+      "citat": "Om du d&auml;remot ska installera en helt ny eldstad och du beh&ouml;ver en ny skorsten, kan det kr&auml;vas bygglov f&ouml;r &aring;tg&auml;rden. Det beror p&aring; hur och var skorstenen placeras oc",
+      "rubrik": "Om du d&auml;remot ska installera en helt ny eldstad och du beh&ouml;ver en ny s",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.osthammar.se/boendetrafikmiljo/bygga-nytt-andra-eller-riva/anmalningspliktiga-atgarder/kaminer-och-eldstader/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "0382",
+  "metod": "sitemap",
+  "namn": "Östhammar",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "osthammar",
+  "webb": "https://www.osthammar.se/",
+  "webb_titel": "V&#xE4;lkommen till - &#xD6;sthammars kommun"
+}

@@ -1,0 +1,27 @@
+vp375 sadeltak bild_b=100.0 kort_b=148.5 inner=132.5 overflow=nej
+vp375 pulpettak bild_b=100.0 kort_b=148.5 inner=132.5 overflow=nej
+vp375 valmat bild_b=100.0 kort_b=148.5 inner=132.5 overflow=nej
+vp375 platt bild_b=100.0 kort_b=148.5 inner=132.5 overflow=nej
+vp375 takform_kolumner=2
+vp375 steg2 enbostadshus bild_b=24.0 kort_b=97.7 inner=85.7 overflow=nej
+vp375 steg2 fritidshus bild_b=24.0 kort_b=97.7 inner=85.7 overflow=nej
+vp375 steg2 flerbostadshus bild_b=24.0 kort_b=97.7 inner=86.7 overflow=nej
+vp375 steg2_kolumner=3
+vp390 sadeltak bild_b=100.0 kort_b=156.0 inner=140.0 overflow=nej
+vp390 pulpettak bild_b=100.0 kort_b=156.0 inner=140.0 overflow=nej
+vp390 valmat bild_b=100.0 kort_b=156.0 inner=140.0 overflow=nej
+vp390 platt bild_b=100.0 kort_b=156.0 inner=140.0 overflow=nej
+vp390 takform_kolumner=2
+vp390 steg2 enbostadshus bild_b=24.0 kort_b=102.7 inner=90.7 overflow=nej
+vp390 steg2 fritidshus bild_b=24.0 kort_b=102.7 inner=90.7 overflow=nej
+vp390 steg2 flerbostadshus bild_b=24.0 kort_b=102.7 inner=91.7 overflow=nej
+vp390 steg2_kolumner=3
+vp1280 sadeltak bild_b=82.1 kort_b=98.1 inner=82.1 overflow=nej
+vp1280 pulpettak bild_b=82.1 kort_b=98.1 inner=82.1 overflow=nej
+vp1280 valmat bild_b=82.1 kort_b=98.1 inner=82.1 overflow=nej
+vp1280 platt bild_b=82.1 kort_b=98.1 inner=82.1 overflow=nej
+vp1280 takform_kolumner=4
+vp1280 steg2 enbostadshus bild_b=28.0 kort_b=191.3 inner=175.3 overflow=nej
+vp1280 steg2 fritidshus bild_b=28.0 kort_b=191.3 inner=175.3 overflow=nej
+vp1280 steg2 flerbostadshus bild_b=28.0 kort_b=191.3 inner=175.3 overflow=nej
+vp1280 steg2_kolumner=3

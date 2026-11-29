@@ -1,0 +1,1 @@
+Fortsätt session 490d där den slutade: läs output/spec/490d_deploy_data_nvi_kandidat.md och output/korningar/490d/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kommandot under XZ körs aldrig två gånger — kontrollera i k.log och med SELECT om det redan körts. Avsluta aldrig turen medan något kör.

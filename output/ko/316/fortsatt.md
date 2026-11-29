@@ -1,0 +1,1 @@
+Fortsätt session 316 där den slutade: läs output/spec/316_planritning_inre_linje.md och output/korningar/316/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

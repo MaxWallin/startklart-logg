@@ -1,0 +1,17 @@
+# Session 280 — Mätning: hur länge Chrome i kön saknar internet efter hela testsviten, och vad i sviten som orsakar det. Ingen deploy.
+
+Bakgrund (279, output/korningar/279/rapport.md): före sviten fungerar alla Chrome-varianter (200); direkt efter hela sviten faller alla med Page.goto-timeout medan curl ger 200. 278 föll redan före sin svit — 277:s svit hade slutat ca 20 min innan. 276 fungerade — 275:s svit hade slutat ca 40 min innan. Hypotes: något som sviten lämnar kvar (Chrome-processer, sockets, Chromes nätverkstjänst, DNS-cache, öppna portar mot den lokala servern) blockerar Chrome i 20–40 min. Verktyg/kön, inom gränsen.
+
+Läs om den här filen efter varje kontextsammanfattning. Rapportera under UH, UI, UJ, exakt de och inga andra.
+
+## Regler
+Som 279: läs CLAUDE.md, STATUS.md (session 279), docs/ref/ko.md och docs/ref/chrome_nat_mac.md först. All körning via bash scripts/k.sh. Ren ASCII i Python, enkla citattecken, inga kommentarer i try/except. Högst 60 rader per Write/Edit. Inget befintligt test ändras, tas bort eller skippas; nya tester i ny fil. Ingen produktkod ändras. Stäng aldrig av TLS-verifiering, ändra inga systeminställningar, ingen sudo. Döda bara Playwrights egna webbläsarprocesser, aldrig Max egen Chrome. Mot internet bara GET mot https://example.com/. Ingen deploy, inga mejl, inga kommandon mot servern. Använd aldrig ScheduleWakeup eller Monitor; hela sviten med nohup + disown och sleep 500 + tail i förgrunden; avsluta aldrig turen medan något kör. Status OK bara när det prövats, exakt 'Status: OK'. Delvis gjort = AVVIKELSE. gallra_lokalt.py --radera enligt CLAUDE.md:s avslut är tillåten. Commit och push utan fråga på main. Avsluta utan frågor.
+
+## UH — baslinje
+Kräv output/ko/279/KLAR. HEAD = origin/main = cc04568. Baslinje enligt CLAUDE.md. python3 -m scripts.chrome_preflight (ska ge OK; annars redovisa och vänta 5 min åt gången, högst 60 min, tills OK). Ögonblicksbild FÖRE: antal Chrome/Chromium-processer (ps, egna Playwright-processer märkta), antal TCP-anslutningar per tillstånd (netstat -an -p tcp | awk, räkna ESTABLISHED/TIME_WAIT/CLOSE_WAIT), lsof -nP -iTCP -sTCP:LISTEN (bara portnummer och processnamn). Skriv BASLINJE.
+
+## UI — sviten och återhämtningen
+Starta servern, kör hela sviten enligt reglerna, stoppa servern. Direkt efter: samma ögonblicksbild som i UH. Kör sedan python3 -m scripts.chrome_preflight var 5:e minut (sleep 300 i förgrunden mellan) tills den ger OK, högst 70 min; logga tid sedan svitens slut och ögonblicksbilden vid varje försök. Om ett tydligt överskott syns (t.ex. tusentals TIME_WAIT/CLOSE_WAIT, kvarvarande Chrome-processer): pröva EN åtgärd som bara rör sessionens egna processer (t.ex. stäng kvarvarande Playwright-Chrome) och redovisa om preflighten då går direkt. Avgör orsaken bara när utdata visar den. Nyckelord: aterhamtning.
+
+## UJ — avslut
+Skriv resultatet i docs/ref/chrome_nat_mac.md under rubriken 'Session 280: återhämtning efter sviten' (minuter till OK, ögonblicksbilderna, rekommendation för deployspecar: t.ex. e2e/extra-kontroller FÖRE sviten, eller vänta N min). Nytt test tests/test_chrome_aterhamtning_280.py (docs-raden finns). Commit med STATUS.md i SAMMA commit ('## ⏳ Session 280 ...' överst, 'Senast uppdaterad: 2026-10-25 (session 280)'); test_docs_storlek passerar. Push main. spegla_docs.py. Servern stoppad. granska.py --session 280 --bas <HEAD från UH> sist; rapporten även till output/korningar/280/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.

@@ -1,0 +1,1 @@
+Fortsätt session 485 där den slutade: läs output/spec/485_dop_premodul_schiedel.md och output/korningar/485/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1238 @@
+Jeremias Stålskorsten  
+
+        Installations- och bruksanvisningar 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INNEHÅLLSFÖRTECKNING 
+1. INNAN MAN SKAFFAR EN SKORSTEN .......................................................................... 3 
+2. FÖRE MONTERING ............................................................................................................. 3 
+2.1. Kontroll av leveransens innehåll ..................................................................................... 3 
+2.2. Skyddsavstånd och inkapsling ........................................................................................ 4 
+2.3. Ytbehandlingar ................................................................................................................ 4 
+2.4. De vanligaste monteringspaketen, och dess delar ........................................................... 4 
+3. MONTERING ........................................................................................................................ 5 
+
+Läs punkt 5 i slutet av denna bruksanvisning innan monteringen, angående områden, 
+garantier, regler och bestämmelser som bör beaktas.  3.1. Fundament .................................. 5 
+3.2. Stöd for skorsten och snöhinder ...................................................................................... 6 
+3.3. Skorstenens höjd och förlängning ................................................................................... 7 
+3.4. Reglering av skorstenens höjd ......................................................................................... 7 
+3.5. Ansluta moduler till varandra och eldstäder ................................................................... 7 
+3.6. Tätning mellan vattentak och delar på yttertaket ............................................................ 8 
+3.7. Specialfall ........................................................................................................................ 8 
+3.8. Modulspecifika instruktioner .......................................................................................... 8 
+3.8.1. Startstycke DW-ETN 37, DW-ETN 37GW och DW-ETN 261, DW-ETN 262 ...... 8 
+3.8.2. Skjutreglage DW 1348 ............................................................................................. 9 
+3.8.3. Slutstycke DW-ETN 32 ........................................................................................... 9 
+3.8.4. Förlängningsstycken DW-ETN 13, 14 och 15 ......................................................... 9 
+3.8.5. T-rör DW-ETN 317 (-11 och -12) .......................................................................... 10 
+3.8.6. T-rör med sotnings- och kontrollucka, DW-ETN 309 och -421 ............................ 10 
+3.8.7. Vinkelmodul DW-ETN 16, 17 och 18 ................................................................... 10 
+3.8.8. Rökspjällsmodul DW-ETN 432 och DW-ETN 436 .............................................. 11 
+3.8.9. Extra isolering för genomföring KDW554E .......................................................... 11 
+3.8.10. Sotning- och kontrolldel DW-ETN 10 ................................................................. 12 
+3.8.11. Förkortningsbart stativ DW-ETN 03 .................................................................... 12 
+3.8.12. Väggfästen DW 392, 393, 407, ZUWA ............................................................... 12 
+3.8.13. Väggstativ DW 386 och DW 389 ........................................................................ 12 
+3.8.14. Fästringen för gren vajer DW 42.......................................................................... 13 
+3.8.16. Murskiva DW-ETN 08 ......................................................................................... 13 
+3.8.17. Adapterdel ............................................................................................................ 14 
+3.8.18. Innertakets skyddsbarriär mot ånga VHT ............................................................ 14 
+3.8.19. Regnhatt DW 33 ................................................................................................... 14 
+3.8.20. Regnhatt med vindskydd DW-ETN 93 ................................................................ 15 
+3.8.21. Regnkrage av plast (tätning av skorstenens rot) J30330-30 ................................. 15 
+3.8.22. Undertakstätning .................................................................................................. 15 
+3.8.23. Vilpe skorstensgenomföring ................................................................................ 16 
+4. SKORSTENENS ANVÄNDNING OCH UNDERHÅLL .................................................. 16 
+5. OMRÅDEN, GARANTIER, REGLER OCH BESTÄMMELSER SOM BÖR BEAKTAS
+ .................................................................................................................................................. 17 
+5.1. Garanti ........................................................................................................................... 17 
+5.2. Tekniska data ................................................................................................................. 18 
+6. GRUNDLÄGGANDE INSTRUKTIONER FÖR GENOMFÖRNINGAR ......................... 19 
+
+Spara dessa bruksanvisningar för framtida referens. 
+Instruktioner för användning ska efter installationen ges till ägaren av 
+skorstenen, fastighetsägaren eller den person som ansvarar för användningen. 
+Läs anvisningarna innan installation och idrifttagning. 
+Förvara på en torr plats, och se till att produkterna inte skadas under lagring. 
+
+2 
+
+ 
+ 
+ 
+ 
+ 
+1. INNAN MAN SKAFFAR EN SKORSTEN  
+
+Den som utför byggprojektet måste se till att byggnaden är planerad och konstruerad för att vara 
+brandsäker på det sätt som krävs för dess avsedda användning. Kontakta byggnadsinspektionen och 
+brandmyndigheterna i din kommun för mer information om nödvändiga åtgärder. 
+Miljöministeriets förordning YM745/2017 måste beaktas vid planering och installation. 
+
+På varje byggarbetsplats måste skorstenen med dess takgenomföringar utformas specifikt för varje 
+plats, i enlighet med uppgifterna för huvuddesigner, byggnadsdesigner och specialdesigner. 
+Konstruktionen kan stödjas i enlighet med rörtillverkarens installationsexempel, som finns i bilagan till 
+denna manual. 
+De särskilda planer som har utarbetats för installation av skorstenen måste behandla frågor som är 
+relaterade till brandsäkerhet, i enlighet med förordning YM745/2017. 
+
+Saker att tänka på innan man beställer en skorsten: 
+
+–  ovan nämnda rörkonstruktionsplaner och installationstillstånd är i ordning 
+–  skorstenen är lämplig för den förvärvade eldstaden (diameter på innerrör, sotbarhet, längd) 
+–  kontrollera att inga balkar för mellanbjälklag eller väggstomme finns i vägen innan du gör 
+
+genomföringsöppningar 
+
+–  om du, på grund av eldstadens placering, måste göra en sidoförflyttning i skorstenen, skaffa 
+
+nödvändiga tillbehör innan du börjar arbeta 
+
+–  se till att i god tid kontrollera att förlängningssömmen inte är belägen på mellangolvet och 
+
+vattentaket 
+
+2. FÖRE MONTERING 
+
+Kontrollera genast leveransen vid mottagning och meddela omedelbart eventuella transportskador till 
+chauffören och ange detta i transportdokumentet. Mottagaren bör omedelbart meddela om eventuella 
+skador som uppstått under transporten till försäljaren. Före installation måste förpackningen förvaras 
+på en torr plats och skyddas mot regn. Vi rekommenderar att installationen utförs av en yrkesmässig 
+hantverkare. 
+
+2.1. Kontroll av leveransens innehåll 
+I en standardleverans ingår: 
+
+–  anpassade skorstendelar och CE-klistermärken, 2 st. 
+– 
+–  antalet delar som ingår i leveransen kan variera beroende på skorstenens planering och 
+
+installationsanvisningar 
+
+konstruktion 
+
+Kontrollera  att  leveransinnehållet  motsvarar  följesedeln.  Mottagaren  bör  omedelbart  meddela 
+leverantörer  om  eventuella  brister,  samt  defekta  eller  felaktiga  komponenter.  On  bristerna  eller 
+felaktigheterna  beror  på  leverantören,  levererar  denne  nya  komponenter  så  snabbt  som  möjligt  till 
+arbetsplatsen.  
+Tillverkare  och  leverantör  ansvarar  inte  för  kostnader  som  beror  på  indirekta  skador,  förseningar, 
+arbetsinställelser eller dylikt. 
+
+–  kontrollera att inga balkar för mellanbjälklag eller väggstomme ligger i vägen innan du gör 
+
+genomföringsöppningar 
+
+–  om du, på grund av eldstadens placering, måste göra en sidoförflyttning i skorstenen, skaffa 
+
+nödvändiga tillbehör innan du börjar arbeta 
+
+–  se till att i god tid kontrollera att förlängningssömmen inte är belägen på mellangolvet och 
+
+vattentaket 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2.2. Skyddsavstånd och inkapsling 
+OBS! Försummelse av denna anvisning kan orsaka risk för eldsvåda! 
+
+Vid skyddsavstånd ska Miljöministeriets anvisningar följas. 
+
+Byggnadsdelar av brännbart material ska placeras så pass långt från rökkanalens utsida, att 
+temperaturen på dessa inte överstiger +85 °C, dock på ett avstånd på minst 100mm från skorstenens 
+isolerade utsida. 
+
+Skorstenens skyddsavstånd: 
+
+Skorstenen har inte testats inkapslad, vilket betyder att inkapsling inte är tillåtet. 
+
+Säkerhetsavståndet mäts alltid från det brännbara materialet, till eldstaden eller skorstenen. 
+
+Vid behov måste skorstenen skyddas mot hudkontakt. Om skorstentemperaturen överstiger 70 grader 
+(glänsande stål) eller 80 grader (målad yta) under användning, måste den skyddas mot kontakt (EN 
+ISO 13721–1). Skyddet på skorstenen måste utformas separat och skorstenens skyddsavstånd måste 
+beaktas, men detta får inte påverka luftutbytet runt skorstenen.  
+Yttemperaturen för en stålspis vid skorstenanslutningen kan tillfälligt vara så hög som +400 °C, i vilket 
+fall skorstenens yttemperatur kommer att överstiga den maximalt tillåtna temperaturen, och 
+skorstenen måste då skyddas. Till exempel kan ett metallnät användas för skydd. Skydd krävs dock 
+inte om spisen är så hög att den inte kan beröras. 
+
+Skydd mot direkt hudkontakt måste beaktas på alla våningar i en bostad. 
+
+2.3. Ytbehandlingar 
+Skorstensmanteln är i rostfritt stål, eller förzinkat stål i en målad skorsten. 
+
+2.4. De vanligaste monteringspaketen, och dess delar 
+
+Bild 1. Det vanligaste monteringspaketen och dess delar 
+
+4 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+      
+   
+  
+ 
+ 
+ 
+3. MONTERING 
+
+Jeremias CE-märkta serietillverkade stålskorstenar har testats som system av tillverkaren, enligt en 
+harmoniserad produktstandard. Av denna anledning får inte systemstrukturen avvikas ifrån. 
+
+Delar från samma skorstenssystem måste alltid användas för installation, och delarna får inte anslutas 
+till skorstensdelar från en annan tillverkare eller till andra skorstensystem från Jeremias, såvida detta 
+inte är särskilt godkänt av tillverkaren. 
+Användning av andra tillverkares delar eller självtillverkade delar är förbjudet. 
+Om fel delar ansluts, blir produktens CE-godkännande och garanti ogiltig, och installationen kan 
+utgöra en brandrisk. 
+
+Dessa monteringsinstruktioner måste också följas utan undantag, i speciella fall kan du kontakta din 
+återförsäljare eller tillverkarens representant för att säkerställa säker installation. 
+
+Jeremias skorstenen består av sammankopplade sektioner, dvs element med speciella delar. 
+Skorstenen kan monteras antingen i en färdig eller halvfärdig byggnad. Det är bäst att göra 
+genomskärningar genom vattentaket i en färdig takyta, på så vis säkerställer man att 
+genomskärningarna alltid kommer på rätt plats. 
+
+Jeremias skorstenar levereras i delar. Skjut in delarna i varandra och fäst fogen med en förbandsring. 
+Räfflorna i förbandsringen och skortensmanteln böra vara mittemot varandra innan dessa spänns fast. 
+Se till att förbandsringen är vänd på rätt håll, dess smalare böj ska vara i riktning mot röken. 
+Förbandsringen är förmonterad i rätt riktning, så man måste vara noggrann med att inte vända den 
+upp och ner under installation. 
+Varje elementets innerrör, den s.k. ”honan”, är vänd mot röken, alltså vanligen uppåt. Observera att 
+”hanen” blir vänd uppåt i den yttre manteln.  
+
+Bilden till höger visar ett standard startstycke, 
+från denna fortsätter man med isolerade delar i 
+rökens riktning. 
+
+i
+
+n
+n
+t
+k
+i
+r
+k
+ö
+R
+
+g
+
+CE-märket som medföljer förpackningar skall fästas nära skorstens underdel eller i skorstenen, på ett 
+synligt ställe, och montörer bör skriva monteringsdatumet och bekräfta detta med sin namnteckning. 
+Det andra märket bifogas till husets dokument, ifyllt med ovan nämnda uppgifter. 
+
+Inget tätningsmedel används mellan skorstenens delar. 
+Det är möjligt att använda tätningstejp eller tätningsmedel mellan startstycket och eldstaden vid 
+behov. Anslutningen måste vara gastät. 
+
+Vid installation av skorstenen måste alla installerade tillbehör vara värmebeständiga och 
+ändamålsenliga. Det måste också säkerställas att fästtillbehören som används är lämpliga för 
+föremålet som ska fästas, och tål tyngden som de utsätts för. Byggnadskonstruktören måste ta 
+hänsyn till strukturernas hållbarhet vid stöd. 
+
+Kontrollera alltid riktningen på rökflödet när du installerar nästa modul, så att delarna är riktade åt rätt 
+håll. 
+Delarna har en etikett som anger flödesriktning för röken. CE-märkning av produkten och kravet för att 
+produktgarantin ska vara giltig, är att skorstenen är korrekt monterad och installationen måste ha ett 
+startstycke och ett slutstycke. Andra installationsmetoder är inte CE-godkända och garantin är då 
+ogiltig. 
+
+Läs punkt 5 i slutet av denna bruksanvisning innan monteringen, angående områden, garantier, regler 
+och bestämmelser som bör beaktas. 
+
+5 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.1. Fundament 
+Eldstaden och dess fundament bör vara orörligt, horisontalt och tillräckligt stabilt. Eldstaden bör också 
+bära skorstenens vikt och övriga belastningar beroende på belastningsfaktorerna. Skorstenen kan 
+också stödjas i eldstaden om den är dimensionerad för att hålla skorstenens vikt och skorstenen blir 
+tillräckligt stabil. Skorstenen ska alltid monteras vertikalt. 
+
+Olika monteringsmetoder är: 
+– bakom eldstaden, på golvet med stöddelar 
+– ovanpå eldstaden med sina stöddelar 
+
+Om dessa installationsmetoder är uteslutna, måste byggnadskonstruktören eller byggmästaren 
+kontakta byggnadsinspektionen eller Jeremias Finland Oy. 
+Vid bedömning av fundamentets bärförmåga måste skorstenens totala vikt beaktas, baserat på 
+värdena i följande tabell. När du installerar en skorsten på toppen av eldstaden, beaktas dessutom 
+vikten på själva spisen och punktbelastningen på golvet genom den. 
+Eldstadens lastkapacitet måste bestämmas av eldstadstillverkaren. 
+Kontrollera eldstadens instruktioner för att se om stöd och last på eldstaden är tillåten. 
+Vid behov kan belastningen på eldstaden minskas genom att använda väggstöd och konsoler för 
+skorstenen. 
+
+Skorstenens metertyngder är (vikten ändras när diametern ändras): 
+inre diameter 100mm 
+inre diameter 130mm 
+inre diameter 150mm 
+inre diameter 180mm 
+inre diameter 200mm 
+
+ca.10 kg/m 
+ca.11 kg/m 
+ca.13 kg/m 
+ca.14 kg/m 
+ca.17 kg/m 
+
+Vid användning av väggstöd och -anslutningar måste byggnadskonstruktören se till att 
+konstruktionerna kan bära upp skorstenens vikt. En icke-vertikal installation av skorsten bör alltid 
+stödjas så att vikten på skorstenen inte vilar på en lutande eller horisontell del. Detta gäller även korta 
+sidoförskjutningar. 
+
+3.2. Stöd for skorsten och snöhinder 
+Jeremias skorsten stöds inom ramen för skyddsavstånd enligt följande: 
+
+Inomhusinstallation: skorstenen står på eldstaden eller på golvet. Om det är fråga om normal 
+rumshöjd (under 4 m), uppnås det nödvändiga stödet i sidled vid genomföringsställen av 
+mellanbjälklaget och vattentaket med hjälp av genomföringsstödet och genomföring genom 
+vattentaket (följ säkerhetsföreskrifterna). Om den fria höjden överstiger 4 meter, stöds skorstenen mot 
+konstruktionerna med hjälp av t.ex. stagstöd eller väggfästen DW 386 eller DW 389. 
+
+Ovanför vattentaket: Skorstenen bör stödjas med stagstöd om skorsten når mer än 3 m ovanför 
+vattentaket. 
+Om skorstenens höjd på taket överstiger 1200 mm, måste man se till att den går att sotas genom en 
+sotningslucka, eller en sotningsyta. 
+
+Väggstöden DW 386 eller DW 389, då det maximala avståndet mellan det vertikala stödet är 4 m. 
+Den del av skorstenen som står ovanför vattentaket, stöds såsom visas ovan.  
+Fäste av väggstödet på väggen görs på ett sådant sätt att väggkonstruktionen och själva fixeringen tål 
+de belastningar som orsakas av skorstenen (kontrollera med byggnadskonstruktören). 
+
+Om det är risk för att snö och is samlas på taket och belastar skorstenen och regnkragen, bör den 
+skyddas med ett snöhinder. 
+
+6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.3. Skorstenens höjd och förlängning 
+Den modulära skorstenens maximala höjd är 30 meter. Strukturell höjd avser höjden på själva 
+skorstenen. I en högre skorsten bör skorstenens vikt stödjas av ett integrerat stativ. På liknande sätt 
+måste det finnas ett integrerat stativ ovanför krökningarna så att vikten inte anstränger krökningen. 
+
+Ta också hänsyn till miljöministeriets anvisningar, bl.a. skorstenens höjd i förhållande till takets högsta 
+punkt! 
+
+Skorstenens maximala höjd bestäms av takets lutning, formen, behovet av drag och 
+miljöförhållandena (t.ex. i en dal, i en sluttning, en stor björk nära skorstenen osv.). Denna höjd måste 
+verifieras av myndigheterna och eldstadstillverkaren. Ibland kanske det inte är möjligt att uppnå 
+tillräckliga dragförhållanden när man använder minsta skorstenshöjd. I detta fall är det lätt att förlänga 
+cylinderns längd genom att placera en förlängning under slutstycket DW-ETN 32. Kontrollera behovet 
+av stöd. 
+
+Obs! När skorstenen går igenom på takfallet någon annanstans än på 
+takåsen, ökar man längden på skorstenen räknat från takfallet med 
+10cm per takfall. 
+
+Byggbestämmelser angående skorstenens höjd i förhållande till takets högsta punkt (Miljöministeriet)
+
+1,0m = brandsäkert tak, 1,5m = flis- eller spåntak 
+
+3.4. Reglering av skorstenens höjd 
+Grundhöjden erhålls med passande antal moduler. Med en icke-isolerad rökkanal får skorstenen inte 
+sträcka sig längre än dess övre ände.  
+
+3.5. Ansluta moduler till varandra och eldstäder 
+Skorstenen kan endast installeras när eldstaden är installerad. Detta säkerställer att eldstaden och 
+skorstenen är kompatibla, och att skorstenen installeras vertikalt. 
+
+Längst ner på den isolerade skorstenen installeras först ett startstycke som passar till eldstadens 
+anslutningsmetod. 
+Om en glid krage används mellan spisen och startstycket, används ingen standardring i samma fog. 
+
+Modulerna ska anslutnas enligt följande: 
+Den bredare övre änden på modulernas inre rör (den s.k. honan) ska vara orienterad uppåt. 
+På toppen ska skorstenens isolering vara i linje med innerröret och ytterhöljen. Skorstenens delar får 
+inte installeras upp och ner. 
+Modulen som kommer från ovan sänks ner på modulen nedan i ett rakt läge, vilket säkerställer att 
+rören och isoleringarna sitter tätt och rakt mot varandra. 
+Efter installation av cylindern förseglas de inre rörmodulerna mot varandra genom att man slår ihop 
+dem mycket lätt, t.ex. med hjälp av en bit kartong, med en hammare på cirka 1,5 kg eller liknande, 
+från toppen av cylindern och nedåt. Notera! Detta måste göras innan den sista delen installeras. 
+
+De yttre höljena måste också sitta rakt och tätt på plats. 
+
+7 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dessa är anslutna till varandra med en bindring. Bindringen placeras i spåren i manteln på 
+skorstenen, bindringen fästes ordentliget genom att spänna klämskruven som sitter på den. 
+Undvik att spänna för mycket! 
+Låspunkten för bindringen och skruven kan vändas mot väggen om så önskas. 
+Bindringen är installerad så att skruven dras åt på höger sida, beroende på rökriktningen. 
+
+Jeremias tillverkar också specialanpassningar för olika tillverkares eldstäder, om detta behövs. 
+När eldstäder kräver en kondensanläggning, tillverkar vi också olika kondensuppsamlare för detta 
+ändamål. Deras placering och kondenskontroll måste beaktas i rökgasplanen. 
+
+3.6. Tätning mellan vattentak och delar på yttertaket 
+Regnkragen på skorstenen måste noggrant monteras för att förhindra läckor. 
+Tillsammans med skorstenen levererar vi en genomföringsdel i EPDM-gummi, som är lämplig för 
+montering på filttak. 
+Genomföringsdelen klistras på filttaket, och kanterna täcks sedan med takfiltsremsor. För andra 
+takmaterial levererar vi skorstenbussningar från Vilpe, med vilka Vilpe Oy bifogar 
+installationsinstruktioner. 
+Prestandadeklarationen för dessa bussningar är tillgänglig från Vilpe Oy. 
+
+3.7. Specialfall 
+Naturgaspannor: 
+- måste ordnas kondensdränering med nödvändiga specialkomponenter 
+
+Antracitpannor: 
+-  metallrör är inte lämpliga för detta bränsle 
+
+Pannor som eldas med träflis: 
+- 
+- 
+
+behöver mycket drag, justeringar måste vara korrekta (soteld) 
+vi levererar även dragkontroller för dessa skorstenar på begäran 
+
+Mycket blåsiga förhållanden: 
+- 
+- 
+
+säkerställa adekvat förankring eller stagning 
+regnhatt som är vindskyddad förhindrar att regnvatten kommer in i skorstenen, tillgängligt på 
+specialbeställning 
+
+Två eldstäder: 
+- 
+
+kan anslutas till samma skorsten, om de använder samma bränsle och eldstäderna är på samma 
+våning och i samma lägenhet. Dessutom måste varje eldstad ha eget rökspjäll. 
+
+       Båda eldstäderna får inte användas samtidigt. Storleken på  
+       skorstenen måste dock väljas så att den är tillräcklig även om båda eldstäderna  
+       skulle används samtidigt 
+
+Snöbelastning: 
+-  snöhinder byggs, så att den rörliga snön inte skadar skorstenen 
+
+Mekanisk avluftning i byggnaden, undertryck i rummet, luftkonditionering eller annars en situation med 
+undertryck: 
+- 
+
+ en toppsugare installeras i skorstenarna 
+
+Horisontella drag: 
+-  Dessa är möjliga att genomföra, och vanligen använder man korta förlängningsrör. Tillräckligt drag 
+och möjlighet för sotning måste alltid säkerställas. Det rekommenderade lediga utrymmet vid 
+sotluckan är 60 cm. 
+
+3.8. Modulspecifika instruktioner 
+
+3.8.1. Startstycke DW-ETN 37, DW-ETN 37GW och DW-ETN 261, DW-ETN 
+262 
+Installeras alltid i botten när skorstenen börjar på toppen av eldstaden. När skorstenen installeras 
+bakom enheten ska startstyckets placeras omedelbart bakom enheten. När man använder DW-ETN 
+37GW, 261 och 262 måste det finnas en adapter för eldstadens rököppning. DW-ETN 261 och 262 
+
+8 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+kan förkortas så att de passar. Längden på DW-ETN 261 icke-förkortad är 500 mm och icke-förkortad 
+längd på 262 är 1000 mm. 
+
+    DW-ETN 37                   DW-ETN 37GW               DW-ETN 261 ja 262 
+
+3.8.2. Skjutreglage DW 1348 
+Skjutreglaget installeras ovanpå eldstaden för att täcka till exempel adaptern, som används vid 
+utloppet till eldstaden och skorstenen, efter vilken skorstenen har anpassats för att passa eldstadens 
+rököppning. Skjutreglaget kan också täcka mellanrummet mellan eldstaden och startstycket. Det 
+ersätter då låskragen vid fogen. Nedre delen av skjutreglaget har vingar och toppen har en vik inåt. 
+
+3.8.3. Slutstycke DW-ETN 32 
+Monteras alltid ovanpå toppförlängningen. Slutstycket är fäst med kragen som ingår i regnhatten. 
+
+DW-ETN 32 
+
+3.8.4. Förlängningsstycken DW-ETN 13, 14 och 15 
+Förlängningsstyckena 13 (1000 mm), 14 (500 mm), 15 (250 mm) är raka moduler, som man installerar 
+mellan startstycket DW 37 och slutstycket DW 32, antalet anpassas till att längden på skorstenen ska 
+vara i enlighet med bestämmelserna. 
+
+På grund av överlappningen av lederna är faktiska längder: 
+DW-ETN 13  940 mm 
+DW-ETN 14  440 mm 
+DW-ETN 15  190 mm 
+
+Var också uppmärksam på modulernas dimensionering och placering, så att sömmarna inte når 
+punkten för undergolv, eller vattentak. 
+Förlängningarna installeras alltid med "honan" uppåt och fästs med en bindring. Förlängningar får inte 
+förkortas! 
+
+9 
+
+ 
+ 
+  
+ 
+  
+ 
+ 
+ 
+      
+ 
+ 
+ 
+     DW 13 
+
+   DW 14 
+
+   DW 15 
+
+3.8.5. T-rör DW-ETN 317 (-11 och -12) 
+När du installerar skorstenen bakom eldstaden används ett T-rör med dess anslutningar för att ansluta 
+apparaten. Från T-röret och uppåt fortsätter skorstenen alltid med förlängningsstycken. T-rören finns i 
+olika vinklar med lutning 45°, 87° och 90°.  
+
+DW-ETN 317 
+
+3.8.6. T-rör med sotnings- och kontrollucka, DW-ETN 309 och -421 
+Används för att ersätta T-rör 317 när det är nödvändigt att sota den horisontella delen av skorstenen 
+eller det inte är möjligt att installera en separat sotnings- och kontrollucka i skorstenen. Den 
+horisontella anslutningen till DW-ETN 309 är 90°, och den horisontella anslutningen på DW-ETN 421 
+är 87°. 
+Det måste finnas minst 0,6 meter arbetsplats framför den sotningsluckan, och sotluckan måste vara 
+minst 0,1 m över rökgasens botten. Sotluckor får inte placeras i biltak eller i brandfarliga områden. 
+
+                 DW-ETN 309, DW-ETN 421 
+
+3.8.7. Vinkelmodul DW-ETN 16, 17 och 18 
+Vinkelmodulen har en vinkel på 15°, 30° eller 45°, med vilken en sidoförskjutning kan göras genom att 
+överlappa två vinklar på varandra, detta kan användas till exempel för att kringgå takstolen. 
+Sidoförskjutningen kan ökas genom att använda en förlängning med passande längd mellan dessa 
+vinklar. Överföringen måste stödjas väl, både ovan och nedan. Observera att säkerhetsavståndet är 
+100 mm för brännbara material. Vinkelmoduler finns också (fabriksbeställning) med 90° vinkel, med 
+
+10 
+
+ 
+  
+ 
+ 
+ 
+ 
+     
+ 
+ 
+ 
+ 
+ 
+eller utan sotlucka. Om en vinkelmodul på mer än 30° används, måste en sotdel planeras för 
+skorstenen. 
+
+                      DW-ETN 17 
+
+                     DW-ETN 18 
+
+3.8.8. Rökspjällsmodul DW-ETN 432 och DW-ETN 436 
+Rökspjället är en obligatorisk del i skorstenar sedan den 1 januari 2018 i Finland, om det inte finns 
+kontinuerlig bränsletillförsel. 
+Om det finns ett rökspjäll i eldstaden behövs det inte i skorstenen. 
+Delen ska monteras på skorstenen, mellan de andra elementen, i en sådan höjd att den lätt kan 
+användas. Rökspjällssektionen är alltid monterad med "honan" uppåt, och fäst vid de andra modulerna 
+med en bindring. DW-ETN 432 är 1000 mm lång och DW-ETN 436 är 500 mm lång. Före och efter 
+installationen måste rökspjället kontrolleras för att säkerställa korrekt drift. 
+
+                   DW-ETN 432 
+
+                    DW-ETN 436 
+
+3.8.9. Extra isolering för genomföring KDW554E 
+Extra isolering för genomföring KDW554E är obligatorisk om skorstenen är installerad genom ett tak 
+eller undergolv med värmeisolering. Mer detaljerade installationsinstruktioner för ytterligare isolering 
+finns i de genomgående ritningarna i slutet av denna installationshandbok. Genomföringens isolering 
+har testats och dess yttre yttemperatur överstiger inte 85° när den är korrekt installerad. Högst 800 
+mm toppgolvisolering har använts vid testningen. Om innertaket är rakt, installeras extra isolering 
+direkt ovanpå takskyddsplattan. På platser där en ångbarriär används måste en VHT 
+ångbarriärförslutning i silikon installeras mellan innertaksplattan och den extra isoleringen. 
+Användning av andra typer av ångspärrförseglingar är förbjudet. 
+Längst ner i cylindern finns ett 200 mm skikt av brandsäker ull som ligger tätt mot skorstenen, i denna 
+del får det inte finnas någon skarv mellan skorstenelementen. Cylindern överst i muffen måste vara 
+fritt ventilerad, och får inte innehålla något brandfarligt eller icke-brännbart material. På platser där 
+övervåningen isoleras med blåst ull, måste man se till att ingen blåst isolering kan komma in mellan 
+den extra isoleringen och skorstenen. Plåtcylindern för extra isoleringen måste sträcka sig 100 mm 
+över den övre golvisoleringen, eller så kan förflyttningen av den övre golvisoleringen mot skorstenen 
+också förhindras med en plåt eller ett nät. 
+Vid montering i lutande tak kräver ulldelarna för extra isoleringen två genomföringar, så att de ska 
+kunna skäras enligt takets lutning. Vid skärning bör det noteras att den extra isoleringen endast bör 
+vara 200 mm hög mot skorstenen. Mer detaljerade skärinstruktioner finns i bilagorna. 
+
+  KDW554E 
+
+11 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+          
+ 
+3.8.10. Sotning- och kontrolldel DW-ETN 10 
+Sotningsdelen används när skorstenen inte kan sotas uppifrån eller från botten. Till exempel om 
+toppen av skorstenen är så mycket högre än ytan på vattentaket att sotning inte är möjligt genom 
+dammsugning uppifrån eller underifrån. Sotningsdelen är monterad med "honan" uppåt, mellan de 
+andra modulerna för en sotningshöjd som är lätt att nå. Sotningsdelen fästs på de andra sektionerna 
+med en bindring. 
+Det måste finnas minst 0,6 meter arbetsplats framför sotluckan, och den måste vara minst 0,1 m över 
+rökgasens botten. Sopluckor får inte placeras i biltak eller brandfarliga områden. 
+
+DW-ETN 10 
+
+3.8.11. Förkortningsbart stativ DW-ETN 03 
+Där skorstenen lämnar golvet används ett förkortningsstativ med en höjd på 60–615 mm längst ner. 
+Placeringen av ställning i skorstenen är vanligtvis strax under sotdelen. Stativet DW-ETN 03 fixeras på 
+golvet med skruvar som är lämpliga för det aktuella golvmaterialet. Stativet kan förkortas genom 
+skärning och är utrustat med kondensavlopp. När stativets ställning justeras i skorstenen (höjden på 
+rökluckan måste beaktas), kan detta justeras genom att i toppen skära av överskottet vid rätt punkt. 
+
+DW 03 
+
+3.8.12. Väggfästen DW 392, 393, 407, ZUWA 
+Väggfästet används när skorstenens vikt stöds från väggen, och inte vid vertikala installationer. 
+Väggfästet är fixerat på väggen på ett sätt som gör att väggkonstruktionen och fästmetoden kan 
+motstå belastningen från hela skorstenen (ska bekräftas med byggnadskonstruktören). 
+Väggfästet levereras alltid så de delar som ska fästas på väggen och det stativ som kommer ovanpå, 
+t.ex. DW 09 och DW 07, är lösa och monteras på installationsplatsen. 
+
+Längden på de horisontella delar är följande: 
+DW 392 
+DW 393 
+DW 407 
+ZUWA 
+
+500 mm 
+750 mm 
+1000 mm 
+1300 mm 
+
+DW 392, DW 393, DW 407 ja ZUWA 
+
+3.8.13. Väggstativ DW 386 och DW 389 
+Väggfästet används alltid när skorstenen behöver stöd i sidled, till exempel när skorstenens 
+stödavstånd annars skulle vara mer än 4 meter. Till exempel när rummet är så högt att sidostöd 
+behövs. Väggfästet stöder endast skorstenen i sidled, och det får inte bära upp skorstenens vikt. 
+Fästet är fäst på väggen på ett sätt som är lämpligt för dess struktur. Väggfästen måste finnas minst 
+var fjärde meter för vertikal installation och var tredje meter för icke-vertikal installation. Avståndet 
+
+12 
+
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+mellan väggfästet och väggen kan justeras genom att skära av benen på väggfästet. Den fria höjden 
+på skorstenen ovanför den sista stödpunkten är tre meter. 
+
+DW 386 
+
+DW 389 
+
+3.8.14. Fästringen för gren vajer DW 42 
+Denna del används när skorstenen passerar över vattentaket så långt att den fria längden överstiger 3 
+m. Den måste också användas när det finns mer än tre skarvar ovanför det fasta stödet på skorstenen 
+(t.ex. sotdelen). Fästringen har infästningspunkter för tre stag. När du använder stagkablar måste de 
+vara i tre riktningar för att få nödvändigt sidostöd. Stela, tillräckligt tjocka järn, såsom en järnstång, 
+vinkeljärn osv. kan också användas som stag. Om skorstenen ligger utanför väggen används styva 
+stöd, i vilket fall stöd mot taket är tillräckligt. 
+När man fäster repen måste man tänka på att konstruktioner av stockar alltid krymper något när de är 
+nya, och detta kan leda till att repen lossnar (beställningsvara). 
+
+Produkten finns också med 2 fästen (beställningsvara). 
+Produkten finns också på begäran med 2–4 m monteringsstavar i olika längder (beställningsvara). 
+
+     DW 42 
+
+3.8.15. Skyddsplåt DW 150, -151, -152, -153 
+Skyddsplåt används i genomförningen för att stödja och trimma hålet. De fästs 
+med skruvar eller lämpligt lim till taket. Dessa skyddsplåtar finns för olika taklutningar och olika 
+skorstensdiametrar. 
+Vid beställning indikerar siffran DW 15x lämplig taklutning och önskad skorstensdiameter (100, 130, 
+150,180, 200 mm) och måste anges vid beställningen. Andra storlekar måste beställas separat. Se 
+tabell nedan: 
+
+Skyddsplåt 
+DW 150 
+DW 151 
+DW 152 
+DW 153 
+
+lämplig taklutning 
+0 – 15o 
+16 – 30o 
+31 – 40o 
+41 – 45o 
+
+finns för skorstensdiameter Ø 
+100, 130, 150, 180, 200 mm 
+100, 130, 150, 180, 200 mm 
+100, 130, 150, 180, 200 mm 
+100, 130, 150, 180, 200 mm 
+
+Genom att beställa är det också möjligt att tillverka olika täckplattor, om en standard täckplatta inte 
+passar in i öppningen som ska täckas. 
+
+DW 150 
+
+DW 151 
+
+DW 152 
+
+3.8.16. Murskiva DW-ETN 08 
+Murskivan används för att ansluta en isolerad skorsten direkt ovanpå en murad spis, eller för att 
+förlänga en murstock med en modulär skorsten. Murskivan ger det nödvändiga stödet för att 
+säkerställa att kopplingen mellan murdelen och modulröret är fast. Hörnen har färdiga hål för 
+montering. Den fästs på murdelen på ett lämpligt sätt, t ex med kilbultar. 
+Skruven får inte dras för hårt, för att förhindra att murbruket spricker. Vid förlängning av en murstock 
+rekommenderas det att gjuta en platta på den övre änden av murstocken, på vilken murskivan 
+installeras. Murskivan med dess baser måste vara i horisontellt läge! (Beställningsvara) 
+
+13 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        DW 08 
+
+3.8.17. Adapterdel 
+En adapter används för att ansluta en skorsten till en eldstad vars rökhål har en annan storlek eller 
+form, än den skorsten som är ansluten till eldstaden. Adaptern är tillverkad enligt mått, så att den ska 
+sitta tätt på utsidan eller insidan av eldstadens rökrör. I tryckpannor förseglas anslutningen med en 
+keramisk sträng. Anslutningen måste vara gastät. Konstruktionen av rökgasens/eldstadens 
+sotningsmöjlighet måste tas i beaktning när du planerar anslutning och montering. Det 
+rekommenderas att man använder ett startstycke DW 37GW med adaptern. 
+
+  Det finns olika storlekar på adapter 
+
+3.8.18. Innertakets skyddsbarriär mot ånga VHT 
+Ångspärren i det inre taket är tillverkad av värmebeständig silikon. Dess mått är 550 mm x 550 mm och 
+har  ett  färdigt  100  mm  hål  som  kan  förstoras  genom  att  ta  bort  ringarna,  beroende  på  skorstenens 
+storlek. Ångspärren måste dock vara tät i skorstenen, och delen i skorstenen ska vara lutad något uppåt, 
+så  att  kondenserat  vatten  rinner  bort.  Ångbarriären  klistras  på  eller  masseras  in  i  det  inre  takets 
+ångbarriärsplast. Produkten har testats tillsammans med DWETN-systemet. 
+
+Ett exempel på takstruktur 
+
+        Plast för ångbarriär
+
+3.8.19. Regnhatt DW 33  
+Regnhatten monteras direkt på slutstycket och måste vid behov tas bort under sotning. Regnrockar 
+används vanligtvis i samband med fast bränsle. 
+
+      DW 33 
+
+14 
+
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.8.20. Regnhatt med vindskydd DW-ETN 93 
+Används när skorstenen utsätts för starkare vind än normalt. Regnhattar används vanligtvis i samband 
+med fast bränsle. Innehåller också ett slutstycke. (Fabriksbeställning) 
+
+      DW 93 
+
+3.8.21. Regnkrage av plast (tätning av skorstenens rot) J30330-30 
+Regnkragen är lämplig för filttak med en lutning på 5–30°. 
+Regnkragen limmas på taket (vi rekommenderar till exempel Würth eller Sikaflex lim/tätningsmedel 
+eller liknande produkt). Taket måste vara helt torrt innan skorstenens tätning kan limmas på plats. Det 
+räcker till exempel inte att ytan känns torr, utan den måste också vara torr på insidan. 
+Limtillverkarens instruktioner för temperaturer måste också följas under installationen. 
+
+Monteringsstegen: 
+1.  Skorstenshålet på gummihylsan öppnas för att passa skorstensdiametern enligt följande procedur: 
+• ett snitt görs framför utskjutningen med en kniv till rätt position, beroende på ytterdiametern på  
+skorstenen, helst så att diametern är något mindre, detta för att säkerställa täthet. 
+• överskottet skärs ut från utskjutningen. 
+• dra försiktigt regnkragen genom att sträcka den över skorstenens mantel. 
+
+2.  Kontrollera att regnkragen vilar på takets nivå i förhållande till dess lutning. Klistra den del av 
+
+regnkragen som ska mot vattentaket med lim/tätningsmedel. 
+
+3.  Överst på den raka delen av regnkragen klistras filtremsor eller takpapp från botten till topp, så att 
+
+de överlappar takmaterialet enligt anvisningarna som medföljde. 
+
+4.  Den övre änden av gummit tätas till skorstensmanteln med en krage och klämma. 
+5. 
+
+I timmerbyggnader måste man tänka på att byggnaden sjunker, och vid behov kan gummits övre 
+ände flyttas nedåt. 
+
+            J30330-30 
+
+3.8.22. Undertakstätning 
+Som undertakstätning använder vi produkter från Vilpe Ab. Produkten kommer med 
+installationsinstruktioner och produktens prestandadeklaration är tillgänglig från Vilpe Ab. 
+
+15 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.8.23. Vilpe skorstensgenomföring
+När man använder skorstensgenomföringar från Vilpe bifogas en egen manual för dessa i 
+förpackningen från Vilpe. Installation och användning ska ske enligt Vilpes instruktioner. 
+
+4. SKORSTENENS ANVÄNDNING OCH UNDERHÅLL 
+Se till att skorstenen sotas regelbundet och kontrollera skorstenen okulärt minst en gång om året. 
+Skorstenens livslängd påverkas främst av det material som bränns i eldstaden, samt 
+förbränningssättet. 
+
+Ett gott underhåll av skorstenen innefattar att skicket kontrolleras tillräckligt ofta, t.ex. månadsvis, och 
+vid behov med hjälp av sotare. Om skorstenen stått en längre tid oanvänd, bör man före användning 
+av eldstaden försäkra sig om dess skick och att rökkanalen inte är blockerad (t.ex. fågelbo el. dyl.). 
+
+Eldstäder och rökkanaler i stadigvarande bostäder som i huvudsak är avsedda för eget privat bruk och 
+i tillhörande bastu, ska sotas med ett års mellanrum. Eldstäder och rökkanaler i fritidsbostäder som i 
+huvudsak är avsedda för eget privat bruk och i tillhörande bastu, ska sotas med tre års mellanrum. 
+Underlåtenhet att sota kan påverka försäkringsbolagets eventuella skadestånd vid skada. 
+
+Vid sotning av Jeremias skorstenar används en borste av rostfritt stål eller syrafast stål, alternativt en 
+nylonborste. För att underlätta sotning installeras en sotningsdel, DW 10, i skorstenen på nödvändiga 
+platser. 
+Platserna där sotningsdelar kan installeras är t.ex. nedre delar, sidofogar eller på vattentaket, om 
+skorstenen är så hög att den inte kan sotas uppifrån. 
+
+16 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5. OMRÅDEN, GARANTIER, REGLER OCH 
+BESTÄMMELSER SOM BÖR BEAKTAS 
+Jeremias skorstenar är konstruerade för att endast användas som rökgasskorstenar för bränsle från 
+eldstäder som uppfyller kraven. De bränslen som definieras i standarden är bränslen i enlighet med 
+kategori V2. 
+Icke-kompatibla rökgaser (t.ex. värme, föroreningar) kan skada rökgasen. 
+För att förhindra skador på skorstenen får eldstaden inte bränna plast, eller ämnen som innehåller 
+plast (bl.a. pga. möjlighet för bildning av saltsyra). 
+Också olika limämnen kan innehålla plast och övriga skadeämnen, limmade material får därför inte 
+brännas i eldstaden. Förbränning av spannmål är förbjudet. 
+
+Se alltid till att eldstaden och dess tillbehör är i gott skick och att förbränningsgaserna är så rena som 
+möjligt. Skorstenens tillstånd måste kontrolleras tillräckligt ofta. 
+
+Utöver dessa anvisningar och officiella föreskrifter måste man också ta hänsyn till 
+eldstadstillverkarens instruktioner, liksom de begränsningar som eldstäderna har för olika typer av 
+skorstenar. Dessutom krävs vanligtvis också att inte rökgasutloppstemperaturerna vid användning av 
+en öppen spis överstiger 600 oC. Rökgastemperaturerna för bastuugnarna kan ibland vara lika höga. 
+
+Det bör också noteras att man enligt byggnadsbestämmelser inte får göra långa horisontella drag på 
+skorstenar utan att säkra draget, till exempel med ett rökgasutsug. Det som anges i denna anvisning 
+gäller endast för komponenter som Jeremias har tillverkat. Jeremias Finland Oy ansvarar inte för 
+komponenter från andra tillverkare, som har anslutits till system som vi levererat. Vid eventuella 
+osäkra fall bör kommunal brandbesiktningsman, säljare eller tillverkare kontaktas. 
+Enligt officiella bestämmelser måste en sotbrand alltid rapporteras till larmcentralen, även om den har 
+släckts. 
+
+Skorstenen  måste  kontrolleras  efter  en  sotbrand  på  grund  av  den  höga 
+temperaturen 
+
+Varning: Försummelse av dessa anvisningar och myndighetsbestämmelser kan skada rökkanalen och 
+orsaka eldsvåda eller andra farosituationer. 
+
+Skorstenar från Jeremias innehåller inga farliga ämnen. 
+
+5.1. Garanti 
+Jeremias-produkter är högklassiga och pålitliga. Jeremias Finland Oy ger Jeremias Stålskorsten 10 
+års fabriksgaranti mot tillverkningsfel. Vid användning av bastuung gäller denna garanti i 10 år. 
+Garantin gäller ej för skador som beror på att skorstenen använts felaktigt eller i strid med anvisningar, 
+se avsnitt 3. Vid garantifrågor ska ett formulär med ägarinformation skickas in. 
+
+17 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.2. Tekniska data 
+Jeremias stålskorsten är godkänd och CE-märkt enligt SS-EN 1856–1 Skorstenar – Krav för 
+metallskorstenar. 
+
+Certifikat: Prestandadeklaration (DOP) No. 9174 062 
+EN 1856–1 DN (80–300) T600 – N1 – D/W – V2 – L99050 – G100 
+
+EN 1856–1 
+T600 
+N1 
+D/W 
+V3/V2 
+L99050 
+G100 
+
+produktstandard 
+temperaturklass  
+tryckklass 
+kondensatens resistensklass 
+korrosionsresistensklass 
+materialklass 
+resistensklass för soteld, och avstånd till brännbart material 
+
+T600 Temperaturklass: 
+Eldstadens nominella maxvärde för rökgastemperatur 600 °C. 
+
+N1 
+Tryckklass (N1: skorsten med undertryck) 
+
+D/W användningsklasser:  
+Jeremias – Stålskorsten är godkänd för rökgaser, både torra (D, ved- och pelletsdrivna) och fuktiga 
+(W, gas- och lättoljedrivna) bränslen från eldstäder och pannor. 
+
+L99050 Materialtyp och materials tjocklek: 
+Innerrör: Syrafast stål 1.4521, 0,5mm 
+Ytterhölje: Syrafast stål 1.4301, 0,6mm, som målad; zinkförsett syrafast stål 
+Testad enligt V2-klassificeringen. 
+
+Sotbrandsklass: 
+Jeremias – Stålskorsten är resistent mot sotbrand. 
+
+Skyddsavstånd till brännbara konstruktioner: 
+100 mm 
+
+Isoleringstjocklek DW-ETN 
+50 mm 
+
+Värmeisoleringsförmåga 
+0,501 m²K/W vid temperatur 200°C 
+
+Motstånd mot drag- och böjning 
+DN 80–180: Max 5m  
+DN 180–300: n.p.d. 
+
+Importör: 
+Jeremias Finland Oy 
+Islanninkatu 4 
+FI-11130 Riihimäki  
+Tfn. 050 439 6111 
+e-post: info@jeremias.fi 
+www.jeremias.fi 
+
+18 
+
+V3.1SWE 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6. GRUNDLÄGGANDE INSTRUKTIONER FÖR 
+GENOMFÖRNINGAR 
+
+19 
+
+ 
+ 
+ 
+ 
+ 
+ 
+20 
+
+ 
+ 
+ 
+ 
+ 
+21 
+
+ 
+ 
+ 
+22 
+
+ 
+ 
+ 
+ 
+ 
+Anteckningar: 
+
+23 
+
+ 
+ 
+JEREMIAS STÅLSKORTSTEN - Installationsanvisningar 
+
+Ägarinformation 
+
+Namn 
+
+Adress 
+
+Postnummer 
+
+Telefon 
+
+Skorstensförsäljare 
+
+Installationsadress 
+
+Adress 
+
+Postnummer/ kommun 
+
+Installatörens kontaktinformation 
+
+Företag 
+
+Installatörens namn 
+
+Installatörens adress 
+
+Postnummer/ kommun 
+
+Telefon 
+
+Information om skorsten och eldstad: 
+
+Datum för installation 
+
+Skorstenens längd 
+
+CE-märkningens plats 
+
+Eldstadens skorsten ansluten till eldstad med namn och modell 
+
+Nominell rökgastemperatur i enlighet med tillverkaren_____________________________________________ 
+
+Installatören underskrift och försäkran i enlighet med drift enligt installationsanvisningarna 
+
+Vi rekommenderar att installationsanvisningar och formulär med ägarinformation bifogas 
+till fastighetsdokumentation. 
+
+24 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+

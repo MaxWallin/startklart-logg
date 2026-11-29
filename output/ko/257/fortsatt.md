@@ -1,0 +1,1 @@
+Fortsätt session 257 där den slutade: läs output/spec/257_rivning_pilottext_laddning.md och output/korningar/257/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

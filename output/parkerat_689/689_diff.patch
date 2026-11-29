@@ -1,0 +1,132 @@
+diff --git a/startklart/routes/eldstad.py b/startklart/routes/eldstad.py
+index fec5212..4f602b0 100644
+--- a/startklart/routes/eldstad.py
++++ b/startklart/routes/eldstad.py
+@@ -1059,6 +1059,8 @@ def _eldstad_body(
+                       target_poly.bounds[1] + placement_y)
+             if not target_poly.buffer(0.5).contains(dot):
+                 raise HTTPException(400, 'Placeringen ligger utanf\u00f6r byggnaden')
++            _px_in_oklampad = placement_x
++            _py_in_oklampad = placement_y
+             _nx, _ny, _klampad = _klampa_placement_till_inre(
+                 target_poly, placement_x, placement_y,
+                 eld_riktning_grad=eld_riktning_grad)
+@@ -1070,7 +1072,7 @@ def _eldstad_body(
+             _placement_m = (placement_x, placement_y)
+             _gx_pre, _gy_pre = _parse_genomforing(
+                 target_poly, genomforing_x, genomforing_y, rokkanal_typ,
+-                placement_x=placement_x, placement_y=placement_y)
++                placement_x=_px_in_oklampad, placement_y=_py_in_oklampad)
+             if _gx_pre is not None:
+                 _genomforing_m = (_gx_pre, _gy_pre)
+             else:
+@@ -1197,7 +1199,7 @@ def _eldstad_body(
+                 rita_fasadritning as _rf)
+             _gx_gen, _gy_gen = _parse_genomforing(
+                 target_poly, genomforing_x, genomforing_y, rokkanal_typ,
+-                placement_x=placement_x, placement_y=placement_y)
++                placement_x=_px_in_oklampad, placement_y=_py_in_oklampad)
+             _fasad_skala = _krav.get('fasad_skala') if isinstance(_krav, dict) else None
+             _d_fasad = _bygg_fasad_dict(
+                 target_poly, placement_x, placement_y,
+@@ -1728,12 +1730,14 @@ def api_fasad_forhandsvisning(
+         py = float(str(placement_y).replace(',', '.'))
+     except (ValueError, TypeError):
+         raise HTTPException(400, 'placement_x/y: m\u00e5ste vara tal')
++    _px_in_oklampad = px
++    _py_in_oklampad = py
+     _nx, _ny, _ = _klampa_placement_till_inre(
+         target_poly, px, py, eld_riktning_grad=eld_riktning_grad)
+     px, py = _nx, _ny
+     gx_val, gy_val = _parse_genomforing(
+         target_poly, genomforing_x, genomforing_y, rokkanal_typ,
+-        placement_x=px, placement_y=py)
++        placement_x=_px_in_oklampad, placement_y=_py_in_oklampad)
+     _kn_namn = _KNAMN.get(kommun_kod, '')
+     _krav_fv = _try(lambda: _krav_for(kommun_kod, 'eldstad')) or {}
+     _fasad_skala_fv = _krav_fv.get('fasad_skala') if isinstance(_krav_fv, dict) else None
+diff --git a/tests/test_amatt_grans_687.py b/tests/test_amatt_grans_687.py
+index 8c32f35..f02c701 100644
+--- a/tests/test_amatt_grans_687.py
++++ b/tests/test_amatt_grans_687.py
+@@ -77,3 +77,80 @@ def test_endpoint_L_9m_inom_byggnad_ger_400_med_text():
+     })
+     assert r.status_code == 400, r.text
+     assert r.json()['detail'] == _A_MATT_TEXT
++
++
++from startklart.routes import eldstad as _eldmod
++from startklart.routes.eldstad import _klampa_placement_till_inre
++
++_POLY_HOG = box(0.0, 0.0, 10.0, 20.0)
++_POLY_HOG_WORLD = [[100000.0, 200000.0], [100010.0, 200000.0],
++                    [100010.0, 200020.0], [100000.0, 200020.0]]
++_PX_IN_689 = 0.05
++_PY_IN_689 = 10.0
++
++
++def test_689_klampning_pavisas():
++    nx, ny, klampad = _klampa_placement_till_inre(
++        _POLY_HOG, _PX_IN_689, _PY_IN_689)
++    assert klampad is True
++    assert abs(nx - _PX_IN_689) > 0.01 or abs(ny - _PY_IN_689) > 0.01
++    assert (nx, ny) == (0.55, 10.0)
++
++
++def test_689_endpoint_L6_fran_oklampad_passerar_a_matt():
++    import math
++    nx, ny, klampad = _klampa_placement_till_inre(
++        _POLY_HOG, _PX_IN_689, _PY_IN_689)
++    assert klampad is True
++    assert math.hypot(_PX_IN_689 - nx, 16.0 - ny) > 6.005
++    c = TestClient(app)
++    r = c.post('/api/eldstad/fasad_forhandsvisning', data={
++        'kommun_kod': '0160',
++        'beteckning': 'LAHALL 12:9',
++        'rokkanal_typ': 'invandig',
++        'polygon_json': json.dumps(_POLY_HOG_WORLD),
++        'placement_x': str(_PX_IN_689), 'placement_y': str(_PY_IN_689),
++        'genomforing_x': str(_PX_IN_689), 'genomforing_y': '16.0',
++        'takform': 'sadeltak', 'vagghojd_m': '2,6',
++        'taklutning_grader': '27', 'nockhojd_m': '4,5',
++    })
++    assert r.json().get('detail') != _A_MATT_TEXT, r.text
++
++
++def test_689_endpoint_L6_5_fran_oklampad_ger_400():
++    c = TestClient(app)
++    r = c.post('/api/eldstad/fasad_forhandsvisning', data={
++        'kommun_kod': '0160',
++        'beteckning': 'LAHALL 12:9',
++        'rokkanal_typ': 'invandig',
++        'polygon_json': json.dumps(_POLY_HOG_WORLD),
++        'placement_x': str(_PX_IN_689), 'placement_y': str(_PY_IN_689),
++        'genomforing_x': str(_PX_IN_689), 'genomforing_y': '16.5',
++        'takform': 'sadeltak', 'vagghojd_m': '2,6',
++        'taklutning_grader': '27', 'nockhojd_m': '4,5',
++    })
++    assert r.status_code == 400, r.text
++    assert r.json()['detail'] == _A_MATT_TEXT
++
++
++def test_689_anroparen_skickar_oklampade_varden(monkeypatch):
++    kall = {}
++
++    def fejk(_poly, _gx, _gy, _rt, placement_x=None, placement_y=None):
++        kall['placement_x'] = placement_x
++        kall['placement_y'] = placement_y
++        return 1.0, 1.0
++    monkeypatch.setattr(_eldmod, '_parse_genomforing', fejk)
++    c = TestClient(app)
++    c.post('/api/eldstad/fasad_forhandsvisning', data={
++        'kommun_kod': '0160',
++        'beteckning': 'LAHALL 12:9',
++        'rokkanal_typ': 'invandig',
++        'polygon_json': json.dumps(_POLY_HOG_WORLD),
++        'placement_x': str(_PX_IN_689), 'placement_y': str(_PY_IN_689),
++        'genomforing_x': str(_PX_IN_689), 'genomforing_y': '16.0',
++        'takform': 'sadeltak', 'vagghojd_m': '2,6',
++        'taklutning_grader': '27', 'nockhojd_m': '4,5',
++    })
++    assert kall.get('placement_x') == pytest.approx(_PX_IN_689)
++    assert kall.get('placement_y') == pytest.approx(_PY_IN_689)

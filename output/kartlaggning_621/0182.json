@@ -1,0 +1,19 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "inskicksvag": "okand",
+  "kod": "0182",
+  "metod": "okand",
+  "namn": "Nacka",
+  "osakert": [
+    "startsida:robots_disallow",
+    "webb_ej_natt:robots_disallow",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "slug": "nacka",
+  "webb": "kalla_saknas"
+}

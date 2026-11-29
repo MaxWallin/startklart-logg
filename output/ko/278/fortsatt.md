@@ -1,0 +1,1 @@
+Fortsätt session 278 där den slutade: läs output/spec/278_deploy_277.md och output/korningar/278/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka TZ-kommandon som redan körts. Avsluta aldrig turen medan något kör.

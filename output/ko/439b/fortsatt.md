@@ -1,0 +1,1 @@
+Fortsätt session 439b där den slutade: läs output/spec/439b_rivning_bedomning_ui.md och output/korningar/439b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

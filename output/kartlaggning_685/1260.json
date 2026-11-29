@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1260",
+  "metod": "okand",
+  "namn": "Bjuv",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "bjuv",
+  "webb": "https://www.bjuv.se/",
+  "webb_titel": "Bjuvs kommun - Bjuvs kommun"
+}

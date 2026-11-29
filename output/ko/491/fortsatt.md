@@ -1,0 +1,1 @@
+Fortsätt session 491 där den slutade: läs output/spec/491_deploy_484_490.md och output/korningar/491/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om XR redan gjort det — kontrollera k.log. Avsluta aldrig turen medan något kör.

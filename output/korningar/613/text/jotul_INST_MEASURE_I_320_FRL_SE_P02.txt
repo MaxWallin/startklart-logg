@@ -1,0 +1,127 @@
+INSTALLATIONSAVSTÅND
+
+JØTUL I 320 FRL
+
+Inbyggnad av Jøtul I 320 FRL mot brännbar vägg skyddas av brandväggen
+
+5
+
+0
+5
+
+800
+
+5
+1
+
+500
+
+30
+
+*
+0
+4
+6
+
+Golvplate
+
+Strålingszone
+
+Y
+
+*
+*
+0
+0
+2
+1
+
+X
+
+X/Y - enligt na(cid:415) onellt gällande lagar och regler
+
+Samtliga må(cid:425)  anges i mm
+Samtliga angivna avstånd är minimimå(cid:425) 
+* Avstånd (cid:415) ll glas
+** Min. avstånd (cid:415) l möbler/brännbart material
+
+10
+
+Brännbart material
+
+Brandmur ((cid:415) ll exempel Jøtul Firewall 50 mm), 
+110 mm mursten eller annat material med liknande 
+brandmotstånds- och isoleringsegenskaper
+
+JØTUL I 320 FRL
+
+Installa(cid:415) on med halvisolerat lodrä(cid:425)   rökrör
+- konstruk(cid:415) on/omramning mot tak  
+
+Hålrum får inte 
+fyllas med 
+isolerings-
+material!
+
+Tak
+
+5
+3
+5
+
+0
+0
+3
+
+Min. 750 cm2
+
+Konvek(cid:415) ons-
+öppning övre
+
+Isolerad 
+startsek(cid:415) onen
+
+Min. 500 cm2
+
+Konvek(cid:415) ons-
+öppning nedre
+
+*
+0
+7
+2
+
+Golv
+
+INSTALLATIONSAVSTÅND
+
+Inbyggnad av Jøtul I 320 FRL 
+mot brännbar vägg skyddas av 
+brandväggen
+
+Opps(cid:415) lling med halvisolerat loddre(cid:425)   røykrør
+- åpen konstruksjon/omramning
+
+Tak
+
+0
+0
+5
+
+0
+5
+8
+
+Brännbart material
+
+Brandmur  ((cid:415) ll  exempel  Jøtul  Firewall  50  mm), 
+110 mm mursten eller annat material med liknande 
+brandmotstånds- och isoleringsegenskaper
+
+Samtliga må(cid:425)  anges i mm
+Samtliga angivna avstånd är minimimå(cid:425) 
+* Avstånd (cid:415) ll brännbart golv
+
+11
+
+

@@ -1,0 +1,11 @@
+Archive:  output/e2e_prod_360/0160_innerv/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    50531  11-02-2026 16:39   kundguide.pdf
+    16152  11-02-2026 16:39   1_Situationsplan.pdf
+    15576  11-02-2026 16:39   2_Planritning.pdf
+    15724  11-02-2026 16:39   3_Fasadritning.pdf
+   537334  11-02-2026 16:39   4_Prestandadeklaration_eldstad.pdf
+     2779  11-02-2026 16:39   5_Kontrollplan.pdf
+---------                     -------
+   638096                     6 files

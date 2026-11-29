@@ -1,0 +1,1 @@
+Fortsätt session 459 där den slutade: läs output/spec/459_kontrollplan_firma_bock_rivningstext.md och output/korningar/459/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

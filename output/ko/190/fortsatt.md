@@ -1,0 +1,1 @@
+Fortsätt session 190 där du slutade. Läs om /Users/max/StartKlart/output/spec/190_deploy_189.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om GI redan är gjord), och rapportera under GH, GI, GJ, GK, GL, GM.

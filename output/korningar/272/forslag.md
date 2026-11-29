@@ -1,0 +1,3 @@
+Lägg Leaflet lokalt under `static/vendor/leaflet/` — Playwright-sessionen blockerar unpkg.com (`ERR_BLOCKED_BY_CLIENT.Inspector`), så kartbeteende kan i dag bara testas via mock. Lokal fallback skulle låta Playwright testa rå Leaflet-rendering.
+Lägg `#rv-map` + `#kb-map` i en gemensam Leaflet-helper (nu två nästan identiska `invalidateSize/fitBounds`-mönster) så att rätt fitBounds-ordning är svår att få fel i framtiden.
+Bevara iPhone 390x844-vyn som en reserverad testdimension i `tests/test_byggval_272.py`-stilen för framtida kartändringar — iPhone-specifika layoutproblem har nu återfunnits två gånger (267, 272).

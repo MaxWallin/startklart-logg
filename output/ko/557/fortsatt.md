@@ -1,0 +1,1 @@
+Fortsatt session 557 dar den slutade: las output/spec/557_natt_demoadress_playwright.md och output/korningar/557/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (ska vara natt/2026-11-18, aldrig main). Kor inte om det som redan ar klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

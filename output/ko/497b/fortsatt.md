@@ -1,0 +1,1 @@
+Fortsätt session 497b där den slutade: läs output/spec/497b_regelnamn_ur_kalla.md och output/korningar/497b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

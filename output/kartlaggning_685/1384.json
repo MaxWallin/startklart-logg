@@ -1,0 +1,111 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://kungsbacka.se/kommun-och-politik/diarium-och-arkiv/anslagstavla/kungorelser-om-lov-och-forhandsbesked/kungorelser/2026-11-03-bygglov-for-nybyggnad-av-enbostadshus-samt-eldstad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://kungsbacka.se/kommun-och-politik/diarium-och-arkiv/anslagstavla/kungorelser-om-lov-och-forhandsbesked/kungorelser/2026-11-03-bygglov-for-nybyggnad-av-enbostadshus-och-eldstad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://kungsbacka.se/kommun-och-politik/diarium-och-arkiv/anslagstavla/kungorelser-om-lov-och-forhandsbesked/kungorelser/2026-11-24-bygglov-for-nybyggnad-av-enbostadshus-carport-och-eldstad-samt-bygglovsbefriad-tillbyggnad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://kungsbacka.se/kommun-och-politik/diarium-och-arkiv/anslagstavla/kungorelser-om-lov-och-forhandsbesked/kungorelser/2026-11-25-bygglov-for-nybyggnad-av-enbostadshus-mur-eldstad-och-andrad-markutformning"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "En planritning visar själva byggnaden uppifrån.",
+      "rubrik": "En planritning visar själva byggnaden uppifrån.",
+      "url": ""
+    },
+    {
+      "citat": "Det här gäller för planritningen:",
+      "rubrik": "Det här gäller för planritningen:",
+      "url": ""
+    },
+    {
+      "citat": "Planritningen ska vara i skala 1:100.",
+      "rubrik": "Planritningen ska vara i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Planritningen ska visa skalangivelse och skalstock (ett måttsatt skalstreck som visar skalan).",
+      "rubrik": "Planritningen ska visa skalangivelse och skalstock (ett måttsatt skalstreck som ",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning – om det är en ny rökkanal",
+      "rubrik": "Fasadritning – om det är en ny rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna är till för att visa var skorstenen ska placeras och att visa att den är tillräckligt hög.",
+      "rubrik": "Fasadritningarna är till för att visa var skorstenen ska placeras och att visa a",
+      "url": ""
+    },
+    {
+      "citat": "Det här gäller för fasadritningen:",
+      "rubrik": "Det här gäller för fasadritningen:",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar ska vara i skala 1:100 och visa byggnaden från alla berörda väderstreck. Väderstrecken ska finnas med vid sin respektive fasad.",
+      "rubrik": "Fasadritningar ska vara i skala 1:100 och visa byggnaden från alla berörda väder",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna behöver inte vara måttsatta, men det ska finnas skalangivelse och skalstock (ett måttsatt skalstreck som visar skalan).",
+      "rubrik": "Fasadritningarna behöver inte vara måttsatta, men det ska finnas skalangivelse o",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklarationen ska finnas hos återförsäljare och är en förutsättning för att produkten ska få CE-märkas och säljas.",
+      "rubrik": "Prestandadeklarationen ska finnas hos återförsäljare och är en förutsättning för",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan",
+      "rubrik": "Förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan beskriver de kontroller som ska göras och vem eller vilka som ska utföra kontrollen. Den behövs för att det som du förändrar, tar bort eller bygger till ska vara säkert och följa samhä",
+      "rubrik": "En kontrollplan beskriver de kontroller som ska göras och vem eller vilka som sk",
+      "url": ""
+    },
+    {
+      "citat": "I förslaget till kontrollplanen ska det stå",
+      "rubrik": "I förslaget till kontrollplanen ska det stå",
+      "url": ""
+    },
+    {
+      "citat": "Blankett och exempel på kontrollplaner",
+      "rubrik": "Blankett och exempel på kontrollplaner",
+      "url": "https://kungsbacka.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/kontrollplan"
+    }
+  ],
+  "eldstad_url": "https://kungsbacka.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/eldstad-eller-braskamin",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1384",
+  "metod": "sitemap",
+  "namn": "Kungsbacka",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "kungsbacka",
+  "webb": "https://www.kungsbacka.se/",
+  "webb_titel": "Kungsbacka kommun"
+}

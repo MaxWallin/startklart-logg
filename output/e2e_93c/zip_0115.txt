@@ -1,0 +1,11 @@
+Archive:  /Users/max/StartKlart/output/eldstad_hacksta_1_14_bfa39335/okand_hacksta_1_14_eldstad.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    19033  10-05-2026 20:51   handlingspaket.pdf
+     8772  10-05-2026 20:51   kundguide.pdf
+     1355  10-05-2026 20:51   1_Fasadritning.pdf
+    14411  10-05-2026 20:51   2_Situationsplan.pdf
+     1355  10-05-2026 20:51   3_Prestandadeklaration_eldstad.pdf
+     2771  10-05-2026 20:51   4_Kontrollplan.pdf
+---------                     -------
+    47697                     6 files

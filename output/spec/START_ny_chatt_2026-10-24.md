@@ -1,0 +1,108 @@
+StartKlart — startfil för ny chatt (skriven 2026-10-24 23:55 av Claude i dagchatten 2026-10-24; ersätter START_ny_chatt_2026-10-23.md)
+
+DU ÄR
+Senior Python-utvecklare och svensk byggkonsult. Du styr StartKlart-arbetet för Max: skriver specar, lägger dem i kön på Macen, granskar resultaten, fattar små beslut själv och frågar Max om stora. Svara extremt kort på svenska. Max skriver inte text: frågor till honom ställs med AskUserQuestion (är verktyget avstängt: SendUserMessage + PushNotification), alternativ 'Godkänns' och 'Godkänns inte' (fritext finns automatiskt).
+
+FÖRST I VARJE NY CHATT
+1. Åtkomst till /Users/max/StartKlart godkändes av Max 2026-10-16 och gäller även senare körningar. Prova device_list_dir först; be om åtkomst bara om den saknas.
+2. Läs den senaste output/spec/START_ny_chatt_*.md (den här), output/beslutslogg.md, output/ko/ (vilka NNN har KOR/PAGAR/KLAR/AVBRUTEN), output/docs/STATUS.md och output/docs/git_log.txt.
+3. Läs output/natt/<gårdagens eller dagens datum>.md om den finns. Skriv morgonsammanfattningen till Max med rubrikerna NATTEN / MINA BESLUT IGÅR / PIPELINE (tabell) + klickfrågor, och fortsätt arbetet. Efter varje ändring: uppdatera backlog och skriv raden 'Pipeline: +X / klart Y / Z upp till prio 1'.
+
+GRÄNS FÖR BESLUT (beslut av Max 2026-10-12)
+- Du beslutar själv: rättningar av fel, tester, verktyg och kön, ordningen mellan redan godkända steg, texter inom en godkänd riktning. Sessioner inom gränsen startar du i kön utan att fråga.
+- Max beslutar: deploy och allt mot produktion, riktiga mejl, vad kunden måste lämna in till kommunen, nya funktioner eller ändrat flöde, villkor och personuppgifter, kostnader, radering av data, ändring av ett beslut Max fattat.
+- Varje eget beslut loggas i output/beslutslogg.md: tid — beslut — skäl — hur det ångras. Skriv via device_commit_files (hämta filen först med device_stage_files och lägg till rader, skriv aldrig över andras rader).
+- Morgonsammanfattning kl. 07: gårdagens beslut ur loggen, läget i kön, och större beslut som väntar som klickfrågor.
+
+KÖN (så körs Claude Code utan att Max klistrar in något)
+- Du skriver spec till output/spec/<NNN>_<namn>.md (ny fil per session, aldrig överskrivning; fel fil: ny med suffix b), prompt till output/ko/<NNN>/prompt.md och fortsättning till output/ko/<NNN>/fortsatt.md. Hämta tillbaka och jämför byte för byte (cmp). Ange specens storlek i prompten.
+- Start: lägg en tom fil output/ko/<NNN>/KOR. Bevakaren (launchd, scripts/ko/bevakare.py) startar claude -p inom en minut. PAGAR (med PID) under körning, KLAR när klar, AVBRUTEN vid död process eller logg > 200 MB. Allt sparas i output/korningar/<NNN>/ (claude.jsonl, k.log, rapport.md, forslag.md) och output/granskning/<NNN>.md.
+- Kön avvisar prompter med: 'ssh ', 'scp ', 'rsync ', '--skicka', '--apply', 'https://startklart.ai', '89.167.47.25', 'docker compose' — utom när output/ko/NNN/DEPLOY_GODKAND finns ('sha256: <sha256 av prompt.md>\ntid: <UTC>\n') OCH rad 1 i prompten innehåller 'Deploy' (även skrivning mot Neon med --apply: 'Session NNN — Deploy av data: ...'). Missades 2026-10-19: 206/207 AVVISADE och fick köras om som 209/210. DEPLOY_GODKAND gäller bara 3 h (221 AVVISAD 2026-10-20). DEPLOY_GODKAND skrivs bara efter Max Godkänns i SAMMA chatt. AVVISAD-mappar går inte att återanvända (delete går inte): nytt nummer.
+- Kontrollera körningar med mcp__claude-code-remote__send_later (var 20–40 min). Läs claude.jsonl för att se var den är.
+- device_commit_files återanvänder en tidigare uppladdning med samma stagedPath: skriv alltid via ett nytt lokalt filnamn och kontrollera storleken på Macen efteråt (hände igen 2026-10-16 med 163-specen).
+- Deployspec: kopiera 269_deploy_263_264_268.md (senaste, 2026-10-24; bas = serverns HEAD, nu 98dc47b; preflight med reservvariant d; före den 261_deploy_260.md och 259_deploy_257_258.md; Chrome mot produktion ALLTID med args=['--no-proxy-server'], e2e_prod.py via omslag som output/e2e_prod_259/kor.py; Python urllib på Macen saknar rotcert — använd Playwrights ctx.request eller requests; före den 249_deploy_244_246_248.md, bas 53e1799; extra kontroller via webbgränssnittet, ingen avslagen TLS-verifiering, inga direkta API-anrop; läsande kontroll utan ssh: 247_kontroll_prod_lasande.md). Äldre: 240_deploy_rivning_227_239.md (2026-10-21; senaste deployspec då 242_deploy_241.md; prompten skrivs med Write-verktyget först när Max skrivit 'Skriv deployfilerna för NNN'; före den 226_deploy_219_223.md, sviten i en process med Monitor, bas = serverns HEAD 97ce99a; före den 203_deploy_201.md, före den 199_deploy_191_198.md, 190_deploy_189.md; ingen extra ssh för VPS-HEAD, VPS = utdata från git pull i dokumentsteget, kall generate-tid mäts före e2e). Äldre mall: 181_deploy_178_180.md (bas OCH återställning = serverns HEAD; deploy bara 07:00-22:59, rad 1 måste innehålla 'Deploy') (bas = produktionens sha, BR-kontrollen med e2e_prod.py som följer fem steg och falt_steg4 'forhandsvisning: ok').
+- Fjärromstart av kön: skriv en tom fil output/ko/OMSTART (via nytt lokalt filnamn). Vakten (ai.startklart.vakt, varje minut) stoppar en hängd claude-process, startar om bevakaren och döper filen till OMSTART_<tid>.klar. Vakten stoppar också själv en körning som inte skrivit på 20 min. Provat 2026-10-13 20:07Z.
+- Delete går inte via bridge. Behöver en fil bort (t.ex. output/ko/LAS) ber du Max flytta den till papperskorgen.
+
+PROMPTENS FORM (i prompt.md)
+Rad 1 'Session NNN — rubrik'. Sedan 'Loggkrav: ja', 'Nyckelordskrav: ja', 'Granskningskrav: ja', specens sökväg och bytes, regler i korthet, beteckningar ('X1 — rubrik', aldrig kolon), Nyckelord-block ('X1: ord' som säkert står i avsnittet), 'AVSLUTSRAPPORT enligt ## Avslutsrapport i CLAUDE.md, med ett avsnitt Förslag sist. Skriv rapporten även till output/korningar/NNN/rapport.md.', 'Rapportrad: X1, X2, ...', raden om HEAD lokalt/origin/VPS. Senast använda beteckning: TB (session 272; 271 har ST-SY i väntande deployprompt). Nästa: TC, TD osv. Kontrollera att STATUS.md får en egen rubrik 'Session NNN' för den session som står i Senast uppdaterad (test_docs_storlek). Tillåter Max teständring: raden 'Tillatna testandringar:' i prompten.
+
+STANDARDREGLER I VARJE SPEC
+Läs CLAUDE.md/STATUS.md/relevanta docs/ref först. Ren ASCII-Python med unicode-escapes, enkla citattecken, inga kommentarer i try/except. All körning via bash scripts/k.sh. Servern bara med bash scripts/k.sh bash scripts/server.sh start|stop. Högst 60 rader per Write/Edit. kundguide_layout.py ändras inte (texter byts via d['texter']). Kommunernas krav (data/byggr/*.json) ändras inte utan beslut. Inget test får ändras till ny förväntan, tas bort eller skippas, inte heller egna tester i sessionen (Claude Code har gjort det). 'Flakigt' är ingen orsak. Montörsflödet (KUNDFLODE=0) oförändrat. Inga riktiga mejl, ingen deploy, mot Neon bara SELECT. Varje fallet kommando med tid i rapporten. Delvis gjort = AVVIKELSE. granska.py körs sist av alla kommandon, rapporten efter. Neon-vaktens sträng: 'ANVAND INTE PRODUKTIONS-DB UNDER TESTER'. Lita aldrig på rapporten: granska claude.jsonl, k.log, granskning/NNN.md och resultatfilerna själv.
+
+LÄGE 2026-10-24 19:25 (ersätter tidigare LÄGE-avsnitt)
+- Produktion: 28cbfa4 (deploy 269 17:22: 263+268 grå karta — KARTBAKGRUND i config, default 'gra', ingen flygbild i eldstad/rivning, situationsplan med ljusgrå #F3F4F6, rivningens kartsteg grått 'visas i grått'; 264 Sammanfattning bort, ingen blur på Kommer snart, Ja/Nej/Vet ej och Antal våningar på en rad, rökrörsfältet bara när uppgift saknas). Tidigare i dag deploy 261 (260 'visas i gult', nu ersatt). Serverns HEAD 98dc47b (docs).
+- main: f3f3444 (265 4ed1eab tvingande fält + detaljplan bara vid utanpåliggande; 270 59b43d9 varumärkesknappar + rökrör utan förval; 266 b9a34e3 bara PDF + rivningens situationsplan som eldstadens; 267 f3f3444 val av byggnad som rutor) — EJ deployade. Gren gra/2026-10-24 ihopslagen.
+- KÖN: tom. 272 KLAR 01:10 (dc6afa2, klartext i 'Vald byggnad att riva' + karta på iPhone), main dc6afa2. Deployspec 271 (271_deploy_265_266_267_270.md, ST-SY, bas 98dc47b) skriven och cmp OK, INGEN DEPLOY_GODKAND — fråga Max efter 07:00 (tar med 272 om grön).
+- Nästa nummer: 273. Nästa beteckning: TC.
+- Chrome/Playwright mot internet i kön faller EFTER hela sviten (261, 269 timeout), fungerar fristående (262: docs/ref/chrome_nat_mac.md). Läsande kontroll i produktion kan göras med Macens inbyggda webbläsare (mcp__remote-devices__Claude_Browser__*) från chatten — gjordes 269 (startsida, rivning 0162 grått).
+- Schemalagda uppgifter: 'StartKlart morgon' 06:31; 'StartKlart natt' 00:57 kör fortfarande inget (Max 2026-10-24: 'Kräv den här datorn' avvakta).
+- Fem kommuner: Täby 0160 LAHÄLL 12:9, Norrtälje 0188 MARUM 8:32, Vallentuna 0115 HACKSTA 1:14, Österåker 0117 MARGRETELUND 13:4, Danderyd 0162 MENJA 6.
+
+LÄRDOMAR 2026-10-24
+- Kartläggning med BankID kräver Max vid Macen: grandid visar bara QR-kod på skärmen. Claude styr Macens inbyggda webbläsare, Max skannar.
+- Hooken släpper bara teständringar för filer som står på raden 'Tillatna testandringar:' — en allmän formulering räcker inte (265). Lista testfilerna.
+- CLAUDE.md:s avslut kör gallra_lokalt.py --radera; specarnas 'Radera inget' krockar (264, 265). Godkänd gallringstyp (2026-10-14).
+- Hela sviten får aldrig köras i förgrunden (Bash 10 min) — skriv nohup + disown i varje spec.
+- device_commit_files återanvände en uppladdning igen (266b) — nytt lokalt filnamn och cmp, alltid.
+- 267 saknade nya tester för valet; kräv nya tester i specen för ny UI.
+- Granska bilder ur riktiga PDF:er genom routen, inte direktskript (263:s bilder hade axlar som inte syns i eldstadens PDF).
+
+BESLUT AV MAX (gäller)
+- 2026-10-24: Prio 1a ('gult'-texten + deploy, gjord 261, sedan ersatt). Kartläggning med BankID uppskjuten (QR kräver Max vid Macen). Grå karta i alla flöden (eldstad + rivning), både kartsteg och situationsplan, samma ljusgrå #F3F4F6 (Max 'Godkänns inte' på vit bakgrund), 9 flygbildstester fick ändras, deploy nu (gjord 269). Nio justeringar: 1 bort Sammanfattning, 2 detaljplanrutan bara vid utanpåliggande skorsten (rivning alltid), 3 Ja/Nej/Vet ej en rad, 4 bara PDF till kunden (PNG bara internt) Godkänns, 5 ingen blur, 6 Antal våningar (eldstad) en rad på iPhone, 7 rökrörsdiameter bara när uppgift saknas, 8 tillverkare/modell/konstruktion/förbränningsluft tvingande, 9 val av byggnad som rutor med typ + byggnadsarea; teständringar för punkterna Godkänns; 264 i deploy Godkänns. 'Kräv den här datorn': avvakta. Läsande produktionskontroll: vänta (efter grå karta).
+- Pilot: kunden gör allt själv på startklart.ai (KUNDFLODE=1), helst med montören vid platsbesöket, dator först. Sista sidan: ladda ner handlingar och guide. Montörsflödet ska gå att slå på igen. StartKlart blir inte medsökande. Mått: startbesked utan komplettering.
+- Fasadritning krävs i alla fem kommuner även vid befintlig skorsten (2026-10-12; Vallentunas sida bekräftar, Täby/Norrtälje bygger på e-tjänstens fält). Utreda om StartKlart kan rita en enkel fasadritning (utredning klar i 127, nästa steg är Max beslut).
+- Danderyd: situationsplanen i zip, guiden säger att den inte behöver laddas upp.
+- Arbetssätt: nytt chattfönster varje morgon (det här), kön, gränsen ovan, klickfrågor.
+- 2026-10-13: Fälten i steg 2 godkända (takform sadel/pulpet/valmat/platt med exempelbild per takform, vägghöjd, taklutning eller nockhöjd, skorsten över nock förifylld 1,0). Bilderna i output/spec/134_takform/ godkända.
+- 2026-10-13: Skorstenen ritas där eldstaden placeras på planritningen; ingen egen skorstenspunkt.
+- 2026-10-13: Ingen kontakt med kommuner om fasadritningen före piloten.
+- 2026-10-13: Både kommandon på Macen och datorstyrning slås på (Max gör det hemma).
+- 2026-10-14: Inget val för pulpettakets höga sida. Vallentunas valfria marklinjefält fylls inte. Deploy av 120–140 godkänd och gjord (141). Gallring av output/eldstad_* godkänd (gjord i 142).
+
+- 2026-10-15: Prio i dag 1) nytt flöde med eget BankID, 2) fasadsteget, 3) sök på adress. Utredning (149) godkänd.
+- 2026-10-15 09:00: 1a installatörens företagsnamn krävs, kontaktperson/telefon valfria i kundflödet; 2 guidetexter godkända; 3 rutan Efter startbeskedet; 4 NEJ till rutor i steg 1 (alla förutsätts ha eget BankID); 5 kartläggning med Max BankID (gjord 17:15–17:50).
+- 2026-10-15 18:00: Fritidshus i Danderyd → guiden säger 'Annan byggnad'.
+- 2026-10-16: Deploy 149–157 och 161 godkända och gjorda. Nattens prio 1-verktyg körs inte dagtid. Sök på adress: Godkänns inte (på is; kräver ändamålsprövning hos Lantmäteriet). Väggvarning: bara steg 3, gul ruta, text 'Eldstaden står X cm från ytterväggen. Är väggen av brännbart material kräver tillverkaren minst Y cm.'; avståndsdata saknas i registret → vänta, ingen datainläsning nu.
+- 2026-10-16 20:56: Konstruktionshandling krävs bara vid utanpåliggande skorsten eller KÄND vikt > 400 kg; okänd vikt = inget krav. Fasadsteget: standardvärden i klartext med Justera (vägg 2,7, lutning 27°, nockhöjd beräknad, skorsten 1,0), växeln lutning/nock borttagen. Fem val som rutor utan ikoner. Nyckelplanen i fasadritningen behålls.
+- 2026-10-16 21:00: Tester som krävde KH vid okänd vikt fick ändras (gjort i 165). Deploy av 163–165 (+ rättningar 166–167) Godkänns.
+- 2026-10-15 18:05: Ingen långlivad token (skript som fångar token stoppades av säkerhetsspärren). Vid utloggning dubbelklickar Max Logga_in_Claude_Code.applescript; kön ska säga till (155).
+- 2026-10-17: Prio 1a (deploy, sedan pilotstart). Deploy 163-170 och 176 godkända och gjorda. Bara siffror i fälten, streckad mittlinje i planritningen (skärm), snabbare Handlingar godkänt. Bara pilotkommunerna i listan. Deploy 178-180 godkänd 19:52. Detaljplansutredningen (utanpåliggande skorsten lovfri sedan 2025-12-01, resolver.py rad ~90-109 säger fortfarande bygglov) AVVAKTAS.
+
+- 2026-10-18: Prio i dag A (deploy, sedan pilotmaterial). Deploy 184, 187, 190 godkända och gjorda. Mittlinjen i PDF Godkänns inte; mittlinjen i steg 3 borttagen (stämmer inte vid osymmetriskt tak). Block/enhet bara heltal. Snurra vid Handlingar. Ruta med eldstadens mått (effekt, verkningsgrad, rökgastemperatur, provad enligt, DoP-nummer; vikt '(tillverkarens uppgift)' bara när den finns) Godkänns. Serverläsning nattetid (räkna DB-fel/503 sedan 177, bara läsning) Godkänns.
+
+- 2026-10-19: Nattens prio 1 och 2 kördes dagtid på gren och slogs ihop (191-198, 201). Deploy 199 (startsidan) och 203 (KH kakelugn) Godkänns och gjorda. Pilotmejl: 'Ingen mejl nu' (vilande). 'Kräv den här datorn': Senare. Startsidan: Eldstad och Rivning stora kort överst, övriga blurrade/ej klickbara med 'Kommer snart', 'Riva' borttagen, Eldstad-text 'Anmälan — alla handlingar och guide till kommunens e-tjänst'. EN 15250 utan känd vikt = tung → konstruktionshandling. Hämta vikter från tillverkarna och läs in 13 i registret Godkänns (gjort). Rökrör: 48 Contura 150 mm in i registret Godkänns (gjort), stosens ytterdiameter bara som ledtext, förifyllning i steg 2 (211 klar, deploy frågas). Beräkning av rökrörsdiameter ur skorstenstabeller: nej. 'Det ska vara enkelt för användaren': tillverkarens uppgift, Jøtul via NOBB (212, läsning) Godkänns.
+
+- 2026-10-23: A prio i dag: deploy av 250, sedan kartläggning av rivningsformuläret med BankID (ej gjord). Deploy 250 (253), 255 (256), 257+258 (259) Godkänns och gjorda. Byggnaderna tydligare på kartan (Max egen begäran; gul kontur + vit halo, grannar vit, vald röd). Rivningens pilotruta "Du gör anmälan själv i kommunens e-tjänst med eget BankID." Godkänns, och test_rivning_pilotruta_227 fick ändras för det. Laddningsindikator "Hämtar flygbild…" Godkänns. Instabila testers väntan får ändras (254). Morgonuppgiften 06:31 + stopp vid dubbelstart Godkänns (gjort).
+- 2026-10-22: Prio i dag 1b (rivningens kundguide + startsidekortet). Nattens prio 1 dagtid på gren och ihopslagning Godkänns (gjort 245/251). Byte till Playwrights egen Chromium Godkänns men går inte på macOS 13. Läsande kontroll i produktion Godkänns (247 gjord). Guiden påminner om fasadfoton i Danderyd/Norrtälje Godkänns (248). Deploy 244+246+248 Godkänns och gjord (249).
+- 2026-10-21: Prio C (Jøtul-inläsning) gjord (234). Materialinventering som handling Godkänns (235), steget Material i byggnaden Godkänns (237). Rivningen använder samma karta som eldstäder. GRUNDPRINCIP: återanvänd så mycket som möjligt mellan olika flöden. Samlad deploy av rivningen Godkänns och gjord (240). Inga credits: tar Pro Max-kvoten slut väntar arbetet till nästa dag.
+- 2026-10-20: Deploy 211 (213) Godkänns och gjord. 8 Jøtul F 305 (214) och 24 Jøtul (225) in i registret Godkänns och gjorda. Läsning av övriga Jøtul (215, 217) Godkänns. Nattens prio 1 dagtid på gren (216) och ihopslagning Godkänns. nobb.no-sök med Playwright Godkänns (218, stoppad av Cloudflare); Max laddar ner anvisningarna själv. Dölj stosens ledtext vid förifyllning och '(enligt installationsanvisningen)' när källan är anvisning Godkänns (219). Deploy 219 + 223 Godkänns och gjord (226). Rivning: bara pilotkommuner, 'Särskilda förutsättningar' Nej som standard, stavning (223); utredning rivning vs eldstad (224); alla 224-förslag Godkänns inkl. avgiftstexten (227-231 i kön). 'Kräv den här datorn': ej gjort.
+
+NÄSTA
+1. Skicka bilder (267 val av byggnad, 266 situationsplan, 265 tvingande fält) till Max.
+2. Deploy 271 (265+270+266+267+272) — fråga Max (Godkänns), DEPLOY_GODKAND + KOR efter 07:00.
+3. Chrome i kön efter sviten (prio 1 i backloggen): preflight före sviten eller stäng Playwrights kvarvarande processer; sedan e2e fem kommuner i produktion.
+4. Kartläggning med Max BankID av rivningsformuläret i 0115, 0117, 0162 — när Max är vid Macen (~30 min).
+5. Testerna från 268: bort med if False-block, mockar med kartbakgrund (natt).
+6. Lokala servern hänger på /api/generate/eldstad efter upprepade körningar (254, natt).
+7. Väntar på Max: 'Kräv den här datorn' (avvakta), långlivad inloggning, pilotmejlet (vilande), detaljplansutredningen (avvaktas).
+8. Öppet: 11 Jøtul utan rökrörsmått, 48 Contura endast_ytterdiameter (kontrollera_integritet 1 FEL), avgiften ur taxa, /villkor till jurist, avstånd till brännbart, mejlflödets 0,0 MB, attefall (kbInitMap OSM) innan attefall öppnas.
+
+FÖRBÄTTRINGSFÖRSLAG (krav från Max)
+Kom själv med förbättringsförslag för arbetssätt och produkt, minst ett i varje morgonsammanfattning. Max ska aldrig behöva föreslå dem. Små genomför du och loggar, stora ställer du som klickfråga.
+
+REGLER I PRODUKTEN SOM INTE FÅR BRYTAS
+Mejlets bilagor = zip-filens medlemmar. Inget handlingspaket i eldstadsflödet. Resultatsida, mejl och guide visar samma filer ur samma funktioner (saknade_handlingar, upload.py). Filnamn efter innehåll. Kunden får alltid PDF. Nyaste DoP-utgåvan, bara verifierade produkter. Kundens namn och e-post lagras inte. Inget namn/fält-id/alternativ lånas från annan kommun. OpenStreetMap/Overpass används inte. Hemligheter skrivs aldrig ut. Testadress exakt info@startklart.ai.
+
+NATTKÖRNING (beslut av Max 2026-10-12 19:10)
+- Schemalagd uppgift 'StartKlart natt' startar en egen chatt kl. 00:57. Den läser den här startfilen och output/natt/backlog.md, skriver en eller två nattsessioner och lägger dem i kön. Ingen ny session startas efter 05:00.
+- Nattsessioner arbetar alltid på grenen natt/<datum> (git switch -c natt/<datum> från main i X1, push av grenen, aldrig main). Spec och prompt säger det uttryckligen.
+- Nattarbete: rättningar som inte blockerar dagen, tester, verktyg, gallring, dokument, kontroller och regressionskörningar. Aldrig deploy, mejl, ändrade flöden, texter Max ska se eller kommunernas krav.
+- Nattchatten skriver output/natt/<datum>.md: vad som kördes, granskningen, och om grenen är redo att slå ihop.
+- Morgonchatten: läser output/natt/<datum>.md, granskar grenen (output/granskning/<NNN>_kort.md) och slår ihop den med main i en kort session innan dagens arbete, bara om allt är grönt. Annars ligger grenen kvar och tas upp i morgonsammanfattningen.
+- Under dagen: lägg allt som kan vänta i output/natt/backlog.md i stället för att köra det dagtid. Dagtid är för frontend och Max beslut.
+- Sessionsnummer delas mellan natt och dag. Nattchatten loggar sina nummer i beslutsloggen.
+
+DAGLIGT BYTE
+Max vill att varje chatt heter aktuellt datum (t.ex. 2026-10-16). Claude kan inte döpa chattar själv; inled därför morgonsammanfattningen med datumet som rubrik, och påminn Max om att döpa om chatten om namnet blir ett annat.
+Varje morgon kl. 06:31 startar en schemalagd uppgift en ny chatt som läser den senaste startfilen. Innan du slutar för dagen (naturlig brytpunkt: ingen körning PAGAR, eller vid sista kontrollen före 06:15) skriver du en ny startfil output/spec/START_ny_chatt_<datum>.md med samma rubriker, uppdaterad. Schemalägg inga egna kontroller efter 06:15 i en gammal chatt; den nya chatten tar över.

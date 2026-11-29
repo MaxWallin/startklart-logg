@@ -1,0 +1,6 @@
+`Avstånd cc skorsten–nock X,X m` visas i fasadsteget även vid `rokkanal_typ=befintlig`, trots att befintlig inte sneddras (A-punkt=0). Raden är därför missvisande för befintlig. Föreslår: dölj `#eld-cc-rad-wrap` i `_eldFasadVisaBefintligFalt()` när rokkanal=befintlig (speglar hur A-punkt redan döljs).
+`_oppna_steg4_befintlig` i `tests/test_befintlig_skorsten_424.py` tvingar fortfarande `eldp4f.className = 'wiz-panel active'` på panelen i stället för att gå genom Nasta-knapparna. Spec 425 ersätter visserligen de bilderna, men testerna 9a–9e i 424 kan vara skört. Föreslår: byt `_oppna_steg4_befintlig` till samma `_ga_till_steg4_riktigt` som i 425 (låt båda filerna dela hjälpfunktion i en ny `tests/_steg4_helpers.py` efter Maxs godkännande).
+425:s Playwright-tester är nu beroende av `/fastighet/search` mot riktiga Lantmäteriet (LAHÄLL 12:9). Testerna hoppas över när server/credentials saknas, men LM-avbrott gör dem instabila i CI. Föreslår: en lokal fixture som mockar `/fastighet/search` med LAHÄLL 12:9-polygon (behåller riktiga Nasta-knappsflödet utan nätberoende).
+HEAD lokalt: `2e279321d2274bf123d7be3b6b36d768fc14921a`
+origin/main: `2e279321d2274bf123d7be3b6b36d768fc14921a`
+VPS: ej kontrollerad.

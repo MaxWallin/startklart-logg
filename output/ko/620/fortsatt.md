@@ -1,0 +1,1 @@
+Fortsatt session 620 dar den slutade: las output/spec/620_grundprofil_nivaer.md och output/korningar/620/. Borja med git status och git branch --show-current; arbetet sker pa natt/2026-11-24, aldrig commit pa main. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

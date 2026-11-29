@@ -1,0 +1,146 @@
+Takfot 2,70 m
+Nock 4,92 m
+Skorstenens topp 3,73 m
+Skorstenen under nock 1,19 m (se not 1)
+24,5 m
+Skorsten 0,25 m
+Skorsten
+±0,00
++2,70
++4,92
+Eldstad
+Rökkanal (invändig, schematisk)
+FASAD MOT ÖSTER
+Långsida · Skala 1:100
+0
+1
+2
+3
+4
+5
+Skala 1:100 (0-5 m)
+ANMÄRKNINGAR
+Skorsten
+Skorstenen mynnar minst 1,0 m över
+taktäckningen (BFS 2024:7 4 kap.
+16 §). Höjden över nock följer
+tillverkarnas anvisningar (bl.a.
+Premodul, NVI).
+Krav i detta fall: minst 1,0 m
+över taktäckningen (fall 3).
+Avstånd cc skorsten–nock 8,45 m
+Streckad linje = invändig
+rökkanal, schematiskt ritad.
+Verklig dragning bestäms av
+installatören enligt tillverkarens
+monteringsanvisning.
+Not 1
+Skorstenen når inte nock (1,19 m
+under). Kravet i BFS 2024:7
+4 kap. 16 § (minst 1,0 m över
+taktäckningen) uppfylls: 1,0 m
+över taktäckningen.
+Allmänt
+Mått och höjder i meter. Höjder
+från färdig mark (±0,00).
+Byggnadens mått ur Lantmäteriets
+byggnadsdata; vägghöjd och
+taklutning angivna av sökanden.
+N
+Ö
+Nyckelplan
+StartKlart
+Ritad utifrån
+Lantmäteriets
+byggnadsdata och
+angivna mått.
+FASADRITNING
+Anmälan – installation av eldstad
+Fastighet
+Järven 3
+Kommun
+Lidingö stad
+Innehåll
+Långsida mot öster, nyckelplan
+Skala
+1:100 (A3)
+Datum
+2026-11-24
+Ritad av
+StartKlart
+Ritningsnummer
+F-01
+Blad
+1 / 2
+Status
+För anmälan
+
+Takfot 2,70 m
+Nock 4,92 m
+Skorstenens topp 3,73 m
+Skorstenen under nock 1,19 m (se not 1)
+Skorsten över takbeläggning 1,00 m
+16,9 m
+Avstånd cc skorsten–nock 8,45 m
+Skorsten 0,25 m
+Skorsten
+14,7°
+Eldstad
+Rökkanal (invändig, schematisk)
+FASAD MOT SÖDER
+Gavel · Skala 1:100
+0
+1
+2
+3
+4
+5
+Skala 1:100 (0-5 m)
+ANMÄRKNINGAR
+Skorsten
+Skorstenen mynnar minst 1,0 m över taktäckningen (BFS 2024:7 4 kap.
+16 §). Höjden över nock följer tillverkarnas anvisningar (bl.a.
+Premodul, NVI).
+Krav i detta fall: minst 1,0 m över taktäckningen (fall 3).
+Avstånd cc skorsten–nock 8,45 m
+Streckad linje = invändig rökkanal, schematiskt ritad. Verklig
+dragning bestäms av installatören enligt tillverkarens
+monteringsanvisning.
+Not 1
+Skorstenen når inte nock (1,19 m under). Kravet i BFS 2024:7
+4 kap. 16 § (minst 1,0 m över taktäckningen) uppfylls: 1,0 m över
+taktäckningen.
+Allmänt
+Mått och höjder i meter. Höjder från färdig mark (±0,00).
+Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och
+taklutning angivna av sökanden.
+Eldstad / skorsten
+N
+Planskiss 1:250
+Ö
+S
+StartKlart
+Ritad utifrån
+Lantmäteriets
+byggnadsdata och
+angivna mått.
+FASADRITNING
+Anmälan – installation av eldstad
+Fastighet
+Järven 3
+Kommun
+Lidingö stad
+Innehåll
+Gavel mot söder, planskiss
+Skala
+1:100 (A3)
+Datum
+2026-11-24
+Ritad av
+StartKlart
+Ritningsnummer
+F-02
+Blad
+2 / 2
+Status
+För anmälan

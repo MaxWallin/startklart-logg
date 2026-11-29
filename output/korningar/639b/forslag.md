@@ -1,0 +1,2 @@
+Lagg till en forhandscheck i specfiler som laser git log aadd9ec..HEAD och bekraftar att alla commits matchar specens motsner (t.ex. '638'/'docs:'), sa att ett sent 637-stopp fangas forre sessionen startar. Nytta: STOPP syns i promptgenereringen. Risk: ingen kand.
+Alternativt: tillat 'Skordare'-prefix for commits om Max vill att skordar-sessioner ska rida med pa ordinarie deploys. Nytta: farre stopp. Risk: spec blir mindre strikt.

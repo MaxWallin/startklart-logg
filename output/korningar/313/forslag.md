@@ -1,0 +1,3 @@
+Till session 314: en bakgrundsfarg skilld p\u00e5 ytterv\u00e4ggarnas spalt (dubbla linjer med fyllning) kan tydliggora att det \u00e4r en v\u00e4gg \u2014 nytta: handlaggare l\u00e4ser inte spalten som rum / risk: tar visuell plats pa redan sm\u00e5 villor.
+`startklart/generators/planritning_inomhus.py` har 7+ argument i generate-funktionerna; en dict-paramater `rum=dict(coords=..., namn=..., lage=...)` f\u00f6re V2-landning gor framtida UI-\u00e4ndringar enklare \u2014 nytta: enklare signatur / risk: tv\u00e5 st\u00e4llen att h\u00e5lla synkade.
+Spar en PNG-pixelkontroll av rumsnamnet i steg 3-tester (st\u00f6rre regressionsskydd \u00e4n filstorlek) \u2014 nytta: fangar att rumsnamnet forsvinner / risk: fler bilder i repot.

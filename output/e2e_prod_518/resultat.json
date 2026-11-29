@@ -1,0 +1,21 @@
+{
+  "nvi_modeller": [
+    "NVI 3000",
+    "NVI 3000 Combi"
+  ],
+  "nv3_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+  "nv3_has_dop": true,
+  "combi_has_dop": true,
+  "zip_rel": "eldstad_taby_lahall_12_9_d87cff4d/taby_lahall_12_9_eldstad.zip",
+  "zip_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Prestandadeklaration_skorsten.pdf",
+    "6_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "skorsten_sha256": "106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6",
+  "generate_tid_s": 4.300632068996492
+}

@@ -1,0 +1,44 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.taby.se/images/18.79db3ac019ae7c034f760/1791371818378/1.107-hagernas-skorsten2.webp"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Skorstenen placeras på fasad på byggnader som inte är en- och tvåbostadshus och vetter mot allmän plats",
+      "rubrik": "Skorstenen placeras på fasad på byggnader som inte är en- och tvåbostadshus och ",
+      "url": ""
+    },
+    {
+      "citat": "Planritning för samtliga plan som redovisar eldstadens placering och rökkanal",
+      "rubrik": "Planritning för samtliga plan som redovisar eldstadens placering och rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som redovisar skorsten",
+      "rubrik": "Fasadritning som redovisar skorsten",
+      "url": ""
+    },
+    {
+      "citat": "Produktblad/specifikation för eldstaden",
+      "rubrik": "Produktblad/specifikation för eldstaden",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.taby.se/bygga-bo-och-miljo/bygga-riva-och-forandra/behover-jag-bygglov/eldstad-kamin-och-skorsten",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0160",
+  "metod": "sitemap",
+  "namn": "Täby",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "taby",
+  "webb": "https://www.taby.se/",
+  "webb_titel": "Täby kommun"
+}

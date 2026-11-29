@@ -1,0 +1,3 @@
+Latta pa testspraket for `_RE_WRITES`-regexerna och faktorisera dem till samma `_samla_hits`-vag som den utokade sparren, sa att hela bash-sparren gar via ett enda tokenbaserat sakt. Fordel: en kalla for intent + fil; mindre risk for att nasta backlog-fall faller mellan tva kodvagar.
+Lagga till `python -c "open('<abs>/tests/...', 'w')"` i den utokade sparren (idag kravs relativ `tests/`-strang i citatet). Nytta: tacker inbyggda Python-skrivningar med absoluta sokvagar. Risk: fler falska positiva om `tests/`-liknande strangar forekommer i textdata.
+Lagga till `>&` och `|&` i `_SUBKMD_SEP` samt tacka `2>`/`&>` mot tests/. Nytta: fler redirect-former. Risk: liten, kraver fa testfall.

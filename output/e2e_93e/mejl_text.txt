@@ -1,0 +1,36 @@
+Hej Anna Andersson,
+
+Testfirma har tagit fram handlingarna för din anmälan om eldstad och skickar dem till dig via StartKlart.
+
+Öppna e-tjänsten: https://service.taby.se/TAB-BYGG-PBL
+
+== Så här gör du ==
+
+Steg 1 — Välj fastighet
+Din fastighet visas automatiskt när du loggat in. Klicka Nästa.
+
+Steg 2 — Peka ut byggnad på kartan
+Peka ut byggnaden/området på kartan. Klicka Nästa.
+
+Steg 3 — Välj åtgärd
+Välj åtgärd i listan (t.ex. Eldstad). Klicka Nästa.
+
+Steg 4 — Sökanderoll
+Välj Privatperson när frågan dyker upp (efter bilagesteget). Kontrollera e-post och telefon och klicka Nästa.
+
+Värdena du ska fylla i står i kundguide.pdf.
+
+== Bilagor ==
+  handlingspaket.pdf  --  Samlat handlingspaket (samlad fil)
+  kundguide.pdf  --  laddas inte upp i e-tjänsten
+  1_Situationsplan.pdf  --  ladda upp i: Situationsplan
+  2_Planritning.pdf
+  3_Prestandadeklaration_eldstad.pdf
+  4_Kontrollplan.pdf
+
+Har du frågor? Kontakta Testfirma.
+E-post: info@startklart.ai
+
+—
+Skickat av StartKlart på uppdrag av Testfirma.
+Integritetspolicy: https://startklart.ai/integritet

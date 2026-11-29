@@ -1,0 +1,3 @@
+`scripts/e2e_170.py` tar inte `--bas` — lägg till arg + env-skiftbart `BASE` i både `e2e_166.py` och `e2e_170.py` så mobilmätning kan göras direkt mot produktion i senare deploy-sessioner (idag krävdes monkey-patch). Nytta: enklare mobilbevis; risk: minimal, bara CLI-arg.
+`pdftotext` saknas i den lokala miljön; pypdf fick ersätta och ett steg föll onödigt. Antingen installera poppler eller byt skriptens standardverktyg till pypdf. Nytta: färre falska fall i granska.py; risk: liten (pypdf är redan dependency).
+`scripts/gallra_lokalt.py --radera` ingår i CLAUDE.md "Sessionens slut" men står inte i session 171:s DP-lista — överväg att alltid rulla med gallringen i deploy-sessioners DP, eller stryk kravet ur CLAUDE.md. Nytta: tydligare förväntningar; risk: ingen.

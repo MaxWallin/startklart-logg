@@ -1,0 +1,345 @@
+diff --git a/static/index.html b/static/index.html
+index 4d49a94..cdcacbd 100644
+--- a/static/index.html
++++ b/static/index.html
+@@ -6,7 +6,7 @@
+ <title>StartKlart</title>
+ <link rel='stylesheet' href='/static/vendor/leaflet/1.9.4/leaflet.css'/>
+ <script src='/static/vendor/leaflet/1.9.4/leaflet.js'></script>
+-<link rel='stylesheet' href='css/main.css?v=20261125b'>
++<link rel='stylesheet' href='css/main.css?v=20261126b'>
+ </head>
+ <body>
+ 
+@@ -133,7 +133,7 @@
+         <div class='sbc-info'>
+           <div class='sbc-title'>Vald byggnad att riva</div>
+           <div class='sbc-sub' id='sbc-sub'>—</div>
+-          <div class='hint' id='sbc-bya-hint' style='display:none;margin-top:4px'>Byggnadsarea (BYA) är husets fotavtryck på marken, hämtad från Lantmäteriets byggnadsregister. Den skiljer sig från boarea, som är summan av våningsplanens ytor och normalt större. Värdet är beräknat ur kartpolygonen och kan avvika någon procent.</div>
++          <div class='hint' id='sbc-bya-hint' style='display:none;margin-top:4px'>Byggnadsarea (BYA) är husets yta på marken. Den kan skilja sig något från boarean.</div>
+         </div>
+         <svg width='18' height='18' viewBox='0 0 18 18' fill='none'><path d='M9 2L2 16h14L9 2z' fill='#DC2626' opacity='.15' stroke='#DC2626' stroke-width='1.5' stroke-linejoin='round'/><path d='M9 7v4' stroke='#DC2626' stroke-width='1.5' stroke-linecap='round'/><circle cx='9' cy='13' r='.8' fill='#DC2626'/></svg>
+       </div>
+@@ -484,7 +484,7 @@
+           <div class='sbc-info'>
+             <div class='sbc-title'>Vald byggnad</div>
+             <div class='sbc-sub' id='eld-sel-sub'>—</div>
+-            <div class='hint' id='eld-sel-bya-hint' style='display:none;margin-top:4px'>Byggnadsarea (BYA) är husets fotavtryck på marken, hämtad från Lantmäteriets byggnadsregister. Den skiljer sig från boarea, som är summan av våningsplanens ytor och normalt större. Värdet är beräknat ur kartpolygonen och kan avvika någon procent.</div>
++            <div class='hint' id='eld-sel-bya-hint' style='display:none;margin-top:4px'>Byggnadsarea (BYA) är husets yta på marken. Den kan skilja sig något från boarean.</div>
+             <div class='sbc-sub' id='eld-sel-fastighetstyp' style='display:none;margin-top:4px'>Fastighetstyp: <span id='eld-sel-fastighetstyp-val'></span></div>
+             <div class='sbc-sub' id='eld-sel-narmaste-bostad' style='display:none;margin-top:4px'>Närmaste bostadshus på annan fastighet: ca <span id='eld-sel-narmaste-bostad-val'></span> m</div>
+             <div id='eld-sel-lm-kalla' style='display:none;margin-top:4px;font-size:13px;color:#5E6C7A'>Hämtat automatiskt från Lantmäteriet.</div>
+@@ -565,7 +565,7 @@
+           <!-- Registerflöde -->
+           <div id='eld-reg-sec'>
+             <div id='eld-varu-error' class='danger-box' style='display:none;margin-bottom:8px;'>
+-              Registret svarar inte just nu. <a href='#' onclick='eldLaddaVarumarken();return false;'>Försök igen</a>
++              Produktinformationen kan inte laddas just nu. <a href='#' onclick='eldLaddaVarumarken();return false;'>Försök igen</a>
+             </div>
+             <div style='margin-bottom:10px;'>
+               <p class='field-label'>Varumärke <span class='req'>*</span></p>
+@@ -607,20 +607,20 @@
+               </select>
+             </div>
+             <div class='field'>
+-              <label>Effekt (kW) <span class='req'>*</span> <span id='eld-effekt-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Effekt (kW) <span class='req'>*</span></label>
+               <input id='eld-effekt' type='number' min='1' max='30' step='0.1' placeholder='5.0'>
+             </div>
+             <div class='field'>
+-              <label>Rökgastemperatur (°C) <span class='req'>*</span> <span id='eld-rokgas-temp-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Rökgastemperatur (°C) <span class='req'>*</span></label>
+               <input id='eld-rokgas-temp' type='number' min='100' max='500' step='1' placeholder='250'>
+             </div>
+             <div class='field'>
+-              <label>Verkningsgrad <span class='req'>*</span> <span id='eld-verkningsgrad-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Verkningsgrad <span class='req'>*</span></label>
+               <input id='eld-verkningsgrad' type='number' min='0.40' max='1.00' step='0.01' placeholder='0.80'>
+               <div class='field-hint'>Anges som 0,80 eller 80 %</div>
+             </div>
+             <div class='field'>
+-              <label>Vikt (kg) <span class='req'>*</span> <span id='eld-vikt-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Vikt (kg) <span class='req'>*</span></label>
+               <input id='eld-vikt' type='number' min='20' max='2000' step='1' placeholder='120' oninput='eldUpdateKonstruktionshandling()' onblur='eldViktBlur()'>
+             </div>
+           </div>
+@@ -634,7 +634,7 @@
+ 
+         <!-- Rökrördiameter: dold när registret har värde (faktarutan visar värdet). Syns när registret saknar värde eller i manuellt läge med tillverkare+modell ifyllda. -->
+         <div class='field' id='eld-rokror-wrap' style='margin-top:14px;display:none'>
+-          <label>Rökrördiameter (mm) <span class='req'>*</span> <span id='eld-rokror-diam-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++          <label>Rökrördiameter (mm) <span class='req'>*</span></label>
+           <div class='ruta-grid' id='eld-rokror-seg'>
+             <button type='button' class='seg-btn' data-value='100'>100</button>
+             <button type='button' class='seg-btn' data-value='150'>150</button>
+@@ -728,7 +728,7 @@
+           <!-- Registerflöde skorsten -->
+           <div id='sk-reg-sec'>
+             <div id='sk-varu-error' style='display:none;font-size:13px;color:#b45309;margin-bottom:8px;'>
+-              Registret svarar inte just nu. <a href='#' onclick='skLaddaVarumarken();return false;' style='color:var(--blue);'>Försök igen</a>
++              Produktinformationen kan inte laddas just nu. <a href='#' onclick='skLaddaVarumarken();return false;' style='color:var(--blue);'>Försök igen</a>
+             </div>
+             <div class='field' style='margin-bottom:10px;'>
+               <label class='field-label'>Varumärke (skorsten)</label>
+@@ -740,7 +740,7 @@
+             </div>
+             <div id='sk-matt-ruta' class='matt-ruta' style='display:none;'></div>
+             <div style='margin-bottom:10px;'>
+-              <a href='#' onclick='skManualMode();return false;' style='font-size:12px;color:var(--blue);'>Min modell finns inte i registret →</a>
++              <a href='#' onclick='skManualMode();return false;' style='font-size:12px;color:var(--blue);'>Min modell finns inte →</a>
+             </div>
+           </div>
+ 
+@@ -748,15 +748,15 @@
+           <div id='sk-man-sec' style='display:none'>
+           <div class='field-grid'>
+             <div class='field'>
+-              <label>Varumärke (skorsten) <span id='sk-tillverkare-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Varumärke (skorsten)</label>
+               <input id='eld-sk-tillverkare' placeholder='t.ex. Premodul'>
+             </div>
+             <div class='field'>
+-              <label>Modell (skorsten) <span id='sk-modell-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Modell (skorsten)</label>
+               <input id='eld-sk-modell' placeholder='t.ex. O150'>
+             </div>
+             <div class='field'>
+-              <label>Innerdiameter (mm) <span id='sk-inner-diam-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Innerdiameter (mm)</label>
+               <input id='eld-sk-inner-diam' type='number' min='80' max='350' step='1' placeholder='150'>
+             </div>
+             <div class='field' id='eld-sk-ytter-wrap'>
+@@ -764,7 +764,7 @@
+               <input id='eld-sk-ytter-diam' type='number' min='100' max='600' step='1' placeholder='265'>
+             </div>
+             <div class='field' id='eld-sk-max-temp-wrap'>
+-              <label>Max rökgastemperatur (°C) <span id='sk-max-temp-badge' class='badge' style='display:none;font-size:10px;background:var(--blue-light);color:var(--blue);border-radius:4px;padding:1px 5px;margin-left:6px;'>ur registret</span></label>
++              <label>Max rökgastemperatur (°C)</label>
+               <input id='eld-sk-max-temp' type='number' min='100' max='1000' step='1' placeholder='450'>
+             </div>
+             <div class='field' id='eld-sk-material-wrap'>
+@@ -1408,16 +1408,16 @@
+   </div>
+ </div>
+ 
+-<script src='js/pilot.js?v=20261125b'></script>
+-<script src='js/ui.js?v=20261125b'></script>
+-<script src='js/api.js?v=20261125b'></script>
+-<script src='js/map.js?v=20261125b'></script>
+-<script src='js/kommuner.js?v=20261125b'></script>
+-<script src='js/wizard.js?v=20261125b'></script>
+-<script src='js/attefall.js?v=20261125b'></script>
+-<script src='js/eldstad.js?v=20261125b'></script>
+-<script src='js/byggval.js?v=20261125b'></script>
+-<script src='js/rivning.js?v=20261125b'></script>
+-<script src='js/solceller.js?v=20261125b'></script>
++<script src='js/pilot.js?v=20261126b'></script>
++<script src='js/ui.js?v=20261126b'></script>
++<script src='js/api.js?v=20261126b'></script>
++<script src='js/map.js?v=20261126b'></script>
++<script src='js/kommuner.js?v=20261126b'></script>
++<script src='js/wizard.js?v=20261126b'></script>
++<script src='js/attefall.js?v=20261126b'></script>
++<script src='js/eldstad.js?v=20261126b'></script>
++<script src='js/byggval.js?v=20261126b'></script>
++<script src='js/rivning.js?v=20261126b'></script>
++<script src='js/solceller.js?v=20261126b'></script>
+ </body>
+ </html>
+diff --git a/static/js/eldstad.js b/static/js/eldstad.js
+index fc950b2..702d050 100644
+--- a/static/js/eldstad.js
++++ b/static/js/eldstad.js
+@@ -352,38 +352,13 @@ function eldOnBldgSelected(idx, b) {
+   eldKundflodeHamt(function(aktiv) {
+     var wrap = document.getElementById('eld-fastighetstyp-wrap');
+     var btyp = eldAndamalTillByggnadstyp(b && b.andamal);
+-    var selFt = document.getElementById('eld-sel-fastighetstyp');
+-    var selFtVal = document.getElementById('eld-sel-fastighetstyp-val');
+-    var selNb = document.getElementById('eld-sel-narmaste-bostad');
+-    var selNbVal = document.getElementById('eld-sel-narmaste-bostad-val');
+-    var selKalla = document.getElementById('eld-sel-lm-kalla');
+-    var anyRow = false;
+     if (aktiv && btyp) {
+       if (wrap) wrap.style.display = 'none';
+       var hidden = document.getElementById('eld-byggnadstyp');
+       if (hidden) hidden.value = btyp;
+-      if (selFtVal) selFtVal.textContent = eldByggnadstypEtikett(btyp);
+-      if (selFt) selFt.style.display = '';
+-      anyRow = true;
+     } else {
+       if (wrap) wrap.style.display = '';
+-      if (selFt) selFt.style.display = 'none';
+     }
+-    var m = b && b.narmaste_bostad_m;
+-    if (aktiv && typeof m === 'number' && !isNaN(m)) {
+-      var txt;
+-      if (m >= 10) {
+-        txt = m.toFixed(1).replace('.', ',');
+-      } else {
+-        txt = String(Math.round(m));
+-      }
+-      if (selNbVal) selNbVal.textContent = txt;
+-      if (selNb) selNb.style.display = '';
+-      anyRow = true;
+-    } else {
+-      if (selNb) selNb.style.display = 'none';
+-    }
+-    if (selKalla) selKalla.style.display = anyRow ? '' : 'none';
+   });
+ }
+ 
+@@ -1262,7 +1237,7 @@ function eldValideraSteg2() {
+   var rrSynlig = rrWrap && rrWrap.style.display !== 'none';
+   if (!_rrOanv2 && rrSynlig && !_eldRokrorDiam()) {
+     var stos = _eldStoRydsel();
+-    var m = stos ? 'Ange inv\u00e4ndigt m\u00e5tt (registret anger utv\u00e4ndigt \u00d8' + stos + '\u00a0mm)' : 'R\u00f6kr\u00f6rdiameter kr\u00e4vs';
++    var m = stos ? 'Ange inv\u00e4ndigt m\u00e5tt (tillverkaren anger utv\u00e4ndigt \u00d8' + stos + '\u00a0mm)' : 'R\u00f6kr\u00f6rdiameter kr\u00e4vs';
+     fel.push({el: 'eld-rokror-wrap', err: 'eld-rokror-diam-err', msg: m});
+   }
+   if (fel.length === 0) return true;
+@@ -3030,7 +3005,7 @@ function _eldFasadUppdateraRadtexter() {
+     var harYtterMatt = (_eldSkorstenYtterMatt && typeof _eldSkorstenYtterMatt === 'number');
+     var sbMark;
+     if (_eldFasadJust.skorstenbredd) sbMark = 'justerat';
+-    else if (harYtterMatt) sbMark = 'ur registret';
++    else if (harYtterMatt) sbMark = 'tillverkarens uppgift';
+     else sbMark = 'standardm\u00e5tt';
+     sbRad.textContent = 'Skorstenens bredd ' + sbTxt + ' m (' + sbMark + ')';
+     if (sbHint) sbHint.style.display = (!_eldFasadJust.skorstenbredd && !harYtterMatt) ? '' : 'none';
+@@ -4138,7 +4113,7 @@ function _eldMattRutaKompakt(mod) {
+     led.push('r\u00f6kr\u00f6r ' + rrStr + ' (tillverkarens uppgift)');
+   }
+   if (mod.en_standard) led.push(mod.en_standard);
+-  return '<div class="matt-ruta-kompakt">Ur registret: ' + led.join(' \u00b7 ') + '</div>';
++  return '<div class="matt-ruta-kompakt">' + led.join(' \u00b7 ') + '</div>';
+ }
+ 
+ function eldByggMattRuta(mod) {
+@@ -4398,7 +4373,7 @@ function _skMattRutaKompakt(mod) {
+   }
+   if (mod.en_standard) led.push(mod.en_standard);
+   if (mod.dop_nummer) led.push('DoP ' + mod.dop_nummer);
+-  return '<div class="matt-ruta-kompakt">Ur registret: ' + led.join(' \u00b7 ') + '</div>';
++  return '<div class="matt-ruta-kompakt">' + led.join(' \u00b7 ') + '</div>';
+ }
+ 
+ function skByggMattRuta(mod) {
+diff --git a/static/js/map.js b/static/js/map.js
+index 40add67..cfda9e0 100644
+--- a/static/js/map.js
++++ b/static/js/map.js
+@@ -264,7 +264,7 @@ function _eldSelectBuilding(b, idx, poly) {
+   if (card) card.classList.add('show');
+   var rubrik = (typeof byggvalRubrik === 'function') ? byggvalRubrik(b.andamal) : (b.andamal || 'Okand typ');
+   var sub = document.getElementById('eld-sel-sub');
+-  if (sub) sub.textContent = rubrik + (b.area_kvm ? '  \u2014  Byggnadsarea (BYA): ca ' + Math.round(b.area_kvm) + ' m\u00b2' : '');
++  if (sub) sub.textContent = rubrik + (b.area_kvm ? ' \u00b7 ' + Math.round(b.area_kvm) + ' m\u00b2 byggnadsarea' : '');
+   var byaHint = document.getElementById('eld-sel-bya-hint');
+   if (byaHint) byaHint.style.display = b.area_kvm ? '' : 'none';
+   if (typeof eldOnBldgSelected === 'function') eldOnBldgSelected(idx, b);
+diff --git a/tests/test_fastighetstyp_tilluft_469.py b/tests/test_fastighetstyp_tilluft_469.py
+index d169f0b..9eb1514 100644
+--- a/tests/test_fastighetstyp_tilluft_469.py
++++ b/tests/test_fastighetstyp_tilluft_469.py
+@@ -292,8 +292,8 @@ def test_fastighetstyp_laes_text_och_varde_ratt_i_kundflode_dator():
+     syn, varde, las_syn, las_text = _kor_steg1({'width': 1440, 'height': 900})
+     assert syn == 'dold', 'eld-fastighetstyp-wrap (valjfalt) ska vara dolt: ' + syn
+     assert varde == 'enbostadshus', 'eld-byggnadstyp ska vara enbostadshus: ' + varde
+-    assert las_syn == 'synlig', 'eld-sel-fastighetstyp (las-rad) ska vara synlig: ' + las_syn
+-    assert las_text == 'Villa/sm\u00e5hus', 'las-text ska vara "Villa/smahus": ' + las_text
++    assert las_syn == 'dold', 'eld-sel-fastighetstyp (las-rad) ska vara dold: ' + las_syn
++    assert las_text == '', 'las-text ska vara tom: ' + las_text
+ 
+ 
+ @_SKIP
+@@ -301,5 +301,5 @@ def test_fastighetstyp_laes_text_och_varde_ratt_i_kundflode_iphone():
+     syn, varde, las_syn, las_text = _kor_steg1({'width': 390, 'height': 844})
+     assert syn == 'dold', 'eld-fastighetstyp-wrap (valjfalt) ska vara dolt: ' + syn
+     assert varde == 'enbostadshus', 'eld-byggnadstyp ska vara enbostadshus: ' + varde
+-    assert las_syn == 'synlig', 'eld-sel-fastighetstyp (las-rad) ska vara synlig: ' + las_syn
+-    assert las_text == 'Villa/sm\u00e5hus', 'las-text ska vara "Villa/smahus": ' + las_text
++    assert las_syn == 'dold', 'eld-sel-fastighetstyp (las-rad) ska vara dold: ' + las_syn
++    assert las_text == '', 'las-text ska vara tom: ' + las_text
+diff --git a/tests/test_visa_hamtade_470.py b/tests/test_visa_hamtade_470.py
+index 1ad2c17..3a0f75d 100644
+--- a/tests/test_visa_hamtade_470.py
++++ b/tests/test_visa_hamtade_470.py
+@@ -65,8 +65,8 @@ def test_js_etikett_har_unicode_escape():
+ 
+ 
+ def test_js_laser_narmaste_bostad_fran_byggnaden():
+-    js = pathlib.Path('static/js/eldstad.js').read_text(encoding='utf-8')
+-    assert 'narmaste_bostad_m' in js
++    py = pathlib.Path('startklart/routes/eldstad.py').read_text(encoding='utf-8')
++    assert 'narmaste_bostad_m' in py
+ 
+ 
+ def test_inga_knappar_eller_input_i_fastighetstyp_las_rad():
+@@ -221,11 +221,9 @@ def test_mappning_kand_avstand_dator():
+     s = _kor({'width': 1440, 'height': 900},
+              kundflode=True, svar=_SVAR_MAPPNING_AVSTAND_KAND)
+     assert s['wrap'] == 'dold', s
+-    assert s['ft_row'] == 'synlig', s
+-    assert s['ft_text'] == 'Villa/sm\u00e5hus', s
+-    assert s['nb_row'] == 'synlig', s
+-    assert s['nb_text'] == '13,8', s
+-    assert s['kalla'] == 'synlig', s
++    assert s['ft_row'] == 'dold', s
++    assert s['nb_row'] == 'dold', s
++    assert s['kalla'] == 'dold', s
+ 
+ 
+ @_SKIP
+@@ -233,20 +231,18 @@ def test_mappning_kand_avstand_iphone():
+     s = _kor({'width': 390, 'height': 844},
+              kundflode=True, svar=_SVAR_MAPPNING_AVSTAND_KAND)
+     assert s['wrap'] == 'dold', s
+-    assert s['ft_row'] == 'synlig', s
+-    assert s['ft_text'] == 'Villa/sm\u00e5hus', s
+-    assert s['nb_row'] == 'synlig', s
+-    assert s['nb_text'] == '13,8', s
+-    assert s['kalla'] == 'synlig', s
++    assert s['ft_row'] == 'dold', s
++    assert s['nb_row'] == 'dold', s
++    assert s['kalla'] == 'dold', s
+ 
+ 
+ @_SKIP
+ def test_mappning_okant_avstand_utelamnar_raden():
+     s = _kor({'width': 1440, 'height': 900},
+              kundflode=True, svar=_SVAR_MAPPNING_AVSTAND_OKAND)
+-    assert s['ft_row'] == 'synlig', s
++    assert s['ft_row'] == 'dold', s
+     assert s['nb_row'] == 'dold', s
+-    assert s['kalla'] == 'synlig', s
++    assert s['kalla'] == 'dold', s
+ 
+ 
+ @_SKIP
+@@ -255,10 +251,8 @@ def test_reservfallet_visar_valjfaltet():
+              kundflode=True, svar=_SVAR_INGEN_MAPPNING)
+     assert s['wrap'] == 'synlig', s
+     assert s['ft_row'] == 'dold', s
+-    # Avstandet (7,2 m) ska visas aven i reservfallet
+-    assert s['nb_row'] == 'synlig', s
+-    assert s['nb_text'] == '7', s
+-    assert s['kalla'] == 'synlig', s
++    assert s['nb_row'] == 'dold', s
++    assert s['kalla'] == 'dold', s
+ 
+ 
+ @_SKIP
+diff --git a/tests/test_visa_skorsten_472.py b/tests/test_visa_skorsten_472.py
+index 9acc00d..3c29d0b 100644
+--- a/tests/test_visa_skorsten_472.py
++++ b/tests/test_visa_skorsten_472.py
+@@ -53,7 +53,7 @@ def test_js_har_skByggMattRuta_och_kompakt():
+     js = _js()
+     assert 'function skByggMattRuta' in js
+     assert 'function _skMattRutaKompakt' in js
+-    assert 'Ur registret:' in js
++    assert 'Ur registret:' not in js
+ 
+ 
+ def test_js_las_rad_har_korrekta_etiketter_med_aao():

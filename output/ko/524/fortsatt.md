@@ -1,0 +1,1 @@
+Fortsätt session 524 där den slutade: läs output/spec/524_deploy_522.md och output/korningar/524/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om ADE redan gjort det — kontrollera k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsätt session 501d där den slutade: läs output/spec/501d_fasadritning_ram_och_nivatext.md och output/korningar/501d/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

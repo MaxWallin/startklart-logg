@@ -1,0 +1,3 @@
+Overvag en delad knapp "ersatt saknade handlingar" / "hoppa over material" direkt pa sista sidan — i dag maste anvandaren navigera tillbaka via "wizStep". Nytta: snabbare felratting. Risk: fler flodesvagar i wizarden.
+Overvag att `/api/generate/materialinventering` returnerar 400 i stallet for 422 nar `inventering` ar None, sa `r.ok`-vagen loggar tydligt att anvandaren hoppade. Nytta: enklare telemetri. Risk: tester som fangar 422 maste uppdateras.
+Overvag att losta ut arcname-tokens i gemensam modul (zip_handlingar.py), sa JS inte riskerar driva isar fran serverns `_RIVNING_PLAN`. Nytta: en kalla, en lista. Risk: byggsteg som genererar JS fran Python.

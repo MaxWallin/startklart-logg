@@ -1,0 +1,3 @@
+Flytta `_blockera_externa` till en fixture i `tests/conftest.py` sa alla Playwright-tester faller tillbaka pa `fulfill` istallet for `abort`; nagra browser-timeouts kvarstar nar `abort` lamnar handlern tidigt.
+Byt ut `unpkg.com/leaflet` i `static/*.html` mot en lokal kopia av Leaflet i `static/vendor/` sa forsta sidbladdningen ar hermetisk fran start — tar bort hela klassen av efter-sviten-fel pa en gang.
+Lagg till test i `tests/test_hook_rapport.py` som bevisar att Playwright-tester inte far hamta fran origo utanfor 127.0.0.1 (grep i `tests/` efter `unpkg.com`/`openstreetmap.org` utan omringande `page.route`/`r.abort`/`r.fulfill`).

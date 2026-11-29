@@ -1,0 +1,2 @@
+Overvag att i framtida sessioner lagga till `narmaste_bostad_m` i LM-datat for `off_property`-byggnader ocksa, sa att las-raden fungerar aven nar eldstaden hamnar i en komplementbyggnad som tar klivet fran huvudbyggnaden.
+`test_fastighetstyp_tilluft_469.py` innehaller nu bade 469:s original-tilluftstester och 470:s uppdaterade Playwright-tester. Nar 469 arkiverats kan de uppdaterade namnen (`test_fastighetstyp_laes_text_...`) flyttas till `test_visa_hamtade_470.py` for att samla alla kundflodes-Playwright i en fil.

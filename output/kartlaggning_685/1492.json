@@ -1,0 +1,33 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://amal.se/download/18.6c8201a718b6a9b83ca5509/1698413511324/kontrollplan-eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://amal.se/download/18.4857b8d018b84b0420844d20/1699367769369/anmalan-om-eldstad_rokkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://amal.se/download/18.601ecebe19762587b042617/1791204816661/Bygglov_anmalan-om-eldstad_rokkanal.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1492",
+  "metod": "okand",
+  "namn": "Åmål",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "amal",
+  "webb": "https://www.amal.se/",
+  "webb_titel": "Åmål kommun"
+}

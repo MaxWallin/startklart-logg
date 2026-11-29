@@ -1,0 +1,1 @@
+Fortsätt session 515 där den slutade: läs output/spec/515_deploy_510_514.md och output/korningar/515/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om ACC redan gjort det — kontrollera k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

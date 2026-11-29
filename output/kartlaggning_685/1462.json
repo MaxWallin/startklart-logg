@@ -1,0 +1,21 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1462",
+  "metod": "okand",
+  "namn": "Lilla Edet",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "lilla-edet",
+  "webb": "https://www.lilla-edet.se/",
+  "webb_titel": "lilla-edet.se - Att bo och leva i Västra Götaland"
+}

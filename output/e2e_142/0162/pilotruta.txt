@@ -1,0 +1,7 @@
+STEG1 data-pilotbox=1
+STEG1 text:
+Du är en del av piloten för StartKlart. Under piloten tar vi fram alla handlingar som behövs till din anmälan, och du skickar själv in den till kommunen. Efter piloten blir StartKlart ombud: din installatör skapar och följer då anmälan här åt dig.
+---
+SISTA data-pilotbox=1 synlig=True
+SISTA text:
+Du är en del av piloten för StartKlart. Under piloten tar vi fram alla handlingar som behövs till din anmälan, och du skickar själv in den till kommunen. Efter piloten blir StartKlart ombud: din installatör skapar och följer då anmälan här åt dig.

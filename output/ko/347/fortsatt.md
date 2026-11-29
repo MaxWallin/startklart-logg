@@ -1,0 +1,1 @@
+Fortsätt session 347 där den slutade: läs output/spec/347_ett_nummerfalt.md och output/korningar/347/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

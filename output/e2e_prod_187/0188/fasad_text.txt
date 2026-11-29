@@ -1,0 +1,27 @@
+Skorsten
+Fasad mot sydost (långsida) (A)
+Vägg 2,70 m
+Nock 4,76 m
+Skorstenens topp 5,76 m
+Skorsten över nock 1,00 m
+14,3 m
+Skorsten
+Fasad mot nordost (gavel) (B)
+Vägg 2,70 m
+Nock 4,76 m
+Skorstenens topp 5,76 m
+Skorsten över nock 1,00 m
+8,1 m
+0 1 2 3 4 5
+Skala 1:100 (0-5 m)
+N
+Planskiss 1:200
+A
+B
+Fasadritning
+Norrtälje kommun
+Marum 8:32
+Skala 1:100 (A4)
+2026-10-18
+Ritad av StartKlart utifrån Lantmäteriets
+byggnadsdata och angivna mått.

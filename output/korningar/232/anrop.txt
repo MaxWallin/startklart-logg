@@ -1,0 +1,10 @@
+2026-10-21T04:22:15Z	200	https://documents.jotulgroup.com/documents/B21063456/documents/3189218353/MANUAL_F_620_P04_EN16510_NO.pdf
+2026-10-21T04:22:17Z	200	https://documents.jotulgroup.com/documents/B30044116/documents/379703569/MANUAL_F_165_F_167_P00_EN16510_NORDIC.pdf
+2026-10-21T04:22:20Z	200	https://documents.jotulgroup.com/documents/B30049160/documents/828913272/Manual_F_130_EN16510_P01_NO_DK_SE_FI.pdf
+2026-10-21T04:22:23Z	200	https://documents.jotulgroup.com/documents/B30049347/documents/6301377/Manual_F520_P04_Norden_EN16510.pdf
+2026-10-21T04:22:26Z	200	https://documents.jotulgroup.com/documents/B30050005/documents/2793423397/Manual_F_105_R_EN16510_P01_NO_DK.pdf
+2026-10-21T04:22:29Z	200	https://documents.jotulgroup.com/documents/B30058691/documents/13230468/Manual_F_500_ECO_P02_NO_DK_SE_FI_EN16510.pdf
+2026-10-21T04:22:32Z	200	https://documents.jotulgroup.com/documents/B30059881/documents/3151900968/MANUAL_F_100_ECO.2_P00_UK_FR_ES_IT_NL_DE_EN16510.pdf
+2026-10-21T04:22:34Z	200	https://documents.jotulgroup.com/documents/B30062948/documents/3187944752/MANUAL_F_170_P00_EN16510_NO.pdf
+2026-10-21T04:22:38Z	200	https://documents.jotulgroup.com/documents/B30067015/documents/2550221083/MANUAL_F_200_V2_F_205_V2_EN16510-P01.pdf
+2026-10-21T04:22:42Z	200	https://documents.jotulgroup.com/documents/B30067510/documents/899701623/MANUAL_F_405_P02_NO_DK_SE_FI_EN16510.pdf

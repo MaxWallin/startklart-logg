@@ -1,0 +1,75 @@
+login ok
+
+=== preview: samma cc som PDF ===
+preview avstand_cc_nock_m = 3.66
+
+=== varmup generate ===
+varmup: status=200 tid=4.41s
+
+=== generate + /health-polling ===
+generate: status=200 tid=4.09s
+7 /health-svar; min=0.131s max=0.426s
+
+=== hamta zip + extrahera PDF ===
+zip-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf', 'kundguide.pdf']
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+
+--- fasadritning text (forsta 1200 t) ---
+Fasad mot öster (långsida) (A)
+Vägg 2,70 m
+Nock 4,92 m
+Skorstenens topp 4,38 m
+Skorstenen under nock 0,54 m (se not 1)
+12,4 m
+Skorsten
+Fasad mot söder (gavel) (B)
+Vägg 2,70 m
+Nock 4,92 m
+Skorstenens topp 4,38 m
+Skorstenen under nock 0,54 m (se not 1)
+Skorsten över takbeläggning 1,20 m
+8,7 m
+Avstånd cc skorsten–nock 3,66 m
+Skorsten
+0
+1
+2
+3
+4
+5
+Skala 1:100 (0-5 m)
+N
+Planskiss 1:200
+A
+B
+Fasadritning
+Täby kommun
+Lahäll 12:9
+Skala 1:100 (A3)
+2026-11-11
+Ritad av StartKlart utifrån Lantmäteriets
+byggnadsdata och angivna mått.
+Skorsten
+Krav enligt NVI 3000 (fall 2): minst 1,2 m över taktäckningen
+Avstånd cc skorsten–nock 3,66 m
+Not 1: Skorstenen under nock 0,54 m. Tillåtet enligt
+branschstandard (NVI 3000, fall 2): avstånd skorsten–nock
+3,66 m (minst 2,3 m) och taklutning 27° (över 25°) ger krav
+minst 1,2 m över taktäckningen.
+
+
+PDF cc = 3.66
+PREVIEW cc = 3.66
+diff = 0.0000 m
+(a1) OK: cc PDF == preview inom 0,01 m
+(a2) OK: Fasad mot oster
+(a3) OK: Skorstenen under nock
+(a4) OK: Not 1:
+(a5) OK: ingen over nock -
+pdftoppm fel: [Errno 2] No such file or directory: 'pdftoppm' - provar pymupdf
+3_Fasadritning.png renderad (120 dpi)
+
+=== (b) kontrollplan kontroller ===
+(b) OK
+
+=== ALLT OK ===

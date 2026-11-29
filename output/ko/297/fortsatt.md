@@ -1,0 +1,1 @@
+Fortsätt session 297 där den slutade: läs output/spec/297_f100_alternativ_125.md och output/korningar/297/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

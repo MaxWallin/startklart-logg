@@ -1,0 +1,1622 @@
+I N S T A L L A T I O N S A N V I S N I N G
+Ø200 AIR
+
+premodul.eu
+
+2
+
+GRATTIS TILL DITT VAL AV SKORSTEN! 
+
+Vi hoppas att du kommer att trivas med din eldstad och ditt nya skorstenssystem.  
+Premodul tillverkas i småländska Markaryd. Den passar alla kaminer och eldstäder, 
+är CE-märkt och testad enligt gällande standard. 
+Läs igenom installationsanvisningen noggrant innan installationen påbörjas.
+
+I N N E H Å L L S F Ö R T E C K N I N G 
+
+INTRODUKTION 
+
+ALLMÄNNA RÅD 
+
+  Upphängning och stagning 
+
+Inbyggnad i schakt 
+
+SKORSTENSSYSTEMET OCH DELARNAS BENÄMNING  
+
+INSTALLATION AV SKORSTENEN 
+  Etagegenomföring 
+  Startrör och startmodul 
+  Skorstensmoduler och startmodul 
+  Täckplåtar 
+
+FYRKANTIG SKORSTENSHUV 
+  Underbeslag 
+  Överbeslag 
+  Huvmantel 
+  Huvtak 
+  Förlängningsmantel 
+
+UPPSTIGNINGSANORDNINGAR TILL FYRKANTIG SKORSTENSHUV 
+  Arbetsbrygga 
+  Stege 
+  Förlängning av stege 
+  Stagning av stege 
+
+FÄSTEN – INOMHUS 
+  Kapadapter till skorstensmodul 
+
+4
+
+5
+
+7
+8
+
+9
+
+10
+10
+13
+14
+15
+
+16
+16
+21
+29
+31
+32
+
+33
+33
+34
+35
+36
+
+37
+39
+
+THESE INSTRUCTIONS ARE ALSO AVAILABLE IN ENGLISH.
+
+TO DOWNLOAD, GO TO WWW.PREMODUL.EU
+
+SE 
+ 
+ 
+3
+
+SE
+
+PRESTANDADEKLARATION ENLIGT 
+FÖRORDNING (EU) NR 305/2011
+Nr P450-CPR-241201
+
+PRODUKT
+Typ 
+Benämning 
+Avsedd användning 
+Bränsle 
+
+Braskamin
+Contura 510
+Uppvärmning av rum i byggnader
+Vedbränsle
+
+TILLVERKARE
+Namn 
+Adress 
+
+Contura AB
+Box 134, Skulptörvägen 10
+285 23 Markaryd, Sverige
+
+VERIFIERING
+Enligt AVCP 
+Europeisk standard 
+Testinstitut 
+
+System 3
+SS-EN 16510-2-1:2022
+Rein-Ruhr Feuerstätten Prüfstelle, NB 1625
+
+Tillåten skorstensbelastning
+
+150 kg
+
+MINSTA AVSTÅND TILL BRANDFARLIGA MATERIAL
+
+SÄKERHETSKRAV FÖR SKORSTEN 
+
+DEKLARERAD PRESTANDA
+
+Bakåt (dR)
+
+I sidled (dS)
+
+Till innertaket (dC)
+
+I sidled i strålningsriktning (dL)
+
+100 mm
+
+500 mm
+
+934 mm
+
+0 mm
+
+Framåt i strålningsriktning (dp)
+
+1 000 mm
+
+Till golvet (dB)
+
+Till golvet framför (dF)
+
+Skyddande isolerande material
+
+NOMINELL VÄRMEEFFEKT
+
+Värmeeffekt i rum
+
+Värmeeffekt för vatten
+
+Verkningsgrad
+
+VÄRMEEFFEKT VID DELLAST
+
+Värmeeffekt i rum
+
+Värmeeffekt för vatten
+
+Verkningsgrad
+
+0 mm
+
+0 mm
+
+–
+
+5,0 kW
+
+NPD
+
+80 %
+
+NPD
+
+NPD
+
+NPD
+
+UTSLÄPP VID NOMINELL VÄRMEEFFEKT PÅ 13 % O2
+
+Kolmonoxid (CO)
+
+Kväveoxider (NOx)
+
+Organiskt gasformigt kol (OGC)
+
+Partiklar (PM)
+
+1 500 mg/m³
+
+200 mg/m³
+
+120 mg/m³
+
+40 mg/m³
+
+Lägsta säkerhetsklass
+
+T400
+
+BERÄKNINGSDATA FÖR SKORSTEN VID NOMINELL EFFEKT
+
+Rökgastemperatur
+
+Minsta rökgasdrag
+
+Massflöde för rökgas
+
+359 °C
+
+12 Pa
+
+4,2 g/s
+
+BERÄKNINGSDATA FÖR SKORSTEN VID DELLASTEFFEKT
+
+Rökgastemperatur
+
+Minsta rökgasdrag
+
+Massflöde för rökgas
+
+NPD
+
+NPD
+
+NPD
+
+VERKNINGSGRAD VID UPPVÄRMNING AV UTRYMMEN
+
+Säsongsrelaterad verkningsgrad vid uppvärmning 
+av utrymmen och nominell värmeeffekt
+
+70 %
+
+Energieffektivitetsindex (EEI)
+
+106,0
+
+Energiklass
+
+Elförbrukning vid nominell värmeeffekt
+
+Elförbrukning vid värmeeffekt vid dellast
+
+Strömförbrukning vid standby
+
+HÅLLBAR ANVÄNDNING AV NATURRESURSER
+
+A
+
+NPD
+
+NPD
+
+NPD
+
+NPD
+
+UTSLÄPP VID VÄRMEEFFEKT MED DELLAST 13 % O2
+
+Miljömässig hållbarhet
+
+Kolmonoxid (CO)
+
+Kväveoxider (NOx)
+
+Organiskt gasformigt kol (OGC)
+
+Partiklar (PM)
+
+NPD
+
+NPD
+
+NPD
+
+NPD
+
+Denna prestandadeklaration utfärdas i enlighet 
+med förordning (EU) nr 305/2011. Undertecknad 
+ansvarar för tillverkning och överensstämmelse 
+med deklarerad prestanda.
+
+Nicholas Németh, VD Contura AB 
+Markaryd den 1 december 2024
+
+!
+
+LADDA NER DOKUMENT
+
+”Prestandadeklaration” fi nns tillgänglig på premodul.eu och contura.eu
+
+ 
+ 
+ 
+ 
+ 
+ 
+4
+
+INTRODUKTION 
+
+ALLMÄNT 
+
+Gratulerar till ditt val av skorsten. Med Premodul får du en elegant skorsten som ger de bästa förutsättningarna för 
+eldstaden och tryggt leder bort rökgaserna. 
+
+Denna installationsanvisning innehåller viktig information om hur skorstenen ska installeras och vilka krav som ställs på 
+säkerhetsavstånd till brännbar byggnadsdel. 
+
+I flerfamiljsbostäder ställs krav på att lägenheterna ska utgöra egna brandceller. I dessa fall måste skorstenen alltid 
+installeras i ett omslutande schakt som uppfyller kravet på brandklass.    
+
+Samtliga anvisningar med senaste revision kan laddas ner på www.premodul.eu.
+
+Det skall säkerställas att skorstenens beteckning motsvarar den avsedda användningen vid byggnadens utformning, 
+under installationsprocessen och för möjliga modifieringar av byggnaden eller eldstaden efter installationen. 
+
+Contura AB / Premodul vidareutvecklar kontinuerligt sina produkter och förbehåller sig rätten till ändringar.
+
+KONSTRUKTION 
+
+CE-märkningen av Premodul-skorstenen är utfärdad i enlighet med EU förordning 305/2011 och är verifierad enlig 
+standard EN 13216-1:2019 / EN 1856-1:2009 / prEN 1856-1:2021. 
+
+Det invändiga rökröret är tillverkat av syrafast rostfritt stål vars invändiga diameter är Ø200 mm. Rökröret är isolerat 
+med formpressad stenull som omsluts av en lackerad stålmantel med diameter Ø330. Den totala vikten är 13 kg/m. 
+
+Skorstenen är anpassad för installation i hus med undertryck i bostaden och har därför en anpassad
+gastäthet.  
+
+Skorstenen är dimensionerad för en kontinuerlig rökgastemperatur på 450°C och den standardiserade produktbe-
+teckningen är: T450-N1-D-Vm L50080-G50 
+
+T450 = 
+
+Temperaturklass 
+
+N1 = 
+
+D = 
+
+Vm = 
+
+L50 = 
+
+080 = 
+
+G = 
+
+50 = 
+
+Täthetsklass 
+
+Godkänd för torr drift  
+
+Korrosionsklass 
+
+Stålkvalitet EN 1.4404 
+
+Rökrörets godstjocklek 0,8 mm 
+
+Soteldsresistent 
+
+Avstånd till brännbart i bjälklaget
+
+BYGGANMÄLAN ELLER BYGGLOV 
+
+Vid en väsentlig ändring av eldstad eller skorsten ska en bygganmälan göras till kommunen. Innebär installationen att 
+utsidan av huset förändras krävs i regel ett bygglov. Byggnadsnämnden i din kommun informerar om vilka handlingar 
+som ska inkluderas vid bygganmälan och vid ansökan om bygglov. Prestandadeklarationen för skorstenen ska ingå i 
+ansökningshandlingarna och kan laddas ner på www.premodul.eu. 
+
+SE5
+
+SÄKERHETSINSTRUKTIONER 
+
+•  Husägaren är ansvarig för att föreskrivna säkerhetskrav är uppfyllda och garanterar att installationen blir 
+
+inspekterad av en behörig kontrollant innan skorstenen tas i bruk.  
+
+•  Skorstensfejarmästaren ska informeras om installationen eftersom den medför ändrat sotningsbehov. 
+
+•  Använd alltid byggarbetsställning eller annan säkerhetsutrustning vid installationsarbeten på höga höjder. 
+
+•  Under montaget hanteras vassa metalldelar vilket innebär att skyddshandskar alltid ska användas.    
+
+• 
+
+För säkert beträdande av taket vid sotning ska taket vara försett med ändamålsenliga 
+taksäkerhetsanordningar.
+
+ALLMÄNNA RÅD 
+
+PLANERING AV INSTALLATIONEN 
+
+Takbjälkar bör lokaliseras innan placeringen bestäms och installationen påbörjas. 
+
+Kontrollera så det bärande underlaget har tillräcklig bärighet för kamin och skorsten. Normalt kan ett träbjälklag 
+belastas med 400 kg men finns osäkerheter bör en byggmästare beräkna bärigheten. 
+
+För fullgott skorstensdrag rekommenderas en skorstenslängd på minst 3,5 m. 
+
+För Premodul Air bör skorstenslängden inte överstiga 8 m.
+
+Avståndet från skorstensmanteln till brännbar byggnadsdel i bjälklagsgenomföring får aldrig understiga 50 mm.
+
+Där skorstensmanteln är fritt ventilerad får avståndet till brännbart inte understiga 50 mm.    
+
+Skorstenens totala längd ska kunna sotas med stålkrejs lämplig för diameter 200 mm.
+
+I vindutsatta områden och när höjden över tak överstiger 2 m ska skorstenen stagas. 
+
+BESIKTNING 
+
+Innan skorstenen tas i bruk ska den besiktigas av en auktoriserad besiktningsman. Installationens åtkomlighet för 
+besiktning kan ibland vara begränsad, därför bör man i tidigt skede kontakta besiktningsmannen för planering av 
+besiktningen.
+
+SE 
+6
+
+SKORSTENSHÖJD ÖVER TAK 
+
+Allmänt råd i byggreglerna är att skorstenen bör mynna minst 1 m över taktäckning och alltid över taknocken. 
+Vid särskilda förhållanden kan skorstensfejarmästaren göra en skorstensberäkning och anpassa skorstenshöjden till 
+byggnaden och dess omgivning. 
+
+Om avståndet från arbetsstället på taket till skorstenens mynning överstiger 1,2 m ska en arbetsplattform monteras.
+Skorstenshuvens maxlängd över sista stöd är 2 m. 
+
+m
+1
+n
+M
+
+i
+
+Över Nock
+
+1,2 m
+
+CE-MÄRKNING 
+
+När skorstenen är installerad ska den märkas med en av de bifogade etiketterna som visar väsentliga egenskaper 
+och att skorstenen är CE-märkt. Etiketten ska appliceras läsbart på någon av de övre skorstenensmodulerna. Den 
+andra av etiketterna klistras på sista sidan av denna anvisning för enkel åtkomst. 
+
+SKÖTSEL OCH UNDERHÅLL 
+
+Beroende av eldningens omfattning ska skorstenen sotas och inspekteras med regelbunden intervall. Vid behov 
+kan lackerade ytor rengöras med diskmedel och vatten. I samband med sotning bör man kontrollera att avrinningen 
+och tätningen runt takbeslaget på yttertaket är i gott skick. 
+Efter en soteld måste skorstenen besiktigas av sotaren. Om branden i skorstenen varit intensiv rekommenderas att 
+skorstensmodulerna byts ut. 
+
+SE 
+ 
+7
+
+UPPHÄNGNING OCH STAGNING 
+
+Skorstenen ska förankras i byggnaden vid vinklad sidoförskjutning. 
+Ett lastupptagande upphängningsfäste monteras vid den övre vinkeln 
+men överstiger sidoförskjutningen 2 m ska ett stagfäste monteras mellan vinklarna.
+
+Om två 70° vinklar monteras direkt i varandra kan upphängningsfästet uteslutas.
+
+Fristående vertikal skorstenslängd utan stagning eller etagegenomföring får inte överstiga 4 m. 
+
+Som alternativ till stag eller för flexiblare placering av upphängningsfästetet kan skorstenen fixeras 
+med tre montageskruvar (Ø4,2 x 13) i varje mantelskarv.
+
+Montageskruvar (Ø4,2 x 13) finns som tillbehör.
+
+Sidoförskjutning
+Max 4 m
+
+Stagfäste
+
+Upphängningsfäste
+
+Stagfäste
+
+m
+4
+x
+a
+M
+
+SE 
+ 
+8
+
+SE
+
+INBYGGNAD I SCHAKT 
+
+I fl erfamiljsbostäder måste schaktet uppfylla kraven som ställs på brandceller. Genom att 
+bygga in skorstenen i ett oventilerat schakt bestående av 50 mm kalciumskivor uppfylls 
+klass EI60 i brandcellsgräns.
+
+m
+m
+0
+0
+5
+
+x
+a
+M
+
+Kalciumsilikat
+
+Isolering av stenull ca 30 kg/m3
+
+502 mm
+
+50 mm
+
+m
+0 m
+0
+x 2
+a
+M
+
+m
+0 m
+0
+x 2
+a
+M
+
+Min 75
+
+Min 40 mm
+
+Ø360±10
+502 mm
+
+502 mm
+
+Min 75
+
+Ø360±10
+
+Brännbar vägg
+
+Ø230
+
+Ø360±10
+
+Ø230
+
+Ø360±10
+
+0
+0
+Brännbar 
+3
+isolering
+x
+a
+M
+
+Obrännbar
+isolering, 
+brandklass A1
+
+0
+0
+3
+
+x
+a
+M
+
+ 
+ 
+ 
+ 
+SKORSTENSSYSTEMET OCH DELARNAS BENÄMNING   
+
+9
+
+SE
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+Silikonstos
+
+Huvtak
+
+Toppmodul
+
+Förstärkningsplåt
+
+Mantelpaket
+
+Överbeslag
+
+Distanskonsol
+
+Underbeslag
+
+AIR vinkelmodul
+
+AIR skorstensmodul
+
+Diffusionstätning
+
+Täckplåt
+
+AIR startmodul
+
+Startrör
+
+1
+
+3
+
+2
+
+4
+
+5
+
+6
+
+9
+
+7
+
+8
+
+9
+
+11
+
+12
+
+10
+
+13
+
+14
+
+10
+
+INSTALLATION AV SKORSTENEN  
+
+ETAGEGENOMFÖRING
+
+Ø 400
+
+Hålet i ångspärren tätas genom att 
+diffusionstätningen förs på och sedan 
+tejpas längs kanterna. 
+
+SEISOLERING I ETAGEGENOMFÖRING 
+
+Montera tilläggsisoleringen runt skorstenen och tejpa skarven med aluminiumtejp. Det går också bra att ersätta 
+tilläggsisoleringen med en standard stenullisolering.  
+
+Isoleras kallvinden med lösull monteras ett ventilerat schakt av plåt runt genomföringsisoleringen.   
+
+11
+
+SE
+
+Plåtschakt för 
+etagegenomföring 
+med lösull.
+
+0
+0
+Brännbar 
+3
+isolering
+x
+a
+M
+
+Obrännbar
+isolering, 
+brandklass A1
+
+0
+0
+3
+
+x
+a
+M
+
+0
+3
+2
+
+x
+a
+M
+
+12
+
+Min 75
+
+Ø360±10
+
+Min 75
+
+SÄKERHETSAVSTÅND TILL BRÄNNBART I ETAGEGENOMFÖRING 
+
+Ø360±10
+
+Kravet på minsta säkerhetsavstånd till brännbart material är 50 mm enligt 
+installationsalternativen i följande måttskisser.
+
+ISOLERAD
+
+OISOLERAD
+Ø230
+
+Min 50
+
+Min 50
+
+Ø360±10
+
+Ø400 +10
+- 0
+
+Ø330
+
+Ø400 +10
+- 0
+
+0
+3
+2
+
+x
+a
+M
+
+Ø400 +10
+- 0
+
+Ø230
+
+Ø360±10
+
+Ø330
+
+Ø400 +10
+- 0
+
+Premodul Tilläggsisolering
+Brandklass A1
+
+Premodul Tilläggsisolering
+Brandklass A1
+
+SÄKERHETSAVSTÅND TILL BRÄNNBART I ETAGEGENOMFÖRING TILL KALLVIND 
+
+Med 50 mm till brännbart och 1200 mm tjock bjälklagsisolering.   
+
+Min 50
+Min 50
+
+Premodul schakt i plåt,
+Premodul ventilerat schakt
+Ø400 x 600 finns som tillbehör
+Ø400 x 600
+
+0
+0
+0
+0
+2
+2
+1
+1
+x
+x
+a
+a
+M
+M
+
+0
+0
+3
+3
+3
+3
+x
+x
+a
+a
+M
+M
+
+Ø330
+
+Ø400 +10
+- 0
+
+Premodul Tilläggsisolering
+Ø289 / Ø375 x 300 Brandklass A1
+
+SE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+STARTRÖR OCH STARTMODUL 
+
+Montera startröret på kaminens anslutningsstos och för därefter på startmodulen med stoppbricka.
+
+13
+
+AIR startmodul inkl. stoppbricka
+
+Startrör
+
+SE14
+
+SE
+
+SKORSTENSMODULER OCH STARTMODUL 
+
+Monteringen inleds alltid med en startmodul Air. 
+
+Vid behov av att kapa en skortensmodul för exakt bygglängd fi nns en speciell kapadapter som tillbehör.
+Täckplåten till innertaket fi nns i helt eller delat utförande. Vid montering av hel täckplåt måste den läggas 
+över anslutningsstosen på kaminen innan skorstensmodulerna monteras. 
+
+Säkerställ under monteringen att 
+rökröret når botten i kopplingen 
+när de sammanfogas genom att 
+knacka lätt med en träkloss
+emellan.
+
+Startmodul Air Ø330
+
+TÄCKPLÅTAR 
+
+Montera täckplåten med 5–6 mm spalt till skorstensmanteln. 
+Stryk lite såpvatten på gummilisten och tryck fast den i spalten.  
+
+15
+
+SE
+
+!
+
+Tänk på montageordningen 
+vid hel täckplåt.
+
+Spalt 5–6 mm
+
+Spalt 5–6 mm
+
+16
+
+SE
+
+FYRKANTIG SKORSTENSHUV
+
+UNDERBESLAG
+
+TAKBEKLÄDNAD MED UNDERTAK AV PAPP ELLER TAKBOARD
+
+Underbeslaget skall fästas mot undertaket i en bärande och stark infästning.
+Beakta angivet säkerhetsavstånd i bjälklagsgenomföringen. 
+
+Min 50 mm
+
+1
+
+2
+
+!
+
+Underlagstätningen skall överlappa 
+underbeslaget så att vattnet kan 
+rinna av.
+
+Till tak med frihängande underlagsduk 
+fi nns en kompletterande underlagstät-
+ning som tillbehör. Se separat anvisning.
+
+17
+
+SE
+
+x14
+
+Distanshållarna bockas 
+utefter perforeringen
+
+x4
+
+Som stöd för överbeslaget, fäst en stödribba på 
+vardera sida om underbeslaget. Stödribborna ska 
+vara i nivå med ovansidan av takbeklädnaden. 
+
+3
+
+4
+
+5
+
+18
+
+SE
+
+LÅGLUTANDE PAPPTAK 0–10°
+
+Vid val av tätskiktssystem (takpapp) till taklutningar lägre än 10° ska hänsyn tas till följande: 
+
+-Tätskiktssystemet ska vara anpassat för genomföringar vid aktuell taklutning.
+
+-Skruva fast underbeslaget, överbeslag ska inte användas.
+
+-Tätskiktet dras högt upp längs underbeslagets sidor som bilden visar.
+
+-Följ anvisningar och riktlinjer för 1-lags eller 2-lags tätskiktssystem. 
+
+Distanshållarna bockas 
+utefter perforeringen
+
+x4
+
+!
+
+Figuren visar endast symboliskt hur 
+takpappen appliceras. Arbetet med 
+takpappen ska utföras av en fackman 
+enligt gällande regler.  
+
+19
+
+SE
+
+x4
+
+x4
+
+BRANTA PAPPTAK 11–45°
+
+Vid val av tätskiktssystem (takpapp) till taklutningar större än 10° ska hänsyn tas till följande: 
+
+-Tätskiktssystemet ska vara anpassat för genomföringar vid aktuell taklutning.
+
+-Både underbeslag och överbeslag skruvas fast.
+
+-Tätskiktssystemet ska ge godkänd täthet och vara lämpligt att montera ovanpå överbeslaget enligt bild.
+
+-Följ anvisningar och riktlinjer för 1-lags eller 2-lags tätskiktssystem.
+
+Distanshållarna bockas 
+utefter perforeringen
+
+1
+
+2
+
+3
+
+!
+
+Figuren visar endast symboliskt hur 
+takpappen appliceras. Arbetet med 
+takpappen ska utföras av en fackman 
+enligt gällande regler.  
+
+20
+
+SE
+
+NOCKBESLAG
+
+2
+
+200 mm
+
+1
+
+3
+
+Distanshållarna bockas 
+utefter perforeringen
+
+x4
+
+x12
+
+ÖVERBESLAG
+
+PLÅTBESLAG FÖR TAKPANNOR
+
+21
+
+SE
+
+1
+
+2
+
+x4
+
+x3
+
+ca 10°
+
+22
+
+SE
+
+3
+
+4
+
+5
+
+23
+
+SE
+
+6
+
+Min 200 mm
+
+Min 50 mm
+
+!
+
+Säkerställ att avståndet till överlappande takpannor 
+är minst 200 mm så gummiduken kan formas mjukt 
+utan skarpa veck där vatten blir stående. 
+
+7
+
+Använd performhammare
+
+24
+
+SE
+
+8
+
+9
+
+10
+
+1
+0
+4
+
+0 m
+m
+
+25
+
+SE
+
+FÖR TAKPANNOR MED GUMMIDUK RUNT OM
+
+Som tillbehör kan man beställa ett mindre överbeslag med självhäftande gummiduk runt om. 
+
+-Forma gummiduken mjukt efter pannorna och drag därefter löpande bort skyddsfolien samtidigt 
+som den trycks fast mot takpannorna och överbeslaget.   
+
+-Om gummiduken inte når upp under en rad med takpannor monteras en extra remsa gummiduk.
+
+1
+
+4
+
+x3
+
+ca 10°
+
+Min 200 mm
+
+!
+
+Säkerställ att avståndet till överlappande tak-
+pannor är minst 200 mm så gummiduken kan 
+formas mjukt utan skarpa veck där vatten blir 
+stående. 
+
+2
+
+x4
+
+3
+
+840 mm
+
+26
+
+SE
+
+5
+
+7
+
+6
+
+8
+
+1
+0
+4
+
+0 m
+m
+
+840 mm
+
+9
+
+Min 50 mm
+
+27
+
+SE
+
+FÖR PLÅTTAK
+
+Montera en förlängningsplåt (tillbehör) från överbeslaget och upp till nocken. 
+
+807 mm
+
+x4
+
+NOCKMONTAGE FÖR TAKPANNOR
+
+1
+
+28
+
+SE
+
+Max 450
+
+2
+
+3
+
+x8
+
+x8
+
+29
+
+150 mm
+
+Längd på huvmanteln fastställs genom att mäta 
+avståndet från änden på rökröret och ned till 
+överbeslaget och minska måttet med 100 mm 
+(H-mått). 
+
+100 mm
+
+Klipp till sidorna efter tabellen. 
+
+H
+
+Taklutning
+
+Klippmått
+
+10°
+
+15°
+
+20°
+
+25°
+
+30°
+
+35°
+
+40°
+
+45°
+
+81 mm
+
+123 mm
+
+167 mm
+
+215 mm
+
+265 mm
+
+322 mm
+
+386 mm
+
+460 mm
+
+j
+
+H
+=
+d
+ö
+h
+e
+t
+n
+a
+M
+
+l
+
+j
+
+H
+=
+d
+ö
+h
+e
+t
+n
+a
+M
+
+l
+
+HUVMANTEL
+
+1
+
+2
+
+t
+t
+å
+m
+p
+p
+
+i
+l
+
+K
+
+X
+
+X
+
+SE 
+ 
+ 
+ 
+ 
+30
+
+SE
+
+3
+
+4
+
+5
+
+Ø 3,5 mm
+
+x6
+
+Min 5 mm
+
+Frigång behövs enbart vid 
+installation på papptak.
+
+31
+
+SE
+
+HUVTAK
+
+!
+
+Vid montage i väderutsatt område 
+med mycket vind, placera huvtaket 
+mot vindriktningen för bästa skydd.
+
+x4
+
+x2
+
+1
+
+2
+
+3
+
+4
+
+m
+m
+0
+0
+1
+n
+M
+
+i
+
+x4
+
+5
+
+Montera medföljande gummiremsa (50 
+x 560) i framkant på huvmanteln för att 
+hindra inblåsning av snö och vatten.
+
+ 
+ 
+32
+
+FÖRLÄNGNINGSMANTEL
+
+2
+
+1
+
+Ø 3,5 mm
+
+x8
+
+3
+
+Silikonet ska appliceras 
+på alla hörn.
+
+SEUPPSTIGNINGSANORDNINGAR TILL FYRKANTIG SKORSTENSHUV
+
+33
+
+ARBETSBRYGGA
+
+1
+
+x4
+
+x2
+
+2
+
+m
+2
+,
+1
+x
+a
+M
+
+x12
+
+SE 
+ 
+34
+
+STEGE
+
+1
+
+x6
+
+x2
+
+2
+
+m
+2
+,
+1
+x
+a
+M
+
+x18
+
+SE 
+ 
+FÖRLÄNGNING AV STEGE
+
+1
+
+2
+
+x2
+
+x20
+
+35
+
+x24
+
+SE36
+
+STAGNING AV STEGE
+
+m
+m
+0
+0
+0
+2
+x
+a
+M
+
+Skorstenshuv med höjd över 2 m och tillhörande 
+stege skall alltid stagas mot hustaket.
+Avståndet från huvtaket till infästningen av staget 
+får ej överstiga 2 m.
+
+x20
+
+Min 200 mm
+
+x2
+
+x4
+
+SE 
+ 
+37
+
+SE
+
+FÄSTEN – INOMHUS
+
+!
+
+Får ej monteras inbyggd i 
+etagegenomföring.
+
+1
+
+Upphängningsfäste
+
+x4
+
+2
+
+3
+
+x4
+
+50-200 mm
+
+x2
+
+x4
+
+38
+
+SE
+
+1
+
+Stagfäste
+
+2
+
+x1
+
+x2
+
+3
+
+x2
+
+4
+
+5
+
+50-300 mm
+
+x1
+
+39
+
+KAPADAPTER TILL SKORSTENSMODUL
+
+Med hjälp av en kapadapter kan man kapa en skorstensmodul ner till byggmått 175 mm.
+
+Observera att rökröret (se sid 40) alltid kapas 88 mm mer än isolering och mantel. Kapad ände på 
+manteln kan döljas med manschett. Exempel nedan visar hur man kapar till önskad längd 350 mm.
+
+1
+
+1
+
+Skorstensmodul
+B1200, B500, B300 eller B200
+
+SE40
+
+SE
+
+1
+
+2
+
+2
+
+m
+m
+0
+0
+5
+
+1
+
+3
+
+4
+
+150+88=233 mm
+
+150 mm
+
+150 mm
+
+Rökrör
+
+Kapadapter
+
+Isolering
+
+Mantel
+
+1
+
+2
+
+3
+
+4
+
+3
+
+m
+m
+0
+5
+3
+
+ 
+ 
+PLACERING AV CE-ETIKETT
+
+811573 IAV Premodul Ø200 AIR SE-1
+2025-05-16
+
+Contura AB · Box 134 · 285 23 Markaryd · Sweden
+premodul.eu
+
+Contura AB reserves the right to change dimensions and 
+procedures described in these instructions at any time 
+without special notice. The current edition can be
+downloaded from www.premodul.eu  
+
+

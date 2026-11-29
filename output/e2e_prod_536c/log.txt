@@ -1,0 +1,59 @@
+login ok
+
+=== (a) preview ===
+preview avstand_cc_nock_m = 3.66
+preview PNG: w=2480 h=3506
+(a1) OK: preview PNG hojd > bredd
+
+=== varmup generate ===
+varmup: status=200 tid=5.68s
+
+=== generate (a) + /health-polling (c) ===
+generate: status=200 tid=6.35s
+12 /health-svar; min=0.132s max=0.408s
+(c) OK: alla /health < 1,5 s
+
+=== hamta zip + extrahera PDF ===
+zip-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf', 'kundguide.pdf']
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+sida 1: 420.00 x 297.00 mm
+sida 2: 420.00 x 297.00 mm
+(a2) OK: 2 sidor A3 liggande
+(a3-5) OK: FASADRITNING, F-01/F-02, Lahall 12:9, Taby kommun
+diff cc = 0.0000 m
+(a6) OK: cc PDF == preview inom 0,01 m
+(a7) OK: Planskiss 1:200
+
+=== (b) kontrollplan ===
+(b) OK
+
+=== (e) index.html + eldstad.js ===
+alla ?v=-varden i HTML: ['20261115a']
+(e1) OK: alla ?v=20261115a
+(e2) OK: index.html har t.ex. BRYGGAN, ingen STOCKHOLM
+(e3) OK: eld-kund-btn + Skicka handlingarna till kunden + zip-lank
+(e4a) OK: index.html har Justera skorsten + Justera tak
+(e4b) OK: eldstad.js innehaller innervagg_avstand_m + Vanster/hoger-text (konkatenerad)
+
+=== (f) NVI 3000 yttermatt ===
+NVI 3000 yttermatt_bredd_m = 0.224
+(f) OK: NVI 3000 yttermatt_bredd_m = 0.224
+
+=== (g) generate med NVI 3000 + innervagg hoger 0,60 m ===
+generate (g): status=200 tid=6.71s
+run_id (g) = eldstad_taby_lahall_12_9_b527c653
+zip_g-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Prestandadeklaration_skorsten.pdf', '6_Kontrollplan.pdf', 'kundguide.pdf']
+(g1) OK: planritning PLANRITNING, A-01, Taby kommun, 0,60 m, sett framifran, ingen Stockholm
+(g2) OK: fasadritning Skorsten 0,22 m, Taby kommun
+(g3) renderat planritning sida1 och fasad sida1
+DoP skorsten sha256 = 106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6
+(h) sha256 verifieras mot registret via SELECT efterat
+
+=== (i) POST /api/mejl/kund/skicka ogiltig e-post ===
+(i) status=400 svar=b'{"detail":"Ogiltiga tecken i e-postadress"}'
+(i) OK: 4xx med svensk text
+
+=== (j) ETT testmejl till info@startklart.ai ===
+(j) status=200 tid=2.88s svar={"status":"skickat","mottagare":"in***@startklart.ai","leveranssatt":"bilagor","bilagor":["kundguide.pdf","1_Situationsplan.pdf","2_Planritning.pdf","3_Fasadritning.pdf","4_Prestandadeklaration_eldstad.pdf","5_Prestandadeklaration_skorsten.pdf","6_Kontrollplan.pdf"],"bytes_total":276578,"message_id":"<K9pwRzd3yvLncGWwmRkRNM0fpNvOhPOjhPFC@startklart.ai>","varningar":[],"lank_url":null}
+
+=== (a)-(j) KORD ===

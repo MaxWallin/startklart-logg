@@ -1,0 +1,1 @@
+Fortsätt session 199 där du slutade. Läs om /Users/max/StartKlart/output/spec/199_deploy_191_198.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om HS redan är gjord), och rapportera under HR, HS, HT, HU, HV, HW.

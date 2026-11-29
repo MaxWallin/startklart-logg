@@ -1,0 +1,67 @@
+{
+  "ba": [
+    {
+      "kommun_kod": "0115",
+      "rokkanal_typ": "invandig",
+      "status": 200,
+      "visa_fasad": true,
+      "fasad_kravs": true,
+      "hint_text_lika": true,
+      "avvikelser": []
+    },
+    {
+      "kommun_kod": "0115",
+      "rokkanal_typ": "utanpaliggande",
+      "status": 200,
+      "visa_fasad": true,
+      "fasad_kravs": true,
+      "hint_text_lika": true,
+      "avvikelser": []
+    },
+    {
+      "kommun_kod": "0115",
+      "rokkanal_typ": "befintlig",
+      "status": 200,
+      "visa_fasad": true,
+      "fasad_kravs": true,
+      "hint_text_lika": true,
+      "avvikelser": []
+    },
+    {
+      "kommun_kod": "2321",
+      "rokkanal_typ": "invandig",
+      "status": 200,
+      "visa_fasad": true,
+      "fasad_kravs": false,
+      "hint_text_lika": true,
+      "avvikelser": []
+    },
+    {
+      "kommun_kod": "2321",
+      "rokkanal_typ": "utanpaliggande",
+      "status": 200,
+      "visa_fasad": true,
+      "fasad_kravs": false,
+      "hint_text_lika": true,
+      "avvikelser": []
+    },
+    {
+      "kommun_kod": "2321",
+      "rokkanal_typ": "befintlig",
+      "status": 200,
+      "visa_fasad": true,
+      "fasad_kravs": false,
+      "hint_text_lika": true,
+      "avvikelser": []
+    }
+  ],
+  "bb": {
+    "cacheversion": "20261127k",
+    "bytes": 183212,
+    "saknar": [
+      "niva_per_rokkanal",
+      "fasadritning_niva",
+      "Kommunen beg"
+    ]
+  }
+}

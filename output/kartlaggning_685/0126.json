@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.huddinge.se/download/18.3ffbb2a919c2c325c963c5f/1770645284884/checklista-anmalan-installera-eldstad-kamin.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Situationsplan",
+      "rubrik": "Situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver bara skicka med en situationsplan om det ligger flera bostadsbyggnader på tomten. Du kan skriva ut en gratis tomtkarta och markera vilken byggnad det gäller på den.",
+      "rubrik": "Du behöver bara skicka med en situationsplan om det ligger flera bostadsbyggnade",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan på tomtkarta",
+      "rubrik": "Situationsplan på tomtkarta",
+      "url": "https://www.huddinge.se/bostad-och-miljo/bygglov/ordlista-bygglov#Situationsplanpatomtkarta"
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": "https://www.huddinge.se/bostad-och-miljo/bygglov/ordlista-bygglov#Planritning"
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": "https://www.huddinge.se/bostad-och-miljo/bygglov/ordlista-bygglov#Fasadritning"
+    },
+    {
+      "citat": "Om du gör en ny rökkanal eller skorsten på utsidan av fasaden, eller att den skjuter upp högt från taket, så att den väsentligt ändrar byggnadens yttre behöver du söka bygglov.",
+      "rubrik": "Om du gör en ny rökkanal eller skorsten på utsidan av fasaden, eller att den skj",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.huddinge.se/bostad-och-miljo/bygglov/nar-behover-du-bygglov/eldstad-kamin-och-skorsten",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0126",
+  "metod": "sitemap",
+  "namn": "Huddinge",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "huddinge",
+  "webb": "https://www.huddinge.se/",
+  "webb_titel": "Huddinge kommun"
+}

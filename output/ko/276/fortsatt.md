@@ -1,0 +1,1 @@
+Fortsätt session 276 där den slutade: läs output/spec/276_kontroll_prod_lasande.md och output/korningar/276/ (claude.jsonl, k.log). Kör ingen testsvit. Avsluta aldrig turen medan något kör.

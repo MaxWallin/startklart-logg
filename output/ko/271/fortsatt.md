@@ -1,0 +1,1 @@
+Fortsätt session 271 där den slutade: läs output/spec/271_deploy_265_266_267_270.md och output/korningar/271/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka SU-kommandon som redan körts. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,3 @@
+`scripts/e2e_prod.py` kunde spara `steg2.png` som bieffekt när `--takform` är satt — det skulle gjort AL3 ett steg kortare och tagit bort den /tmp-drivare som jag fick skriva.
+Session 141:s `output/e2e_141/` och session 142:s `output/e2e_142/` är kvar i arbetskatalogen men ligger utanför gallra_lokalt-regeln. En valfri `scripts/gallra_e2e_prod.py --behall-session N` som rör de äldre `output/e2e_prod_<NNN>/` skulle hålla katalogstorleken i schack mellan deploys.
+Granskningsrapporten släpar med fallna kommandon från tidigare sessioner eftersom arkivloggarna läses med. Ett alternativ: `scripts/granska.py` kan filtrera arkivloggens träffar till enbart kommandon som är nyare än baslinjens commit-tid.

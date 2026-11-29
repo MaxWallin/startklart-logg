@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.bjurholm.se/images/18.12b012b4183e1cbc75c2cd4/1669803370865/Kamin%20Mostphotos%20Arenacreative.jpg"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2403",
+  "metod": "okand",
+  "namn": "Bjurholm",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "bjurholm",
+  "webb": "https://www.bjurholm.se/",
+  "webb_titel": "Bjurholm kommun"
+}

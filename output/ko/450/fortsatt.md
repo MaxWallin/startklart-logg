@@ -1,0 +1,1 @@
+Fortsätt session 450 där den slutade: läs output/spec/450_kontrollplan_modern_design.md och output/korningar/450/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsätt session 177 där du slutade. Läs om /Users/max/StartKlart/output/spec/177_deploy_176.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om ED redan är gjord), och rapportera under EC, ED, EE, EF, EG, EH.

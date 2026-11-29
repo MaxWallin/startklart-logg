@@ -1,0 +1,31 @@
+{
+  "tomt": {
+    "eldp2_aktiv": true,
+    "fel_visning": {
+      "tillverkare": "none",
+      "modell": "none",
+      "brand": "block",
+      "mod_sel": "block",
+      "barande": "block",
+      "forbrann": "block",
+      "rokror": "block"
+    }
+  },
+  "ifyllt": {
+    "eldp3_aktiv": true
+  },
+  "rokror": {
+    "ingen_mod": {
+      "wrap_display": "none",
+      "rokror_diameter_mm": ""
+    },
+    "mod_med_rokror": {
+      "wrap_display": "none",
+      "rokror_diameter_mm": "150"
+    },
+    "mod_utan_rokror": {
+      "wrap_display": "",
+      "rokror_diameter_mm": ""
+    }
+  }
+}

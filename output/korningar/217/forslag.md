@@ -1,0 +1,3 @@
+Lägg till kolumnerna `variant_sida` + `variant_rad` i `inbox/dop/rokror_<NNN>.csv` så att granskaren slipper öppna docs/ref för att verifiera variantfyndet (idag syns bara i stdout + manuellt kopierat i docs).
+`_RE_VAR` i `scripts/hamta_rokror_nobb.py` tappar bokstavs-varianter som `C` när det följs direkt av `Jøtul` på samma rad (`Jøtul F 162 Jøtul F 162 C ...` ger `F 162` före `F 162 C`); fungerar för prefix-match men skulle falla om ett dokument saknar den exakta `C`-raden. Lägg till en förutseende typ-regex som backar om nästa token är `Jøtul`.
+Överväg att utvidga `_matcha_med_variant` med variant-aliasing i manifestet (`F 400 ECO` ↔ titelns `F 400`) så prefix-match inte behövs för serier där titelsidan inte namnger ECO-varianten explicit.

@@ -1,0 +1,1 @@
+Fortsätt session 465 där den slutade: läs output/spec/465_rattning_463_nio_tester.md och output/korningar/465/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

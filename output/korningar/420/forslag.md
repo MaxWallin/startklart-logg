@@ -1,0 +1,2 @@
+`tests/test_frontend_klick.py::test_max_handlingar_tom_localstorage` ar pre-existerande flaky (faller isolerat); overvag samma 414-stil (page.route-mock + direkt panel-aktivering) som fix i en kommande session. Nytta: stabilare parallell suite. Risk: liten, krav separat `Tillatna testandringar`.
+Overvag centralisera `_blockera_externa` som en pytest-fixture i `tests/conftest.py` sa unpkg/OSM/mejl/kommunkrav-mocken aterhittas av fler tester. Nytta: mindre duplicering. Risk: rorelse i delad fil som flera testfiler beror av.

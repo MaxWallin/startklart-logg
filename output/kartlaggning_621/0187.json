@@ -1,0 +1,31 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.vaxholm.se/download/18.6f1e481418378bf2d152721d/1664528770653/Kontrollplan%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.vaxholm.se/download/18.560a2500175026eb47c1913/1602143303936/Kontrollplan%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.vaxholm.se/download/18.18a7cdc416d6d4515e2128ea/1569998908645/H%C3%B6jdber%C3%A4kning,%20installation%20av%20eldstad,%20utv%C3%A4ndig%20%C3%A4ndring%20samt%20v%C3%A5ningsbegreppet.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "inskicksvag": "okand",
+  "kod": "0187",
+  "metod": "okand",
+  "namn": "Vaxholm",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "slug": "vaxholm",
+  "webb": "https://www.vaxholm.se/",
+  "webb_titel": "Vaxholms stad - Vaxholms stad"
+}

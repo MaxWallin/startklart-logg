@@ -1,0 +1,3 @@
+Lagg till tests/test_befintlig_skorsten_424.py pa Tillatna-raden i nasta prompt — testet behover samma fixtur som 410/411/414/326 (satter skorsten_genomforing till facit) for att test_6 ska fortsatta prova sneddragningen efter sparr 3.
+Alternativt: lyft ut test_6 till tests/test_genomforing_410.py (som redan ar pa Tillatna) och lamna test_befintlig_skorsten_424.py renodlat for rokkanal_typ='befintlig'. Minskar framtida tolkning av "sneddragningstest utanfor listan".
+Granska ocksa test_rattning_425.py:260 i nasta tur — den asserterar bara att A-punkt-raden ar DOLD i befintlig-flodet, sa den passerar utkast-sparren, men vid auditen beror den samma lasta UI-tillstand.

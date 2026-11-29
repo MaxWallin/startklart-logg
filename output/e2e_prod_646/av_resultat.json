@@ -1,0 +1,29 @@
+{
+  "befintlig": {
+    "status": 200,
+    "tid": 5.123614037991501,
+    "png": "/Users/max/StartKlart/output/e2e_prod_646/3_Fasadritning_av_befintlig_sida2.png",
+    "under_nock": true,
+    "meta": {
+      "skorsten_x_m": null,
+      "skorsten_y_m": null,
+      "skorsten_over_tak_m": null,
+      "skorsten_over_nock_m": null,
+      "skorsten_topp_m": null,
+      "uppfyllt_krav": null
+    }
+  },
+  "invandig": {
+    "status": 200,
+    "tid": 4.7575250289955875,
+    "har_not1": true,
+    "meta": {
+      "skorsten_x_m": null,
+      "skorsten_y_m": null,
+      "skorsten_over_tak_m": null,
+      "skorsten_over_nock_m": null,
+      "skorsten_topp_m": null,
+      "uppfyllt_krav": null
+    }
+  }
+}

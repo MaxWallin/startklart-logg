@@ -1,0 +1,1 @@
+Fortsätt session 409 där den slutade: läs output/spec/409_skala_fasadritning.md och output/korningar/409/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

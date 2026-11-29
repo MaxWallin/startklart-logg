@@ -1,0 +1,1 @@
+Fortsätt session 545 där den slutade: läs output/spec/545_deploy_skorsten.md och output/korningar/545/ (claude.jsonl, k.log). Börja med git status. Kör aldrig deploy-kommandon (AGQ) en andra gång om k.log visar att de körts. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

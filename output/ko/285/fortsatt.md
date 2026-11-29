@@ -1,0 +1,1 @@
+Fortsatt session 285 dar den slutade: las output/spec/285b_pilotkod.md och output/korningar/285/ (claude.jsonl, k.log). Ingen ny commit av samma andring. Hela sviten med nohup + disown och sleep 500 + tail i forgrunden, avsluta aldrig turen medan nagot kor.

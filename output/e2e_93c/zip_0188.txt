@@ -1,0 +1,11 @@
+Archive:  /Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_7abc12ab/norrtalje_marum_8_32_eldstad.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    20884  10-05-2026 20:51   handlingspaket.pdf
+     8367  10-05-2026 20:51   kundguide.pdf
+    16239  10-05-2026 20:51   1_Situationsplan.pdf
+     1355  10-05-2026 20:51   2_Fasadritning.pdf
+     1355  10-05-2026 20:51   3_Prestandadeklaration_eldstad.pdf
+     2784  10-05-2026 20:51   4_Kontrollplan.pdf
+---------                     -------
+    50984                     6 files

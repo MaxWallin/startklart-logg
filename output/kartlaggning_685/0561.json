@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0561",
+  "metod": "okand",
+  "namn": "Åtvidaberg",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "atvidaberg",
+  "webb": "https://www.atvidaberg.se/",
+  "webb_titel": "Startsida - Åtvidabergs kommun"
+}

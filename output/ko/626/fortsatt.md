@@ -1,0 +1,1 @@
+Fortsatt session 626 dar den slutade: las output/spec/626_backup_kartlaggning.md och output/korningar/626/ (claude.jsonl, k.log). Bara las-bara. Hemligheters varden visas aldrig. Doda aldrig processer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

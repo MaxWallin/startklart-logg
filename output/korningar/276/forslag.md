@@ -1,0 +1,6 @@
+`scripts/e2e_prod.py` behöver fylla de två nya tvingande fälten `konstruktion` och `forbranningsluft` i steg 2 (nytt per 265, krav för alla kommuner utom Danderyd). Fallet i 4/5 kommuner idag speglar en reell lucka i deploy-kontrollen. **Öppen fråga: ska scriptet lära sig fylla dem per kommun via `/api/actions/kommunkrav/{kod}`, eller ska testfallet för Täby/Norrtälje/Vallentuna/Österåker uttryckligen peka ut defaultvärden?**
+Rivningens situationsplan hamnade inte i zip när byggnad valts via `#rv-byggval`-kortet (frontend skickade antingen `byggnad_lat/lon=0,0` eller `situationsplan_rivning` svarade med 400). **Öppen fråga: kort felsökning om kortklick ska sätta `selectedBldg.lat/lon` eller om API:ets `Form(...)`-krav på lat/lon behöver bli valfria när byggnadspolygonen går att derivera ur byggval-id?**
+Chrome mot produktion på Macen är fortsatt vacklande — i den här sessionen räckte en re-launch för att ta sig förbi en engångs-timeout mot `startklart.ai`. **Öppen fråga: lägga en liten retry (1 omförsök efter 10 s) i `output/e2e_prod_<NNN>/kor.py` som drar sig från `docs/ref/chrome_nat_mac.md` istället för att en session ska behöva skrivas om.**
+HEAD lokalt: 35d29b31fedda8f208bb6952c53fa90ab71d5edd
+origin/main: 35d29b31fedda8f208bb6952c53fa90ab71d5edd
+VPS: ej kontrollerad

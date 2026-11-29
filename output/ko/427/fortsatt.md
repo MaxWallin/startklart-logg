@@ -1,0 +1,1 @@
+Fortsätt session 427 där den slutade: läs output/spec/427b_test_186_befintlig_hojd.md och output/korningar/427/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

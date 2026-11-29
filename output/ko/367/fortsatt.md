@@ -1,0 +1,1 @@
+Fortsätt session 367 där den slutade: läs output/spec/367_rad_samma_matt_som_pil.md och output/korningar/367/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

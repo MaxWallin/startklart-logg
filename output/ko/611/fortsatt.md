@@ -1,0 +1,1 @@
+Fortsatt session 611 dar den slutade: las output/spec/611_merge_605_606.md och output/korningar/611/ (claude.jsonl, k.log). Borja med git status, git branch --show-current och git log --oneline -5. Gor inte om en merge som redan finns. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

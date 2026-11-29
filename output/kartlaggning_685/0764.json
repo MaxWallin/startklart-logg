@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 15,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "hamt:robots_disallow",
+      "url": "https://www.naturvardsverket.se/vagledning-och-stod/luft-och-klimat/vedeldning/elda-med-ved-i-kamin-spis-och-ugn/"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "https://www.alvesta.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/nar-kravs-det-bygglov/installation-av-eldstad/",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0764",
+  "metod": "sitemap",
+  "namn": "Alvesta",
+  "osakert": [
+    "eldstad_sida_ej_natt:hamt_tak"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "alvesta",
+  "webb": "https://www.alvesta.se/",
+  "webb_titel": "Alvesta Kommun &ndash; Södra Sveriges mittpunkt"
+}

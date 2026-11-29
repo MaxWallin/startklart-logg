@@ -1,0 +1,1 @@
+Fortsatt session 565f dar den slutade: las output/spec/565f_deploy_a_matt.md och output/korningar/565f/ (claude.jsonl, k.log, svitloggen). Ar deployen (ALI git pull + docker compose up) redan kord enligt k.log: kor den INTE igen, fortsatt med ALJ. Kor inte om det som redan ar klart. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,3 @@
+Playwright-testerna i `test_skorstenar_ofiltrerade_500.py::test_lista_*` (Playwright-delen) ar mycket starkt beroende av att Neon-databasen har NVI 3000 T450 + Combi verifierade. Om nagon verifieringsandring skulle avmarkera dem skulle testerna falla; overvag att i framtiden mocka ut `/api/produkter/skorsten/*` i de testerna for isolering, pa samma satt som `test_visa_skorsten_472.py`.
+Live-API-delen (`test_api_*` med `_server_up()`-skip) ger stark end-to-end-signal men hoppar utan lokal server. Ta med dem som opt-in i fas B i stallet for att forlita sig pa `_SKIP`.
+Ingen deploy behovs (ingen produktionskod har andrats).

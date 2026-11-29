@@ -1,0 +1,33 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.ljusdal.se/images/18.604a9986183a95268c7492cf/1665063015248/Kamin.jpg"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://www.ljusdal.se/startsidenyheter/hogaelpriserfarfleratteldaikamin.5.604a9986183a95268c74924e.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "När anläggningen är installerad ska ett godkänt sakkunnighetsintyg om brandskyddskontroll skickas in till kommunens plan- och byggenhet. Därefter ger samhällsservicenämnden ett slutbesked som innebär ",
+      "rubrik": "När anläggningen är installerad ska ett godkänt sakkunnighetsintyg om brandskydd",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.ljusdal.se/boendemiljo/bygglovochbyggregler/anmalanavbyggnadsatgard/eldstadochrokkanal.4.7bada276151008620e5c8a9c.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2161",
+  "metod": "sitemap",
+  "namn": "Ljusdal",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "ljusdal",
+  "webb": "https://www.ljusdal.se/",
+  "webb_titel": "Ljusdals kommun"
+}

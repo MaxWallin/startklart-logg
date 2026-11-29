@@ -1,0 +1,3 @@
+Lagg en gemensam Playwright-fixture i `tests/conftest.py` som startar browsern och sidan — flera eldstad-tester upprepar `pw.chromium.launch(channel='chrome', headless=True)` identiskt.
+Flytta `.spin`-logiken i `eldGenerate()` till en liten hjalpare som ocksa anropas av `_eldLaddaUppIObservera` i Observera-uppladdningen (rad 1298 saknar visuell feedback nar kunden laddar upp konstruktionshandling/DoP).
+Hooken `kontrollera_rapport.py` kan utokas med en kontroll att `output/e2e_<NNN>/` innehaller atminstone en PNG nar rapporten namner skarmbild — det skulle fanga nar en skarmbild sagt bli tagen men inte landar pa disk.

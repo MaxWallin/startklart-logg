@@ -1,0 +1,1 @@
+Fortsätt session 263 där den slutade: läs output/spec/263_gra_karta_utan_flygbild.md och output/korningar/263/ (claude.jsonl, k.log). Arbeta på grenen gra/2026-10-24. Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

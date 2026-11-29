@@ -1,0 +1,479 @@
+{
+  "_meta": {
+    "datum": "2026-10-01",
+    "session": "80",
+    "kalla": "bygg.danderyd.se (Playwright MCP, live BankID-session)",
+    "status": "verifierad — eldstad ombudsflöde",
+    "platform": "Sokigo ByggR",
+    "login_url": "https://bygg.danderyd.se/DAN_PBL",
+    "service_id": "DAN_PBL",
+    "idp": "login.grandid.com",
+    "field_id_format": "DAN_PBL_{fieldDefId}_field"
+  },
+  "bilagelagen": {
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/checklistor/checklista-eldstad-och-rokkanal/",
+        "citat": "Planritning"
+      }
+    },
+    "fasadritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/checklistor/checklista-eldstad-och-rokkanal/",
+        "citat": "Redovisa alla fasader som påverkas av skorstenens placering"
+      }
+    },
+    "kontrollplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/checklistor/checklista-eldstad-och-rokkanal/",
+        "citat": "Kontrollplan"
+      }
+    },
+    "broschyr": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/checklistor/checklista-eldstad-och-rokkanal/",
+        "citat": "Broschyr/produktblad (kommunen godkänner ej formell DoP)"
+      }
+    },
+    "ovrigt": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/checklistor/checklista-eldstad-och-rokkanal/",
+        "citat": "Övrigt (konstruktionshandling om tillämpligt)"
+      }
+    },
+    "situationsplan": {
+      "lage": "ej_tillamplig",
+      "lage_kalla": {
+        "belagg_typ": "franvaro",
+        "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/checklistor/checklista-eldstad-och-rokkanal/",
+        "citat": "Situationsplan ingår ej i kommunens checklista för eldstad/rökkanal"
+      }
+    }
+  },
+  "steg": {
+    "0_frivilligtlov": {
+      "page_id": "frivilligtLov",
+      "progress": "5%",
+      "rubrik": "Typ av ansökan/anmälan",
+      "obs": "Danderyds-unikt steg — saknas i Täby/Vallentuna"
+    },
+    "1_fastighet": {
+      "page_id": "Fastighet",
+      "progress": "7%",
+      "rubrik": "Välj fastighet",
+      "obs": "Använd plain-text-variant (DAN_PBL_1153 + DAN_PBL_1154) via 'Starta om e-tjänsten' — autocomplete-variant kräver TableResult som ej fungerar med Playwright"
+    },
+    "2_atgardval": {
+      "page_id": "choosetypeofaction",
+      "progress": "15%",
+      "rubrik": "Vad ska du göra?",
+      "eldstad_field_def_id": "DAN_PBL_1244_field",
+      "eldstad_value": "Eldstad, installation eller ändring|eld",
+      "eldstad_text": "Eldstad, installation eller ändring",
+      "typ": "select",
+      "obs": "SELECT-dropdown (43 alternativ) — AVVIKELSE vs radio-grupper i Täby/Vallentuna"
+    },
+    "3_eldstad": {
+      "page_id": "eldstad_typeOfBuilding",
+      "progress": "36%",
+      "rubrik": "Eldstad"
+    },
+    "4_bilagor": {
+      "page_id": "attachments_page",
+      "progress": "57%",
+      "rubrik": "Handlingar"
+    },
+    "5_sokanderoll": {
+      "page_id": "privatorforetag",
+      "progress": "67%",
+      "rubrik": "Ansöker du som privatperson eller företag?"
+    },
+    "6_sokande_ombud": {
+      "page_id": "copyDinaUppgifter",
+      "progress": "73%",
+      "rubrik": "Uppgifter om sökande och ombud"
+    }
+  },
+  "etjanst_falt": {
+    "atgard": {
+      "falt_id": "DAN_PBL_409_field",
+      "etikett": "Vad vill du göra?",
+      "alternativ": {
+        "installation": "Installation av ny eldstad eller rökkanal",
+        "vasentlig_andring": "Väsentlig ändring av befintlig eldstad eller rökkanal"
+      }
+    },
+    "byggnadstyp": {
+      "falt_id": "DAN_PBL_411_field",
+      "etikett": "Byggnadstyp",
+      "alternativ": {
+        "enbostadshus": "Enbostadshus",
+        "flerbostadshus": "Flerbostadshus",
+        "tvabostadshus": "Tvåbostadshus",
+        "fritidshus": "Annan byggnad",
+        "annat": "Annan byggnad"
+      }
+    },
+    "fasad_paverkas": {
+      "falt_id": "DAN_PBL_425_field",
+      "etikett": "Påverkas fasad?"
+    },
+    "tilluftsintag": {
+      "falt_id": "DAN_PBL_487_field",
+      "etikett": "Tilluftsintag på grannhus"
+    }
+  },
+  "eldstad": {
+    "atgard": {
+      "field_def_id": "DAN_PBL_409_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Installation av ny eldstad eller rökkanal"
+        },
+        {
+          "index": 1,
+          "text": "Väsentlig ändring av befintlig eldstad eller rökkanal"
+        }
+      ],
+      "startklart_val": 0
+    },
+    "fasad_paverkas": {
+      "field_def_id": "DAN_PBL_425_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Ja"
+        },
+        {
+          "index": 1,
+          "text": "Nej"
+        }
+      ],
+      "hjalptext": "Om rökröret eller skorstenen placeras utanpå fasaden och inte bara sticker upp genom taket så ska du svara ja.",
+      "obs": "Ej rökkanal-typ-differentierat — StartKlart väljer Ja vid utanpåliggande/invändig, Nej vid befintlig (konservativt alternativ)"
+    },
+    "fritext": {
+      "field_def_id": "DAN_PBL_410_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    },
+    "byggnadstyp": {
+      "field_def_id": "DAN_PBL_411_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Enbostadshus",
+          "value": "Enbostadshus|ENBO"
+        },
+        {
+          "index": 1,
+          "text": "Flerbostadshus",
+          "value": "Flerbostadshus|FLERBO"
+        },
+        {
+          "index": 2,
+          "text": "Förråd",
+          "value": "Förråd|FÖRRÅD"
+        },
+        {
+          "index": 3,
+          "text": "Garage",
+          "value": "Garage|GARAGE"
+        },
+        {
+          "index": 4,
+          "text": "Komplementbyggnad",
+          "value": "Komplementbyggnad|KOMPLBYGG"
+        },
+        {
+          "index": 5,
+          "text": "Carport",
+          "value": "Carport|CARPORT"
+        },
+        {
+          "index": 6,
+          "text": "Tvåbostadshus",
+          "value": "Tvåbostadshus|TVÅBO"
+        },
+        {
+          "index": 7,
+          "text": "Annan byggnad",
+          "value": "Annan byggnad|Annan"
+        }
+      ],
+      "startklart_val": 0
+    },
+    "annan_byggnad": {
+      "field_def_id": "DAN_PBL_412_field",
+      "typ": "select2",
+      "obligatorisk": true,
+      "obs": "Villkorligt — visas enbart vid Annan byggnad"
+    },
+    "tilluft_grannhus": {
+      "field_def_id": "DAN_PBL_487_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    },
+    "obs": "Fält 482-486 (märke/modell, vikt, konstruktion, installatör, förbränningsluft) SAKNAS i Danderyds installation — ej med på sidan"
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf",
+      "gif",
+      "jpeg",
+      "jpg",
+      "png",
+      "tif",
+      "tiff",
+      "doc",
+      "docx"
+    ],
+    "obs": "Alla fält valfria. 'Broschyr' (DAN_PBL_1181) används istf Prestandadeklaration — kommunen godkänner produktblad/broschyr. Ingen situationsplan-rubrik — laddas i Övrigt.",
+    "falt": [
+      {
+        "field_def_id": "DAN_PBL_1158_field",
+        "label": "Planritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "field_def_id": "DAN_PBL_1160_field",
+        "label": "Fasadritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "field_def_id": "DAN_PBL_1172_field",
+        "label": "Kontrollplan",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "kontrollplan"
+        ]
+      },
+      {
+        "field_def_id": "DAN_PBL_1181_field",
+        "label": "Broschyr",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten"
+        ]
+      },
+      {
+        "logiska_nycklar": ["situationsplan"],
+        "lage": "ej_tillamplig"
+      },
+      {
+        "field_def_id": "DAN_PBL_1185_field",
+        "label": "Övrigt",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "konstruktionshandling"
+        ]
+      }
+    ],
+    "ovriga_upplysningar": {
+      "field_def_id": "DAN_PBL_1152_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    }
+  },
+  "sokanderoll": {
+    "field_def_id": "DAN_PBL_118_field",
+    "typ": "radio",
+    "obligatorisk": true,
+    "alternativ": [
+      {
+        "index": 0,
+        "text": "Privatperson"
+      },
+      {
+        "index": 1,
+        "text": "Ombud för privatperson"
+      },
+      {
+        "index": 2,
+        "text": "Företag"
+      }
+    ],
+    "startklart_val": 1,
+    "fullmakt_obs": "Ingen separat fullmaktsuppladdning — ombud legitimeras via BankID-inloggning"
+  },
+  "sokande": {
+    "falt": [
+      {
+        "field_def_id": "DAN_PBL_569_field",
+        "label": "Personnummer",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_570_field",
+        "label": "Förnamn",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_571_field",
+        "label": "Efternamn",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_572_field",
+        "label": "Adress",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_573_field",
+        "label": "Postnummer",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_577_field",
+        "label": "Ort",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_574_field",
+        "label": "E-post",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_575_field",
+        "label": "Telefon",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_576_field",
+        "label": "Mobil",
+        "typ": "text",
+        "obligatorisk": false
+      },
+      {
+        "field_def_id": "DAN_PBL_1095_field",
+        "label": "Projektnummer / Fakturareferens",
+        "typ": "text",
+        "obligatorisk": false
+      }
+    ],
+    "fakturamottagare": {
+      "field_def_id": "DAN_PBL_566_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        "Samma person och adress som ovan",
+        "Annan fakturamottagare : privatperson",
+        "Annan fakturamottagare : företag"
+      ]
+    },
+    "medsokande": {
+      "field_def_id": "DAN_PBL_567_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        "Ja, jag önskar registrera en medsökande",
+        "Nej"
+      ]
+    },
+    "ytterligare_sokande": {
+      "field_def_id": "DAN_PBL_951_field",
+      "typ": "number",
+      "obligatorisk": true,
+      "default": 0
+    }
+  },
+  "ombud": {
+    "obs": "Personnummer (556) förifylls från BankID och är disabled. Förnamn (557) och Efternamn (558) förifylls men är INTE disabled — avvikelse vs Vallentuna.",
+    "falt": [
+      {
+        "field_def_id": "DAN_PBL_556_field",
+        "label": "Personnummer",
+        "typ": "text",
+        "disabled": true
+      },
+      {
+        "field_def_id": "DAN_PBL_557_field",
+        "label": "Förnamn",
+        "typ": "text",
+        "disabled": false,
+        "obs": "Förifyllt från BankID men redigerbart"
+      },
+      {
+        "field_def_id": "DAN_PBL_558_field",
+        "label": "Efternamn",
+        "typ": "text",
+        "disabled": false,
+        "obs": "Förifyllt från BankID men redigerbart"
+      },
+      {
+        "field_def_id": "DAN_PBL_559_field",
+        "label": "Adress",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_560_field",
+        "label": "Postnummer",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_561_field",
+        "label": "Ort",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_586_field",
+        "label": "E-post",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_587_field",
+        "label": "Telefon",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "DAN_PBL_589_field",
+        "label": "Mobil",
+        "typ": "text",
+        "obligatorisk": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Fortsätt session 482 där den slutade: läs output/spec/482_svit_tva_lagen.md och output/korningar/482/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

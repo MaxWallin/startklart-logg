@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1763",
+  "metod": "okand",
+  "namn": "Forshaga",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "forshaga",
+  "webb": "https://www.forshaga.se/",
+  "webb_titel": "Forshaga - Forshaga"
+}

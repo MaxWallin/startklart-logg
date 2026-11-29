@@ -1,0 +1,3 @@
+Dagens granskning: ingen deploy. Överväg att ta med byggnadsstilen i nästa deploy tillsammans med andra UI-rättningar.
+Kodduplicering i `static/js/map.js` kvarstår för attefall (`kbInitMap`) som har egna gråtoner för byggnader (color `#475569` weight 1.5, fillColor `#64748B` fillOpacity 0.45) — samma läsbarhetsproblem mot flygbild gäller där. Attefall använder dock fortfarande OSM och spec:en begränsar sig till rivningens karta, så jag rör det inte denna session.
+Fore-bilderna tog några iterationer pga block/enhet-ordningen i mitt skript. Överväg en liten hjälpare `fyll_rv_fastighet(sida, kommun, beteckning_str)` som delar upp `MENJA 6` i trakt/block/enhet som produkt-UI:n.

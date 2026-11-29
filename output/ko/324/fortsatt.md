@@ -1,0 +1,1 @@
+Fortsätt session 324 där den slutade: läs output/spec/324_dolj_gammal_vaggruta.md och output/korningar/324/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

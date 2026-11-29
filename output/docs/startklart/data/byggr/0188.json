@@ -1,0 +1,595 @@
+{
+  "_meta": {
+    "kalla": "Sokigo ByggR e-tjanst service.norrtalje.se/PBL",
+    "kartlagd": "2026-09-27",
+    "kartlagd_session": "session 60 (privatperson BankID, MARUM 8:32)",
+    "filtyper": [
+      "pdf",
+      "gif",
+      "jpeg",
+      "jpg",
+      "png",
+      "tif",
+      "tiff",
+      "doc",
+      "docx"
+    ],
+    "maxstorlek_mb": null,
+    "not": "PBL_XXXX ar stabilt falt-id i ASP.NET ViewState; InputArea-suffixet ar faktisk file-input. Etiketter lasas via label[for] dar for-attributet innehaller PBL_XXXX_field."
+  },
+  "bilagelagen": {
+    "splan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://service.norrtalje.se/PBL",
+        "citat": "Situationsplan i skala 1:400, 1:500 eller 1:1000"
+      }
+    },
+    "plan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://service.norrtalje.se/PBL",
+        "citat": "Planritning i skala 1:100"
+      }
+    },
+    "fasad": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://service.norrtalje.se/PBL",
+        "citat": "Fasadritning i skala 1:100"
+      }
+    },
+    "ovriga": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://service.norrtalje.se/PBL",
+        "citat": "Övriga bilagor (DoP, kontrollplan, konstruktionshandling)"
+      }
+    }
+  },
+  "etjanst_falt": {
+    "atgard": {
+      "falt_id": "PBL_409_field",
+      "etikett": "Vad vill du göra?",
+      "alternativ": {
+        "installation": "Installation av eldstad eller rökkanal",
+        "vasentlig_andring": "Väsentlig ändring av eldstad eller rökkanal"
+      }
+    },
+    "byggnadstyp": {
+      "falt_id": "PBL_411_field",
+      "etikett": "På vilken typ av byggnad ska ändringen utföras?",
+      "alternativ": {
+        "enbostadshus": "Enbostadshus",
+        "flerbostadshus": "Flerbostadshus",
+        "fritidshus": "Fritidshus",
+        "tvabostadshus": "Tvåbostadshus",
+        "annat": "Annat"
+      }
+    },
+    "marke_modell": {
+      "falt_id": "PBL_482_field",
+      "etikett": "Märke och modell på eldstaden eller rökkanalen"
+    },
+    "vikt": {
+      "falt_id": "PBL_483_field",
+      "etikett": "Vikt på eldstaden"
+    },
+    "konstruktion": {
+      "falt_id": "PBL_484_field",
+      "etikett": "Vilken slags konstruktion eldstaden placeras på"
+    },
+    "installator": {
+      "falt_id": "PBL_485_field",
+      "etikett": "Vem eller vilket företag som utför installationen"
+    },
+    "forbranningsluft": {
+      "falt_id": "PBL_486_field",
+      "etikett": "Hur förbränningsluft tillförs eldstaden"
+    },
+    "eldstadstyp": {
+      "etikett": "Vilken typ av eldstad eller rökkanal gäller anmälan?",
+      "alternativ": {
+        "bastukamin": "Bastukamin",
+        "braskamin": "Braskamin",
+        "kassett_i_befintlig_oppen_spis": "Kassett i befintlig öppen spis",
+        "kalekugn": "Kalekugn",
+        "vedspis_koksspis": "Vedspis/köksspis",
+        "varmepanna": "Värmepanna",
+        "oppen_spis": "Öppen spis"
+      }
+    },
+    "tilluftsintag": {
+      "falt_id": "PBL_487_field",
+      "etikett": "Om det finns några tilluftsintag på grannhus som kan störas av röken"
+    }
+  },
+  "bilagor": {
+    "eldstad": {
+      "page_id": "attachments_page",
+      "foregaende_page_id": "eldstad_typeOfBuilding",
+      "fallt": [
+        {
+          "etikett": "Situationsplan i skala 1:400, 1:500 eller 1:1000",
+          "pbl_id": "PBL_1156",
+          "obligatorisk": true,
+          "roll": "Situationsplan"
+        },
+        {
+          "etikett": "Planritning i skala 1:100",
+          "pbl_id": "PBL_1157",
+          "obligatorisk": true,
+          "roll": "Planritning"
+        },
+        {
+          "etikett": "Fasadritning i skala 1:100",
+          "pbl_id": "PBL_1159",
+          "obligatorisk": true,
+          "roll": "Fasadritning"
+        },
+        {
+          "etikett": "Övriga bilagor",
+          "pbl_id": "PBL_1170",
+          "obligatorisk": false,
+          "roll": "Ovrigt"
+        }
+      ]
+    },
+    "rivning": {
+      "page_id": "attachments_page",
+      "foregaende_page_id": "ovriga_typeOfBuilding",
+      "val_aatgard": "Rivning",
+      "fallt": [
+        {
+          "etikett": "Situationsplan i skala 1:400, 1:500 eller 1:1000",
+          "pbl_id": "PBL_1156",
+          "obligatorisk": true,
+          "roll": "Situationsplan"
+        },
+        {
+          "etikett": "Kontrollplan",
+          "pbl_id": "PBL_1160",
+          "obligatorisk": true,
+          "roll": "Kontrollplan"
+        },
+        {
+          "etikett": "Marksektionsritning i skala 1:100",
+          "pbl_id": "PBL_1161",
+          "obligatorisk": true,
+          "roll": "Marksektionsritning"
+        },
+        {
+          "etikett": "Situationsplan/karta som redovisar sökt området",
+          "pbl_id": "PBL_1167",
+          "obligatorisk": true,
+          "roll": "SituationsplanKarta"
+        },
+        {
+          "etikett": "Övriga bilagor",
+          "pbl_id": "PBL_1170",
+          "obligatorisk": false,
+          "roll": "Ovrigt"
+        }
+      ]
+    },
+    "komplementbyggnad": {
+      "page_id": "attachments_page",
+      "foregaende_page_id": "typeOfBuilding",
+      "val_byggnad": "Komplementbyggnad",
+      "fallt": [
+        {
+          "etikett": "Situationsplan i skala 1:400, 1:500 eller 1:1000",
+          "pbl_id": "PBL_1156",
+          "obligatorisk": true,
+          "roll": "Situationsplan"
+        },
+        {
+          "etikett": "Planritning i skala 1:100",
+          "pbl_id": "PBL_1157",
+          "obligatorisk": true,
+          "roll": "Planritning"
+        },
+        {
+          "etikett": "Sektionsritning i skala 1:50 eller 1:100",
+          "pbl_id": "PBL_1158",
+          "obligatorisk": true,
+          "roll": "Sektionsritning"
+        },
+        {
+          "etikett": "Fasadritning i skala 1:100",
+          "pbl_id": "PBL_1159",
+          "obligatorisk": true,
+          "roll": "Fasadritning"
+        },
+        {
+          "etikett": "Övriga bilagor",
+          "pbl_id": "PBL_1170",
+          "obligatorisk": false,
+          "roll": "Ovrigt"
+        }
+      ]
+    }
+  },
+  "intro_steg": {
+    "frivilligtLov": {
+      "page_id": "frivilligtLov",
+      "url_pattern": "BlockPage.aspx?eServiceName=PBL&PageId=frivilligtLov",
+      "progress": "5%",
+      "rubrik": "Typ ansökan/anmälan",
+      "obs": "Extra steg jämfört med Täby — visas direkt efter Nästa på startsidan.",
+      "kalla": "browser_evaluate session 59, verifierat session 60",
+      "falt": [
+        {
+          "typ": "radio",
+          "pbl_id": "PBL (frivilligtLov-sida)",
+          "obligatorisk": true,
+          "alternativ": [
+            {
+              "value": "Lov- eller anmälningspliktig åtgärd|nej",
+              "text": "Lov- eller anmälningspliktig åtgärd"
+            },
+            {
+              "value": "Frivillig ansökan|ja",
+              "text": "Frivillig ansökan"
+            }
+          ],
+          "obs": "Välj 'Lov- eller anmälningspliktig åtgärd' för eldstad/rivning"
+        }
+      ]
+    },
+    "Fastighet": {
+      "page_id": "Fastighet",
+      "progress": "7%",
+      "rubrik": "Välj fastighet för ditt ärende",
+      "obs": "Privatperson: ingen förladdad fastighet — manuell sökning alltid. Verifierat session 60.",
+      "falt": [
+        {
+          "field_def_id": "PBL_14_field",
+          "typ": "checkbox",
+          "label": "Sök fastighet",
+          "obs": "Förkryssad"
+        },
+        {
+          "field_def_id": "PBL_1079_field",
+          "typ": "number",
+          "label": "Hur många fastigheter gäller ärendet?",
+          "obs": "Max 5"
+        },
+        {
+          "field_def_id": "PBL_914_field",
+          "typ": "radio",
+          "alternativ": [
+            "Sök på fastighetsbeteckning",
+            "Sök på adress"
+          ]
+        },
+        {
+          "field_def_id": "PBL_870_field",
+          "typ": "text",
+          "label": "Ange fastighetsbeteckning",
+          "obligatorisk": true
+        },
+        {
+          "field_def_id": "PBL_915_field",
+          "typ": "text",
+          "label": "Ange adress",
+          "obligatorisk": true
+        }
+      ]
+    },
+    "propertyinfo": {
+      "page_id": "propertyinfo",
+      "progress": "10%",
+      "rubrik": "Information om fastigheten",
+      "obs": "Fastighetsbeteckning och detaljplan auto-ifyllda. Privatperson måste kryssa i adress ELLER fylla i kommentar. Verifierat session 60.",
+      "falt": [
+        {
+          "pbl_id": "PBL_21",
+          "typ": "text",
+          "label": "Fastighetsbeteckning",
+          "disabled": true,
+          "obs": "Auto-ifyllt"
+        },
+        {
+          "pbl_id": "PBL_52",
+          "typ": "text",
+          "label": "Omfattas fastigheten av detaljplan",
+          "disabled": true,
+          "obs": "Auto-ifyllt"
+        },
+        {
+          "pbl_id": "PBL_916",
+          "typ": "radio",
+          "label": "Fastigheten har endast en adress.",
+          "obs": "Villkorsstyrd"
+        },
+        {
+          "pbl_id": "PBL_16",
+          "typ": "checkbox",
+          "label": "Fastighetens adress (välj en eller flera)",
+          "obs": "Kryssas i"
+        },
+        {
+          "pbl_id": "PBL_917",
+          "typ": "textarea",
+          "label": "Kommentar om vilken del av fastigheten ärendet rör?",
+          "obligatorisk": true,
+          "obs": "Alternativ till adress-kryssruta"
+        }
+      ]
+    },
+    "choosetypeofaction": {
+      "page_id": "choosetypeofaction",
+      "progress": "18%",
+      "rubrik": "Vad ska du göra?",
+      "obs": "Två grupper av radio-knappar (PBL_11 + PBL_1218). Verifierat session 60.",
+      "falt": [
+        {
+          "pbl_id": "PBL_11",
+          "typ": "radio",
+          "alternativ": [
+            "Nybyggnad",
+            "Inglasning",
+            "Ändring",
+            "Rivning/Marklov",
+            "Strandskyddsdispens"
+          ]
+        },
+        {
+          "pbl_id": "PBL_1218",
+          "typ": "radio",
+          "alternativ": [
+            "Tillbyggnad",
+            "Skyltar",
+            "Eldstad",
+            "Förhandsbesked",
+            "Mur&Plank"
+          ]
+        }
+      ]
+    }
+  },
+  "eldstad_steg": {
+    "page_id": "eldstad_typeOfBuilding",
+    "progress": "39%",
+    "rubrik": "Eldstad",
+    "obs": "Verifierat session 60. PBL_412 = byggnadstyp-select med 38 alternativ.",
+    "falt": [
+      {
+        "pbl_id": "PBL_409",
+        "typ": "radio",
+        "obligatorisk": true,
+        "alternativ": [
+          "Installation av eldstad eller rökkanal",
+          "Väsentlig ändring av eldstad eller rökkanal"
+        ]
+      },
+      {
+        "pbl_id": "PBL_410",
+        "typ": "textarea",
+        "label": "Beskriv ändring i fritext",
+        "obs": "Visas vid Väsentlig ändring"
+      },
+      {
+        "pbl_id": "PBL_411",
+        "typ": "radio",
+        "obligatorisk": true,
+        "label": "På vilken typ av byggnad ska ändringen utföras?",
+        "alternativ": [
+          "Enbostadshus",
+          "Flerbostadshus",
+          "Fritidshus",
+          "Tvåbostadshus",
+          "Annat"
+        ]
+      },
+      {
+        "pbl_id": "PBL_412",
+        "typ": "select",
+        "label": "Byggnadstyp (detaljerad)",
+        "obs": "38 alternativ inkl. Komplementbyggnad, Fritidshus etc."
+      },
+      {
+        "pbl_id": "PBL_1712",
+        "typ": "checkbox",
+        "label": "Typ av eldstad",
+        "alternativ": [
+          "Bastukamin",
+          "Braskamin",
+          "Kassett i befintlig öppen spis",
+          "Kalekugn",
+          "Vedspis/köksspis",
+          "Värmepanna",
+          "Öppen spis"
+        ]
+      },
+      {
+        "pbl_id": "PBL_482",
+        "typ": "text",
+        "label": "Märke och modell på eldstaden eller rökkanalen"
+      },
+      {
+        "pbl_id": "PBL_483",
+        "typ": "text",
+        "label": "Vikt på eldstaden"
+      },
+      {
+        "pbl_id": "PBL_484",
+        "typ": "text",
+        "label": "Vilken slags konstruktion eldstaden placeras på"
+      },
+      {
+        "pbl_id": "PBL_485",
+        "typ": "text",
+        "label": "Vem eller vilket företag som utför installationen"
+      },
+      {
+        "pbl_id": "PBL_486",
+        "typ": "textarea",
+        "label": "Hur förbränningsluft tillförs eldstaden"
+      },
+      {
+        "pbl_id": "PBL_487",
+        "typ": "textarea",
+        "label": "Om det finns några tilluftsintag på grannhus som kan störas av röken"
+      }
+    ]
+  },
+  "rivning_steg": {
+    "page_id": "ovriga_typeOfBuilding",
+    "progress": "42%",
+    "rubrik": "Rivning eller marklov",
+    "obs": "Verifierat session 60. PBL_253 visas villkorsstyrt vid val av Rivning.",
+    "falt": [
+      {
+        "pbl_id": "PBL_250",
+        "typ": "radio",
+        "obligatorisk": true,
+        "alternativ": [
+          "Marklov för schaktning/fyllning",
+          "Marklov för trädfällning",
+          "Rivning"
+        ]
+      },
+      {
+        "pbl_id": "PBL_253",
+        "typ": "select",
+        "label": "Vid val av rivning ange vilken typ av byggnad som ska rivas",
+        "obligatorisk": true,
+        "obs": "Villkorsstyrd, visas vid Rivning. 38 alternativ."
+      },
+      {
+        "pbl_id": "PBL_1503",
+        "typ": "textarea",
+        "label": "Beskriv din åtgärd i fritext",
+        "obligatorisk": true
+      }
+    ]
+  },
+  "soekande": {
+    "page_id": "privatorforetag",
+    "progress": "68%",
+    "rubrik": "Ansöker du som privatperson eller företag?",
+    "alternativ": [
+      "Privatperson",
+      "Ombud för privatperson",
+      "Företag"
+    ],
+    "pbl_id": "PBL_118",
+    "privatperson_verifierad_session": "session 60",
+    "privatperson_verifierad_datum": "2026-09-27",
+    "obs": "Personnummer + namn auto-ifyllda från BankID på nästkommande DinaUppgifter-sida."
+  },
+  "dina_uppgifter": {
+    "page_id": "DinaUppgifter",
+    "progress": "73%",
+    "rubrik": "Uppgifter om sökande",
+    "obs": "Verifierat session 60. Personnummer (PBL_1), förnamn (PBL_2), efternamn (PBL_3) auto-ifyllda från BankID och disabled.",
+    "falt": [
+      {
+        "pbl_id": "PBL_1",
+        "typ": "text",
+        "label": "Personnummer",
+        "disabled": true,
+        "obs": "Auto-ifyllt från BankID"
+      },
+      {
+        "pbl_id": "PBL_2",
+        "typ": "text",
+        "label": "Förnamn",
+        "disabled": true,
+        "obs": "Auto-ifyllt från BankID"
+      },
+      {
+        "pbl_id": "PBL_3",
+        "typ": "text",
+        "label": "Efternamn",
+        "disabled": true,
+        "obs": "Auto-ifyllt från BankID"
+      },
+      {
+        "pbl_id": "PBL_4",
+        "typ": "text",
+        "label": "Adress",
+        "obligatorisk": true
+      },
+      {
+        "pbl_id": "PBL_5",
+        "typ": "text",
+        "label": "Postnummer",
+        "obligatorisk": true
+      },
+      {
+        "pbl_id": "PBL_6",
+        "typ": "text",
+        "label": "Ort",
+        "obligatorisk": true
+      },
+      {
+        "pbl_id": "PBL_7",
+        "typ": "text",
+        "label": "E-post",
+        "obligatorisk": true
+      },
+      {
+        "pbl_id": "PBL_8",
+        "typ": "text",
+        "label": "Telefon",
+        "obligatorisk": true
+      },
+      {
+        "pbl_id": "PBL_9",
+        "typ": "text",
+        "label": "Mobil"
+      },
+      {
+        "pbl_id": "PBL_1094",
+        "typ": "text",
+        "label": "Projektnummer / Fakturemärkning"
+      },
+      {
+        "pbl_id": "PBL_54",
+        "typ": "radio",
+        "label": "Fakturamottagare",
+        "alternativ": [
+          "Samma person och adress som ovan",
+          "Annan fakturamottagare: privatperson",
+          "Annan fakturamottagare: företag"
+        ]
+      },
+      {
+        "pbl_id": "PBL_389",
+        "typ": "radio",
+        "label": "Medsökande",
+        "alternativ": [
+          "Ja, jag önskar registrera en medsökande",
+          "Nej"
+        ]
+      }
+    ]
+  },
+  "foretagsuppgifter": {
+    "page_id": "CompanyInfo",
+    "soeker_du_alternativ": [
+      "Åt företaget ovan (inget mer information behövs)",
+      "Åt ett annat företag (ange nedan) som en entreprenör",
+      "Åt en privatperson (ange nedan) som en entreprenör"
+    ],
+    "privatperson_fallt": [
+      "Personnummer",
+      "Förnamn",
+      "Efternamn",
+      "Adress",
+      "Postnummer",
+      "Ort",
+      "E-post",
+      "Mobil"
+    ],
+    "fullmakt_kravs": false,
+    "fullmakt_not": "Ingen fullmakt, intyg eller signatur efterfrågas i formuläret. Enbart kontaktuppgifter för byggherre-privatperson samlas in."
+  }
+}

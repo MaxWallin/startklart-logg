@@ -1,0 +1,35 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "http://www.svedala.se/paverka/nyheter/2025/oktober/planerar-du-att-installera-en-ny-eldstad-eller-skorsten/"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "http://www.svedala.se/paverka/nyheter/2024/juni/ny-entreprenor-for-sotning-av-eldstader-i-kommunen/"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "http://www.svedala.se/paverka/kommun/vanliga-fragor-och-svar-svedala-kommun/sotning/vad-innebar-sotningrengoring-av-eldstad-och-skorsten/"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "http://www.svedala.se/paverka/kommun/vanliga-fragor-och-svar-svedala-kommun/sotning/vad-innebar-brandskyddskontroll-av-eldstad-och-skorsten/"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "http://www.svedala.se/bo/bygga-bo-och-miljo/energi-och-uppvarmning/kaminer-och-eldstader/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1263",
+  "metod": "sitemap",
+  "namn": "Svedala",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "svedala",
+  "webb": "https://www.svedala.se/",
+  "webb_titel": "Svedala kommuns officiella webbplats - Svedala kommun"
+}

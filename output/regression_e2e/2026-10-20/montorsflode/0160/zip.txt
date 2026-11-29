@@ -1,0 +1,10 @@
+Archive:  /Users/max/StartKlart/output/regression_e2e/2026-10-20/montorsflode/0160/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    50150  10-20-2026 09:55   kundguide.pdf
+  1084437  10-20-2026 09:55   1_Situationsplan.pdf
+    20878  10-20-2026 09:55   2_Planritning.pdf
+   537334  10-20-2026 09:55   3_Prestandadeklaration_eldstad.pdf
+     2779  10-20-2026 09:55   4_Kontrollplan.pdf
+---------                     -------
+  1695578                     5 files

@@ -1,0 +1,4880 @@
+Jøtul F 230
+
+M
+a
+n
+u
+a
+
+l
+
+i
+
+V
+e
+r
+s
+o
+n
+P
+0
+3
+
+J
+ø
+t
+u
+
+l
+
+F
+2
+3
+0
+
+SVENSKA - Monterings- och bruksanvisning
+
+Jøtul F 232
+
+Jøtul F 233
+
+Jøtul F 234
+
+Jøtul F 235
+
+Manualen skall sparas under hela produktens levtid. 
+
+Registrera din eldstad på jotul.com så får du 25 års garanti
+
+ 
+ 
+ 
+ 
+ 
+EU no. 215/1186 - 24/04/2015 
+Datablad /  Datablad / Datablad / Energiatiedot 
+
+Kravelement / Kravelement / Kravelement / 
+Vaaditut tiedot 
+
+Leverandør
+Leverandør
+Leverantör
+Valmistaja 
+
+Ildstedets modellvarianter
+Ildstedets modelvarianter
+Eldstadens modellvarianter
+Tulisijan mallitunnisteet
+
+Energieffektivitets klasse
+Energieffektivitets klasse  
+Energieffektivitets klass
+Energiatehokkuusluokka
+
+Nominell varmeytelse
+Nominel varmeydelse
+Nominell värmeavgivning
+Nimellislämpöteho 
+
+Energieffektivitets indeks
+Energieffektivitets indeks
+Energieffektivitetsindex
+Energiatehokkuusindeksi
+
+Virkningsgrad ved nominell ytelse
+Virkningsgrad ved nominel varmeafgivelse
+Verkningsgrad vid nominell värmeavgivning
+Hyötysuhde nimellislämpöteholla
+
+Jøtul AS
+
+Jøtul F 230 Serien:
+Jøtul F 232
+Jøtul F 233
+Jøtul F 234
+Jøtul F 235
+
+A+
+
+6 kW
+
+107,0
+
+80 %
+
+Særskilte forholdsregler når ovnen monteres, installeres 
+eller vedlikeholdes.
+
+For branntekniske forhold som oppstillingsvilkår og 
+nasjonale regler; se monterings- og bruksanvisningen.
+
+Særlige forholdsregler, der skal træffes, når ovnen 
+samles, monteres eller vedligeholdes.
+
+Brandtekniske forhold som oppstillingsvilkår samt 
+nationale regler. Se monterings- og brugsanvisning.
+
+Särskilda förhållningsregler när kaminen skall monteras, 
+installeras och underhållas.
+
+Brandtekniska förhållanden som uppställningsvillkor och 
+nationella regler. Se monterings- och bruksanvisning.
+
+Erityiset säännöt tulisijan pystytystä, asentamista tai 
+huoltoa koskien.
+
+Palotekniset vaatimukset, kuten tulisijan sijoittamista 
+koskevat vaatimukset ja kansalliset määräykset käyvät 
+ilmi asennusohjeesta. Lue tuotteen asennusohjeet.
+
+2
+
+ 
+Meldeskjema og sjekkliste for montering av ildsted
+
+Eiers navn
+
+Eiendommens adresse:
+
+Tlf.
+
+Post nr.
+
+Sted:
+
+Gnr.
+
+Bnr.
+
+Ildstedets navn og type:
+
+Maks. effekt i kW
+
+Brenseltype
+
+Skorsteinstype (eks. tegl, element eller stålskorstein):
+
+Høyde fra røykinnføring til skorsteinstopp og innvendig diameter:
+
+Antall ildsteder på skorsteinen:
+
+Meter
+
+Dia.  Ø                  mm
+
+Stk.
+
+Følgende punkter er sjekket under / etter installasjonen:
+
+OK
+
+Ikke OK
+
+Er ildstedet montert etter monteringsanvisningen?
+Er størrelsen/avstand til brannmur i henhold til mont. anvisningen?
+Er avstand til brennbart materiale kontrollert?
+Er avstand til tak kontrollert?
+Er underlagsplate/forplatens størrelse i henhold til mont. anvisningen?
+Tåler gulvet vekten av ildstedet med omramming?
+Er røykinnføring/innmuringsstuss montert?
+Er røykrøret montert med stigning fra ildsted mot skorstein?
+Er ildstedet sikret tilstrekkelig tilførsel av forbrenningsluft?
+Er det fjernet et ildsted?
+Er tidligere hull i skorsteinen forskriftsmessig fjernet?
+
+Er ildstedet prøvefyrt og fungerer tilfredsstillende?
+
+Installasjonen er utført av:
+
+Sted
+
+Dato
+
+Eiers signatur
+
+OBS! Husk at huseier plikter å melde fra til kommunen ved Brann- og Feiervesen om at ildsted er montert 
+i følge norsk regelverk.
+
+Sørg for at denne side blir utfylt og at en kopi sendes til det stedlige Brann- og Feiervesen. Ta godt vare 
+på originalen da denne er et verdipapir for boligen.
+
+3
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                   
+ 
+     
+ 
+ 
+ 
+ 
+Innehållsförteckning
+
+1.0    Kontroll och lagstiftning ................................ 4
+
+2.0    Tekniska data.................................................. 4
+
+3.0    Säkerhetsanvändningar..................................5
+
+4.0   
+
+Installation ..................................................... 8
+
+5.0    Daglig användning ........................................ 15
+
+6.0    Underhåll .......................................................16
+
+7.0    Service ............................................................ 17
+
+8.0    Driftsproblem - felsökning .......................... 20
+
+9.0    Tillval .............................................................. 21
+
+10.0   Återvinning ................................................... 21
+
+11.0   Garantivillkor ................................................22
+
+1.0 Kontroll och lagstiftning
+Installationer  av  eldstäder  måste  ske  enligt  varje  enskilt 
+lands lagar och förordningar. 
+
+Samtliga  lokala  regler,  inklusive  de  som  gäller  lands-
+standard  och  europeisk  standard,  måste  följas  när 
+produkten installeras.
+
+Innan  installation  tas  i  bruk  skall  den  inspekteras  och  god-
+kännas av en kvalificerad kontrollant.
+
+Läs  monteringsanvisningen  med 
+monteringen påbörjas.
+
+tekniska  data 
+
+innan 
+
+2.0 Tekniska data
+Material:  
+Yta: 
+Bränsle:   
+Vedlängd, max.:   
+Rökutgång:  
+Rökrör, mått: 
+
+Gjutjärn / stålplåt
+Svart lack
+Ved
+33 cm
+Ovansida, baksida
+Ø 150 mm
+
+Vikt produkt:
+- Jøtul F 232: 
+- Jøtul F 233: 
+- Jøtul F 234: 
+- Jøtul F 235: 
+
+Tillval:  
+
+129 kg
+130 kg
+153 kg
+150 kg
+
+Golvplattor i glas
+ Skorstensanslutnings- 
+moduler
+ Tillbehörssats för  
+bakuttag
+ Tillbehörssats för  
+topputtag
+
+Registrera din eldstad på jotul.com 
+så får du 25 års garanti.
+
+Se också »9.0 Tillval«
+
+Mått, avstånd: 
+
+Se fig. 1 & fig. 2
+
+6 kW
+5,3 g/s
+12 Pa
+
+Teknisk information enligt EN 13240/ NS 3058
+Nominell värmeavgivning:   
+Rökgasmängd: 
+Skorstensdrag enligt EN 13240: 
+Rekommenderat undertryck i stos:  16-20 Pa
+Verkningsgrad: 
+CO-emission (13 % O2): 
+CO-emission (13 % O2): 
+Kväveoxid 13% O2: 
+OGC ved 13 % O2:     
+Luftförbrukning: 
+Skorstenstemperatur enligt 
+EN 13240: 
+Partikelutsläpp: (13 % O2):  
+
+80% 
+0.06%
+803 mg / Nm3
+81 mg / Nm3 
+43 mg/Nm3
+16-25 m3/h
+
+271 ºC
+<21 mg/Nm3
+
+Typ av bränsle: 
+Rekommenderad längd: 
+Max. längd på vedträn:  
+Vedförbrukning: 
+Max. påfyllningsmängd: 
+Nominell påfyllningsmängd: 
+Driftsätt:  
+
+Ved
+27-30 cm
+33 cm
+1,9 kg/h
+2,25 kg
+1,5 kg
+Intermittent
+
+Intermittent  förbränning  betyder  i  den  här  kontexten  normal 
+användning  av  eldstaden,  d.v.s.  att  nytt  bränsle  tillsätts  så 
+snart  bränslet  brunnit  ned  till  en  passande  mängd  glödande 
+kol. 
+
+På alla våra produkter finns det 
+en etikett som visar serienummer 
+och år. Skriv detta nummer 
+på den plats som anges i 
+installationsmanualen.
+
+Uppge alltid detta nummer när du 
+kontaktar din återförsäljare eller 
+Jøtul.
+
+Serial no.
+
+Product:
+Jøtul F 234
+
+Room heater fired by solid fuel
+
+17
+
+Standard
+Minimum distance to adjacent combustible materials
+Minimum distance to adjacent combustible materials
+Emission of CO in combustion products (13% O  )
+2
+Flue gas temperature
+Emission of dust in combustion products (13% O  )
+2
+Nominal heat output
+Efficiency
+Fuel type
+Operation type
+The appliance can be used in a shared flue.
+
+: EN 13240
+: Side 350mm
+: Rear 125mm
+: 0,06%
+: 271 °C
+: 6 kW
+: 80%
+: Wood
+: Intermittent
+
+Country
+
+Classification
+
+Standard
+
+Approved by
+
+EUR
+
+Intermittent
+
+EN 13240
+
+DANISH TECHNOLOGICAL
+INSTITUTE
+
+Follow user's instructions. Use only recommended fuels.
+Montage- und Bedienungsanleitung beachten.
+Verwenden Sie nur empfohlenen Brennstoffen.
+Respectez les consignes d'utlisation. Utilisez uniquement
+les combustibles recommandés.
+
+Country
+
+Classification
+
+Standard
+
+Approved by
+
+Norway
+
+Klasse II
+
+NS: 3058
+
+Germany
+
+1.BlmSchV
+Stufe 2
+
+Austria
+
+15 A
+
+EN 13240/Din+
+
+DANISH
+TECHNOLOGICAL
+INSTITUTE
+
+Lot no: 000000 Year: 2017
+
+Pin: 000
+
+Manufacturer:
+Jøtul AS, POB 1411, N-1602  Fredrikstad, Norway
+
+10053152-P00
+
+4
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.0 Säkerhetsanvisningar 
+OBS! För att säkra optimal funktion och säkerhet rekom-
+menderar Jøtul att installationen utförs av en kvalificerad 
+montör (se lista över återförsäljare på www.jotul.se).
+
+Eventuella ändringar på produkten som utförs av återförsäljare, 
+montör  eller  användare  kan  leda  till  att  produkten  och 
+säkerhetsfunktionerna inte fungerar korrekt. Detsamma gäller 
+vid  montering  av  tillbehör  eller  tillval  som  inte  har  levererats 
+av  Jøtul.  Det  kan  även  inträffa  om  delar  som  är  nödvändiga 
+för  eldstadens  funktion  och  säkerhet  har  demonterats  eller 
+avlägsnats.
+
+I  alla  dessa  fall  friskriver  sig  tillverkaren  allt  ansvar  och 
+reklamationsrätten upphör att gälla.
+
+3.1 Brandskyddsåtgärder
+All användning av eldstaden kan innebära fara. 
+
+Observera därför nedanstående anvisningar: 
+
+•  Minsta tillåtna säkerhetsavstånd vid användning av 
+
+eldstäderna finns i bild 1
+
+•  Kontrollera att inte möbler och annat brännbart material 
+
+kommer för nära eldstaden. Minsta avstånd från 
+eldstadens öppning fram till brännbart material är 1000 
+mm (F 233/F 235) och 1100 mm (F 232/F 234)
+
+•  Låt elden brinna ut. Släck aldrig med vatten
+
+•  Eldstaden blir varm när du eldar i den och du kan få 
+
+brännskador om du rör vid den
+
+•  Töm endast askan när eldstaden är kall. Aska kan 
+innehålla glöd och bör förvaras i en icke brännbar 
+behållare
+
+•  Askan ska placeras på lämplig plats utomhus eller 
+
+tömmas där den inte kan orsaka brand
+
+Om skorstensbrand uppstår:
+•  Stäng alla luckor och ventiler
+
+•  Håll eldstadsluckan stängd
+
+•  Kontrollera om det är rök i vinds- och källarutrymmen
+
+•  Ring brandkåren
+
+•  Efter en skorstensbrand måste en fackman kontrollera 
+
+eldstaden och skorstenen innan den kan börja användas 
+igen
+
+3.2 Golv
+
+Bärande underlag
+Kontrollera  att  golvet  har  tillräcklig  bärighet.  Se  viktuppgifter 
+under »2.0 Tekniska data«. 
+
+Kontrollera att underlagets mått passar för eldstaden.
+
+Skydd av brännbart trägolv under 
+eldstaden 
+Under Jøtul F 230 finns en skärmplåt som skyddar basområdet 
+mot värmeutstrålning. Produkten har en integrerad skydd och 
+kan därför placeras direkt på ett trägolv.
+
+Skydd av brännbart golv framför eldstaden
+Eldstadsplanen  måste  uppfylla  kraven  enligt  nationala  lagar 
+och föreskrifter. Kontakta dina lokala bygningsmyndigheter om 
+restriktioner och installationskrav.
+
+För Sverige: 
+Minimum 300 mm framför eldstaden och 100 mm vid vardera 
+sidan måste täckas.
+
+3.3 Väggar 
+Min. avstånd till godkänd brandmur - se bild 1b
+
+Min. avstånd till brännbar vägg - se bild 1b.
+
+Du  kan  använda  eldstaden  med  ett  oisolerat  rökrör  om 
+avståndet är tillräckligt till väggar av antändbart material, enligt 
+bild 1b. 
+
+Kontrollera  att  inte  möbler  och  annat  brännbart  material 
+kommer  för  nära  eldstaden.  Minsta  avstånd  från  eldstadens 
+öppning  fram  till  brännbart  material  är  1000  mm  (F  233/ 
+F 235) och 1100 mm (F 232/F 234)
+
+3.4 Tak
+Minsta tillåtna avstånd till ett antändbart tak ovanför eldstaden 
+är 400 mm.
+
+5
+
+Jøtul F 232
+
+Jøtul F 233
+
+2
+2
+1
+2
+1
+0
+1
+0
+1
+0
+1
+1
+
+5
+5
+5
+,
+,
+,
+2
+2
+2
+7
+7
+7
+19
+19
+9
+1
+3
+3
+3
+8
+8
+8
+
+2
+2
+2
+1
+1
+1
+0
+0
+0
+1
+1
+1
+
+5
+5
+5
+,
+,
+,
+2
+2
+2
+7
+7
+7
+19
+19
+9
+1
+3
+3
+3
+8
+8
+8
+m
+
+j
+
+5
+2
+1
+0
+3
+2
+0
+9
+
+471
+471
+470
+
+236,5
+236,5
+236,5
+
+9
+9
+9
+9
+9
+9
+3
+3
+3
+
+4
+4
+4
+0
+0
+0
+2
+2
+2
+
+5
+5
+5
+9
+9
+9
+1
+1
+1
+
+471
+471
+470
+
+236,5
+236,5
+236,5
+
+:
+
+R
+N
+G
+T
+
+.
+
+4
+4
+4
+0
+0
+0
+2
+2
+2
+
+9
+9
+9
+9
+9
+9
+3
+3
+3
+
+2
+1
+0
+1
+
+5
+5
+5
+9
+9
+9
+1
+1
+1
+
+5
+,
+2
+7
+9
+
+1
+3
+8
+
+NAVN:
+NAVN:
+
+Jøtul F 230 
+Jøtul F 230 
+
+EMNE:
+EMNE:
+
+Målskitse  ( model  232 )
+Målskitse  ( model  234 )
+
+TG.NR:
+TG.NR:
+
+90230168
+90230136
+
+NAVN:
+NAVN:
+
+Jøtul F 230 
+Jøtul F 230 
+
+EMNE:
+EMNE:
+
+Målskitse  ( model  233 )
+Målskitse  ( model  234 )
+
+MATERIALE:
+MATERIALE:
+
+M3 NR.:
+M3 NR.:
+
+DIM.:
+DIM.:
+
+AREAL:
+AREAL:
+
+N/A
+N/A
+
+STI:
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230168.idw
+C:\Working Folder\Designs\Jøtul F230\90230136.idw
+
+VÆGT:
+VÆGT:
+
+N/A
+N/A
+
+DATO:
+DATO:
+
+14-05-2018
+14-05-2018
+
+SIGN:
+SIGN:
+
+jm
+KEN
+
+MATERIALE:
+MATERIALE:
+
+VÆGT:
+VÆGT:
+
+)
+
+Scan  A/S
+Scan  A/S
+DK-5492 Vissenbjerg©
+DK-5492 Vissenbjerg©
+
+204
+
+M3 NR.:
+M3 NR.:
+
+DIM.:
+DIM.:
+
+AREAL:
+AREAL:
+
+STI:
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230169.idw
+C:\Working Folder\Designs\Jøtul F230\90230136.idw
+
+195
+
+831
+
+972,5
+
+1012
+
+0
+7
+4
+
+5
+,
+6
+3
+2
+
+9
+Y
+9
+3
+
+470
+
+Eldstadsplan
+
+236,5
+
+470
+
+0
+0
+1
+1
+
+4
+3
+2
+F
+/
+9
+2
+9
+3
+3
+2
+F
+*
+
+4
+0
+0
+0
+2
+0
+1
+5
+3
+2
+F
+
+/
+
+5
+9
+1
+
+3
+3
+2
+F
+*
+
+399
+X
+
+Strålningszon
+
+Min. mått eldstadsplan
+
+Jøtul F 230
+X/Y - enligt nationellt gällande lagar och regler
+
+NAVN:
+
+EMNE:
+
+Målskitse  ( model 235 )
+
+MATERIALE:
+
+Jøtul F 230
+
+NAVN:
+
+EMNE:
+
+* Min. avstånd till möbler/brännbart material
+
+M3 NR.:
+
+MATERIALE:
+
+DIM.:
+VÆGT:
+C:\Working Folder\Designs\Jøtul F230\90230125.idw
+
+N/A
+
+DATO:
+
+STI:
+
+a
+1
+
+.
+
+i
+
+g
+F
+
+6
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230125.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+TG.NR:
+
+90230125
+
+14-05-2018
+90230125
+
+SIGN:
+
+jm
+
+VÆGT:
+
+N/A
+
+:
+I
+
+TG.NR:
+
+DATO:
+
+T
+S
+14-05-2018
+
+Scan  A/S
+jm
+SIGN:
+DK-5492 Vissenbjerg©
+
+j
+
+©
+g
+r
+e
+b
+n
+e
+s
+s
+V
+2
+9
+4
+5
+-
+K
+D
+
+i
+
+TG.NR:
+TG.NR:
+
+90230169
+90230136
+
+14-05-2018
+14-05-2018
+
+SIGN:
+SIGN:
+
+jm
+KEN
+
+/
+
+S
+A
+
+n
+a
+c
+S
+
+DATO:
+DATO:
+
+Scan  A/S
+Scan  A/S
+DK-5492 Vissenbjerg©
+DK-5492 Vissenbjerg©
+
+:
+
+N
+G
+S
+
+I
+
+8
+1
+0
+2
+-
+5
+0
+-
+4
+1
+
+:
+
+O
+T
+A
+D
+
+/
+
+A
+N
+
+:
+
+T
+G
+Æ
+N/A
+N/A
+V
+
+2
+1
+0
+1
+
+/
+
+A
+N
+
+:
+L
+A
+E
+R
+A
+
+5
+N/A
+N/A
+3
+2
+
+l
+
+e
+d
+o
+m
+
+(
+
+e
+s
+t
+i
+k
+s
+å
+M
+
+l
+
+:
+
+E
+N
+M
+E
+
+0
+3
+2
+F
+
+l
+
+u
+t
+ø
+J
+
+236,5
+
+:
+.
+
+M
+D
+
+I
+
+4
+0
+2
+
+5
+9
+1
+
+:
+
+I
+
+:
+
+E
+L
+A
+R
+Målskitse  ( model 235 )
+R
+N
+E
+N
+T
+V
+A
+3
+A
+M
+M
+N
+N/A
+AREAL:
+
+:
+.
+
+5
+,
+2
+7
+9
+
+1
+3
+8
+
+w
+d
+i
+.
+5
+2
+1
+0
+3
+2
+0
+9
+\
+0
+3
+2
+F
+
+l
+
+u
+t
+ø
+J
+\
+s
+n
+g
+s
+e
+D
+
+i
+
+l
+
+\
+r
+e
+d
+o
+F
+g
+n
+k
+r
+o
+W
+
+i
+
+\
+:
+
+C
+
+NAVN:STI:M3 NR.:MATERIALE:DATO:SIGN:DK-5492 Vissenbjerg©TG.NR:EMNE:C:\Working Folder\Designs\Jøtul F230\90230118.idw 90230118Bagudgang / gulvplade21-08-2017jmJøtul F 230VÆGT:AREAL:N/AN/A DIM.:Scan  A/S 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Jøtul F 234
+
+Jøtul F 235
+
+2
+2
+1
+1
+0
+0
+1
+1
+
+5
+5
+,
+,
+2
+2
+7
+7
+9
+19
+1
+3
+3
+8
+8
+
+2
+2
+1
+1
+0
+0
+1
+1
+
+5
+,
+2
+7
+9
+
+5
+,
+2
+7
+9
+1
+3
+8
+
+1
+3
+8
+
+470
+470
+
+236,5
+236,5
+
+9
+9
+9
+9
+3
+3
+
+4
+4
+0
+0
+2
+2
+
+5
+5
+9
+9
+1
+1
+
+470
+470
+
+236,5
+236,5
+236,5
+
+4
+4
+0
+0
+2
+2
+4
+0
+2
+
+5
+5
+9
+9
+1
+1
+5
+9
+1
+
+9
+9
+9
+9
+3
+3
+
+9
+9
+3
+
+NAVN:
+
+Jøtul F 230 
+
+EMNE:
+
+Målskitse  ( model  234 )
+
+TG.NR:
+
+90230136
+
+NAVN:
+
+Jøtul F 230 
+
+EMNE:
+
+Målskitse  ( model  234 )
+
+TG.NR:
+
+90230136
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+14-05-2018
+
+SIGN:
+
+jm
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+14-05-2018
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230136.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+NAVN:
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+Jøtul F 230
+
+C:\Working Folder\Designs\Jøtul F230\90230136.idw
+
+EMNE:
+
+Målskitse  ( model 235 )
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+TG.NR:
+
+90230125
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+14-05-2018
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230125.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+7
+
+ 
+ 
+ 
+ 
+ 
+ 
+4.1 Före installation
+Produkten levereras som standard monterad. 
+
+Frisklufttillförsel
+I ett bra isolerat hus måste luften som används vid förbränning 
+ersättas  med  ny  luft.  Detta  är  särskilt  viktigt  i  hus  med 
+mekanisk ventilation. Detta kan ske genom att man använder 
+en balanserad skorsten. 
+
+Det ska finnas tillräcklig lufttillförsel till rummet där kaminen är 
+placerad för att säkerställa tillräckliga mängder förbränningsluft 
+och  luft  till  andra  installationer.  Se  till  at  luftventilerna  i 
+rummet där eldstaden står, inte är blockerade.
+
+Följ  nationella  och  lokala  byggföreskrifter  vid  anslutning  av 
+frisklufttillförsel.
+
+4.0 Installation
+•  Kontrollera att kaminen är fri från skador innan 
+
+installationen påbörjas
+
+•  Produkten är tung! Anlita hjälp vid uppställning och 
+
+montering
+
+•  Försäkra dig om att möbler och andra föremål inte står så 
+
+nära att de blir uttorkade
+
+Kaminen  kan  innehålla  lösa  delar  som  är  avsedda  för 
+montering i olika länder. Dessa delar ska enbart användas om 
+de omnämns i manualen.
+
+4.1 Ekstra check
+
+A
+
+A
+
+C
+
+X
+
+Stove:
+
+Jøtul F 230
+
+Name:
+
+Topplade løftet
+
+Material:
+
+Articlenumber:
+
+Weight:
+
+N/A
+
+Area:
+
+N/A
+
+Path:
+
+C:\Working Folder\Designs\Jøtul F230\90230158.idw
+
+
+
+Date:
+
+25-09-2017
+
+Drawing 
+number:
+
+90230158
+
+Constructed/Changed by:
+
+jm
+
+B ( 1 : 4 )
+
+SCAN A/S
+DK-5492 Vissenbjerg©
+
+B
+
+B
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Fastgørelse til palle
+
+TG.NR:
+
+90230128
+
+B
+
+STI:
+
+TG.NR:
+
+90230173
+
+MATERIALE:
+
+1.  Lyft av topplattan (A).
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+VÆGT:
+
+N/A
+
+DATO:
+
+21-09-2017
+
+SIGN:
+
+jm
+
+2.  Skruva ur de 3 transportskruvarna (B) på sidorna och på 
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+C:\Working Folder\Designs\Jøtul F230\90230128.idw
+fremsidan.
+
+N
+
+A
+
+V
+
+N:
+
+M
+
+A
+
+T
+
+E
+
+RIA
+
+L
+
+E:
+
+S
+
+TI:
+
+M
+
+3 N
+
+R.:
+
+C:\W
+
+orkin
+
+g F
+
+old
+
+er\D
+
+e
+
+sig
+
+n
+
+EMNE:
+
+s\J
+
+DIM
+
+.:
+
+øtul F
+
+2
+
+3
+
+0\9
+
+DIM.:
+
+0
+
+2
+
+3
+
+0
+
+1
+
+7
+
+A
+
+R
+
+E
+
+A
+
+L:
+
+3.id
+
+w
+
+NAVN:
+
+MATERIALE:
+
+M3 NR.:
+
+STI:
+
+E
+M
+F 230 - Stift i låge
+N
+E:
+
+F 2
+NAVN:
+3
+N/A
+AREAL:
+MATERIALE:
+
+0 - Stift i lå
+
+C:\Working Folder\Designs\Jøtul F230\90230173.idw
+
+1.  Kontrollera att stift (A) i dörren är nedtryckt hela vägen.
+SIGN:
+
+DATO:
+
+jm
+
+09-11-2022
+EMNE:
+
+F 230 - Afmontage skrue i låge
+
+VÆGT:
+Jøtul F 230
+
+N/A
+
+2.  Pinolskruv (B) dras åt ordentligt med en insexnyckel (2,5 mm).
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+TG.NR:
+
+90230170
+
+VÆGT:
+
+N/A
+
+DATO:
+
+27-06-2018
+
+SIGN:
+
+jm
+
+N/A
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+M3 NR.:
+g
+e
+C:\Working Folder\Designs\Jøtul F230\90230170.idw
+
+AREAL:
+
+DIM.:
+
+STI:
+
+8
+
+N/A
+
+V
+Æ
+G
+T:
+
+N/A
+
+NAVN:
+
+MATERIALE:
+
+EMNE:
+
+F 230 - Stift i låge
+
+TG.NR:
+
+90230173
+
+VÆGT:
+
+N/A
+
+DATO:
+
+09-11-2022
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230173.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+D
+
+A
+
+T
+
+O:
+
+0
+
+9-1
+
+D
+
+K
+
+-5
+
+4
+
+9
+
+S
+
+c
+
+a
+
+2 Vis
+
+n  A/S
+
+s
+
+e
+
+n
+
+bjerg
+
+©
+
+1-2
+
+0
+
+2
+
+2
+
+T
+
+G.N
+
+R:
+
+SIG
+
+N:
+
+9
+
+0
+
+2
+
+3
+
+jm
+
+0
+
+1
+
+7
+
+3
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Min. avstånd till godkänd brandmur med isolerad startsektion + dekorring
+
+Min. avstånd till brännbar vägg med isolerad startsektion + dekorring
+
+Min. avstånd till brännbar vägg utan isolerad startsektion
+
+F *   = F 232 /F 234 
+
+F ** = F 233 /F 235
+
+Brännbar vägg
+
+Brandmur t.ex. 50 mm Jøtul Firewall
+
+9
+
+4.2 Skorsten och rökrör
+•  Eldstaden får endast anslutas till skorsten och rökrör som 
+är godkända för kaminer för fasta bränslen, med den 
+rökgastemperatur som anges under «2.0 Tekniska data»
+
+•  Skorstenens tvärsnitt måste vara anpassat efter 
+
+C
+C
+
+eldstaden. Se «2.0 Tekniska data» för beräkning av 
+korrekt skorstenstvärsnitt
+
+•  Anslutning till skorsten måste utföras enligt 
+
+skorstensleverantörens monteringsanvisningar
+
+• 
+
+Innan du gör hål i skorstenen bör du ställa upp eldstaden 
+på prov, för korrekt markering av dess placering och för 
+hålet i skorstenen. Se bild 1 för minimimått
+•  Anslutningsstycket ska vara CE-märkt. Tänk på 
+
+att monteringsavståndet till brännbart material kan 
+bestämmas av rökrörets avstånd till brännbart material.
+
+•  Försäkra dig om att sotning kan utföras vid bakuttag och 
+
+topputtag med riktningsändring.
+
+•  OBS! Anslutningarna måste vara flexibla. I annat fall kan 
+
+sprickor uppstå på grund av rörelser i installationen
+
+3.  Transportskyddet  (C)  mellan  rökvändarplattorna  ska  tas 
+
+•  Rekommenderat skorstensdrag, se «2.0 Tekniska data».  
+
+bort innan kaminen tas i bruk.
+
+För rökrörets dimension se «2.0 Tekniska data»
+
+OBS!  Minsta  rekommenderad  skorstenslängd  är  3,5  m  från 
+rökrörsinföringen.  Vid  för  stort  drag  kan  man  installera  ett 
+rökrörsspjäll så att draget kan regleras.
+
+A ( 1 : 4 )
+
+A
+
+Stove:
+
+Jøtul  F 230
+
+Name:
+
+Røgvender støtte
+
+Material:
+
+Articlenumber:
+
+Weight:
+
+N/A
+
+Area:
+
+N/A
+
+Path:
+
+C:\Working Folder\Designs\Jøtul F230\90230160.idw
+
+Date:
+
+18-10-17
+
+Drawing 
+number:
+
+90230160
+
+Constructed/Changed by:
+
+jm
+
+SCAN A/S
+DK-5492 Vissenbjerg©
+
+A ( 1 : 4 )
+
+A
+
+D
+D
+
+E
+E
+
+4.  Den mittre rökvändarplattan (D) placeras på stiften (E).
+
+10
+
+Stove:
+
+Jøtul F 230
+
+Name:
+
+Afmontering af stifter
+
+Stove:
+
+Jøtul F 230
+
+Name:
+
+Afmontering af stifter
+
+Material:
+
+Articlenumber:
+
+Weight:
+
+N/A
+
+Area:
+
+N/A
+
+Material:
+
+Articlenumber:
+
+Date:
+
+18-10-2017
+
+Drawing 
+
+number:
+
+90230161
+
+Constructed/Changed by:
+
+jm
+
+Weight:
+
+N/A
+
+SCAN A/S
+
+Path:
+
+C:\Working Folder\Designs\Jøtul F230\90230161.idw
+
+Path:
+
+C:\Working Folder\Designs\Jøtul F230\90230161.idw
+
+DK-5492 Vissenbjerg©
+
+Area:
+
+N/A
+
+Date:
+
+18-10-2017
+
+Drawing 
+
+number:
+
+90230161
+
+Constructed/Changed by:
+
+jm
+
+SCAN A/S
+
+DK-5492 Vissenbjerg©
+
+ 
+ 
+ 
+Montering av balanserat drag  
+(levereras som standard)
+Kaminen är förberedd för balanserat drag. 
+
+Skorstenen består av ett dubbelrör. Det yttre röret använder 
+kaminen för att dra in frisk luft till förbränningen. Det inre röret 
+använder  kaminen  för  att  leda  ut  förbränningsgaser.  Detta 
+kallas för balanserat drag. 
+
+A
+
+1.  Adaptern (A) som medföljer kaminen passar till Jøtul NVI 
+
+2000 Combi. 
+
+B
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+F 235
+
+TG.NR:
+
+90230116
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+03-07-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230116.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+2.  Börja alltid med en halvisolerad sektion (B). Montera första 
+modulen direkt på adaptern. (Läs mer under ”9.0 Tillval”).
+
+OBS!  Det  är  viktigt  att  fogarna/rökrören  är  helt  täta. 
+Luftläckage kan förstöra funktionen.   
+
+11
+
+TG.NR:
+
+90230150
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Luftflow
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+16-08-17
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230150.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Med NVI skorsten
+
+TG.NR:
+
+90230126
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+10-08-17
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230126.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Montering av kamin med vanlig rökutgång
+
+OBS!  För  anslutning  till  oisolerat  rökrör  vid  topputtag 
+eller bakuttag, se tillbehörssats under avsnitt 9.3 og 9.4.
+
+Oisolerat rökrör vid topputtag
+
+1.  Placera produkten i rätt position (se bild 1).
+
+D
+
+A
+
+B
+
+C
+
+2.  Skruva fast täckplattan (tillbehörssats) (D) i topputtaget.
+
+C
+
+A
+
+2.  Placera dekorringen (tillbehörssats) (C) på topputtaget. 
+
+3.  För rökröret (A) genom dekorringen (C) och topplattan (B)  
+
+och in i topputtagets rökstos.
+
+OBS!  Det  är  viktigt  att  fogarna/rökrören  är  helt  täta. 
+Luftläckage kan förstöra funktionen.   
+
+Rökrör vid bakuttag
+
+Jøtul F 230
+Produkten levereras från fabrik med stosen (A) monterad för 
+topputtag. Denna ska inte användas.
+
+NAVN:
+
+MATERIALE:
+
+M3 NR.:
+
+DIM.:
+
+A
+
+E
+
+A
+
+EMNE:
+
+Dæksel til bagudgang monteret
+
+TG.NR:
+
+90230159
+
+VÆGT:
+
+N/A
+
+DATO:
+
+11-10-2017
+
+SIGN:
+
+jm
+
+A
+
+A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230159.idw
+
+AREAL:
+
+N/A
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+3.  Placera  därefter  dekorringen  (tillbehörssats)  (C)  i  topput-
+
+taget. 
+
+4.  Sätt fast rökstosen (tillbehörssats) (E) i bakuttaget.
+
+B
+
+OBS!  Det  är  viktigt  att  fogarna/rökrören  är  helt  täta. 
+Luftläckage kan förstöra funktionen.   
+
+1.  Om rökröret ska monteras baktill måste täckplattan (B) på 
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+31-10-2017
+
+SIGN:
+
+jm
+
+kaminens baksida tas bort med en avbitartång.
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Bagudgang med røgstuds
+
+TG.NR:
+
+90230156
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+12
+
+Alm røgrør top
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230156.idw
+
+TG.NR:
+
+90230117
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+05-07-17
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\10230117.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udbræk på bagsvøb
+
+TG.NR:
+
+90230155
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+31-10-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230155.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Bagudgang med røgstuds
+
+TG.NR:
+
+90230156
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+31-10-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230156.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udbræk på bagsvøb
+
+TG.NR:
+
+90230155
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+31-10-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230155.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.3 Höjdjustera kaminen
+Justera  produkten  med  de  4  ställskruvarna  så  att  den  står  i 
+våg (A). 
+
+OBS!  Om  du  ska  använda  eldstadsplan  av  glas  måste 
+du  höja  produkten  cirka  8–10  mm  frångolvet  med  de  4 
+ställskruvarna.
+
+4.5 Placering av godkännandeskylt
+Godkännandeskylten på kaminens baksida anger 
+provningsstandarder och avstånd till brännbart material. 
+(Godkännandeskylten måste sitta på plats för att produkten 
+ska vara godkänd).
+
+A
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Typeskilt, placering
+
+TG.NR:
+
+90230162
+
+4.4 Golvplatta (Tillval)
+Om uppställningen av kaminen sker på ett brännbart golv skall 
+de  nationella  och  lokala  byggbestämmelserna  följas  när  det 
+gäller storleken på ett icke brännbart underlag som skall täcka 
+golvet runt kaminen.
+
+MATERIALE:
+
+M3 NR.:
+
+STI:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+C:\Working Folder\Designs\Jøtul F230\90230162.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+VÆGT:
+
+N/A
+
+DATO:
+
+13-08-2021
+
+SIGN:
+
+sr
+
+NAVN:
+
+Jøtul F 230
+
+MATERIALE:
+
+M3 NR.:
+
+DIM.:
+
+Den lokala Jøtul-återförsäljaren kan vägleda dig när det gäller 
+EMNE:
+reglerna för brännbara material runt kaminen.
+
+Justeringsskruer
+
+TG.NR:
+
+90230172
+
+Golvplattans funktion är att skydda golv och brännbart material 
+DATO:
+mot  eventuell  glöd.  En  golvplatta  kan  vara  av  stål  eller  glas 
+men  kaminen  kan  även  ställas  på  klinkers,  natursten  eller 
+något liknande.
+
+AREAL:
+
+VÆGT:
+
+N/A
+
+N/A
+
+13-08-2021
+
+SIGN:
+
+KEN
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230172.idw
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Typeskilt, placering
+
+TG.NR:
+
+90230162
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+13-08-2021
+
+SIGN:
+
+sr
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230162.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+13
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Gulvplade DK-NO-SE
+
+TG.NR:
+
+90230120
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+05-07-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230120.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.6 Kontroll av funktioner
+Kontrollera  alltid  reglagen  när  kaminen  är  uppställd.  De  ska 
+röra sig och fungera korrekt.
+
+Jøtul F 230 har följande inställningsmöjligheter:
+
+Spärr för start av kaminen (A):
+Nedtryckt (F): 
+Utdragen (G): 
+
+Lodrätt
+  Vågrätt
+
+B
+
+D
+
+Spjäll för primärluft (luft genom botten) (B)
+Öppet
+Bakre läge: 
+Stängt
+Främre läge: 
+
+Spjäll för sekundärluft (luftrengöring av glas) (C)
+Bakre läge: 
+Främre läge: 
+
+Öppet
+Stängt
+
+Handtag för dörr (D): 
+Dra handtaget utåt för att öppna luckan. 
+
+Stapelhöjd för ved (E) (Hålen får inte täckas).
+
+D
+
+C
+
+A
+
+E
+
+B
+
+B
+
+B
+
+C
+
+B
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+visning af sekundær spjæld
+
+TG.NR:
+
+90230129
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+11-08-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230129.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+F
+
+G
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Visning af primær spjæld
+
+TG.NR:
+
+90230130
+
+NAVN:
+
+Jøtul F 230
+
+MATERIALE:
+
+EMNE:
+
+Pal  for opstart af ovn
+
+MATERIALE:
+
+STI:
+
+M3 NR.:
+
+AREAL:
+N/A
+C:\Working Folder\Designs\Jøtul F230\90230130.idw
+
+VÆGT:
+
+DIM.:
+
+VÆGT:
+
+N/A
+
+N/A
+
+DATO:
+
+DATO:
+
+11-08-2017
+
+TG.NR:
+
+SIGN:
+
+jm
+
+90230131
+
+11-08-2017
+
+Scan  A/S
+SIGN:
+DK-5492 Vissenbjerg©
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230131.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Lukket pal for optænding
+
+TG.NR:
+
+90230132
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+11-08-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230132.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+14
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Pal  for opstart af ovn
+
+TG.NR:
+
+90230131
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+11-08-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230131.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.0 Daglig användning
+
+Lukt under ineldning
+Första gången du tänder i eldstaden kan den ge ifrån sig en 
+irriterande  lukt.  Detta  beror  på  att  lacken  torkar.  Lukten  är 
+inte  giftig,  men  du  bör  lufta  ut  rummet  ordentligt.  Elda  med 
+ordentligt drag tills samtliga gaser har förbränts – tills varken 
+rök eller lukt känns av.
+
+Eldningstips
+OBS!  Ved  som  förvaras  utomhus  eller  i  kalla  rum  bör  tas 
+in  ungefär  1  dygn  innan  den  ska  användas  så  att  den  får 
+rumstemperatur.
+
+Det finns många sätt att elda i kaminen, men det är viktigt att 
+alltid  vara  noga  med  vad  du  lägger  i  kaminen.  Se  avsnittet 
+“Vedkvalitet”.
+
+Varning! För låg lufttillförsel kan leda till en dålig förbränning, 
+höga utslepp och en dålig verkningsgrad.
+
+Vedkvalitet
+Med  kvalitetsved  menas  de  vanligaste  träslagen  som 
+björk, gran och furu.
+
+Veden  bör  vara  torr  och  vatteninnehållet  bör  inte  över-
+stiga 20 %.
+
+För att uppnå detta bör veden huggas senast på senvintern. 
+Den ska klyvas och staplas så att den luftas. Vedstaplar ska 
+skyddas mot regnvatten. Veden bör tas in tidigt på hösten och 
+staplas för användning under kommande vinter.
+
+Var noga med att inte elda följande material:
+
+•  Hushållsavfall, plastpåsar och liknande
+
+•  Malt eller impregnerat trävirke (som är mycket giftigt)
+
+•  Spån- och laminerade plattor
+
+•  Drivved (havsvatten)
+
+Detta kan skada produkten och är förorenande.
+
+OBS! Använd inte vätskor som bensin, paraffin, rödsprit 
+eller liknande att tända med. Du kan skada både dig själv 
+och produkten.
+
+Vedförbrukning
+Jøtul F230 har med sin verkningsgrad en nominell 
+värmeavgivning på 6 kW. Vedförbrukning vid nominell 
+värmeavgivning: Ca 1,9 kg/h.
+
+Tändved (tunna vedträn):
+
+Längd: ca. 27-30 cm, Diameter: 2-5 cm
+Antal vedträn per braständning: 6-8 st.
+
+Ved (kluven ved):
+
+Rekommenderad längd: 27-30 cm, Diameter: Ca. 8 cm
+Påfyllningsintervall: Ca. var 50:e minut
+Påfyllningsmängd: 1,5 kg (nominell effekt)
+Antal vedträn per påfyllning: 3 st.
+
+5.1 Upptändning
+•  Öppna spjällen för primär- och sekundärluft genom att 
+skjuta båda reglagen bakåt (B)(C). (Använd handskar 
+eller liknande, eftersom reglagen kan vara varma.)
+
+•  Lägg två medelstora vedträn på 27-30 cm på var sida. 
+
+Obs! För att undvika sot på glaset är det viktigt att veden 
+inte läggs mot produktens glas
+
+•  Låt brasan gradvis bli större, men veden bör inte 
+
+staplas högre upp än de horisontala hålen på den bakre 
+brännplattan (E)
+
+•  Avsluta med ett halvstort vedträ överst
+
+•  Lägg 2-3 tändbriketter/tändved under det översta lagret 
+
+med tändved och tänd på
+
+•  Dra ut kaminens startspärr (A)  
+•  Kontrollera att efterförbränningen startar (sekundär 
+
+förbränning). Du ser det genom gula fladdrande lågor 
+under baffeln.
+
+•  Öppna dörren något när en god förbränning etablerats i 
+
+kaminen så att startspärren faller ned (A) 
+
+•  Styr sedan förbränningshastigheten till önskad värmenivå 
+
+genom att justera sekundärluftspjället (C)
+
+Påfyllning av ved
+Lägg i ved ofta, men lite åt gången. Om du eldar för kraftigt 
+kan  värmepåfrestningen  i  skorsten  bli  onödigt  stor.  Elda 
+med  måtta.  Undvik  glödeld,  eftersom  det  ger  de  största 
+föroreningarna.  Det  bästa  är  när  det  brinner  ordentligt  och 
+röken från skorstenen i princip är osynlig.
+
+15
+
+5.2 Varning för överhettning
+
+6.0  Underhåll
+
+Eldstaden får inte överhettas
+Med  överhettning  menas  att  för  mycket  ved  lagts  i  och/eller 
+lufttillförsel är för hög, så att värmeutvecklingen blir för kraftig. 
+Ett  säkert  tecken  på  överhettning  är  glödande  punkter  på 
+produkten. Minska då omedelbart luftventilsinställningen. 
+
+Anlita en fackman om du misstänker att draget i skorstenen är 
+för stort eller för litet.
+
+5.3 Eldning under olika 
+väderförhållanden
+Vindens påverkan på skorstenen kan ha stor inverkan på hur 
+kaminen reagerar under olika vindförhållanden. Det kan därför 
+vara nödvändigt att justera lufttillförseln för att förbränningen 
+ska bli optimal. Det kan också vara bra att montera ett spjäll 
+i  rökröret,  för  att  på  så  sätt  kunna  reglera  skorstensdraget 
+under varierande vindförhållanden.
+
+Också dimma och dis kan ha stor påverkan på skorstensdraget. 
+Därför  kan  det  vara  nödvändigt  att  ändra  inställningarna  för 
+förbränningsluften för att uppnå bra förbränning.
+
+16
+
+6.1 Asktömning
+Eldstaden har egen asklåda och det är enkelt at ta bort aska. 
+
+•  Ta endast bort aska när eldstaden är kall
+
+•  Skrapa askan genom gallret i bottenplattan och ned i 
+asklådan. Lyft asklådan i handtaget och bär ut askan, 
+använd en handske eller liknande
+
+•  Låt aldrig asklådan bli så full att askan inte kan komma 
+
+genom gallret ned i lådan
+
+6.2 Tvätta glaset 
+Produkten är utrustad med luftrengöring av glaset. Luft sugs 
+in via luftventilen ovanför produkten och ned längs insidan av 
+glaset.
+
+En viss mängd sot kommer dock alltid att fastna på glaset och 
+mängden  beror  på  lokala  dragförhållanden  och  justering  av 
+luftventilen.  Det  mesta  av  sotlagret  bränns  normalt  bort  när 
+ventilen öppnas helt och en eld brinner livligt i eldstaden.
+
+Tips! För normal rengöring kan du fukta en bit hushållspapper 
+med  varmt  vatten  och  doppa  den 
+från 
+brännkammaren. Gnid glaset med pappret och rengör sedan 
+glaset  med  rent  vatten. Torka  ordentligt.  Om  glaset  behöver 
+grundligare  rengöring  rekommenderar  vi  att  du  använder 
+glasrengöring (följ instruktionerna på flaskan).
+
+lite  aska 
+
+i 
+
+6.3 Rensning och sotborttagning
+När du eldar i eldstaden kan det bildas sotbeläggning på insidan 
+av  eldstadens  varma  ytor.  Sot  är  isolerande  och  kommer 
+därför  att  minska  värmeavgivningen  från  eldstaden. Använd 
+ett sotborttagningsmedel för att ta bort sotbeläggningar.
+
+För  att  hindra  att  det  bildas  vatten  och  tjärbeläggning  i 
+eldstaden  bör  du  elda  kraftigt  med  jämna  mellanrum,  för 
+att  torka  upp  beläggningen.  Det  är  viktigt  att  produkten 
+rengörs invändigt en gång om året för att du ska få maximalt 
+värmeutbyte  av  den.  Utför  gärna  detta  i  samband  med  att 
+skorsten och skorstensrör sotas.
+
+6.4 Sotning av rökrör till skorsten
+På en del fristående kaminer kan topplattan lyftas av och röret 
+sotas uppifrån.
+
+I  annat  fall  ska  rökröret  sotas  genom  rensluckan  på  rökröret 
+eller genom produktens lucköppning. Då måste oftast den ene 
+av rökvändarna demonteras.
+
+6.5 Kontroll av eldstaden
+Jøtul rekommenderar att du själv noga kontrollerar eldstaden 
+efter sotning/rengöring. 
+
+Kontrollera  alla  synliga  ytor  med  avseende  på  sprickor. 
+Kontrollera  även  att  alla  fogar  är  täta  och  att  packningarna 
+ligger korrekt. Slitna eller deformerade packningar bör bytas.
+
+6.6 Yttre underhåll
+Målade  produkter  kan  få  färgskiftningar  efter  några  års 
+användning. Ytan bör putsas och borstas ren från lösa partiklar 
+innan ny Jøtul kaminfärg målas på.
+
+OBS!  Det  bör  inte  sättas  eller  läggas  något  på  kaminens 
+topplatta då detta kan orsaka permanenta skador på lacken/
+emaljen.
+
+7.0 Service
+Det  är  förbjudet  att  göra  obehöriga  ändringar  av 
+produkten. Endast originaldelar får användas.
+
+7.1 Byte av delar i brännkammaren
+Var försiktig när du använder hjälpmedel. Skamol-plattan 
+(eldstadsbeklädnad där bak) kan skadas vid hårdhänt 
+behandling.
+
+Byte av rökhylla
+
+D
+
+B
+
+A
+
+1.  Lyft upp den undre rökvändarplattan (A). Ta bort stiften (E) 
+
+och ta sedan ut rökvändarplattan (A). 
+
+B
+
+C
+
+NAVN:
+
+Jøtul F 230
+
+MATERIALE:
+
+Røgvenderplader og brændkammerforing
+EMNE:
+2.  Lyft  upp  den  mittre  rökvändarplattan  (B)  längst  bak  i 
+brännkammaren.  Ta  bort  stiften  (E).  Dra  ut  plattan  ur 
+dess  hållare  (C)  och  ta  ut  den.  Ta  sedan  ut  den  övre 
+rökvändarplattan av metall (D) genom att luta den. 
+
+VÆGT:
+
+DATO:
+
+N/A
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230135.idw
+
+N/A
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+17
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Røgvenderplader og brændkammerforing
+
+TG.NR:
+
+90230135
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+11-08-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230135.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+B
+
+B
+
+TG.NR:
+
+90230135
+
+11-08-2017
+
+SIGN:
+
+jm
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A
+
+B
+
+A
+
+TG.NR:
+
+90230147
+
+Byte av eldstadsbeklädnad
+
+Följ anvisningarna för byte av rökvändarplatta.
+
+1.  Lyft  upp  eldstadsbeklädnadens  sidor  (F),  vrid  loss  dem 
+från  den  bakre  beklädnaden  (G)  och  ta  ut  dem. Tänk  på 
+att  eldstadsbeklädnadens  sidor  (F)  håller  fast  den  bakre 
+beklädnaden (G) som därför kan välta när sidorna tas bort.
+
+2.  Ta ut den bakre beklädnaden (G) och värmeskölden (H).
+
+Montera tillbaka i omvänd ordning.
+
+7.2 Byte av luckans glas och tätningar
+
+A
+
+A
+
+A
+
+A
+
+B
+
+D
+
+B
+
+A
+
+H
+
+E
+
+E
+
+F
+
+G
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udskiftning af frontglas
+
+TG.NR:
+
+90230147
+
+MATERIALE:
+
+VÆGT:
+
+19,49 kg
+
+DATO:
+
+18-08-17
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+1074904 mm^2
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230147.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+F
+
+Byte av eldstadsbotten och galler
+
+Följ anvisningarna för byte av eldstadsbeklädnad.
+
+1.  Lyft ut askgallret (I) och ta ut det.
+
+Stove:
+
+Jøtul F 230
+
+2.  Lyft av fronten på eldstadsbotten (J), vänd den och ta ut 
+
+Service/udskiftning dele, model 234
+
+16-10-2017
+
+90230902
+
+Name:
+
+Date:
+
+Drawing 
+number:
+
+1.  Lossa  först  de  2  nedre  skruvarna  (A)  som  håller  fast 
+beslag och plåtar (B) på dörren när du ska byta luckans 
+Jøtul F 230
+glas. Skruva därefter ur de övre 2 skruvarna (A). 
+A
+
+EMNE:
+
+NAVN:
+
+Udskiftning af frontglas
+
+MATERIALE:
+
+Var mycket försiktig och håll fast glaset när skruvar och 
+M3 NR.:
+AREAL:
+beslag lossas från glaset!
+
+C:\Working Folder\Designs\Jøtul F230\90230147.idw
+
+DIM.:
+
+STI:
+
+VÆGT:
+
+19,49 kg
+
+DATO:
+
+18-08-17
+
+SIGN:
+
+jm
+
+1074904 mm^2
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+C
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+MATERIALE:
+
+Udskiftning af frontglas
+D
+
+VÆGT:
+
+TG.NR:
+
+90230148
+
+N/A
+
+DATO:
+
+18-10-17
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230148.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+Material:
+
+den.
+
+Articlenumber:
+
+Weight:
+
+N/A
+
+Area:
+
+N/A
+
+Montera tillbaka i omvänd ordning.
+
+C:\Working Folder\Designs\Jøtul F230\90230902.idw
+
+Path:
+
+Constructed/Changed by:
+
+sr
+
+SCAN A/S
+DK-5492 Vissenbjerg©
+
+I
+
+J
+
+Stove:
+
+Jøtul F 230
+
+Name:
+
+Service/udskiftning dele, model 235
+
+Date:
+
+16-10-2017
+
+Drawing 
+number:
+
+90230901
+
+Material:
+
+Articlenumber:
+
+Weight:
+
+N/A
+
+Area:
+
+N/A
+
+Path:
+
+C:\Working Folder\Designs\Jøtul F230\90230901.idw
+
+Constructed/Changed by:
+
+sr
+
+SCAN A/S
+DK-5492 Vissenbjerg©
+
+E
+
+2.  Lyft försiktigt ut glaset (C). Ta bort den uttjänta packningen 
+(D).  Rengör  packningsspåret  och  sätt  dit  den  nya 
+packningen.
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+MATERIALE:
+
+Udskiftning af frontglas
+
+TG.NR:
+
+90230149
+
+NAVN:
+
+3.  När du bytt packningen ska dörrglaset och beslagen sättas 
+
+Udskiftning af frontglas
+
+Jøtul F 230
+
+90230151
+
+TG.NR:
+
+EMNE:
+
+VÆGT:
+
+19,49 kg
+
+DATO:
+
+21-08-17
+
+SIGN:
+
+jm
+
+MATERIALE:
+
+tillbaka.
+19,49 kg
+
+DATO:
+
+VÆGT:
+M3 NR.:
+
+21-08-17
+DIM.:
+
+SIGN:
+
+jm
+
+AREAL:
+
+1074904 mm^2
+
+1074904 mm^2
+
+STI:
+
+4.  När  den  stora  packningen  (E)  byts  ska  packningsspåret 
+
+C:\Working Folder\Designs\Jøtul F230\90230151.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+rengöras och därefter limmas packningen fast.
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230149.idw
+
+18
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+D
+
+A
+
+MATERIALE:
+
+STI:
+
+7.3 Byte av sidoglas och tätning
+
+B
+
+A
+
+B
+
+E
+
+C
+
+D
+
+F
+
+F
+
+G
+
+1.  Lyft försiktigt upp topplattan (A) och lägg två träklossar (B) 
+mellan kaminens ovandel och topplattan. Skruva av de två 
+luftspjällen  (C)  på  varje  sida.  Skruva  därefter  ut  de  fyra 
+skruvar (D) som håller fast sidobeklädnaderna (E).
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udskiftning af side glas
+
+TG.NR:
+
+90230137
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+31-10-2017
+
+SIGN:
+
+jm
+
+H
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230137.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udskiftning af side glas
+
+TG.NR:
+
+90230137
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+31-10-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230137.idw
+
+E
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udskiftning sideglas
+
+TG.NR:
+
+90230143
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+18-08-2017
+
+jm
+
+SIGN:
+
+I
+
+A
+
+A
+
+C
+
+A
+
+NAVN:
+
+Jøtul F 230
+
+MATERIALE:
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+M3 NR.:
+
+Udskiftning af side glas
+
+DIM.:
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230138.idw
+
+EMNE:
+
+Udskiftning af sideglas
+NAVN:
+
+Jøtul F 230
+
+TG.NR:
+EMNE:
+
+90230139
+Udskiftning sideglas
+
+N/A
+
+DATO:
+
+17-08-2017
+
+SIGN:
+
+jm
+
+90230138
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+DIM.:
+
+AREAL:
+
+VÆGT:
+MATERIALE:
+N/A
+TG.NR:
+M3 NR.:
+16-08-2017
+
+STI:
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+C:\Working Folder\Designs\Jøtul F230\90230142.idw
+
+E
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230143.idw
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+TG.NR:
+Udskiftning sideglas
+
+90230142
+
+AREAL:
+
+VÆGT:
+
+N/A
+
+MATERIALE:
+
+DATO:
+
+18-08-2017
+
+M3 NR.:
+
+N/A
+
+3.  Vid  byte  av  sidoglaset  (H)  lossas  först  de  två  undre 
+skruvarna (F) som håller fast beslaget (G) på sidoglaset. 
+(H) Skruva sedan ut de två övre skruvarna (F). Skruvarna 
+kan  smörjas  med  rost  löser  (WD40)  om  skruvarna  har 
+fastnat.
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+C:\Working Folder\Designs\Jøtul F230\90230144.idw
+
+AREAL:
+
+N/A
+
+DIM.:
+
+STI:
+
+SIGN:
+
+jm
+
+VÆGT:
+
+N/A
+
+TG.NR:
+
+90230144
+
+DATO:
+
+18-08-2017
+
+SIGN:
+
+jm
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+C:\Working Folder\Designs\Jøtul F230\90230139.idw
+VÆGT:
+
+DATO:
+
+N/A
+
+SIGN:
+
+jm
+
+Var mycket försiktig och håll fast glaset när skruvar och 
+beslag lossas från glaset!
+
+Jøtul F 230
+
+EMNE:
+
+NAVN:
+
+Uskiftning sideglas
+
+MATERIALE:
+
+4.  Ta bort de undre beslagen och skruvarna. (F)(G) Lyft försiktigt 
+ut glaset (H) och ta sedan bort de uttjänta packningarna. (I) 
+Rengör packningsspåret och sätt dit de nya packningarna.
+
+C:\Working Folder\Designs\Jøtul F230\90230145.idw
+
+M3 NR.:
+
+DIM.:
+
+STI:
+
+AREAL:
+
+TG.NR:
+
+90230145
+
+VÆGT:
+
+N/A
+
+DATO:
+
+18-08-2017
+
+SIGN:
+
+jm
+
+N/A
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+2.  Sidebeklædningen (E) trækkes op og løftes ud.
+
+ramen och beslagen sättas tillbaka.
+
+5.  När du bytt alla uttjänta packningar ska glaset centreras i 
+
+A
+
+19
+
+A
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udskiftning af sideglas
+
+TG.NR:
+
+90230140
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+17-08-2017
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230140.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udskiftning sideglas (støjdæmper)
+
+TG.NR:
+
+90230167
+
+MATERIALE:
+
+VÆGT:
+
+N/A
+
+DATO:
+
+01-03-2018
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230167.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8.0 Driftsproblem –
+felsökning
+
+Dåligt drag
+•  Kontrollera skorstenens längd och att den följer landets 
+lagar och förordningar. (Se även «2.0 Tekniska data» 
+och «4.0 Installation» (Skorsten och rökrör) för mer 
+information)
+
+•  Se till att tvärsnittet för skorstenen följer minimikraven 
+under «2.0 Tekniska data» i installationsmanualen
+
+•  Kontrollera att inget hindrar evakueringen av rökgaserna, 
+
+t.ex. grenar och träd
+
+•  Anlita en fackman för mätning och justering om du 
+misstänker att det är för stort eller för litet drag i 
+skorstenen
+
+Elden slocknar efter ett tag
+•  Kontrollera att veden är tillräckligt torr
+
+•  Ta reda på om det är undertryck i huset, stäng av 
+
+mekaniska fläktar och öppna ett fönster nära eldstaden
+
+•  Kontrollera att primär- och sekundärluft är öppen
+
+•  Kontrollera att rökutloppet inte är igensatt av sot
+
+En ovanlig mängd sot fastnar på glaset
+Det kommer alltid att fastna en del sot på glaset men mängden 
+beror på:
+
+A
+
+J
+
+•  Bränslets fuktighet
+
+•  Dragförhållandet
+
+NAVN:
+
+Jøtul F 230
+
+EMNE:
+
+Udskiftning sideglas (støjdæmper)
+
+TG.NR:
+
+90230167
+
+VÆGT:
+
+N/A
+
+DATO:
+
+01-03-2018
+
+SIGN:
+
+jm
+
+J
+
+C:\Working Folder\Designs\Jøtul F230\90230167.idw
+
+AREAL:
+
+N/A
+
+Se  upp  så  att  inte  silikonringarna  (J)  faller  ut  när 
+sidobeklädnaden återmonteras.
+
+Scan  A/S
+DK-5492 Vissenbjerg©
+
+MATERIALE:
+
+M3 NR.:
+
+STI:
+
+DIM.:
+
+• 
+
+Inställningen av primær og sekundærluft
+
+Det mesta av sotet bränns normalt bort när luftventilen öppnas 
+helt och en eld brinner livligt i eldstaden.
+
+A
+
+20
+NAVN:
+
+Jøtul F 230
+
+MATERIALE:
+
+EMNE:
+
+Udskiftning sideglas (støjdæmper)
+
+TG.NR:
+
+90230167
+
+VÆGT:
+
+N/A
+
+DATO:
+
+01-03-2018
+
+SIGN:
+
+jm
+
+M3 NR.:
+
+DIM.:
+
+AREAL:
+
+N/A
+
+STI:
+
+C:\Working Folder\Designs\Jøtul F230\90230167.idw
+
+Scan  A/S
+
+DK-5492 Vissenbjerg©
+
+ 
+ 
+ 
+ 
+ 
+ 
+10.0 Återvinning
+
+10.1 Återvinning av emballage
+Eldstaden levereras med följande emballage:
+
+•  Pall av trä som kan delas upp och brännas i eldstaden
+
+•  Emballage av papp och frigolit som ska lämnas till 
+
+återvinning
+
+•  Påsar av plast som ska lämnas till återvinning
+
+10.2 Återvinning av eldstaden
+•  Metall som ska lämnas till återvinning
+
+•  Glas som ska hanteras som specialavfall. Glaset i 
+eldstaden får INTE lämnas till vanlig källsortering
+•  Eldstadsbeklädnad av vermikulit som kan kastas i det 
+
+vanliga restavfallet
+
+9.0 Tillval
+
+9.1 Eldstadsplan
+i glas, liten - art nr. 50052435
+
+i glas, stor - art. nr. 50052436
+
+9.2 Jøtul NVI 2000 Combi 
+skorstensanslutningsmoduler
+1150 cm - art. nr. 158004 
+
+550 cm - art. nr. 158005
+
+250 cm - art nr. 158006 
+
+(för ytterligare moduler – se NVIs katalog för Combi-skorstenar)
+
+9.3 Tillbehörssats för oisolerat 
+rökrör vid topputtag 
+1 dekorring - art. nr. 51053189
+
+9.4 Tillbehörssats för bakuttag 
+1 rökstos, 1 täckplatta, 1 dekorring, 2 självhäftande pack-
+ningssnören 8x3, 4 Unbrako-skruvar M5x10, 1 Unbrako-
+skruv M5x50 FZB - art. nr. 51053190
+
+9.5 Justernyckel
+till höjdjusterakaminen - art nr. 51054418
+
+21
+
+11.0 Garantivillkor
+
+1. Vår garanti omfattar:
+Jøtul AS garanterar att utvändiga komponenter av gjutjärn inte 
+har  några  material-  eller  tillverkningsdefekter  vid  inköpstill-
+fället.  Du  kan  förlänga  giltigheten  på  garantin  för  utvändiga 
+komponenter  av  gjutjärn  till  25  år  från  leveransdatum, 
+genom  att  registrera  produkten  (på  jotul.com)  och  skriva  ut 
+garantikortet  för  den  utökade  garantin  inom  3  månader  från 
+inköpsdatum. 
+
+Vi rekommenderar att du förvarar garantikortet tillsammans med 
+kvittot.Jøtul AS garanterar också att detaljer av stålplåt inte har 
+några  material-  eller  tillverkningsdefekter  vid  inköpstillfället  och 
+för en period på 5 år från leveransdatum.
+
+Garantin  är  giltig  förutsatt  att  kaminen  har  installerats  av 
+en  behörig  installatör  i  enlighet  med  tillämpliga  lagar  och 
+förordningar  samt  Jøtuls  installations-  och  bruksanvisningar. 
+Reparerade  produkter  och  utbytesdetaljer  omfattas  av 
+originalgarantin.
+
+2. Garantin omfattar inte:
+2.1. Skada på förbrukningsvaror som eldstadsbeklädnad, 
+galler, valv, packningar och liknande, eftersom dessa 
+komponenter försämras med tiden på grund av normalt 
+slitage.
+
+2.2. Skada som uppstår till följd av felaktigt underhåll, 
+överhettning, användning av olämpligt bränsle (exempelvis 
+men inte begränsat till följande: drivved, impregnerat virke,  
+ändbitar på plankor, spånskiva) eller för fuktigt eller blött trä.
+
+2.3. Installation av tillvalsprodukter för att korrigera drag, 
+lufttillförsel eller andra omständigheter som ligger utanför 
+Jøtuls kontroll.
+
+2.4. Ändringar/modifi eringar av eldstaden utan Jøtuls 
+tillstånd eller användning av icke-originaldelar.
+
+2.5. Skada som uppstår under förvaring hos distributör eller 
+under installation.
+
+2.6. Produkter som säljs av icke auktoriserad återförsäljare i 
+område där Jøtul har ett utbyggt återförsäljarnätverk.
+
+2.7. Följdkostnader (exempelvis men inte begränsat till 
+följande: transport, arbetskraft, resor) eller indirekta skador.
+
+Pelletskaminer, glas, sten, betong, emalj och färg (exempelvis 
+men  inte  begränsat  till  följande:  urfl  isning,  sprickor,  bubblor 
+eller  missfärgning  och  krackelering)  omfattas  av  nationell 
+lagstiftning  för  försäljning  av  konsumentprodukter.  Denna 
+garanti  är  giltig  för  inköp  som  utförs  inom  det  europeiska 
+ekonomiska området. 
+
+Alla  eventuella  frågor  gällande  garantin  tar  du  upp  med  din 
+lokala  auktoriserade  Jøtul-återförsäljare  snarast  möjligt, 
+vilket inte får vara senare än 14 dagar från det datum då felet 
+eller  defekten  upptäcktes.  Se  lista  över  återförsäljare  på  vår 
+webbplats jotul.com.
+
+Om  Jøtul  är  oförmögen  att  uppfylla  de  skyldigheter  som 
+anges  i  ovanstående  garantivillkor  kommer  Jøtul  erbjuda 
+en  ersättningsprodukt  med  en 
+liknande  värmekapacitet 
+kostnadsfritt
+
+Jøtul förbehåller sig rätten att avslå all begäran om ersättning 
+för komponenter eller tjänster om garantin inte registreras på 
+internet. Denna garanti påverkar inte några rättigheter i tillämplig 
+nationell  lagstiftning  för  försäljning  av  konsumentprodukter. 
+Nationell reklamationsrätt gäller från inköpsdatum och endast 
+vid uppvisande av kvitto och serienummer.
+22
+
+23
+
+C
+a
+t
+.
+n
+o
+
+.
+
+1
+0
+0
+5
+6
+0
+1
+8
+-
+P
+0
+3
+
+J
+ø
+t
+u
+
+l
+A
+S
+
+,
+
+N
+o
+v
+
+.
+
+2
+0
+2
+2
+
+Jötul arbeter kontinuerligt för om möjligt kunna förbättra sina produkter, och vi förbehåller
+oss rätten att ändra spesifikationer , färger och tillbehör utan att meddela.
+
+Kvalitet
+Jötul arbetar efter ett kvalitetssäkringssystem baserat på NS-EN ISO 9001 för utveckling,
+produktion och försäljning av eldstäder. Vår kvalitetspolitik skall ge kunderna trygghet och 
+kvalitetsupplevelse som Jötul har stått för sedan företaget startade 1853.
+
+Jøtul AS, 
+P.o. box 1411
+N-1602 Fredrikstad, 
+Norway
+www.jotul.com
+
+ 
+ 
+ 
+ 
+

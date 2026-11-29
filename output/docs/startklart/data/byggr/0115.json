@@ -1,0 +1,470 @@
+{
+  "_meta": {
+    "datum": "2026-10-01",
+    "session": "79",
+    "kalla": "byggabo.vallentuna.se (Playwright MCP, live BankID-session)",
+    "status": "verifierad — eldstad privatperson + ombudsflöde",
+    "platform": "Sokigo ByggR",
+    "login_url": "https://byggabo.vallentuna.se/VA-PBL",
+    "service_id": "VA-PBL",
+    "idp": "eid-connect.funktionstjanster.se",
+    "field_id_format": "VA-PBL_{fieldDefId}_field"
+  },
+  "bilagelagen": {
+    "fasad_planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://byggabo.vallentuna.se/VA-PBL",
+        "citat": "Fasad/planritning"
+      }
+    },
+    "fasadritningar_marklinjer": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://byggabo.vallentuna.se/VA-PBL",
+        "citat": "Fasadritningar med marklinjer"
+      }
+    },
+    "ovrigt": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://byggabo.vallentuna.se/VA-PBL",
+        "citat": "Övrigt"
+      }
+    },
+    "kontrollplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://byggabo.vallentuna.se/VA-PBL",
+        "citat": "Förslag till kontrollplan"
+      }
+    }
+  },
+  "steg": {
+    "1_fastighet": {
+      "page_id": "fastighet",
+      "progress": "5%",
+      "rubrik": "Välj fastighet",
+      "adress_provider": "AddressFieldDataProvider",
+      "obs": "Adresssökning rekommenderas — fastighetsbeteckningssökning kräver TableResult-populering via custom jQuery som ej fungerar med Playwright"
+    },
+    "2_fastighetsinfo": {
+      "page_id": "propertyinfo",
+      "progress": "8%",
+      "rubrik": "Information om fastigheten"
+    },
+    "3_atgardval": {
+      "page_id": "choosetypeofaction",
+      "progress": "14%",
+      "rubrik": "Vad ska du göra?",
+      "eldstad_field_def_id": "VA-PBL_11_field",
+      "eldstad_index": 3,
+      "eldstad_text": "Eldstad"
+    },
+    "4_eldstad": {
+      "page_id": "eldstad_typeOfBuilding",
+      "progress": "38%",
+      "rubrik": "Eldstad"
+    },
+    "5_bilagor": {
+      "page_id": "attachments_page",
+      "progress": "55%",
+      "rubrik": "Bilagor"
+    },
+    "6_sokanderoll": {
+      "page_id": "privatorforetag",
+      "progress": "67%",
+      "rubrik": "Ansöker du som privatperson eller företag?"
+    },
+    "7_sokande_ombud": {
+      "page_id": "copyDinaUppgifter",
+      "progress": "73%",
+      "rubrik": "Uppgifter om sökande och ombud"
+    }
+  },
+  "etjanst_falt": {
+    "atgard": {
+      "falt_id": "VA-PBL_409_field",
+      "etikett": "Vad vill du göra?",
+      "alternativ": {
+        "installation": "Installation av eldstad eller rökkanal",
+        "vasentlig_andring": "Väsentlig ändring av eldstad eller rökkanal"
+      }
+    },
+    "byggnadstyp": {
+      "falt_id": "VA-PBL_411_field",
+      "etikett": "Byggnadstyp",
+      "alternativ": {
+        "enbostadshus": "Enbostadshus",
+        "flerbostadshus": "Flerbostadshus",
+        "tvabostadshus": "Tvåbostadshus",
+        "annat": "Annan byggnad"
+      }
+    },
+    "fasad_paverkas": {
+      "falt_id": "VA-PBL_425_field",
+      "etikett": "Påverkas fasad?"
+    },
+    "marke_modell": {
+      "falt_id": "VA-PBL_482_field",
+      "etikett": "Märke och modell"
+    },
+    "vikt": {
+      "falt_id": "VA-PBL_483_field",
+      "etikett": "Vikt"
+    },
+    "konstruktion": {
+      "falt_id": "VA-PBL_484_field",
+      "etikett": "Konstruktion eldstaden placeras på"
+    },
+    "installator": {
+      "falt_id": "VA-PBL_485_field",
+      "etikett": "Vem/vilket företag som installerar"
+    },
+    "forbranningsluft": {
+      "falt_id": "VA-PBL_486_field",
+      "etikett": "Hur förbränningsluft tillförs"
+    },
+    "tilluftsintag": {
+      "falt_id": "VA-PBL_487_field",
+      "etikett": "Tilluftsintag på grannhus"
+    }
+  },
+  "eldstad": {
+    "atgard": {
+      "field_def_id": "VA-PBL_409_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Installation av eldstad eller rökkanal"
+        },
+        {
+          "index": 1,
+          "text": "Väsentlig ändring av eldstad eller rökkanal"
+        }
+      ],
+      "startklart_val": 0
+    },
+    "fasad_paverkas": {
+      "field_def_id": "VA-PBL_425_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Ja"
+        },
+        {
+          "index": 1,
+          "text": "Nej"
+        }
+      ],
+      "obs": "Ej rökkanal-typ-differentierat på sidan. Kommunens webbsida kräver fasadritning alltid — StartKlart väljer Ja."
+    },
+    "fritext": {
+      "field_def_id": "VA-PBL_410_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    },
+    "byggnadstyp": {
+      "field_def_id": "VA-PBL_411_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Enbostadshus",
+          "value": "Enbostadshus|IAF"
+        },
+        {
+          "index": 1,
+          "text": "Flerbostadshus",
+          "value": "Flerbostadshus|IDF"
+        },
+        {
+          "index": 2,
+          "text": "Tvåbostadshus",
+          "value": "Tvåbostadshus|IBF"
+        },
+        {
+          "index": 3,
+          "text": "Annan byggnad",
+          "value": "Annan byggnad|Annan"
+        }
+      ],
+      "startklart_val": 0
+    },
+    "annan_byggnad": {
+      "field_def_id": "VA-PBL_412_field",
+      "typ": "select2",
+      "obligatorisk": true,
+      "obs": "Villkorligt — visas vid val Annan byggnad"
+    },
+    "marke_modell": {
+      "field_def_id": "VA-PBL_482_field",
+      "typ": "text",
+      "obligatorisk": false
+    },
+    "vikt": {
+      "field_def_id": "VA-PBL_483_field",
+      "typ": "text",
+      "obligatorisk": false
+    },
+    "konstruktion": {
+      "field_def_id": "VA-PBL_484_field",
+      "typ": "text",
+      "obligatorisk": false
+    },
+    "installatör": {
+      "field_def_id": "VA-PBL_485_field",
+      "typ": "text",
+      "obligatorisk": false
+    },
+    "forbranningsluft": {
+      "field_def_id": "VA-PBL_486_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    },
+    "tilluftsintag": {
+      "field_def_id": "VA-PBL_487_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    }
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf",
+      "gif",
+      "jpeg",
+      "jpg",
+      "png",
+      "tif",
+      "tiff",
+      "doc",
+      "docx"
+    ],
+    "obs": "Alla fält valfria i e-tjänsten. Kommunens webbsida kräver: situationsplan, planritning, fasadritning, DoP eldstad, DoP skorsten, kontrollplan — laddas upp i passande fält nedan.",
+    "falt": [
+      {
+        "field_def_id": "VA-PBL_1157_field",
+        "label": "Fasad/planritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad",
+          "planritning"
+        ]
+      },
+      {
+        "field_def_id": "VA-PBL_1159_field",
+        "label": "Fasadritningar med marklinjer",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "field_def_id": "VA-PBL_1173_field",
+        "label": "Övrigt",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "situationsplan",
+          "dop_eldstad",
+          "dop_skorsten",
+          "konstruktionshandling"
+        ]
+      },
+      {
+        "field_def_id": "VA-PBL_1177_field",
+        "label": "Förslag till kontrollplan",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "kontrollplan"
+        ]
+      }
+    ],
+    "ovriga_upplysningar": {
+      "typ": "textarea",
+      "obligatorisk": false
+    }
+  },
+  "sokanderoll": {
+    "field_def_id": "VA-PBL_118_field",
+    "typ": "radio",
+    "obligatorisk": true,
+    "alternativ": [
+      {
+        "index": 0,
+        "text": "Privatperson"
+      },
+      {
+        "index": 1,
+        "text": "Ombud för privatperson"
+      },
+      {
+        "index": 2,
+        "text": "Företag"
+      }
+    ],
+    "startklart_val": 1,
+    "fullmakt_obs": "Ingen separat fullmaktsuppladdning — ombud legitimeras via BankID-inloggning"
+  },
+  "sokande": {
+    "falt": [
+      {
+        "field_def_id": "VA-PBL_569_field",
+        "label": "Personnummer",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_570_field",
+        "label": "Förnamn",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_571_field",
+        "label": "Efternamn",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_572_field",
+        "label": "Adress",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_573_field",
+        "label": "Postnummer",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_577_field",
+        "label": "Ort",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_574_field",
+        "label": "E-post",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_575_field",
+        "label": "Telefon",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_576_field",
+        "label": "Mobil",
+        "typ": "text",
+        "obligatorisk": false
+      },
+      {
+        "field_def_id": "VA-PBL_1095_field",
+        "label": "Projektnummer / Fakturareferens",
+        "typ": "text",
+        "obligatorisk": false
+      }
+    ],
+    "fakturamottagare": {
+      "field_def_id": "VA-PBL_566_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        "Samma person och adress som ovan",
+        "Annan fakturamottagare : privatperson",
+        "Annan fakturamottagare : företag"
+      ]
+    },
+    "medsokande": {
+      "field_def_id": "VA-PBL_567_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        "Ja, jag önskar registrera en medsökande",
+        "Nej"
+      ]
+    },
+    "ytterligare_sokande": {
+      "field_def_id": "VA-PBL_951_field",
+      "typ": "number",
+      "obligatorisk": true,
+      "default": 0
+    }
+  },
+  "ombud": {
+    "obs": "Personnummer + Förnamn + Efternamn förifylls från BankID och är disabled.",
+    "falt": [
+      {
+        "field_def_id": "VA-PBL_556_field",
+        "label": "Personnummer",
+        "typ": "text",
+        "disabled": true
+      },
+      {
+        "field_def_id": "VA-PBL_557_field",
+        "label": "Förnamn",
+        "typ": "text",
+        "disabled": true
+      },
+      {
+        "field_def_id": "VA-PBL_558_field",
+        "label": "Efternamn",
+        "typ": "text",
+        "disabled": true
+      },
+      {
+        "field_def_id": "VA-PBL_559_field",
+        "label": "Adress",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_560_field",
+        "label": "Postnummer",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_561_field",
+        "label": "Ort",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_586_field",
+        "label": "E-post",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_587_field",
+        "label": "Telefon",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "VA-PBL_589_field",
+        "label": "Mobil",
+        "typ": "text",
+        "obligatorisk": false
+      }
+    ]
+  }
+}

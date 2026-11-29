@@ -1,0 +1,1 @@
+{"antal_sidor": 1, "har_meter_skala": false, "har_innervagg_rad": false}

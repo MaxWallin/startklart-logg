@@ -1,0 +1,32 @@
+{
+  "A": {
+    "pdf": "/Users/max/StartKlart/output/korningar/612/bilder/fasadritning_A_so_eld.pdf",
+    "fasad_sidor": [
+      "/Users/max/StartKlart/output/korningar/612/bilder/fasad_A_so_eld_sida1.png",
+      "/Users/max/StartKlart/output/korningar/612/bilder/fasad_A_so_eld_sida2.png"
+    ],
+    "plan": "/Users/max/StartKlart/output/korningar/612/bilder/plan_A_so_eld.png",
+    "meta": {
+      "fasad_vaderstreck_langsida": "öster",
+      "fasad_vaderstreck_gavel": "söder",
+      "nockhojd_m": 4.97,
+      "skorsten_topp_m": 4.83,
+      "planskiss_norrpil_vinkel": null
+    }
+  },
+  "B": {
+    "pdf": "/Users/max/StartKlart/output/korningar/612/bilder/fasadritning_B_nv_eld.pdf",
+    "fasad_sidor": [
+      "/Users/max/StartKlart/output/korningar/612/bilder/fasad_B_nv_eld_sida1.png",
+      "/Users/max/StartKlart/output/korningar/612/bilder/fasad_B_nv_eld_sida2.png"
+    ],
+    "plan": "/Users/max/StartKlart/output/korningar/612/bilder/plan_B_nv_eld.png",
+    "meta": {
+      "fasad_vaderstreck_langsida": "väster",
+      "fasad_vaderstreck_gavel": "norr",
+      "nockhojd_m": 4.97,
+      "skorsten_topp_m": 4.3,
+      "planskiss_norrpil_vinkel": null
+    }
+  }
+}

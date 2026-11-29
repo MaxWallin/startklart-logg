@@ -1,0 +1,11 @@
+Archive:  output/e2e_prod_94/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+   747812  10-06-2026 17:47   handlingspaket.pdf
+     9128  10-06-2026 17:47   kundguide.pdf
+   683798  10-06-2026 17:47   1_Situationsplan.pdf
+    19737  10-06-2026 17:47   2_Planritning.pdf
+   537334  10-06-2026 17:47   3_Prestandadeklaration_eldstad.pdf
+     2780  10-06-2026 17:47   4_Kontrollplan.pdf
+---------                     -------
+  2000589                     6 files

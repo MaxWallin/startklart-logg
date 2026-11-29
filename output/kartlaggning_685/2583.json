@@ -1,0 +1,44 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Byta till en tyngre eldstad som påverkar byggnadens konstruktion.",
+      "rubrik": "Byta till en tyngre eldstad som påverkar byggnadens konstruktion.",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan i skala 1:500 (alt. skala 1:1000) där man markerar vilken byggnad eldstaden kommer att installeras i.",
+      "rubrik": "Situationsplan i skala 1:500 (alt. skala 1:1000) där man markerar vilken byggnad",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar i skala 1:100 där skorstenen framgår på alla 4 fasader.",
+      "rubrik": "Fasadritningar i skala 1:100 där skorstenen framgår på alla 4 fasader.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning i skala 1:100 där man ritar in platsen var i huset eldstaden installeras.",
+      "rubrik": "Planritning i skala 1:100 där man ritar in platsen var i huset eldstaden install",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden och eventuell skorsten/rökkanal",
+      "rubrik": "Prestandadeklaration för eldstaden och eventuell skorsten/rökkanal",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.haparanda.se/boende-och-miljo/for-dig-som-ager-en-bostad---bygga-nytt-andra-eller-riva/bygga-nytt-andra-eller-riva/installera-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2583",
+  "metod": "startsida",
+  "namn": "Haparanda",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "haparanda",
+  "webb": "https://www.haparanda.se/",
+  "webb_titel": "Haparanda stad"
+}

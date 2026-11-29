@@ -1,0 +1,1 @@
+Fortsätt session 233 där du slutade. Läs om /Users/max/StartKlart/output/spec/233_testfel_227_230.md och logs/k.log, kör inget som redan är klart. Vänta på sviten med sleep 500 + tail i förgrunden; avsluta aldrig turen medan något kör. Rapportera under MW, MX, MY, MZ.

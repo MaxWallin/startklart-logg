@@ -1,0 +1,1 @@
+Fortsatt session 677 dar den slutade: las output/spec/677_parkerat_jamfor_arkivera.md och output/korningar/677/. Kontrollera forst vilka mappar som redan flyttats (ls output/parkerat_* output/arkiv/parkerat_2026-11-28/). Inga andringar i repot, inga commits, aldrig rm. Inga launchctl, doda aldrig processer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,1 @@
+Fortsätt session 251 där den slutade: läs output/spec/251_ihopslagning_natt_22.md och output/korningar/251/ (claude.jsonl, k.log). Ingen ny ihopslagning om main redan är fast-forwardad. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

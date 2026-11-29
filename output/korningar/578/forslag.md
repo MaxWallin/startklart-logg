@@ -1,0 +1,1 @@
+Ingen. Specen begransar scope till 20261119a; ovriga sidor (integritet.html 20261004, pilotkoder.html 20261026a, villkor.html 20261004) ror inte eldstadsflodet och test_cacheversion_519 kontrollerar bara static/index.html.

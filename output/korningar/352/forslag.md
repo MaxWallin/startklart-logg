@@ -1,0 +1,3 @@
+Lägg till en Playwright-fixture (`conftest.py`) som delar en Chrome-browser mellan tester — i dag startar varje testfil sin egen `pw.chromium.launch(channel='chrome', headless=True)` (session 116 i STATUS.md), vilket ökar svitens tid. Nytta: snabbare suite, risk: måste hantera tillstånd mellan tester.
+Innan Session D (punkt 8): kör `scripts/granska.py` separat på vilka testfilsrader som nämner `data-zja`/`data-zbja`/`data-mat`/`eldZonerSvar.bak` så listan "Tillatna testandringar" för D är exakt — undvika glömda tester.
+Vid Session A, slå ihop punkt 2 och punkt 3-flytten i samma commit (båda rör steg 1): minskar risken för att ordningstester (`test_frontend_sektioner.py:192 test_sektionsordning_atgard_fore_fastighet_fore_eldstad`) förändras i två steg.

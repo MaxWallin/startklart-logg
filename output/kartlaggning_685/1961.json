@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Fasadritning (se exempel) , skala 1:100, rita in var skorstenen kommer upp och höjd över taktäckning",
+      "rubrik": "Fasadritning (se exempel)",
+      "url": "https://www.hallstahammar.se/boende-och-narmiljo/bygga-nytt-eller-bygga-om/bygglov/exempel-pa-hur-fasadritning-kan-se-ut"
+    },
+    {
+      "citat": "Planritning (se exempel) , skala 1:100, med markering var eldstaden kommer att placeras",
+      "rubrik": "Planritning (se exempel)",
+      "url": "https://www.hallstahammar.se/boende-och-narmiljo/bygga-nytt-eller-bygga-om/bygglov/exempel-pa-hur-planritning-kan-se-ut"
+    },
+    {
+      "citat": "Förslag till kontrollplan (se exempel)",
+      "rubrik": "Förslag till kontrollplan (se exempel)",
+      "url": "https://www.hallstahammar.se/boende-och-narmiljo/bygga-nytt-eller-bygga-om/bygglov/kontrollplaner-med-exempel"
+    },
+    {
+      "citat": "Prestandadeklaration (oftast tillhandahåller tillverkaren eller försäljaren denna handling)",
+      "rubrik": "Prestandadeklaration (oftast tillhandahåller tillverkaren eller försäljaren denn",
+      "url": ""
+    },
+    {
+      "citat": "du lämna in den tidigare inlämnade kontrollplanen, nu signerad och ifylld",
+      "rubrik": "du lämna in den tidigare inlämnade kontrollplanen, nu signerad och ifylld",
+      "url": ""
+    },
+    {
+      "citat": "eldstad, rökkanal, anmälan, installation, bygg- och miljönämnden, fasadritning, planritning, kontrollplan, prestandadeklaration, startbesked, slutbesked, sotare, pellets, ved, skorsten",
+      "rubrik": "eldstad, rökkanal, anmälan, installation, bygg- och miljönämnden, fasadritning, ",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.hallstahammar.se/boende-och-narmiljo/din-bostad/uppvarmning/eldning-med-pellets-och-ved/anmalan-for-eldstad-och-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1961",
+  "metod": "startsida",
+  "namn": "Hallstahammar",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "hallstahammar",
+  "webb": "https://www.hallstahammar.se/",
+  "webb_titel": "Hallstahammars kommun - Hallstahammars kommun"
+}

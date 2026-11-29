@@ -1,0 +1,20 @@
+{
+  "fastighet": "ARE LIEN 3:18",
+  "zip": "eldstad_are_lien_3_18_03475c6e/are_lien_3_18_eldstad.zip",
+  "warnings": [
+    "Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar."
+  ],
+  "bilder": {
+    "kundguide_txt": "output/korningar/615c/guide_2321.txt",
+    "situationsplan": [
+      "output/korningar/615c/bilder/situationsplan.png"
+    ],
+    "planritning": [
+      "output/korningar/615c/bilder/planritning.png"
+    ],
+    "fasad": [
+      "output/korningar/615c/bilder/fasad_blad1.png",
+      "output/korningar/615c/bilder/fasad_blad2.png"
+    ]
+  }
+}

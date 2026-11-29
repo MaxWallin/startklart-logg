@@ -1,0 +1,25 @@
+{
+  "fastighet": "TABY LAHALL 12:9",
+  "placement_lokal": [
+    5.31,
+    6.84
+  ],
+  "byggnad_langd_bredd_m": [
+    12.4,
+    8.7
+  ],
+  "zip": "eldstad_taby_lahall_12_9_71137688/taby_lahall_12_9_eldstad.zip",
+  "warnings": [],
+  "bilder": {
+    "situationsplan": [
+      "output/utskick_2026-11-23/lahall/bild_situationsplan.png"
+    ],
+    "planritning": [
+      "output/utskick_2026-11-23/lahall/bild_planritning.png"
+    ],
+    "fasad": [
+      "output/utskick_2026-11-23/lahall/bild_fasad_blad1.png",
+      "output/utskick_2026-11-23/lahall/bild_fasad_blad2.png"
+    ]
+  }
+}

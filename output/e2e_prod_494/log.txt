@@ -1,0 +1,21 @@
+15:27:42 dator: sida laddad
+15:27:56 dator: steg 2 oppen
+15:28:02 dator: steg2_skorsten bild sparad
+15:28:02 dator: modeller (6 st) under Premodul lista klar
+15:28:05 dator: steg 3 oppen
+15:28:41 iphone: sida laddad
+15:28:55 iphone: steg 2 oppen
+15:29:01 iphone: steg2_skorsten bild sparad
+15:29:01 iphone: modeller (6 st) under Premodul lista klar
+15:29:04 iphone: steg 3 oppen
+15:31:41 dator: sida laddad
+15:31:55 dator: steg 2 oppen
+15:32:02 dator: steg2_skorsten bild sparad
+15:32:03 dator: modeller (2 st) under NVI: NVI 3000 T450, NVI 3000 T450 Combi
+15:32:07 dator: steg 3 oppen
+15:32:21 dator: generering klar
+15:32:34 iphone: sida laddad
+15:32:48 iphone: steg 2 oppen
+15:32:55 iphone: steg2_skorsten bild sparad
+15:32:56 iphone: modeller (2 st) under NVI: NVI 3000 T450, NVI 3000 T450 Combi
+15:32:59 iphone: steg 3 oppen

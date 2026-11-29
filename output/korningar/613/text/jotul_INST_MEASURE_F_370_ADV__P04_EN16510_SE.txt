@@ -1,0 +1,363 @@
+Bild. 1a
+
+5
+5
+1
+1
+
+5
+4
+7
+
+0
+1
+4
+
+8
+4
+2
+
+3
+5
+4
+
+Jøtul F 371 Advance
+
+Jøtul F 373 Advance
+
+Brännbart tak
+
+5
+2
+0
+1
+
+0
+2
+1
+
+5
+5
+1
+1
+
+5
+4
+7
+
+0
+1
+4
+
+5
+2
+0
+1
+
+Eldstadsplan
+
+High Top
+
+Frisklufttillförsel
+
+Hål i golv för frisklufttillförsel
+Ø100mm uteluftsanslutning
+
+0
+8
+1
+*
+
+443
+
+Hål i golv för frisklufttillförsel
+Ø100mm uteluftsanslutning
+
+4
+3
+5
+1
+
+0
+0
+0
+1
+*
+*
+
+Min. mått eldstadsplan
+X/Y - enligt nationellt gällande lagar och regler
+* Frisklufttillförsel
+** Min. avstånd till möbler/brännbart material
+
+Brännbar vägg
+
+Min. avstånd till brännbar vägg
+med vridbar pelare
+
+Min. avstånd till brännbar vägg
+
+4
+4
+1
+2
+
+.
+n
+m
+
+i
+
+-
+
+p
+o
+T
+h
+g
+H
+d
+e
+m
+
+i
+
+t
+k
+u
+d
+o
+r
+P
+
+0
+1
+9
+1
+
+.
+n
+m
+
+i
+
+-
+
+p
+o
+T
+h
+g
+H
+n
+a
+t
+u
+
+i
+
+t
+k
+u
+d
+o
+r
+P
+
+900206 - P04
+
+EN 16510 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Jøtul F 370 Advance - min. avstånd till brännbar vägg skyddad av godkänd brandmur
+
+Bild 1b
+
+Utanpåliggande
+
+Infällt
+
+Brännbar vägg
+
+Brandmur
+
+*
+
+se manualen
+
+900206 - P04
+
+EN 16510Bild 1c
+
+Jøtul F 377 Advance med High Top
+
+Jøtul F 377 Advance - avstånd till brännbar vägg / tak
+
+Brännbart tak
+
+4
+4
+1
+2
+
+.
+
+i
+
+n
+m
+
+-
+
+p
+o
+T
+h
+g
+H
+d
+e
+m
+
+i
+
+t
+k
+u
+d
+o
+r
+P
+
+6
+2
+0
+1
+
+1
+7
+1
+1
+
+1
+2
+1
+
+Uteluftsanslutning
+
+1
+5
+5
+1
+
+6
+2
+0
+1
+
+1
+2
+1
+
+Uteluftsanslutning
+
+Hål i golv för uteluftsanslutning
+Ø100mm uteluftsanslutning
+
+1
+8
+2
+
+9
+8
+4
+
+0
+8
+1
+*
+
+494
+
+* Uteluftsanslutning
+
+0
+1
+9
+1
+
+.
+
+i
+
+n
+m
+
+-
+
+p
+o
+T
+h
+g
+H
+n
+a
+u
+
+t
+
+i
+
+t
+k
+u
+d
+o
+r
+P
+
+900206 - P04
+
+EN 16510 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bild 1d
+
+Utanpåliggande
+
+Jøtul F 377 Advance - min. avstånd till brännbar vägg skyddad av godkänd brandmur
+
+Infällt
+
+Brennbar vägg
+
+Brandmur
+
+*
+
+*
+
+se manualen
+
+900206 - P04
+
+EN 16510

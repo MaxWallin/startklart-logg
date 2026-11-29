@@ -1,0 +1,1 @@
+Fortsätt session 171 där du slutade. Läs om /Users/max/StartKlart/output/spec/171_deploy_170.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om DL redan är gjord), och rapportera under DK, DL, DM, DN, DO, DP.

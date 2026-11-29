@@ -1,0 +1,6 @@
+Output-volym saknas fortfarande i `docker-compose.yml`/`docker-compose.override.yml` pa servern (AVVIKELSE sedan 536c/561c/565j/573/579/585). Lagg till namngiven volym i compose sa `output/`-mappen overlever container-recreate.
+Migrationen `006_doktyp_produktblad.sql` ar nu deployad som kod men okord mot Neon. Nasta sessions deploy bor koras med kommando for migration (eller sarskild spec).
+ERROR/Traceback 10m = 1 (var 0 i 585). Orsaken inte oppnad per spec; lagg till en ASA-rad for att visa de forsta 3 raderna sa att felen kan foljas upp i nasta deploy.
+Specens STOPP-regel ("passed >= 3930 OCH ...") avser summa over faserna, men prompten namner ocksa separat omkorning av fail-test; nasta deploy-spec bor referera till 598's forslag: "failed == 0 ELLER (failed == 1 och namn == test_etiketter_overlapp_362)" sa att tolkningen inte behover goras i rapporten.
+591 tog bort `eld-montor-orgnr/namn/telefon/epost`-faltena, 597 la in bakatkompatibilitet i kontraktstestet. Nasta sessions test bor granska `static/index.html` for kvarvarande referenser till de borttagna id:na ocksa i JS, sa att UI och tester ar koharenta.
+Cacheversionen las i 585-mallen hardkodat (`20261121[a-z]`-regex); 600-mallen lases nu ur `main:s static/index.html` dynamiskt. Rekommendation: anvand samma mall framover for att undvika regex-bump per deploy.

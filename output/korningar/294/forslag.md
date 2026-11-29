@@ -1,0 +1,3 @@
+Ingen `-security`-rad i `apt list --upgradable` — Ubuntu 26.04 LTS pa VPS:en verkar sakna `-security`-pocket i sources (allt kommer fran `resolute-updates`). Vart att kolla `/etc/apt/sources.list.d/` i ett senare arende sa att akuta sakerhetsrattningar inte missas. Nytta: tryggare uppdateringar. Risk: liten; bara lasande.
+`reboot-required` har statt satt i minst nagra dagar. Nar deploy sker nasta gang kan `reboot` planeras in samtidigt. Nytta: karnuppdatering appliceras. Risk: ~30 s nertid utanfor ombuds-tider.
+Docker-compose varnar om obsolet `version`-attribut i `/opt/startklart/docker-compose.yml`. Riskfri stadning. Nytta: tystare logg. Risk: ingen funktionell.

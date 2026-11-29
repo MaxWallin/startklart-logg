@@ -1,0 +1,1 @@
+Fortsätt session 536 där den slutade: läs output/spec/536_deploy_samlad.md och output/korningar/536/ (claude.jsonl, k.log). Börja med git status. Kör aldrig deploy-kommandon (AFA) en andra gång om k.log visar att de körts. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

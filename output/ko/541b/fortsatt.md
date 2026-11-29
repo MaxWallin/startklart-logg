@@ -1,0 +1,1 @@
+Fortsatt session 541b dar den slutade: las output/spec/541b_mejl_kund_ratt.md och output/korningar/541b/ (claude.jsonl, k.log). Borja med git status. Kor inte om det som redan ar klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Inga riktiga mejl. Avsluta aldrig turen medan nagot kor.

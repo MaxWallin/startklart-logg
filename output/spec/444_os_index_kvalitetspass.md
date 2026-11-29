@@ -1,0 +1,18 @@
+# Session 444 — StartKlart OS: kvalitetspass for kunskapsindexet docs/os/ (442). Dagtid pa main. Ingen produktkod, ingen deploy.
+
+Bakgrund: 442 byggde 31 kategorier. Claudes stickprov (delprojekt-sneddragning.md) var tunt och delvis fel: det stod att sparr 434 stangde av sneddragning 'for befintlig skorsten' — ratt ar att sneddragning ar avstangd for ALL skorsten tills skorsten_genomforing ar facit (Max 2026-11-06 21:35, beslutsloggen), och befintlig skorsten sneddras aldrig (Max 2026-11-06 13:15); sessionerna 410, 411, 414, 416, 424 saknades; en lardom hade inget med kategorin att gora. Indexet ar underlaget for varje kategorichatt i StartKlart OS, sa fel har sprider sig.
+
+Las om den har filen efter varje kontextsammanfattning. Rapportera under RH, RI, RJ, exakt de och inga andra.
+
+## Regler
+Som 442 ## Regler (las output/spec/442_os_kunskapsindex.md). Andra bara docs/os/, tests/test_os_index_442.py far INTE andras (nya tester i ny fil), STATUS.md. Varje pastaende ska ga att hitta i den angivna kallan; hittar du det inte: stryk det. Skriv aldrig ur minnet. For kategorier av typ regel och kommun: lat underagenten regelexpert granska varje regel-/lagrumspastaende (spara svaren i output/granskning_regel/444.md). Nekas ett verktyg: STOPP. HELA SVITEN KORS INTE.
+
+## RH — baslinje och metod
+git switch main, git pull --ff-only, HEAD = origin/main (alla 40 tecken, 4d1e31e eller senare). Baslinje. Skriv ett python-skript under output/os_444/ som for varje docs/os/<id>.md listar alla kallhanvisningar (fil:rad, fil + datum) och kontrollerar att filen finns och att raden finns; resultatet till output/os_444/kallkontroll.txt. Skriv BASLINJE.
+
+## RI — kvalitetspass
+For VARJE kategori (alla 31): las kategorins fil och kallorna den hanvisar till, plus grep i output/beslutslogg.md, output/arkiv/beslutslogg_2026-10.md, output/natt/backlog.md, output/korningar/*/rapport.md och STATUS.md/docs/status_arkiv*.md efter kategorins nyckelord. Ratta: fel pastaenden (stryk eller ratta med kalla), saknade Max-beslut (datum — beslut — kalla), saknade viktiga sessioner (NNN — vad — commit), oppna fragor som ar klara (markera klar med session), lardomar som inte hor till kategorin (stryk). Uppdatera med dagens lage: deploy 446 (produktion 8aaf848, 429-445), rivningens nya villkor (436, 443, 445), CLAUDE.md + skills (438, 440), StartKlart OS (442, appen). Kommunerna far foralder spar-fakta i kategorier.json (kommunkrav ar Fakta). Sammanfattning hogst 10 rader, nulage forst. Lagg till rubriken 'Senast granskad' sist med '2026-11-07 session 444'. Logga per kategori i output/os_444/andringar.md: vad som andrades och varfor (en rad per andring). Nyckelord: kallkontroll.
+
+## RJ — prov och avslut
+Kor kallkontrollskriptet igen: 0 trasiga hanvisningar (annars AVVIKELSE med lista). Ny tests/test_os_kvalitet_444.py: varje .md har 'Senast granskad', sneddragningsfilen innehaller inte 'for befintlig skorsten' som orsak till sparren, varje kallhanvisning med fil:rad pekar pa en existerande fil. Kor den + tests/test_os_index_442.py + test_docs_storlek: 0 failed, 0 skipped. Redovisa en tabell: kategori | antal andringar | antal beslut | antal oppna fragor. Commit 'docs: StartKlart OS kvalitetspass (session 444)' med docs/os/, testet och STATUS.md i SAMMA commit ('## Session 444 (2026-11-07) — StartKlart OS: kvalitetspass' overst, 'Senast uppdaterad: 2026-11-07 (session 444)', under 20000 byte). Push main. spegla_docs.py. granska.py --session 444 --bas <HEAD fran RH> sist; rapporten aven till output/korningar/444/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.
+Nyckelord: granska.

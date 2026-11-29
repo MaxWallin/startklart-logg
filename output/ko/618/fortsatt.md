@@ -1,0 +1,1 @@
+Fortsatt session 618 dar den slutade: las output/spec/618_not1_varning_nock.md och output/korningar/618/. Borja med git status, git branch --show-current och git diff --stat. Doda aldrig processer utom via server.sh stop. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

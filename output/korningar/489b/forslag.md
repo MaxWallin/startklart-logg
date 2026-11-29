@@ -1,0 +1,4 @@
+Innan `--apply` koers i 490: R2-backend-koll (`STORAGE_BACKEND=r2` lokalt eller via produktion). Nu kors `exists` mot R2 direkt lokalt, vilket bekraftar att nycklarna finns/saknas som forvantat. Om 490 ska koras pa Hetzner-servern bor skriptet och fore.json kopieras dit forst.
+Pdftotext saknas pa denna Mac. Byt till pdfplumber ar redan gjort for 489b; ingen lokal paketinstallation behovs. Ingen atgard kravs om spec inte explicit kraver pdftotext.
+NVI 3000 T450 Combi delar DoP-nr med T450 (`DOPSE-T450-CPR-265403`). Flagga `samma_dop_nr_som_nvi3000_t450` lagras. Kan rapporteras till NVI (order@nvi.se) separat.
+Om Max vill ha `dedikerade kolumner` for `produktbeteckning/g_avstand_mm_kod/l_kod/material_tolkning/max_skorstenslangd_m` i tabellen `produkt` i stallet for jsonb-nycklar, kraever det en ny migration — ingen plan for det an.

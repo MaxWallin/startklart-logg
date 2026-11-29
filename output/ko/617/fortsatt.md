@@ -1,0 +1,1 @@
+Fortsatt session 617 dar den slutade: las output/spec/617_are_kundguide_blankett.md och output/korningar/617/. Borja med git status, git branch --show-current och git diff --stat. Doda aldrig processer utom via server.sh stop. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

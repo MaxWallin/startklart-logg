@@ -1,0 +1,2325 @@
+I N S T A L L A T I O N   I N S T R U C T I O N S
+Ø130 / Ø130 AIR
+
+LEK
+
+premodul.eu
+
+2
+
+PERFORMANCE DECLARATION
+No. P450-CPR-230201
+
+PRODUCT
+Product type 
+Type designation 
+Product designation 
+Intended use 
+Fuel 
+CE marking issued 
+
+MANUFACTURER
+Name 
+Address 
+
+CHECKS
+According to AVCP 
+European Standard 
+Test institute 
+
+DECLARED PERFORMANCE
+
+ESSENTIAL CHARACTERISTICS
+
+Fire resistance
+
+Compression strength
+
+Air tightness class
+
+Resistance to chemicals
+
+Resistance to corrosion
+
+Resistance to chimney fire
+
+Strength:
+-Tensile strength
+-Lateral routing
+-Wind load
+
+Flow resistance:
+-Chimney module
+-Angle module 30°
+-Angle module 45°
+-T-Module
+
+Heat resistance
+
+Frost resistance
+
+Multi wall chimney system in metal
+Premodul 130 / Premodul 130 AIR
+T450-N1-D-Vm-G50/75/100
+To transport flue gases from fireplaces to the outside air
+Wood, gas
+2023
+
+Contura AB
+Box 134, Skulptörvägen 10
+SE-285 23 Markaryd, Sweden
+
+System 2+
+EN 1856-1:2009 / prEN 1856-1:2021 / EN 13216-1:2019
+RISE, NB 0402, has carried out an initial inspection of manufacture and performs regular 
+manufacturing checks 
+
+HARMONISED TECHNICAL
+SPECIFICATION
+
+EN 1856-1:2009
+
+PERFORMANCE
+
+T450 G50/75/100
+
+Max. chimney length: 15 m
+
+N1
+
+No
+
+NPD
+
+Pass
+
+0.5 kN
+Max. 4 m at 27°/38°/45° and 2 m between supports. 
+2.5 m between supports and 2 m above final 
+support. 
+
+According to EN 13384-1:
+-Psi=0.03 
+-Zeta=0.3 
+-Zeta=0.4
+-Zeta=1.2
+
+0.44 m2 K/W at 200°C
+
+Pass
+
+The undersigned is responsible for the manufacture and for conformity with the declared performance.
+
+Niklas Gunnarsson, Business area manager NIBE STOVES 
+Markaryd, 1 February 2023
+
+EN 
+3
+
+CONGRATULATIONS ON YOUR CHOICE OF 
+CHIMNEY!
+
+We hope you will get a great deal of pleasure from your fireplace and your new 
+chimney system.
+Premodul is manufactured in Markaryd in Småland. It fits all stoves and fireplaces, 
+meets CE conformity and is tested in accordance with the applicable standard. 
+Read through these installation instructions carefully before starting installation.
+
+T A B L E   O F   C O N T E N T S 
+
+INTRODUCTION 
+
+GENERAL ADVICE 
+
+THE CHIMNEY’S VARIOUS INSTALLATION OPTIONS  
+  Mounting and bracing 
+Installation in shafts 
+
+THE CHIMNEY SYSTEM AND PART DESIGNATIONS  
+
+INSTALLATION OF THE CHIMNEY 
+  Pass-through between floors 
+  Wall pass-through 
+  Start flue and stop washer 
+  Chimney modules and start modules 
+  Cover plates 
+
+SQUARE CHIMNEY COWL 
+  Lower plate 
+  Upper plate 
+  Cowl jacket 
+  Cowl roof 
+  Extension jacket 
+
+CLIMBING DEVICES FOR SQUARE CHIMNEY COWLS 
+  Work bridge 
+  Ladder 
+  Extending the ladder 
+  Bracing the ladder 
+
+ROUND CHIMNEY COWL 
+  Lower plate 
+  Upper plate 
+  Cowl roof 
+
+CLIMBING DEVICES FOR ROUND CHIMNEY COWLS 
+  Work bridge 
+  Work bridge for chimneys outside the eaves 
+  Bracing round chimney cowls 
+
+EXTERNAL INSTALLATION ALONG AN OUTSIDE WALL 
+
+4
+
+5
+
+7
+8
+8
+
+10
+
+11
+11
+15
+15
+16
+17
+
+18
+18
+23
+31
+33
+34
+
+35
+35
+36
+37
+38
+
+39
+39
+42
+51
+
+52
+52
+53
+57
+
+58
+
+EN 
+ 
+4
+
+INTRODUCTION 
+
+GENERAL INFORMATION 
+
+Congratulations on your choice of chimney. With Premodul, you get an elegant chimney that offers the best conditions 
+for your fireplace and that transports the flue gases safely away. 
+
+These installation instructions contain important information about how the chimney should be installed and what 
+requirements are stipulated regarding safety distances to combustible building elements. 
+
+In multi occupancy residences, it is a requirement for the apartments to constitute separate fire cells. In such cases, 
+the chimney must always be installed in an enclosed shaft that satisfies the fire-rating requirement.
+
+These instructions are supplemented by separate installation instructions that are enclosed in the packaging of certain 
+components. All the instructions can be downloaded from www.premodul.eu.
+
+It is necessary to ensure that the chimney’s designation corresponds to the intended use during the design of the 
+building, during the installation process and for possible modifications of the building or the fireplace after installation. 
+
+Contura AB / Premodul are constantly developing their products and reserve the right to make changes.
+
+DESIGN 
+
+The CE marking for the Premodul chimney is issued in accordance with EU Regulation 305/2011 and is verified
+according to standard EN 13216-1:2019 / EN 1856-1:2009 / prEN 1856-1:2021. 
+
+The internal flue pipe is made of acid-resistant stainless steel and has an internal diameter of Ø130 mm. The flue pipe 
+is insulated with formed compressed rock wool that is covered by a painted steel jacket with a diameter of Ø230 mm. 
+The total weight is 10 kg/m. 
+
+The chimney is adapted for installation in houses with negative pressure in the property, and the gas-tightness is 
+therefore customised.
+
+The chimney is designed for a continuous flue gas temperature of 450°C and the standardised product designation is: 
+T450-N1-D-Vm L50080-G50/75/100 
+
+T450 =  Temperature class 
+
+N1 = 
+
+Air tightness class 
+
+D = 
+
+Approved for dry operation
+
+Vm =  Corrosion class 
+
+L50 =  Steel grade EN 1.4404 
+
+080 =  Flue pipe material thickness 0.8 mm 
+
+G = 
+
+Chimney fire resistant 
+
+75 = 
+
+Distance to combustible material dependent on insulation thickness in the joists
+
+BUILDING APPLICATION OR BUILDING PERMIT 
+
+In the event of a significant change to a fireplace or chimney, a building application must be submitted to the local 
+authority. If the installation entails a change to the outside of the house, a building permit is generally required. Your 
+local authority will provide information about which documents have to be included in a building application and 
+when applying for a building permit. The performance declaration for the chimney must be included in the application 
+documents and can be downloaded from www.premodul.eu. 
+
+EN5
+
+SAFETY INSTRUCTIONS 
+
+• 
+
+The owner of the house is personally responsible for ensuring compliance with the mandatory safety 
+requirements and guarantees that the installation will be inspected by an authorised inspector before the 
+chimney is used.
+
+•  Your local chimney sweep must also be informed about the installation as this will affect the routines for 
+
+regular chimney-sweeping services. 
+
+•  Always use scaffolding or other safety equipment when carrying out installation work at height. 
+
+•  Sharp metal objects have to be handled during installation, which means that protective gloves must always 
+
+be worn.
+
+• 
+
+To walk on the roof safely during sweeping, the roof must be supplied with appropriate 
+roof safety devices.
+
+GENERAL ADVICE 
+
+PLANNING THE INSTALLATION 
+
+Roof joists should be located before determining the position and commencing installation. 
+
+Check that the structural support has sufficient bearing capacity for the stove and the chimney. Wooden joists 
+can normally be loaded with 400 kg, but if there is any uncertainty, the bearing capacity should be calculated by a 
+structural engineer. 
+
+To ensure an adequate chimney draft, a chimney length of at least 3.5 m is recommended. 
+
+For Premodul Air, the chimney length should not exceed 8 m.
+
+The distance from the chimney jacket to combustible building structures in the joist pass-through is dependent on 
+the installation options on pages 12-15, but must never be less than 50 mm.
+
+Where the chimney jacket is freely ventilated, the distance to combustible material must not be less than 50 mm.
+
+It must be possible to sweep the total length of the chimney with a steel brush suitable for a diameter of 130 mm, 
+and cleaning hatches must be accessible and have trays for collecting waste material during cleaning.
+
+In areas that are exposed to high winds and where the height above the roof exceeds 2 m, the chimney must be 
+braced. 
+
+INSPECTION 
+
+Before the chimney is used, it must be inspected by an authorised inspector. The installation’s accessibility for 
+inspection may sometimes be limited, which means that the inspector should therefore be contacted early on in 
+order for the inspection to be planned.
+
+EN6
+
+CHIMNEY HEIGHT ABOVE ROOF LEVEL 
+
+The general advice in the building regulations is that the mouth of the chimney should be at least 1 m above 
+the roof covering and always above the roof ridge. In special circumstances, the chimney sweep can perform a 
+chimney calculation and adapt the height of the chimney to the building and its surroundings. 
+
+If the distance from the workplace on the roof to the mouth of the chimney exceeds 1.2 m, a work platform must 
+be installed.
+The maximum height of the chimney cowl above the final support is 2 m. 
+
+Above ridge
+
+m
+1
+
+.
+
+i
+
+n
+M
+
+1,2 m
+
+CE MARKING 
+
+When the chimney has been installed, it must be marked with one of the enclosed labels, which display essential 
+characteristics and the fact that the chimney is CE marked. The label must be affixed so that it is legible on one of the 
+upper chimney modules. The second label must be affixed on the last page of these instructions for ease of access. 
+
+CARE AND MAINTENANCE 
+
+The chimney must be swept and inspected at regular intervals, depending on how often the stove is lit. If necessary, 
+painted surfaces can be cleaned with dishwashing detergent and water. In connection with sweeping, you should 
+check that the runoff and the seal around the roof plate on the outer roof are in good condition. 
+Following a chimney fire, the chimney must be inspected by the chimney sweep. If the fire in the chimney has been 
+intense, you are recommended to replace the chimney modules. 
+
+EN 
+ 
+THE CHIMNEY’S VARIOUS INSTALLATION OPTIONS
+
+7
+
+EN
+
+8
+
+EN
+
+MOUNTING AND BRACING 
+
+The chimney must be anchored in the building by the angled lateral offset. 
+A load-absorbing retaining bracket is installed by the upper angle, and if the 
+lateral offset exceeds 2 m, a brace attachment must be installed between 
+the angles.
+
+Lateral displacement 
+Lateral displacement
+Sideforskyvning 
+max. 4 m
+maks. 4 m
+max. 4 m
+
+Brace
+attachment
+
+If two 70° angles are installed directly in connection with one 
+another, the retaining bracket can be omitted.
+
+For 27° and 38° angle modules, a chimney module with a 
+soot hatch must be installed such that it is easily accessible 
+between the angles.
+
+The freestanding vertical chimney length without bracing or a 
+pass-through between fl oors may not exceed 4 m. 
+
+As an alternative to braces or for more fl exible positioning of 
+the retaining bracket, the chimney can be secured with 3x 
+supplied screws in each jacket joint.
+
+Retaining bracket
+
+m
+m
+m
+4
+4
+4
+.
+.
+s
+x
+.
+k
+x
+a
+a
+a
+M
+M
+M
+
+Brace attachment
+
+INSTALLATION IN SHAFTS 
+
+The chimney can be integrated in an enclosed shaft made of 12 
+mm fi bre gypsum boards with fi re-rating A1. Other than the ex-
+posed part of fl oor and ceiling panels, no combustible material 
+is permitted within the shaft. There must be ventilation openings 
+at the top and bottom with an area of at least 140 cm2. The 
+safety distance between the chimney jacket and the inside of 
+the shaft must be 75 mm. There must be an inspection hatch on 
+one of the sides so that the chimney can be inspected. 
+
+Max 50 mm
+Max 50 mm
+
+WITH TIMBER 
+JOIST
+
+Min 75 mm
+
+Internal 380 mm
+
+WITH STEEL 
+JOIST
+
+Min 75 mm
+
+Internal 380 mm
+
+m
+m
+0
+8
+3
+
+l
+
+a
+n
+r
+e
+t
+n
+
+I
+
+m
+m
+0
+8
+3
+
+l
+
+a
+n
+r
+e
+t
+n
+
+I
+
+m
+m
+5
+7
+n
+M
+
+i
+
+m
+m
+5
+7
+n
+M
+
+i
+
+Max 50 mm
+Max 50 mm
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In multi occupancy residences, the shaft must satisfy the requirements that are stipulated 
+for fi re cells. Rating EI60 in a fi re cell boundary is achieved by integrating the chimney in 
+an unventilated shaft comprising 50 mm calcium boards.
+
+9
+
+EN
+
+Calcium silicate
+
+Insulation made of rock wool
+approx. 30 kg/m²
+
+400 mm
+
+50 mm
+
+m
+0 m
+0
+x 2
+a
+M
+
+m
+0 m
+0
+x 2
+a
+M
+
+400 mm
+
+400 mm
+
+10
+
+EN
+
+THE CHIMNEY SYSTEM AND PART DESIGNATIONS 
+
+1
+
+3
+
+2
+
+4
+
+5
+
+6
+
+7
+
+9
+
+10
+
+14
+
+8
+
+15
+
+14
+
+13
+
+15
+
+18
+
+19
+
+11
+
+12
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+27
+
+28
+
+Silicone connector sleeve
+
+Cowl roof
+
+Top module
+
+Reinforcement panel
+
+Jacket kit
+
+Upper plate
+
+Spacer bracket
+
+Lower plate
+
+Upper telescopic module
+
+Lower telescopic module
+
+Air start module
+
+Connection module
+
+Transition module
+
+Angle module
+
+Chimney module
+
+Diffusion seal
+
+Cover plate
+
+Stop washer
+
+Start fl ue
+
+Freestanding angle
+
+Wall module
+
+External chimney module
+
+Round lower plate
+
+Round upper plate
+
+Seal ring
+
+Tension collar
+
+Round cowl roof
+
+Flue pipe
+
+1
+
+28
+
+27
+
+22
+
+23
+
+26
+
+25
+
+24
+
+16
+
+17
+
+18
+
+19
+
+22
+
+20
+
+21
+
+11
+
+INSTALLATION OF THE CHIMNEY  
+
+PASS-THROUGH BETWEEN FLOORS
+
+Ø 360 ± 10 mm
+
+(Ø330 provided the insulation in 
+the joists is max 200 mm thick)  
+
+The hole in the vapour barrier is sealed by installing the 
+diffusion seal and then applying tape along the edges. 
+
+EN12
+
+EN
+
+INSULATION IN THE PASS-THROUGH BETWEEN FLOORS 
+
+Adapt the pass-through insulation to the desired length and install it around the chimney in the 
+pass-through between fl oors.
+It is also possible to replace the pass-through insulation with standard rock wool insulation.
+
+If the attic is insulated with loose wool insulation, a ventilated metal shaft is installed around the 
+pass-through insulation. 
+
+Pass-through 
+insulation
+
+Metal shaft for 
+pass-through 
+between fl oors 
+with loose wool 
+insulation.
+
+Straight and angled 
+shafts are available 
+as accessories.
+
+Min 75
+
+Ø360±10
+
+Min 75
+
+SAFETY DISTANCE TO COMBUSTIBLE MATERIAL IN PASS-THROUGH BETWEEN 
+FLOORS 
+
+Ø360±10
+
+The demand regarding safety distance to combustible material is affected by the thickness 
+and fire rating of the insulation in the pass-through between floors. Apart from floor and ceil-
+ing panels, the minimum safety distance must be 50 mm, 75 mm or 100 mm according to the 
+installation options in the following dimension diagrams.
+
+With 50 mm to combustible material and 200 mm thick joist insulation. 
+
+13
+
+0
+0
+Combustible 
+3
+insulation
+x
+a
+M
+
+Non-combus-
+tible insulation, 
+fire rating A1
+
+0
+0
+3
+
+x
+a
+M
+
+Min 50
+
+INSULATED
+
+Ø330 +10
+- 0
+
+UNINSULATED
+Ø230
+
+Min 50
+
+Ø360±10
+
+Ø330 +10
+- 0
+
+Ø230
+
+Ø360±10
+
+0
+0
+2
+
+x
+a
+M
+
+0
+0
+2
+
+x
+a
+M
+
+Ø230
+
+Ø330 +10
+- 0
+
+Ø230
+
+Ø330 +10
+- 0
+
+Premodul pass-through insulation 
+Ø230 / Ø330 x 300 Fire rating A1
+
+Premodul pass-through insulation 
+Ø230 / Ø330 x 300 Fire rating A1
+
+SAFETY DISTANCE TO COMBUSTIBLE MATERIAL IN PASS-THROUGH TO ATTIC 
+
+With 50 mm to combustible material and 600 mm thick joist insulation.
+
+Min 50
+
+Premodul sheet metal shaft, Ø330 x 600, 
+available as an accessory
+
+Premodul ventilerat schakt
+Ø330 x 600
+
+0
+0
+6
+
+x
+a
+M
+
+0
+0
+2
+
+x
+a
+M
+
+Ø230
+
+Ø330 +10
+- 0
+
+Premodul pass-through insulation
+Ø230 / Ø330 x 300 Fire rating A1
+
+EN 
+ 
+ 
+ 
+ 
+ 
+14
+
+Min 75
+
+Ø360±10
+
+Min 75
+
+Ø360±10
+
+SAFETY DISTANCE TO COMBUSTIBLE MATERIAL IN PASS-THROUGH BETWEEN 
+FLOORS 
+
+With 75 mm to combustible material and 300 mm thick joist insulation.
+
+INSULATED
+The supplied joist insulation may be 
+replaced with non-combustible mineral 
+wool with fire rating A1.   
+
+Min 75
+
+Ø360±10
+
+UNINSULATED
+
+Min 75
+
+Ø230
+
+Ø360±10
+
+Ø360±10
+
+0
+0
+Combustible 
+3
+insulation
+x
+a
+M
+
+Non-combus-
+tible insulation, 
+fire rating A1
+
+0
+0
+3
+
+x
+a
+M
+
+Ø230
+
+Ø360±10
+
+0
+0
+3
+
+x
+a
+M
+
+Ø230
+
+Ø360±10
+
+Ø230
+
+Ø360±10
+
+Premodul pass-through insulation 
+Ø230 / Ø330 x 300 Fire rating A1
+
+Premodul pass-through insulation 
+Ø230 / Ø330 x 300 Fire rating A1
+
+SAFETY DISTANCE TO COMBUSTIBLE MATERIAL IN PASS-THROUGH TO ATTIC 
+
+With 75 mm to combustible material and 600 mm thick joist insulation. Alternatively 100 mm to 
+combustible material and 500 mm thick joist insulation.
+
+Min 75
+
+Premodul sheet metal shaft, Ø330 
+Premodul Ventilerat schakt
+x 600, available as an accessory
+Ø330 x 600
+
+Min 100
+
+0
+0
+6
+
+x
+a
+M
+
+0
+0
+3
+
+x
+a
+M
+
+Ø360±10
+
+Ø230
+
+Ø360±10
+
+Ø230
+
+Ø360±10
+
+0
+0
+3
+
+x
+a
+M
+
+0
+0
+5
+
+x
+a
+M
+
+Premodul pass-through insulation 
+Ø230 / Ø330 x 300 Fire rating A1
+
+Premodul pass-through insulation 
+Ø230 / Ø330 x 300 Fire rating A1
+
+x2
+
+EN 
+ 
+ 
+ 
+ 
+ 
+ 
+WALL PASS-THROUGH
+
+SAFETY DISTANCE TO COMBUSTIBLE MATERIAL AT WALL PASS-THROUGH
+
+15
+
+Adapt the pass-through insulation to the desired length and install it around the chimney in the wall pass-through. 
+The minimum safety distance to the overlying wooden joist is 150 mm, while the minimum distance on the other sides 
+is 75 mm.
+
+Ø360±10
+
+Min 75
+
+As regards internal wall panels and external battens with wooden panels, the minimum permitted safety distance is 
+60 mm.
+
+Min 75
+
+Max 300
+Max 300
+
+0
+5
+1
+n
+M
+
+i
+
+5
+7
+n
+M
+
+i
+
+0
+1
+±
+0
+6
+3
+Ø
+
+0
+3
+2
+Ø
+
+0
+1
+±
+0
+6
+3
+Ø
+
+Ø360±10
+
+Ø230
+
+Ø360±10
+
+Ø230
+
+Pass-through insulation
+
+Ø360±10
+
+0
+0
+Combustible 
+3
+insulation
+x
+a
+M
+
+Non-combus-
+tible insulation, 
+fire rating A1
+
+0
+0
+3
+
+x
+a
+M
+
+START FLUE AND STOP WASHER 
+
+Install the start flue on the stove’s connection sleeve and then install the stop washer with its insulation 
+(Note that for Premodul Air, the stop washer is supplied with the start module).
+
+Stop washer with its insulation
+
+Min 100 mm
+
+Start flue
+
+Cuff
+
+f
+f
+u
+c
+t
+u
+o
+h
+t
+i
+
+w
+m
+m
+0
+2
+-
+0
+
+f
+f
+u
+c
+h
+t
+i
+
+w
+m
+m
+0
+6
+-
+1
+2
+
+Combustible wall
+
+EN 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+16
+
+EN
+
+CHIMNEY MODULES AND START MODULES 
+
+Depending on the selected system variant, installation starts with a Chimney module, Connection module Ø190 or 
+Start module Air. 
+
+If it is necessary to cut a chimney module to achieve an exact length, a special cutting adapter is available as an 
+accessory.
+The cover plate for the ceiling is available in a full or a split version. When installing a full cover plate, it must be 
+placed over the connection sleeve on the stove before installing the chimney modules. 
+
+The transition may 
+not be integrated 
+in a pass-through 
+between fl oors.
+
+Chimney module
+Ø230
+
+Connection module
+Ø190
+
+Start module Air
+Integrated supply air duct
+
+Start module Air
+Rear connection supply air 
+duct
+
+During installation, ensure that the fl ue pipe 
+reaches the bottom of the connection when 
+they are joined by tapping gently with a 
+wooden block.
+
+COVER PLATES 
+
+Install the cover plate with a 5-6 mm gap to the chimney jacket. 
+Apply a little soapy water on the rubber strip and press it into 
+place in the gap.
+
+17
+
+EN
+
+!
+
+Remember the installation 
+sequence in the case of a 
+full cover plate.
+
+Gap 5-6 mm
+Spalt 5-6 mm
+
+Gap 5-6 mm
+Spalt 5-6 mm
+
+18
+
+EN
+
+SQUARE CHIMNEY COWL
+
+LOWER PLATE
+
+ROOF CLADDING WITH A LOWER ROOF OF FELT OR ROOF BOARDS
+
+The lower plate must be secured to the lower roof in a weight bearing and strong mounting.
+Observe the specifi ed safety distance in the pass-through between fl oors. 
+
+Min 75 mm
+
+1
+
+2
+
+!
+
+The base seal must overlap the 
+lower plate so that the water can 
+run off.
+
+For roofs with a suspended base membrane, 
+a supplementary base seal is available as an 
+accessory. See separate instructions.
+
+19
+
+EN
+
+x14
+
+x4
+
+As support for the upper plate, secure one support rib 
+on either side of the lower plate. The support ribs must 
+be level with the upper side of the roof cladding. 
+
+3
+
+4
+
+5
+
+20
+
+EN
+
+LOW PITCH FELT ROOF 0-10°
+
+When selecting seal layer system (roofi ng felt) for roof pitches less than 10°, consideration 
+must be given to the following: 
+
+-The seal layer system must be adapted for pass-throughs at the actual roof pitch.
+
+-Screw the lower plate into place without any upper plate.
+
+-The sealing layer is pulled high up along the sides of the lower plate, as illustrated.
+
+-Follow instructions and guidelines for 1-layer or 2-layer seal layer systems. 
+
+x4
+
+!
+
+The illustration only shows symbolically 
+how the roofi ng felt is applied. The work 
+with roofi ng felt must be carried out by 
+a tradesman in line with the applicable 
+regulations.
+
+21
+
+EN
+
+STEEP FELT ROOF 11-45°
+
+When selecting seal layer system (roofi ng felt) for roof pitches greater than 10°, consideration must 
+be given to the following: 
+
+-The seal layer system must be adapted for pass-throughs at the actual roof pitch.
+
+-Both lower plate and upper plate are screwed into place.
+
+-The seal layer system must provide approved water tightness and be suitable for installation on top of the 
+upper plate, as illustrated.
+
+-Follow instructions and guidelines for 1-layer or 2-layer seal layer systems.
+
+2
+
+1
+
+3
+
+!
+
+The illustration only shows symbolically 
+how the roofi ng felt is applied. The work 
+with roofi ng felt must be carried out by 
+a tradesman in line with the applicable 
+regulations.
+
+x4
+
+x4
+
+22
+
+EN
+
+RIDGE PLATE
+
+1
+
+200 mm
+
+2
+
+3
+
+x4
+
+x12
+
+UPPER PLATE
+
+FLASHINGS FOR ROOF TILES
+
+23
+
+EN
+
+1
+
+2
+
+x4
+
+x4
+
+approx. 5°
+
+x3
+
+approx. 10°
+
+24
+
+EN
+
+3
+
+4
+
+5
+
+25
+
+EN
+
+6
+
+Min 150 mm
+
+Min 50 mm
+
+!
+
+Ensure that the distance to overlapping roof tiles 
+is at least 150 mm so that the rubber sheet can be 
+shaped gently without any sharp creases where 
+water can accumulate. 
+
+7
+
+Use a perform hammer
+
+26
+
+EN
+
+8
+
+9
+
+10
+
+27
+
+EN
+
+FOR ROOF TILES WITH RUBBER SHEET SURROUND
+
+It is possible to order a smaller upper plate with self-adhesive rubber sheet around it as an accessory. 
+
+-Shape the rubber sheet gently according to the tiles and then pull away the protective fi lm continuously at the 
+same time as pressing the sheet against the roof tiles and the upper plate. 
+
+If the rubber sheet does not extend under a row of roof tiles, an additional strip of rubber sheet must be installed.
+
+x3
+
+approx.5°
+
+Min 150 mm
+
+2
+
+x4
+
+x2
+
+3
+
+840 mm
+
+approx.10°
+
+!
+
+Ensure that the distance to overlapping roof 
+tiles is at least 150 mm so that the rubber sheet 
+can be shaped gently without any sharp creas-
+es where water can accumulate. 
+
+1
+
+4
+
+28
+
+EN
+
+5
+
+6
+
+7
+
+1
+0
+4
+
+0 m
+m
+
+840 mm
+
+8
+
+Min 50 mm
+
+29
+
+EN
+
+FOR METAL ROOF
+
+Install an extension panel (accessory) from the upper plate up to the ridge. 
+
+807 mm
+
+x4
+
+RIDGE INSTALLATION FOR ROOF TILES
+
+1
+
+30
+
+EN
+
+Max 450
+
+2
+
+3
+
+x8
+
+x8
+
+COWL JACKET
+
+31
+
+150 mm
+
+The length of the cowl jacket is established by meas-
+uring the distance from the end of the flue down to the 
+upper plate and reducing the measurement by 100 mm 
+(H-measurement). 
+
+100 mm
+
+Cut the sides according to the table. 
+
+H
+
+Pitch of roof
+
+Cutting dimensions
+
+10°
+
+15°
+
+20°
+
+25°
+
+30°
+
+35°
+
+40°
+
+45°
+
+81 mm
+
+123 mm
+
+167 mm
+
+215 mm
+
+265 mm
+
+322 mm
+
+386 mm
+
+460 mm
+
+1
+
+2
+
+i
+
+H
+=
+t
+h
+g
+e
+h
+t
+e
+k
+c
+a
+J
+
+i
+
+H
+=
+t
+h
+g
+e
+h
+t
+e
+k
+c
+a
+J
+
+X
+
+X
+
+i
+
+s
+n
+o
+s
+n
+e
+m
+d
+g
+n
+i
+t
+t
+u
+C
+
+i
+
+EN 
+ 
+ 
+ 
+ 
+ 
+ 
+32
+
+EN
+
+3
+
+4
+
+5
+
+Ø 3,5 mm
+
+x6
+
+Min 5 mm
+
+Clearance is only required 
+when installing a felt roof.
+
+33
+
+EN
+
+COWL ROOF
+
+!
+
+When installing in areas exposed 
+to a lot of wind – position the cowl 
+against the prevailing wind direction 
+for best protection.
+
+x4
+
+x2
+
+1
+
+2
+
+3
+
+x4
+
+4
+
+m
+m
+0
+0
+1
+
+5
+
+Install the supplied rubber strip (50 x 560) at 
+the front edge of the cowl jacket to prevent 
+snow and water from being blown in.
+
+ 
+34
+
+EXTENSION JACKET
+
+1
+
+2
+
+Ø 3,5 mm
+
+x8
+
+3
+
+The silicone must be 
+applied to all corners.
+
+ENCLIMBING DEVICES FOR SQUARE CHIMNEY COWLS
+
+35
+
+WORK BRIDGE
+
+1
+
+x4
+
+x2
+
+2
+
+m
+2
+,
+1
+x
+a
+M
+
+x12
+
+EN 
+ 
+36
+
+LADDER
+
+1
+
+x6
+
+x2
+
+2
+
+m
+2
+,
+1
+x
+a
+M
+
+x18
+
+EN 
+ 
+EXTENDING THE LADDER
+
+1
+
+2
+
+x2
+
+x20
+
+37
+
+x24
+
+EN38
+
+BRACING THE LADDER
+
+m
+m
+0
+0
+0
+2
+x
+a
+M
+
+Chimney cowls taller than 2 m and the associated 
+ladder must always be braced to the house roof.
+The distance from the cowl roof to the mounting 
+for the brace must not exceed 2 m.
+
+x20
+
+Min 200 mm
+
+x2
+
+x4
+
+EN 
+ 
+ROUND CHIMNEY COWL
+
+LOWER PLATE
+
+39
+
+EN
+
+Min 75 mm
+
+1
+
+2
+
+!
+
+The base seal must overlap the 
+lower plate so that the water 
+can run off.
+
+40
+
+EN
+
+3
+
+4
+
+x6
+
+!
+
+Ensure the cowl is watertight and that the 
+runoff is correct. In the case of suspended 
+base membrane, the base seal accessory is 
+available.
+
+x14
+
+41
+
+EN
+
+Make sure that all jacket joins above the outer roof are 
+screwed and that the screws are placed so that they do 
+not interfere with the seal and the tension collar.
+
+!
+
+5
+
+x2
+
+x2
+
+15 mm
+
+15 mm
+
+42
+
+UPPER PLATE
+
+FOR ROOF TILES
+
+Roofs with roof tiles or metal roofs that are similar to roof tiles use an upper plate 
+that consists of a self-adhesive aluminium-reinforced rubber sheet and a metal cuff. 
+
+1
+
+x4
+
+EN2
+
+3
+
+43
+
+EN
+
+x8
+
+!
+
+Select screw holes so that the upper side 
+of the support profi le is on a level with 
+the roof tiles and is supported against the 
+centre of the chimney jacket. 
+
+44
+
+EN
+
+4
+
+5
+
+Adapt the size of the roof tiles 
+and lay them closely around the 
+chimney.
+
+Shape the rubber sheet gently according to 
+the tiles and then pull away the protective fi lm 
+continuously at the same time as pressing the 
+sheet against the roof tiles and the upper plate. 
+
+6
+
+7
+
+45
+
+Tension collar
+
+approx.
+40 mm
+
+Install the rubber boot so that the gap between 
+the chimney and the cuff on the upper plate 
+are covered. Then screw the tension collar into 
+place over the rubber boot. 
+
+Rubber boot
+
+To make it easier to install the rubber boot, 
+soap can be applied to the jacket.
+
+5-15 mm
+
+EN46
+
+FOR METAL ROOF
+
+Install in the same way as a tiled roof but leave out the support profiles. 
+
+If the upper edge of the aluminium-reinforced rubber sheet for the upper plate does not extend under a 
+joint or the ridge, an extra aluminium-reinforced rubber sheet can be used as an extension (accessory). 
+
+Extra aluminium-reinforced 
+rubber sheet (accessory)
+
+EN47
+
+FOR LOW PITCH FELT ROOFS
+
+When selecting seal layer system (roofing felt) for roof pitches less than 10°, consideration must be given to 
+the following:
+
+- The seal layer system must be adapted for pass-throughs at the actual roof pitch.
+
+- The roofing felt that is installed on the roof plate must be able to be securely welded to the surface felt on the roof.
+
+- Follow instructions and guidelines for 1-layer or 2-layer seal layer systems.
+
+- No lower plate is used.
+
+1
+
+3
+
+Tension collar
+
+2
+
+Rubber boot
+
+approx. 40 mm
+
+To make it easier to install the 
+rubber boot, soap can be applied 
+to the jacket.
+
+Install the rubber boot so that the 
+gap between the chimney and the 
+cuff on the upper plate are covered. 
+Then screw the tension collar into 
+place over the rubber boot.
+
+5-15 mm
+
+EN48
+
+EN
+
+4
+
+Weld the integrated roofi ng felt in the 
+plate to the existing roof. If necessary, 
+lay surface felt over the plate roofi ng 
+felt and up to the ridge. 
+
+!
+
+The illustration only shows symbolically how the roofi ng felt 
+is applied. The work with roofi ng felt must be carried out by a 
+tradesman in line with the applicable regulations.
+
+49
+
+FOR STEEP FELT ROOFS
+
+When selecting seal layer system (roofing felt) for roof pitches greater than 10°, consideration must be given to 
+the following: 
+
+- The seal layer system must be adapted for pass-throughs at the actual roof pitch. 
+
+- When making a pass-through, an approved seal must be maintained by the seal layer being bonded to the perforated 
+aluminium surface of the upper plate, as shown in the images and without the seal layer going up at the sides. 
+
+- Follow instructions and guidelines for 1-layer or 2-layer seal layer systems.
+
+- No lower plate is used.
+
+1
+
+2
+
+x6
+
+Rubber boot
+
+Tension collar
+
+approx.
+40 mm
+
+To make it easier to install the 
+rubber boot, soap can be applied 
+to the jacket.
+
+Install the rubber boot so that the 
+gap between the chimney and the 
+cuff on the upper plate are covered. 
+Then screw the tension collar into 
+place over the rubber boot.
+
+EN50
+
+EN
+
+3
+
+4
+
+5-15 mm
+
+Weld the integrated roofi ng felt in the plate to 
+the existing roof. If necessary, lay surface felt 
+over the plate roofi ng felt and up to the ridge. 
+
+!
+
+The illustration only shows symbolically how the roofi ng felt 
+is applied. The work with roofi ng felt must be carried out by 
+a tradesman in line with the applicable regulations.
+
+51
+
+COWL ROOF
+
+1
+
+2
+
+3
+
+4
+
+5
+
+EN52
+
+EN
+
+CLIMBING DEVICES FOR ROUND CHIMNEY COWLS
+
+WORK BRIDGE
+
+At delivery, the securing bracket is 
+straight and must be bent to the shape 
+of chimney jacket before installation. 
+Remember to protect the paint from 
+scratches with plastic fi lm.
+
+x14
+
+WORK BRIDGE FOR CHIMNEYS OUTSIDE THE EAVES
+
+1
+
+53
+
+EN
+
+54
+
+EN
+
+2
+
+x4
+
+90°
+
+LEK
+
+x4
+
+Ø 3,5 mm
+
+3
+
+4
+
+5
+
+x2
+
+M6 (x2)
+
+6
+
+x2
+
+55
+
+EN
+
+x2
+
+Ø 3,5 mm
+
+7
+
+x2
+
+M10 x25
+
+x2
+
+!
+
+At delivery, the securing bracket 
+is straight and must be bent to the 
+shape of chimney jacket before instal-
+lation. Remember to protect the paint 
+from scratches with plastic fi lm.
+
+x2
+
+56
+
+EN
+
+8
+
+m
+2
+,
+1
+x
+a
+M
+
+x5
+
+ 
+ 
+57
+
+1
+
+x2
+
+BRACING ROUND CHIMNEY COWLS
+
+In areas that are exposed to high winds and 
+where the height above the roof exceeds 2 
+m, the chimney must be braced.
+
+2
+
+x20
+
+x2
+
+x4
+
+EN58
+
+EXTERNAL INSTALLATION ALONG AN OUTSIDE WALL
+
+m
+m
+a
+a
+x
+x
+2
+2
+m
+m
+
+Retaining bracket
+
+Brace attachment
+
+m
+a
+x
+2
+,
+5
+m
+
+m
+a
+x
+2
+,
+5
+m
+
+EN 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+LOCATION OF CE LABEL
+
+811533 IAV Premodul Ø130 / Ø130 AIR EN-3
+2024-03-07
+
+Contura AB · Box 134 · 285 23 Markaryd · Sweden
+premodul.eu
+
+Contura AB reserves the right to change dimensions 
+and procedures described in these instructions at any 
+time without special notice. The current edition can be 
+downloaded from www.premodul.eu  
+
+

@@ -1,0 +1,6 @@
+[
+  "Bygga till eller ändra",
+  "Installationer",
+  "Vatten & Avlopp",
+  "Mark & Tomt"
+]

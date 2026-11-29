@@ -1,0 +1,1 @@
+Fortsatt session 556 dar den slutade: las output/spec/556_tak_fasad_morkare.md och output/korningar/556/ (claude.jsonl, k.log). Borja med git status. Kor inte om det som redan ar klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

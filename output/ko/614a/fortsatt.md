@@ -1,0 +1,1 @@
+Fortsatt session 614a dar den slutade: las output/spec/614a_nvi_texter.md och output/korningar/614a/. Bara las, inga kodandringar. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

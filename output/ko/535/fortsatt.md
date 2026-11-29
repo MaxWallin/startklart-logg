@@ -1,0 +1,1 @@
+Fortsätt session 535 där den slutade: läs output/spec/535_regelexpert_ss32271.md och output/korningar/535/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

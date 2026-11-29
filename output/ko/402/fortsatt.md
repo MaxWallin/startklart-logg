@@ -1,0 +1,1 @@
+Fortsätt session 402 där den slutade: läs output/spec/402_ihopslagning_natt_1104.md och output/korningar/402/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

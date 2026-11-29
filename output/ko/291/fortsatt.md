@@ -1,0 +1,1 @@
+Fortsätt session 291 där den slutade: läs output/spec/291_ihopslagning_natt_27.md och output/korningar/291/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

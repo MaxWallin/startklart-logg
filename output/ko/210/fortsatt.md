@@ -1,0 +1,1 @@
+Fortsätt session 210 där du slutade. Läs om /Users/max/StartKlart/output/spec/210_rokror_48_in_i_registret.md och logs/k.log, kör inget som redan är klart (skrivningen under JB görs bara en gång; kontrollera med SELECT om den redan är gjord), och rapportera under IZ, JA, JB, JC.

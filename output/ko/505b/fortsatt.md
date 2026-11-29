@@ -1,0 +1,1 @@
+Fortsätt session 505b där den slutade: läs output/spec/505b_skorsten_utanfor_gavel.md och output/korningar/505b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

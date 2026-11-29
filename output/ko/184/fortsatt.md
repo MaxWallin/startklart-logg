@@ -1,0 +1,1 @@
+Fortsätt session 184 där du slutade. Läs om /Users/max/StartKlart/output/spec/184_deploy_178_180.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om FH redan är gjord), och rapportera under FG, FH, FI, FJ, FK, FL.

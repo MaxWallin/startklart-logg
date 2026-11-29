@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "För att vi ska se att eldstaden följer de lagar och förordningar som finns, behöver vi utöver anmälan en planritning där braskaminen/eldstadens placering är markerad, samt minst en fasadritning där sk",
+      "rubrik": "förslag på kontrollplan.",
+      "url": "https://www.alingsas.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/forberedelser-infor-ansokan-anmalan/kontrollplan/"
+    },
+    {
+      "citat": "Om din konstruktion är komplicerad kallar vi till tekniskt samråd. I vissa fall, om skorstenen tydligt påverkar byggnadens utseende, kan det även behövas ett bygglov. Det gäller främst om skorstenen p",
+      "rubrik": "Om din konstruktion är komplicerad kallar vi till tekniskt samråd. I vissa fall,",
+      "url": ""
+    },
+    {
+      "citat": "Först när du har fått ditt startbesked får du börja installera eldstaden. I startbeskedet fastställs en kontrollplan för åtgärden. I normalfallet behöver du ingen kontrollansvarig eller tekniskt samrå",
+      "rubrik": "Först när du har fått ditt startbesked får du börja installera eldstaden. I star",
+      "url": ""
+    },
+    {
+      "citat": "För att du ska få använda din eldstad måste den bli godkänd i besiktningen som utförs av skorstensfejarmästare eller annan sakkunnig. Besiktningsintyget ska tillsammans med begäran om slutbesked och i",
+      "rubrik": "För att du ska få använda din eldstad måste den bli godkänd i besiktningen som u",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollpunkter till kontrollplan Eldstad/rökkanal",
+      "rubrik": "Kontrollpunkter till kontrollplan Eldstad/rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Relaterade sidor Information om kontrollplan Uppdaterad: 4 november 2026",
+      "rubrik": "Relaterade sidor Information om kontrollplan Uppdaterad: 4 november 2026",
+      "url": "https://www.alingsas.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/forberedelser-infor-ansokan-anmalan/kontrollplan/"
+    }
+  ],
+  "eldstad_url": "https://www.alingsas.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglov-anmalan-eller-ingenting/vanliga-atgarder-och-riktlinjer-inom-bygga-nytt-andra-eller-riva/installation-av-eldstad-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1489",
+  "metod": "sitemap",
+  "namn": "Alingsås",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "alingsas",
+  "webb": "https://www.alingsas.se/",
+  "webb_titel": "Alingsås kommun"
+}

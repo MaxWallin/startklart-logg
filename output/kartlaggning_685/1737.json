@@ -1,0 +1,34 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://torsby.se/byggabomiljo/brandskyddsotning/sotning/kaminerocheldstader.4.7308326156ca7fa796c5aed.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "planritning som visar eldstadens läge i byggnaden och vart rökkanalen är placerad",
+      "rubrik": "planritning som visar eldstadens läge i byggnaden och vart rökkanalen är placera",
+      "url": ""
+    },
+    {
+      "citat": "installationsbesiktning ska göras av sakkunnig innan eldstaden tas i bruk. Kopia från besiktningsprotokollet ska skickas in tillsammans med kontrollplanen, då lämnas slutbesked för eldstaden.",
+      "rubrik": "installationsbesiktning ska göras av sakkunnig innan eldstaden tas i bruk. Kopia",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://torsby.se/byggabomiljo/bygganyttandraellerriva/kaminerocheldstader.4.7308326156ca7fa796c4a75.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1737",
+  "metod": "sitemap",
+  "namn": "Torsby",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "torsby",
+  "webb": "https://www.torsby.se/",
+  "webb_titel": "Torsby.se - Torsby.se"
+}

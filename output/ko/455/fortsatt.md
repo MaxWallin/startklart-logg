@@ -1,0 +1,1 @@
+Fortsätt session 455 där den slutade: läs output/spec/455_kontrollplan_rattning_kallrad_kolumner.md och output/korningar/455/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

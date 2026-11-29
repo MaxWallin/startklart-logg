@@ -1,0 +1,1 @@
+Fortsätt session 275 där den slutade: läs output/spec/275_deploy_265_274.md och output/korningar/275/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka TM-kommandon som redan körts. Avsluta aldrig turen medan något kör.

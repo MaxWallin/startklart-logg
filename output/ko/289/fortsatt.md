@@ -1,0 +1,1 @@
+Fortsätt session 289 där den slutade: läs output/spec/289_hooken_tillatna_gren.md och output/korningar/289/ (claude.jsonl, k.log). Arbeta bara på grenen natt/2026-10-27. Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

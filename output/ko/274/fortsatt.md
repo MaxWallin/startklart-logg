@@ -1,0 +1,1 @@
+Fortsätt session 274 där den slutade: läs output/spec/274_eldstad_flamma.md och output/korningar/274/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Hela sviten med nohup + disown och sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "planritning som visar kaminens placering inuti byggnaden",
+      "rubrik": "planritning som visar kaminens placering inuti byggnaden",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning som visar skorstenens höjd",
+      "rubrik": "fasadritning som visar skorstenens höjd",
+      "url": ""
+    },
+    {
+      "citat": "kontrollplan för eldstad och rökkanal. Här hittar du en mall till kontrollplan",
+      "rubrik": "Här hittar du en mall till kontrollplan",
+      "url": "https://www.karlshamn.se/wp-content/uploads/Kontrollplan-eldstad.docx"
+    },
+    {
+      "citat": "CE-märkning, produktblad, prestandadeklaration eller liknande som visar att röret är avsedd att användas som skorsten/rökkanal.",
+      "rubrik": "CE-märkning, produktblad, prestandadeklaration eller liknande som visar att röre",
+      "url": ""
+    },
+    {
+      "citat": "Om kamin är begagnad eller skorstenen är befintlig ska du även lämna intyg att kamin och skorsten är säker att använda. Läs mer nedan.",
+      "rubrik": "Om kamin är begagnad eller skorstenen är befintlig ska du även lämna intyg att k",
+      "url": ""
+    },
+    {
+      "citat": "Om du vill installera en begagnad eller äldre kamin som saknar CE-märkning enligt Ekodesigndirektivet så behöver du genom ett intyg visa att kaminen är säker att använda. Du kan kontakta Sotningstjäns",
+      "rubrik": "Om du vill installera en begagnad eller äldre kamin som saknar CE-märkning enlig",
+      "url": ""
+    },
+    {
+      "citat": "Om du vill ansluta en eldstad till en befintlig skorsten som inte har ett nytt insatsrör så behöver du genom ett intyg visa att skorstenen är säker att använda. Du kan kontakta Sotningstjänsten Karlsh",
+      "rubrik": "Om du vill ansluta en eldstad till en befintlig skorsten som inte har ett nytt i",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.karlshamn.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva-2/kaminer-och-eldstader/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1082",
+  "metod": "startsida",
+  "namn": "Karlshamn",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "karlshamn",
+  "webb": "https://www.karlshamn.se/",
+  "webb_titel": "Startsida - Karlshamns kommun"
+}

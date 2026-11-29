@@ -1,0 +1,1 @@
+Fortsatt session 568 dar den slutade: las output/spec/568_kartlagg_ostersund_lulea.md och output/korningar/568/ (claude.jsonl, k.log). Bara lasning. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

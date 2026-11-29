@@ -1,0 +1,106 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i jämförelse till bygg",
+      "rubrik": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "situationsplan",
+      "rubrik": "situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "förslag till kontrollplan",
+      "rubrik": "förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "byggnadsritningar, som plan- och fasadritningar",
+      "rubrik": "byggnadsritningar, som plan- och fasadritningar",
+      "url": ""
+    },
+    {
+      "citat": "Beställ eller ta fram en tillförlitlig karta till situationsplanen",
+      "rubrik": "Beställ eller ta fram en tillförlitlig karta till situationsplanen",
+      "url": ""
+    },
+    {
+      "citat": "För att upprätta en situationsplan behöver du ett aktuellt kartutdrag. Du kan använda en tidigare situationsplan om den fortfarande är relevant.",
+      "rubrik": "För att upprätta en situationsplan behöver du ett aktuellt kartutdrag. Du kan an",
+      "url": ""
+    },
+    {
+      "citat": "Markera i vilken byggnad som eldstaden/rökkanal ska placeras på situationsplan",
+      "rubrik": "Markera i vilken byggnad som eldstaden/rökkanal ska placeras på situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplanen är en ritning som visar tomten, befintliga och planerade byggnader samt omgivningen ovanifrån, vanligtvis i skala 1:400 eller 1:500. För att kunna ta fram en situationsplan behöver du",
+      "rubrik": "Situationsplanen är en ritning som visar tomten, befintliga och planerade byggna",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration/produktblad",
+      "rubrik": "Prestandadeklaration/produktblad",
+      "url": ""
+    },
+    {
+      "citat": "När du anmäler att du ska installera en eldstad eller skorsten ska du skicka med en prestandadeklaration för samtliga produkter som du ska installera. Detta för att vi med säkerhet ska veta vad du ins",
+      "rubrik": "När du anmäler att du ska installera en eldstad eller skorsten ska du skicka med",
+      "url": ""
+    },
+    {
+      "citat": "Skapa en kontrollplan",
+      "rubrik": "Skapa en kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan beskriver vilka kontroller som ska genomföras i ett byggprojekt och är ett viktigt verktyg för att säkerställa att byggnationen utförs korrekt och uppfyller gällande krav. Syftet med k",
+      "rubrik": "En kontrollplan beskriver vilka kontroller som ska genomföras i ett byggprojekt ",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan ska innehålla information om:",
+      "rubrik": "En kontrollplan ska innehålla information om:",
+      "url": ""
+    },
+    {
+      "citat": "Se instruktionerna och ta del av exempel på mallar för kontrollplan. Använd gärna den ifyllda mallen som vägledning och välj den tomma mallen. Kontrollplanen ska anpassas efter det specifika projektet",
+      "rubrik": "Se instruktionerna och ta del av exempel på mallar för kontrollplan. Använd gärn",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan instruktion (PDF) pdf, 305.5 kB. Kontrollplan eldstad exempel (PDF) pdf, 172.3 kB. Tom mall (PDF) pdf, 193 kB.",
+      "rubrik": "Kontrollplan instruktion (PDF)",
+      "url": "https://vingaker.se/download/18.4e0f3af8196f64ac1bf1099c/1748441634966/KONTROLLPLAN%20Instruktion.pdf"
+    },
+    {
+      "citat": "Kontrollplan eldstad exempel (PDF) pdf, 172.3 kB. KONTROLLPLAN Eldstad.pdf",
+      "kalla": "pdf",
+      "rubrik": "Kontrollplan eldstad exempel (PDF) pdf, 172.3 kB.",
+      "url": "https://vingaker.se/download/18.3bd80ad31932973acc5df1/1731658495638/KONTROLLPLAN%20Eldstad.pdf"
+    },
+    {
+      "citat": "Tom mall (PDF) pdf, 193 kB. KONTROLLPLAN Tom mall.pdf",
+      "kalla": "pdf",
+      "rubrik": "Tom mall (PDF) pdf, 193 kB.",
+      "url": "https://vingaker.se/download/18.98095fe1970c3ece2b2d21/1759736905490/KONTROLLPLAN%20Tom%20mall.pdf"
+    }
+  ],
+  "eldstad_url": "https://vingaker.se/boende-trafik--miljo/bygga-och-anpassa/eldstad-och-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0428",
+  "metod": "sitemap",
+  "namn": "Vingåker",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "vingaker",
+  "webb": "https://www.vingaker.se/",
+  "webb_titel": "Vingåkers kommun"
+}

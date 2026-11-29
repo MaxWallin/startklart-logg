@@ -1,0 +1,1 @@
+Fortsätt session 222 där du slutade. Läs om /Users/max/StartKlart/output/spec/222_deploy_219.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om LA redan är gjord). Använd aldrig ScheduleWakeup, Monitor eller bakgrundskommandon; sviten i sex delar i förgrunden. Rapportera under KZ, LA, LB, LC, LD, LE.

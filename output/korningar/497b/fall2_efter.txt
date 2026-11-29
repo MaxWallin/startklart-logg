@@ -1,0 +1,41 @@
+Fasad mot öster (långsida) (A)
+Vägg 2,70 m
+Nock 4,92 m
+Skorstenens topp 4,38 m
+Skorstenen under nock 0,54 m (se not 1)
+12,4 m
+Skorsten
+Fasad mot söder (gavel) (B)
+Vägg 2,70 m
+Nock 4,92 m
+Skorstenens topp 4,38 m
+Skorstenen under nock 0,54 m (se not 1)
+Skorsten över takbeläggning 1,20 m
+8,7 m
+Avstånd cc skorsten–nock 3,66 m
+Skorsten
+0
+1
+2
+3
+4
+5
+Skala 1:100 (0-5 m)
+N
+Planskiss 1:200
+A
+B
+Fasadritning
+Täby kommun
+Lahall 12:9
+Skala 1:100 (A3)
+2026-11-11
+Ritad av StartKlart utifrån Lantmäteriets
+byggnadsdata och angivna mått.
+Skorsten
+Krav enligt NVI 3000 (fall 2): minst 1,2 m över taktäckningen
+Avstånd cc skorsten–nock 3,66 m
+Not 1: Skorstenen under nock 0,54 m. Tillåtet enligt
+branschstandard (NVI 3000, fall 2): avstånd skorsten–nock
+3,66 m (minst 2,3 m) och taklutning 27° (över 25°) ger krav
+minst 1,2 m över taktäckningen.

@@ -1,0 +1,1 @@
+Fortsätt session 356 där den slutade: läs output/spec/356_ett_omrade_innervagg.md och output/korningar/356/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

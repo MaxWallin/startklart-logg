@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://malmo.se/Bo-och-leva/Bygga-och-bo/Bygga-riva-eller-forandra/Bygglov-eller-teknisk-anmalan/Fasadandring.html"
+    },
+    {
+      "citat": "skorsten placerad långt från nock eller byggd utanpå fasaden",
+      "rubrik": "skorsten placerad långt från nock eller byggd utanpå fasaden",
+      "url": ""
+    },
+    {
+      "citat": "eldstad placerad i långfasad vid hus med sadeltak.",
+      "rubrik": "eldstad placerad i långfasad vid hus med sadeltak.",
+      "url": ""
+    },
+    {
+      "citat": "planritning",
+      "rubrik": "planritning",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning",
+      "rubrik": "fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration",
+      "rubrik": "prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "produktblad",
+      "rubrik": "produktblad",
+      "url": ""
+    },
+    {
+      "citat": "kontrollplan Fasadändring - ändring av byggnaders yttre utseende",
+      "rubrik": "Fasadändring - ändring av byggnaders yttre utseende",
+      "url": "https://malmo.se/Bo-och-leva/Bygga-och-bo/Bygga-riva-eller-forandra/Bygglov-eller-teknisk-anmalan/Fasadandring.html"
+    },
+    {
+      "citat": "AppRegistry.registerBootstrapData('12.25b72d94196ed940c1124edb','12.25b72d94196ed940c1124edb','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.25b72d94196ed940c1124edb',{\"anchor\":\"\",\"href\":\"",
+      "rubrik": "AppRegistry.registerBootstrapData('12.25b72d94196ed940c1124edb','12.25b72d94196e",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://malmo.se/Bo-och-leva/Bygga-och-bo/Bygga-riva-eller-forandra/Bygglov-eller-teknisk-anmalan/Eldstad.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1280",
+  "metod": "sitemap",
+  "namn": "Malmö",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "malmo",
+  "webb": "https://www.malmo.se/",
+  "webb_titel": "Startsidan - Malmö stad"
+}

@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1760",
+  "metod": "okand",
+  "namn": "Storfors",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "storfors",
+  "webb": "https://www.storfors.se/",
+  "webb_titel": "Storfors Kommun - Storfors Kommun"
+}

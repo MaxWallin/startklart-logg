@@ -1,0 +1,3 @@
+Lagg till `--exclude='*netlog*.json'` i `scripts/backup_logg.sh` (rsync-raden). De 10 netlog-filerna kommer sannolikt fran Chrome/QUIC-netlogg och innehaller fran monstersynpunkt trafferade segment (ca 7 MB av 36 MB baslinje) som inte horsammas i backupen anda. Forslaget overensstammer med forslag 3 i rapport 700.
+`output/kartlaggning_700/plan.md:105` traffade monstret for att planen beskriver monstret (`AKIA` i text). Overvag att lagga till den fil-sokvagen i `TILLATNA`, pa samma satt som de 4 filerna fran BHI, eller byta till hashbaserad tillatelselista (forslag 2 i rapport 700).
+Nar BHM/BHN kommer igang rent: `git -C /Users/max/startklart-logg ls-remote origin` och `du -sh .git` enligt BHO:2, sedan en forsta commit med `git add -A` + push.

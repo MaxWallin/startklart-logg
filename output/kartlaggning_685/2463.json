@@ -1,0 +1,21 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2463",
+  "metod": "okand",
+  "namn": "Åsele",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "asele",
+  "webb": "https://www.asele.se/",
+  "webb_titel": "&#xC5;sele kommun | &#xC5;sele Kommun"
+}

@@ -1,0 +1,48 @@
+{
+  "anrop": [
+    {
+      "url": "http://localhost:8000/api/generate/situationsplan_rivning",
+      "status": 200,
+      "body_head": "{\"file\":\"rivning_lahall_12_9_vw0at9s9/situationsplan.pdf\",\"handlingspaket\":\"rivning_lahall_12_9_vw0at9s9/handlingspaket.pdf\",\"warnings\":[\"Fasadfoto saknas — bifoga foto eller ritning av byggnaden som ska rivas\"]}"
+    },
+    {
+      "url": "http://localhost:8000/api/generate/rivning_zip",
+      "status": 200,
+      "body_head": "{\"zip\":\"rivning_lahall_12_9_vw0at9s9/rivning_lahall_12_9.zip\",\"zip_bytes\":59652,\"zip_count\":4,\"files\":[\"Guide_rivning.pdf\",\"1_Situationsplan.pdf\",\"2_Kontrollplan_rivning.pdf\",\"3_Rivningsplan.pdf\"]}"
+    }
+  ],
+  "zip": {
+    "path": "/Users/max/StartKlart/output/korningar/277/zip_0160.zip",
+    "members": [
+      "Guide_rivning.pdf",
+      "1_Situationsplan.pdf",
+      "2_Kontrollplan_rivning.pdf",
+      "3_Rivningsplan.pdf"
+    ],
+    "bytes": 59652
+  },
+  "selectedBldg_fore_gen": {
+    "lat": 59.423542577521545,
+    "lon": 18.070780514752986,
+    "andamal": "Bostad;Småhus friliggande",
+    "idx": 4
+  },
+  "byggnader_on_prop": [
+    {
+      "andamal": "Bostad;Småhus friliggande",
+      "area": 101.4,
+      "center": [
+        59.423542577521545,
+        18.070780514752986
+      ]
+    },
+    {
+      "andamal": "Komplementbyggnad;",
+      "area": 22.1,
+      "center": [
+        59.42376352783713,
+        18.070619237398667
+      ]
+    }
+  ]
+}

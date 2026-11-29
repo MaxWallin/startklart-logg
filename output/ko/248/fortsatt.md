@@ -1,0 +1,1 @@
+Fortsätt session 248 där den slutade: läs output/spec/248_guide_rivning_fasadfoton.md och output/korningar/248/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

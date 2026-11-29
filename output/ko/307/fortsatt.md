@@ -1,0 +1,1 @@
+Fortsätt session 307 där den slutade: läs output/spec/307_deploy_306_python312.md och output/korningar/307/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka som redan körts. Avsluta aldrig turen medan något kör.

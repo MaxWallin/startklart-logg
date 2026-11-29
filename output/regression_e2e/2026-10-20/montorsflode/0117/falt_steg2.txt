@@ -1,0 +1,22 @@
+ÅTGÄRD
+VAD VILL DU GÖRA *
+FASTIGHET
+FASTIGHETSTYP *
+ANTAL VÅNINGAR *
+ELDSTAD
+TYP AV ELDSTAD *
+MODELL
+RÖKRÖRDIAMETER (MM) *
+KONSTRUKTION ELDSTADEN PLACERAS PÅ
+HUR FÖRBRÄNNINGSLUFT TILLFÖRS
+RÖKKANAL *
+Befintlig skorsten Eldstaden ansluts till en redan befintlig rökkanal
+Ny invändig rökkanal Rökkanalen dras inuti byggnaden genom tak
+Ny utanpåliggande skorsten Skorstenen monteras på fasaden — kan kräva bygglov inom detaljplan
+FASADRITNING(AR) *
+ENTREPRENÖR *
+FÖRETAGSNAMN *
+ORG.NR
+KONTAKTPERSON *
+TELEFON *
+E-POST

@@ -1,0 +1,1 @@
+Fortsätt session 231 där du slutade. Läs om /Users/max/StartKlart/output/spec/rivning_etjanst_kartlaggning_231.md och logs/k.log, kör inget som redan är klart. Använd aldrig ScheduleWakeup; sviten i en process med run_in_background och Monitor. Rapportera under MO, MP, MQ, MR.

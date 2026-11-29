@@ -1,0 +1,38 @@
+{
+  "indata": {
+    "byggnad_langd_m": 12.4,
+    "byggnad_bredd_m": 8.7,
+    "placement_ui": [
+      10.43316666665293,
+      1.594833333324641
+    ],
+    "placement_pdf": [
+      9.799766828032412,
+      2.1089136603112673
+    ],
+    "klampad": true,
+    "INRE_LINJE_M": 0.3
+  },
+  "forhandsvisning": {
+    "tag": "ui",
+    "skorsten_x_m": 12.32,
+    "skorsten_y_m": 0.17,
+    "avstand_cc_nock_m": 4.18,
+    "genomforing_x_m": 12.32,
+    "genomforing_y_m": 0.17,
+    "genomforing_orsak": null,
+    "a_punkt_m": 0.0,
+    "nvi_fall": 2
+  },
+  "pdf": {
+    "tag": "pdf",
+    "skorsten_x_m": 11.69,
+    "skorsten_y_m": 0.69,
+    "avstand_cc_nock_m": 3.66,
+    "genomforing_x_m": 11.69,
+    "genomforing_y_m": 0.69,
+    "genomforing_orsak": null,
+    "a_punkt_m": 0.0,
+    "nvi_fall": 2
+  }
+}

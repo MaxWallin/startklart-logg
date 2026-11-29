@@ -1,0 +1,1 @@
+Fortsätt session 244 där den slutade: läs output/spec/244_kundguide_rivning_startkort.md och output/korningar/244/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

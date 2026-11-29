@@ -1,0 +1,1 @@
+Fortsätt session 395 där den slutade: läs output/spec/395_kartlagg_fyra_andringar.md och output/korningar/395/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsatt session 562d dar den slutade: las output/spec/562d_deploy_a_matt.md och output/korningar/562d/ (claude.jsonl, k.log, svitloggen). Ar deployen (AJZ git pull + docker compose up) redan kord enligt k.log: kor den INTE igen, fortsatt med AKA. Kor inte om det som redan ar klart. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,1 @@
+Fortsätt session 272 där den slutade: läs output/spec/272_byggval_rattning.md och output/korningar/272/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Hela sviten med nohup + disown och sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

@@ -1,0 +1,144 @@
+{
+  "gamla_5": {
+    "0115": [
+      "1_Fasadritning.pdf",
+      "2_Planritning.pdf",
+      "3_Situationsplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf",
+      "kundguide.pdf"
+    ],
+    "0117": [
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Prestandadeklaration_eldstad.pdf",
+      "4_Prestandadeklaration_skorsten.pdf",
+      "5_Situationsplan.pdf",
+      "6_Kontrollplan.pdf",
+      "kundguide.pdf"
+    ],
+    "0160": [
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf",
+      "kundguide.pdf"
+    ],
+    "0162": [
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Kontrollplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "kundguide.pdf"
+    ],
+    "0188": [
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf",
+      "kundguide.pdf"
+    ]
+  },
+  "nya_3": {
+    "0163": [
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Kontrollplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Situationsplan.pdf",
+      "kundguide.pdf"
+    ],
+    "0123": [
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf",
+      "kundguide.pdf"
+    ],
+    "0186": [
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "kundguide.pdf"
+    ]
+  },
+  "ab": {
+    "LAHALL_12_9_1_5m_fran_eldstaden": [
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf",
+      "kundguide.pdf"
+    ]
+  },
+  "ae": {
+    "LAHALL_12_9_as_ab": [
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf",
+      "kundguide.pdf"
+    ]
+  },
+  "af": {
+    "2321": {
+      "zip_filer": [
+        "1_Situationsplan.pdf",
+        "2_Planritning.pdf",
+        "3_Fasadritning.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "5_Prestandadeklaration_skorsten.pdf",
+        "kundguide.pdf"
+      ]
+    },
+    "2380": {
+      "zip_filer": [
+        "1_Planritning.pdf",
+        "2_Fasadritning.pdf",
+        "3_Situationsplan.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "5_Prestandadeklaration_skorsten.pdf",
+        "kundguide.pdf"
+      ]
+    },
+    "2580": {
+      "zip_filer": [
+        "1_Planritning.pdf",
+        "2_Fasadritning.pdf",
+        "3_Prestandadeklaration_eldstad.pdf",
+        "4_Prestandadeklaration_skorsten.pdf",
+        "kundguide.pdf"
+      ]
+    }
+  },
+  "ah_2321_under_nock": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Prestandadeklaration_skorsten.pdf",
+    "kundguide.pdf"
+  ],
+  "ah_0160_over_nock": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Prestandadeklaration_skorsten.pdf",
+    "6_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ]
+}

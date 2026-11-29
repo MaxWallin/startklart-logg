@@ -1,0 +1,1 @@
+Fortsätt session 488 där den slutade: läs output/spec/488_robots_cors_fasb_seriell.md och output/korningar/488/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

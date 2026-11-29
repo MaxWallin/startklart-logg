@@ -1,0 +1,3 @@
+Flytta ocksa `startklart/generators/kontrollplan.py` (den aldre Komplementbyggnad-varianten + fullmakt) till samma layout-modul for konsistens; i dag anvander endast fullmakt hela filen.
+Overvag om kundguide_layout.py kan refaktoreras till en gemensam `layout_base.py` (fargkonstanter + font loading), sa kontrollplan_layout och kundguide_layout bada importerar grunden utan cyklisk koppling.
+Overvag en Kontroll mot-footnote-knapp eller sidbreddande "anmarkning"-rad under tabellen sa Anmärkning-kolumnen inte behover vara sa bred (idag 130 pt - nästan 25 % av sidbredden - for att rymma "Se inskickad prestandadeklaration"); det skulle oka Kontrollen avser-kolumnens bredd och ge storre font (8+ pt).

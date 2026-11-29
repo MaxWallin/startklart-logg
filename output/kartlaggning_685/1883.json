@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Byta en befintlig eldstad till en tyngre om det kräver förstärkning i byggnadens bärande konstruktion.",
+      "rubrik": "Byta en befintlig eldstad till en tyngre om det kräver förstärkning i byggnadens",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan (om det finns flera byggnader på samma fastighet. Markera aktuell byggnad med ett X.)",
+      "rubrik": "Situationsplan (om det finns flera byggnader på samma fastighet. Markera aktuell",
+      "url": ""
+    },
+    {
+      "citat": "Om ny skorsten ska installeras måste även planritning och fasadritning skickas in.",
+      "rubrik": "Om ny skorsten ska installeras måste även planritning och fasadritning skickas i",
+      "url": ""
+    },
+    {
+      "citat": "Ansökningsblankett samt mall för kontrollplan beställer du av Servicecenter via e‑post. Ange vilka handlingar du behöver.",
+      "rubrik": "Ansökningsblankett samt mall för kontrollplan beställer du av Servicecenter via ",
+      "url": ""
+    },
+    {
+      "citat": "Underlag till situationsplanen kan du också beställa av servicecenter eller skriva ut själv från Karlskogakartan.",
+      "rubrik": "Underlag till situationsplanen kan du också beställa av servicecenter eller skri",
+      "url": ""
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://karlskoga.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/bygglovsguide/fasadandring.html"
+    }
+  ],
+  "eldstad_url": "https://karlskoga.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/bygglovsguide/eldstad-braskamin-och-skorsten.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1883",
+  "metod": "sitemap",
+  "namn": "Karlskoga",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "karlskoga",
+  "webb": "https://www.karlskoga.se/",
+  "webb_titel": "Karlskoga | Välkomnande, kloka och innovativa Karlskoga"
+}

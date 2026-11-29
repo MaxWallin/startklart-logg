@@ -1,0 +1,1 @@
+Fortsätt session 499 där den slutade: läs output/spec/499_kartlagg_fasadritning_tva_blad.md och output/korningar/499/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,35 @@
+Hej Anna,
+
+Här kommer underlaget till din anmälan om eldstad tillsammans med en steg-för-steg-guide. Du lämnar in anmälan själv i Danderyd kommuns e-tjänst med BankID. Det tar ungefär 10–15 minuter.
+
+Hör av dig om du undrar över något.
+Test Montör, Testfirma
+
+Öppna e-tjänsten: https://bygg.danderyd.se/DAN_PBL
+
+SÅ HÄR GÖR DU
+1. Öppna e-tjänsten och logga in. Logga in med BankID.
+2. Välj åtgärd. Välj Eldstad, installation eller ändring i listan. Klicka Nästa.
+3. Sök fastighet. Ange fastighetsbeteckning (t.ex. DJURSHOLM 2:108) eller adress. Klicka Nästa.
+4. Sökanderoll och dina uppgifter. Välj Privatperson. Kontrollera e-post och telefon och klicka Nästa.
+5. Fyll i uppgifter. Värdena du ska fylla i står i kundguide.pdf.
+6. Ladda upp handlingar. Se listan nedan.
+7. Granska och skicka in. Kontrollera uppgifterna och klicka Skicka in. Du får en bekräftelse via e-post från kommunen.
+
+BILAGOR
+1_Planritning.pdf: laddas upp i fältet Planritning
+Fasadritning: saknas, kontakta din montör
+2_Kontrollplan.pdf: laddas upp i fältet Kontrollplan
+3_Prestandadeklaration_eldstad.pdf: laddas upp i fältet Broschyr
+kundguide.pdf: steg-för-steg-guiden, laddas inte upp
+
+BRA ATT VETA
+• Formell prestandadeklaration (DoP) krävs ej av Danderyd — kommunen godkänner broschyr eller produktblad. Situationsplan krävs ej.
+
+FRÅGOR?
+Test Montör, Testfirma
+070-000 00 00
+info@startklart.ai
+
+Skickat av StartKlart på uppdrag av Testfirma.
+Så hanterar vi dina uppgifter: https://startklart.ai/integritet

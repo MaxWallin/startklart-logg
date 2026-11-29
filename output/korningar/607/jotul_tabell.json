@@ -1,0 +1,401 @@
+[
+  {
+    "produkt": "JØTUL F 305 B",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_305_P03_10061402_EN16510.pdf",
+    "monteringsanvisning": "Inst_measure_F_305_Series_10050104_P00_080616_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 305 LL",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_305_P03_10061402_EN16510.pdf",
+    "monteringsanvisning": "Inst_measure_F_305_Series_10050104_P00_080616_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 105 B",
+    "produktblad": null,
+    "monteringsanvisning": "inst_measure_F_105_900181_P01_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 105 LL",
+    "produktblad": null,
+    "monteringsanvisning": "inst_measure_F_105_900181_P01_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 165 S",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_160_P11_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 520 HIGH TOP",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURES_F_520_B_HT_P06_900187_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 377 ADVANCE",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_370_ADV_P00_10067891.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_370_ADV__P04_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 371 ADVANCE",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_370_ADV_P00_10067891.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_370_ADV__P04_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 378 ADVANCE",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_370_ADV_P00_10067891.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_370_ADV__P04_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 371 ADVANCE HIGH TOP",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_370_ADV_P00_10067891.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_370_ADV__P04_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 377 ADVANCE HIGH TOP",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_370_ADV_P00_10067891.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_370_ADV__P04_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 378 ADVANCE HIGH TOP",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_370_ADV_P00_10067891.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_370_ADV__P04_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 361 ADVANCE HIGH TOP",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_360_ADV_P03_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 368 ADVANCE",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_360_ADV_P03_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 368 ADVANCE HIGH TOP",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_360_ADV_P03_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 373 ADVANCE",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_370_ADV_P00_10067891.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_370_ADV__P04_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 363 ADVANCE",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_360_ADV_P03_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 361 ADVANCE",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_360_ADV_P03_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 620 B",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_620_P03_10063353.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_620_B_HT_SE_P03.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 620 P",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_620_P03_10063353.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_620_P_SE_P03.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 620 LB",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_620_P03_10063353.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_620_LB_SE_P03.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 620 B HT",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_620_P03_10063353.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_620_HT_SE_P03.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 176 ZENSORIC",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_170_P03_900371_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 400 HARMONY",
+    "produktblad": "DATASHEET_ENERGY_LABEL_I_C_400_10068297-P00.pdf",
+    "monteringsanvisning": "Inst_measure_I_400_NO_EN.pdf",
+    "sprak": "pb=none,ma=en",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 400 PANORAMA",
+    "produktblad": "DATASHEET_ENERGY_LABEL_I_C_400_10068297-P00.pdf",
+    "monteringsanvisning": "Inst_measure_I_400_NO_EN.pdf",
+    "sprak": "pb=none,ma=en",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 162",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_160_P11_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 163",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_160_P11_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 165",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_160_P11_EN16510_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 520 F",
+    "produktblad": null,
+    "monteringsanvisning": "Inst_measure_I_520_900143_P01_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 520 FL",
+    "produktblad": null,
+    "monteringsanvisning": "Inst_measure_I_520_900143_P01_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 520 FR",
+    "produktblad": null,
+    "monteringsanvisning": "Inst_measure_I_520_900143_P01_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 520 FRL",
+    "produktblad": null,
+    "monteringsanvisning": "Inst_measure_I_520_900143_P01_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 135",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_130_10068277-P00.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_130_P03_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 137",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_130_10068277-P00.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_130_P03_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 136",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_130_10068277-P00.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_130_P03_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 134",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_130_10068277-P00.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_130_P03_EN16510_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 520",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURES_F_520_B_HT_P06_900187_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 620 F",
+    "produktblad": null,
+    "monteringsanvisning": null,
+    "sprak": "pb=-,ma=-",
+    "hoppad_skal": "forsakran=1;modell_hoppad"
+  },
+  {
+    "produkt": "JØTUL I 620 FR",
+    "produktblad": null,
+    "monteringsanvisning": null,
+    "sprak": "pb=-,ma=-",
+    "hoppad_skal": "forsakran=1;modell_hoppad"
+  },
+  {
+    "produkt": "JØTUL I 620 FL",
+    "produktblad": null,
+    "monteringsanvisning": null,
+    "sprak": "pb=-,ma=-",
+    "hoppad_skal": "forsakran=1;modell_hoppad"
+  },
+  {
+    "produkt": "JØTUL I 620 FRL",
+    "produktblad": null,
+    "monteringsanvisning": null,
+    "sprak": "pb=-,ma=-",
+    "hoppad_skal": "forsakran=1;modell_hoppad"
+  },
+  {
+    "produkt": "JØTUL F 232",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_230_10068299-P00_EN16510_NO_SE_DK_FI.pdf",
+    "monteringsanvisning": "INST_AND_USER_MAN_JOTUL_F_230_SE_10056018-P03.pdf",
+    "sprak": "pb=se,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 233",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_230_10068299-P00_EN16510_NO_SE_DK_FI.pdf",
+    "monteringsanvisning": "INST_AND_USER_MAN_JOTUL_F_230_SE_10056018-P03.pdf",
+    "sprak": "pb=se,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 602 ECO",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_602_ECO_P03_10061412.pdf",
+    "monteringsanvisning": "Inst_measure_F_602_ECO_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=2"
+  },
+  {
+    "produkt": "JØTUL F 500 ECO",
+    "produktblad": null,
+    "monteringsanvisning": "inst_measures_F_500_ECO_SE-P04.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 500 ECO SE",
+    "produktblad": null,
+    "monteringsanvisning": "inst_measures_F_500_ECO_SE-P04.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 400 ECO",
+    "produktblad": null,
+    "monteringsanvisning": "inst_measures_F_400_ECO_SE-P00.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 400 ECO SE",
+    "produktblad": null,
+    "monteringsanvisning": "inst_measures_F_400_ECO_SE-P00.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 100 ECO.2 LL",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_100_ECO.2_LL_EU.pdf",
+    "monteringsanvisning": "inst_measures_F_100_ECO.2_SE-P00.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 100 ECO.2 LL SE",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_100_ECO.2_LL_EU.pdf",
+    "monteringsanvisning": "inst_measures_F_100_ECO.2_SE-P00.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 171 ZENSORIC",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_170_P03_900371_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 174 ZENSORIC",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURE_F_170_P03_900371_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL I 320",
+    "produktblad": "DATASHEET_ENERGY_LABEL_I_320_FS_320_10068301-P00_EN16510.pdf",
+    "monteringsanvisning": "INST_MEASURE_I_320_FRL_SE_P02.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 520 LB",
+    "produktblad": null,
+    "monteringsanvisning": "INST_MEASURES_F_520_LB_P06_900187_SE.pdf",
+    "sprak": "pb=-,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 200 V2",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_200_V2_F_205_V2_P01_10061647.pdf",
+    "monteringsanvisning": "inst_measures_F_200_V2_SE-P00.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 205 V2",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_200_V2_F_205_V2_P01_10061647.pdf",
+    "monteringsanvisning": "inst_measures_F_205_V2_SE-P00.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  },
+  {
+    "produkt": "JØTUL F 405",
+    "produktblad": "DATASHEET_ENERGY_LABEL_F_405_P00_10067529_EU.pdf",
+    "monteringsanvisning": "INST_MEASURE_F_405_P01_900398_SE.pdf",
+    "sprak": "pb=none,ma=se",
+    "hoppad_skal": "forsakran=1"
+  }
+]

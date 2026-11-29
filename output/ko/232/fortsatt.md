@@ -1,0 +1,1 @@
+Fortsätt session 232 där du slutade. Läs om /Users/max/StartKlart/output/spec/232_rokror_jotul_jotulgroup.md och logs/k.log, kör inget som redan är klart. Använd aldrig ScheduleWakeup; sviten i en process via Monitor. Rapportera under MS, MT, MU, MV.

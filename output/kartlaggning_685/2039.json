@@ -1,0 +1,57 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvdalen.se/download/18.5a0d2caa16bbda6e1f637ca6/1563629587865/Anm%C3%A4lan%20om%20eldstad_r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvdalen.se/download/18.52b0d56916a587175c84760f/1558082653365/Kontrollplan%20f%C3%B6r%20installation%20av%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvdalen.se/download/18.4e14c5391a18c50ae6e2cfac/1793615976951/Exempelritning_installation%20av%20eldstad.pdf"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.alvdalen.se/arkiv/digital-anslagstavla/bygglov/2026-11-06-bygglov-for-nybyggnad-av-fritidshus-samt-installation-av-eldstad-samt-samtida-lovbefriad-tillbyggnad-samt-komplementbyggnad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.alvdalen.se/arkiv/digital-anslagstavla/bygglov/2026-11-06-bygglov-for-nybyggnad-av-fritidshus-samt-installation-av-eldstad-inkl-lovbefriad-atgard.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.alvdalen.se/arkiv/digital-anslagstavla/bygglov/2026-11-17-frivilligt-bygglov-for-tillbyggnad-och-fasadandring-samt-anmalan-om-andring-av-barande-konstruktion-vatten--och-avloppsinstallationer-samt-installation-av-eldstad-och-rokkanal.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.alvdalen.se/arkiv/digital-anslagstavla/bygglov/2026-11-24-ansokan-om-bygglov-for-nybyggnad-av-fritidshus-samt-installation-av-eldstad-och-nybyggnad-av-gaststuga.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.alvdalen.se/arkiv/digital-anslagstavla/bygglov/2026-11-24-ansokan-om-bygglov-for-nybyggnad-av-fritidshus-samt-installation-av-eldstad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.alvdalen.se/arkiv/digital-anslagstavla/bygglov/2026-11-25-ansokan-om-bygglov-for-nybyggnad-av-fritidshus-samt-installation-av-eldstad.html"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2039",
+  "metod": "okand",
+  "namn": "Älvdalen",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "alvdalen",
+  "webb": "https://www.alvdalen.se/",
+  "webb_titel": "Älvdalens kommun - Älvdalens kommun"
+}

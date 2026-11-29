@@ -1,0 +1,1 @@
+Fortsätt session 464 där den slutade: läs output/spec/464_kartlagg_invandig_rokkanal.md och output/korningar/464/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

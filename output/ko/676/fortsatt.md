@@ -1,0 +1,1 @@
+Fortsatt session 676 dar den slutade: las output/spec/676_kartlaggning_c2d_c2e_c2f.md och output/korningar/676/. Las-bart: inga andringar i repot, inga commits. Inga launchctl, doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

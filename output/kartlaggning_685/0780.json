@@ -1,0 +1,100 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Många funktioner på webbplatsen kräver att man har JavaScript aktiverat. Vi kan inte ansvara för användarupplevelsen. document.cookie = `vxj-user-consent=false; path=/; max-age=31536000; SameSite=Lax;",
+      "rubrik": "Många funktioner på webbplatsen kräver att man har JavaScript aktiverat. Vi kan ",
+      "url": ""
+    },
+    {
+      "citat": "Planritning pdf, 78 kB.",
+      "rubrik": "Planritning",
+      "url": "https://www.vaxjo.se/download/18.7cd05235186d1fcfa1f3249a/1679384416364/Planritning,%20enbostadshus.pdf"
+    },
+    {
+      "citat": "Planritning i skala 1:100 som visar eldstadens placering",
+      "rubrik": "Planritning i skala 1:100 som visar eldstadens placering",
+      "url": ""
+    },
+    {
+      "citat": "En planritning visar byggnaden ovanifrån. På ritningen kan du se rumsindelning, dörrar, fönster, trappor, fast inredning med mera.",
+      "rubrik": "En planritning visar byggnaden ovanifrån. På ritningen kan du se rumsindelning, ",
+      "url": ""
+    },
+    {
+      "citat": "Ett intyg som visar att eldstaden är miljögodkänd",
+      "rubrik": "Ett intyg som visar att eldstaden är miljögodkänd",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritning i skala 1:100",
+      "rubrik": "Sektionsritning i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritningen visar en genomskärning av byggnaden och ska visa rökkanalens dragning, att skorstenens höjd över taktäckning är minst en meter och att den mynnar över husets högsta nock. Med taktäck",
+      "rubrik": "Sektionsritningen visar en genomskärning av byggnaden och ska visa rökkanalens d",
+      "url": ""
+    },
+    {
+      "citat": "Ett intyg som visar att rökkanalen är miljögodkänd",
+      "rubrik": "Ett intyg som visar att rökkanalen är miljögodkänd",
+      "url": ""
+    },
+    {
+      "citat": "Eventuellt en fasadritning",
+      "rubrik": "Eventuellt en fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Om rökkanalen dras på utsidan av byggnaden längs med fasaden behöver du även skicka in en fasadritning med skorstenen inritad. Det kan även krävas bygglov för fasadändring när rökkanalen dras på utsid",
+      "rubrik": "Om rökkanalen dras på utsidan av byggnaden längs med fasaden behöver du även ski",
+      "url": ""
+    },
+    {
+      "citat": "När anmälan är komplett kan du få ett startbesked som innebär att du får börja installera rökkanalen eller eldstaden. Detta får du skickat till dig tillsammans med en kontrollplan. Startbesked tar van",
+      "rubrik": "När anmälan är komplett kan du få ett startbesked som innebär att du får börja i",
+      "url": ""
+    },
+    {
+      "citat": "När installationen är klar skriver du på din kontrollplan och skickar den till kommunen. Det gör du för att bekräfta att du har följt startbeskedet.",
+      "rubrik": "När installationen är klar skriver du på din kontrollplan och skickar den till k",
+      "url": ""
+    },
+    {
+      "citat": "När kontrollplanen och ett godkänt besiktningsbevis från skorstensfejarmästaren har kommit in till din bygglovshandläggare kan du få ett slutbesked. Det är först när du har fått slutbeskedet som du få",
+      "rubrik": "När kontrollplanen och ett godkänt besiktningsbevis från skorstensfejarmästaren ",
+      "url": ""
+    },
+    {
+      "citat": "När anmälan är komplett och uppfyller kraven kan du få ett startbesked som innebär att du får börja installera rökkanalen eller eldstaden. Detta får du skickat till dig tillsammans med en kontrollplan",
+      "rubrik": "När anmälan är komplett och uppfyller kraven kan du få ett startbesked som inneb",
+      "url": ""
+    },
+    {
+      "citat": "Uppvärmning av bostad Skriv ut Senast uppdaterad: 24 november 2025 Sidan publicerad av: Karin Ljungberg --> AppRegistry.registerBootstrapData('12.38df189d17ec88eaeb033896','043d6923-8949-198b-b601-415",
+      "rubrik": "Uppvärmning av bostad Skriv ut Senast uppdaterad: 24 november 2025 Sidan publice",
+      "url": "https://www.vaxjo.se/sidor/bygga-och-bo/uppvarmning.html"
+    },
+    {
+      "citat": "Sektionsritning pdf, 33 kB. Sektionsritning, enbostadshus.pdf",
+      "kalla": "pdf",
+      "rubrik": "Sektionsritning pdf, 33 kB.",
+      "url": "https://www.vaxjo.se/download/18.7cd05235186d1fcfa1f3249b/1679383949208/Sektionsritning,%20enbostadshus.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.vaxjo.se/sidor/bygga-och-bo/bygga-nytt-bygga-om-bygga-till/jag-vill-ansoka-om-bygglov-marklov-rivningslov-eller-anmala/installera-eldstad-eller-rokkanal.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0780",
+  "metod": "sitemap",
+  "namn": "Växjö",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "vaxjo",
+  "webb": "https://www.vaxjo.se/",
+  "webb_titel": "Vaxjo.se - Växjö kommun"
+}

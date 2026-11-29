@@ -1,0 +1,1 @@
+Fortsätt session 504 där den slutade: läs output/spec/504_nattfonster_deploy.md och output/korningar/504/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

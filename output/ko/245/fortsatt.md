@@ -1,0 +1,1 @@
+Fortsätt session 245 där den slutade: läs output/spec/245_ko_sparrar_specmall.md och output/korningar/245/ (claude.jsonl, k.log). Arbeta på grenen natt/2026-10-22. Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

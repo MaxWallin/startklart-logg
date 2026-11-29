@@ -1,0 +1,1 @@
+Fortsatt session 688 dar den slutade: las output/spec/688_larmtest_produktion.md och output/korningar/688/. KOR ALDRIG BGG-kommandot igen om det finns spar av att det korts (rapport eller logg) - fortsatt med kontrollen och BGH. Inga andra mejl. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

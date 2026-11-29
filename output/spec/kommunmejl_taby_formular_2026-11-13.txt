@@ -1,0 +1,36 @@
+Hej!
+
+Jag heter Max och driver StartKlart. Vi hjälper villaägare och kaminmontörer att ta fram handlingarna till en anmälan om ny eldstad. Innan vi kör igång på riktigt i Täby kommun vill jag stämma av att det vi tar fram räcker för er.
+
+Planritningen gör vi utifrån Lantmäteriets byggnadsdata. Den visar husets ytterväggar i skala, var eldstaden står och avståndet till närmaste vägg. Innerväggar som ligger inom en meter från eldstaden (det markerade området runt den) ritas in och märks med avståndet "< 1 m".
+
+Fasadritningen är schematisk. Den bygger på byggnadens faktiska mått och på takets lutning och form, men är inte en exakt kopia av fasaden. Den visar det som är relevant för skorstenen: var den sitter, hur högt den går över taktäckningen och nocken, avståndet till nocken och vilket höjdkrav som gäller enligt tillverkarens anvisning. Fönster, dörrar och fasadmaterial ritar vi inte.
+
+Jag bifogar ett exempel från Lahäll 12:9 i Täby: en planritning där ingen innervägg finns inom en meter, en planritning med en innervägg inom en meter, och fasadritningen.
+
+Så här har vi läst reglerna:
+- En anmälan ska innehålla de ritningar och uppgifter som behövs för prövningen (9 kap. 86 § 7 PBL, som gäller anmälan via 6 kap. 5 § PBF).
+- Den ska också innehålla det som krävs för startbesked (6 kap. 6 § PBF).
+- Startbesked ges om åtgärden kan antas uppfylla de tekniska egenskapskraven (10 kap. 23 c § PBL).
+- För en eldstad handlar det främst om säkerhet vid brand (8 kap. 4 § 2 PBL).
+
+Vår tolkning är alltså att ni behöver se var eldstaden står och hur långt det är till väggarna, och hur högt skorstenen mynnar över taket. Därför tar vi inte med rumsindelning, möbler eller fasadens detaljer.
+
+Några frågor:
+1. Räcker planritningar som de bifogade för en eldstadsanmälan hos er?
+2. Räcker en schematisk fasadritning som den bifogade?
+3. Om ni vill att ritningarna visar mer än så, vad är det och vilken bestämmelse grundar ni det på?
+4. Om rökkanalen går genom en övervåning, vill ni ha en planritning även för den våningen?
+5. När eldstaden ansluts till en befintlig skorsten och fasaden inte ändras, behöver ni då en fasadritning, eller räcker uppgift om skorstenens höjd över taket?
+6. Från vilken vikt vill ni ha en konstruktionshandling för eldstaden, och var kommer den gränsen ifrån?
+7. Behöver ni en situationsplan när det bara gäller en eldstad?
+
+Det går bra att svara kort, och även bara på några av frågorna.
+
+Jag kommer också gärna förbi och berättar mer om StartKlart. Flera firmor jag har pratat med upplever att det kan skilja mellan handläggare, och att vissa har mer långtgående krav på underlaget än andra. Jag tror att vi båda har att vinna på ett mer standardiserat underlag i anmälningarna.
+
+Tack på förhand!
+
+Max
+StartKlart
+info@startklart.ai

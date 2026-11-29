@@ -1,0 +1,1 @@
+Fortsätt session 355 där den slutade: läs output/spec/355_steg3_innerlinje_pilar_klickzoom.md och output/korningar/355/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

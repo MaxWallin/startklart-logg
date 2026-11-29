@@ -1,0 +1,33 @@
+Skorsten
+Fasad mot väster (långsida) (A)
+Vägg 2,70 m
+Nock 4,92 m
+Skorstenens topp 5,92 m
+Skorsten över nock 1,00 m
+12,4 m
+Skorsten
+Fasad mot söder (gavel) (B)
+Vägg 2,70 m
+Nock 4,92 m
+Skorstenens topp 5,92 m
+Skorsten över nock 1,00 m
+Skorsten över takbeläggning 1,00 m
+8,7 m
+0
+1
+2
+3
+4
+5
+Skala 1:100 (0-5 m)
+N
+Planskiss 1:200
+A
+B
+Fasadritning
+Täby kommun
+Lahäll 12:9
+Skala 1:100 (A4)
+2026-10-30
+Ritad av StartKlart utifrån Lantmäteriets
+byggnadsdata och angivna mått.

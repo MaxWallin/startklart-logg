@@ -1,0 +1,86 @@
+login ok
+
+=== (a) preview ===
+preview avstand_cc_nock_m = 3.66
+preview PNG: w=2480 h=3506
+(a1) OK: preview PNG hojd > bredd
+
+=== varmup generate ===
+varmup: status=200 tid=4.85s
+
+=== generate (a) + /health-polling (c) ===
+generate: status=200 tid=6.34s
+12 /health-svar; min=0.131s max=0.456s
+(c) OK: alla /health < 1,5 s
+
+=== hamta zip + extrahera PDF ===
+zip-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf', 'kundguide.pdf']
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+sida 1: 420.00 x 297.00 mm
+sida 2: 420.00 x 297.00 mm
+(a2) OK: 2 sidor, bada A3 liggande
+PDF cc = 3.66; PREVIEW cc = 3.66
+(a) OK: cc diff=0.0000, skala=1:200
+
+=== (b) kontrollplan ===
+(b) OK
+
+=== (d) Leaflet ===
+SHA256SUMS: 7 filer
+(d) OK: Leaflet sha256 matchar SHA256SUMS
+
+=== (e) HTML + eldstad.js ===
+alla ?v=-varden i HTML: ['20261115a']
+main index.html ?v=: ['20261115a']
+eldstad.js saknar: []
+index.html har Justera skorsten=True Justera tak=True
+eldstad.js har Justera skorsten=False Justera tak=False
+(e) OK: index.html ?v matchar main, BRYGGAN/eld-kund-btn/eld-zip-link ok,
+       eldstad.js innehaller innervagg_avstand_m och Vanster/Hoger-texten
+       AVVIKELSE: Justera skorsten/tak finns i index.html, inte eldstad.js
+
+=== (f) NVI 3000 yttermatt_bredd_m = 0.224 ===
+NVI 3000 yttermatt_bredd_m = 0.224
+(f) OK: NVI 3000 yttermatt_bredd_m = 0.224
+
+=== (g) generate NVI 3000 + innervagg hoger 0.60 ===
+generate (g): status=200 tid=5.24s
+zip_g-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Prestandadeklaration_skorsten.pdf', '6_Kontrollplan.pdf', 'kundguide.pdf']
+planritning innehall-check:
+  "PLANRITNING" in pr_text: True
+  "A-01" in pr_text: True
+  "Täby kommun" in pr_text: True
+  "0,60 m" in pr_text: True
+  "sett framifån" in pr_text: False
+  "sett framiför" in pr_text: False
+  "sett framifrån" in pr_text: True
+  OK: planritning
+fasadritning (g) innehall-check:
+  OK: fasadritning_g har "Skorsten 0,22 m" och "Taby kommun"
+(g) OK: planritning + fasadritning renderade (120 dpi)
+
+=== (h) DoP skorsten sha256 ===
+DoP skorsten sha256 (zip) = 106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6
+DoP skorsten sha256 (DB) = 106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6
+(h) OK: sha256 zip == db
+
+=== (i) POST /api/mejl/kund/skicka med ogiltig e-post ===
+status=400 body=b'{"detail":"Ogiltiga tecken i e-postadress"}'
+(i) OK: 4xx med svensk text
+
+=== (j) skarmbildens fall: cc ca 0,77, befintlig 1,0 m ===
+cc=0.77 uppfyllt=True nvi_fall=1 over_tak=1.0
+lokal rita_fasadritning: uppfyllt=True marginal=-0.005
+(j1) OK: 1,0 m -> uppfyllt=true, ingen "Uppfyller inte kravet"
+
+=== (j2) 0,95 m -> uppfyllt=false ===
+uppfyllt=False over_tak=0.95
+(j2) OK: 0,95 m -> uppfyllt=false
+
+=== (a)-(j) ALLT OK ===
+Exception ignored while calling deallocator <function ConnectionPool.__del__ at 0x111bab110>:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.14/site-packages/psycopg_pool/pool.py", line 126, in __del__
+  File "/usr/local/lib/python3.14/site-packages/psycopg_pool/_acompat.py", line 152, in gather
+  File "/usr/local/Cellar/python@3.14/3.14.4/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 1133, in join
+PythonFinalizationError: cannot join thread at interpreter shutdown

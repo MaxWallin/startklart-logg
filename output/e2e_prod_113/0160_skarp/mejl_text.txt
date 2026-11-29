@@ -1,0 +1,19 @@
+AMNE: Handlingar till din anmälan om eldstad
+AVSANDARE: Testfirma via StartKlart <handlingar@startklart.ai>
+LEVERANSSATT: bilagor
+BYTES_TOTAL: 1693814
+
+MEDDELANDE:
+Hej Anna,
+
+Här kommer underlaget till din anmälan om eldstad tillsammans med en steg-för-steg-guide. Du lämnar in anmälan själv i Täby kommuns e-tjänst med BankID. Det tar ungefär 10–15 minuter.
+
+Hör av dig om du undrar över något.
+Test Montör, Testfirma
+
+BILAGOR:
+  - kundguide.pdf (49439 bytes)
+  - 1_Situationsplan.pdf (1084524 bytes)
+  - 2_Planritning.pdf (19737 bytes)
+  - 3_Prestandadeklaration_eldstad.pdf (537334 bytes)
+  - 4_Kontrollplan.pdf (2780 bytes)

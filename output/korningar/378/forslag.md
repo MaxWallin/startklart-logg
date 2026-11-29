@@ -1,0 +1,3 @@
+Tröskeln för "för liten eldstad" (< 40 DOM px) uppfylls knappt (46,6 px) på 1440x900 med nuvarande canvas 560x400 — hjälp framtida översyn genom att införa en konstant `ELD_MIN_DOM_PX = 40` i `eldstad.js` som ett testbart kontrakt. Nytta: regress-skydd. Risk: låg.
+`_eldMobil()` används nu bara för rad 1757 (innerväggsetikett). Dess namn blir missvisande. Byt till `_eldSmalDisplay()` eller inline media-query vid användningsstället. Nytta: läsbarhet. Risk: låg.
+`output/e2e_378/mat_och_bild.py` använder `wait_for_function('typeof startEldstad === "function"')` som fungerar bättre än `networkidle` — föreslå samma mönster i gemensam Playwright-helper (`output/e2e_<NNN>/` har samma uppstart varje session). Nytta: snabbare, färre falska timeouts. Risk: låg.

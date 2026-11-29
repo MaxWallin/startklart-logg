@@ -1,0 +1,47 @@
+{
+  "bottenvaning": [
+    {
+      "label": "Vardagsrum",
+      "active": true,
+      "aria_pressed": "true"
+    },
+    {
+      "label": "Kök",
+      "active": false,
+      "aria_pressed": "false"
+    },
+    {
+      "label": "Sovrum",
+      "active": false,
+      "aria_pressed": "false"
+    },
+    {
+      "label": "Annat",
+      "active": false,
+      "aria_pressed": "false"
+    }
+  ],
+  "overvaning": [
+    {
+      "label": "Sovrum",
+      "active": true,
+      "aria_pressed": "true"
+    },
+    {
+      "label": "Vardagsrum",
+      "active": false,
+      "aria_pressed": "false"
+    },
+    {
+      "label": "Kök",
+      "active": false,
+      "aria_pressed": "false"
+    },
+    {
+      "label": "Annat",
+      "active": false,
+      "aria_pressed": "false"
+    }
+  ],
+  "hall_knappar": []
+}

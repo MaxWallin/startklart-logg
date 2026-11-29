@@ -1,0 +1,28 @@
+modell;form;bredd_m;djup_m;kalla;citat
+NVI Bastu 3000;rund;saknas;saknas;;ingen separat RISEFR-PDF lokalt; specs anger att DoP-rubrik ar NVI 3000 men saljnamn Bastu 3000 pa nvi.se; yttermatt ej dokumenterat i hamtade kallor
+NVI 2000 T450;rund;saknas;saknas;output/dop/nvi/nvi_produktdok_file_145_RISEFR_120-0261.pdf s.2 avsn. 3;"NVI2000 er en stalskorstein med doble vegger og mellomliggende steinullisolasjon med tykkelse 60 mm" (innerdiameter nämns inte i dokumentet; outer ej beräkningsbar)
+NVI 2000 T450 Combi;rund;0,265;0,265;output/dop/nvi/nvi_produktdok_file_154_RISEFR_120-0232.pdf s.2 avsn. 3;"NVI2000 Combi er en stalskorstein med doble vegger med diameter henholdsvis 150 mm og 265 mm."
+NVI 2000 T600;rund;saknas;saknas;output/dop/nvi/nvi_produktdok_file_145_RISEFR_120-0261.pdf s.2 avsn. 3;samma RISEFR som T450; inner/outer ej individuellt angivet
+NVI 3000;rund;0,224;0,224;output/dop/nvi/nvi_produktdok_file_161_RISEFR_120-0264.pdf s.2 avsn. 3;"Diameter pa innvendig roykror oppgis til 125 mm med godstykkelse 0,80 mm. Tilsvarende verdier for ytterror oppgis til henholdsvis 224 mm og 0,60 mm."
+NVI 3000 Combi;rund;saknas;saknas;;delar DoP-nr med NVI 3000 enligt flaggor; separat matt for Combi-varianten saknas i hamtade kallor
+Premodul 130;rund;saknas;saknas;;iav_Premodul_130.pdf (https://www.premodul.com/...) listas i specs.rokror_diameter_kalla men PDF saknas lokalt; yttermantelmatt ej hamtat
+Premodul 150;rund;saknas;saknas;;iav_Premodul_skorstenssystem.pdf listas i specs men saknas lokalt
+Premodul 200;rund;saknas;saknas;;iav_Premodul_200.pdf listas i specs men saknas lokalt
+Schiedel PERMETER 25 DN (80-300) Bet.1;rund;saknas;saknas;;ingen installationsanvisning/katalog lokalt; DoP (schiedel_Prestandadeklaration_PERMETER25-316L.pdf) saknar yttermatt
+Schiedel PERMETER 25 DN (80-300) Bet.2;rund;saknas;saknas;;samma som ovan
+Schiedel PERMETER 25 DN (80-300) Bet.3;rund;saknas;saknas;;samma som ovan
+Schiedel PERMETER 25 DN (80-300) Bet.4;rund;saknas;saknas;;samma som ovan
+Schiedel PERMETER 25 DN (80-300) Bet.6;rund;saknas;saknas;;samma som ovan
+Schiedel PERMETER 25 DN (80-300) Bet.7;rund;saknas;saknas;;samma som ovan
+Schiedel PERMETER 25 DN (80-700) Bet.5;rund;saknas;saknas;;samma som ovan
+Schiedel PERMETER SMOOTH 130;rund;saknas;saknas;;DoP saknar yttermatt; ingen Schiedel-katalog lokalt
+Schiedel PERMETER SMOOTH 150;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH 160;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH 180;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH 200;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH AIR 120;rund;saknas;saknas;;ingen DoP eller katalog lokalt (dryrun_485 flaggar som konflikt)
+Schiedel PERMETER SMOOTH AIR 130;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH AIR 150;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH AIR 160;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH AIR 180;rund;saknas;saknas;;samma
+Schiedel PERMETER SMOOTH AIR 200;rund;saknas;saknas;;samma

@@ -1,0 +1,1 @@
+Fortsätt session 191 där du slutade. Läs om /Users/max/StartKlart/output/spec/191_natt_prio1_dagtid.md och logs/k.log, kör inget som redan är klart, stanna på grenen natt/2026-10-19, och rapportera under GN, GO, GP, GQ, GR, GS.

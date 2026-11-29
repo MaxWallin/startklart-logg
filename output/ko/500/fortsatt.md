@@ -1,0 +1,1 @@
+Fortsätt session 500 där den slutade: läs output/spec/500_skorstenar_ofiltrerade.md och output/korningar/500/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

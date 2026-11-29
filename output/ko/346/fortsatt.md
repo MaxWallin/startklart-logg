@@ -1,0 +1,1 @@
+Fortsätt session 346 där den slutade: läs output/spec/346_kartlagg_ett_nummerfalt.md och output/korningar/346/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

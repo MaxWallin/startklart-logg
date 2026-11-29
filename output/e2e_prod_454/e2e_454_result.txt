@@ -1,0 +1,48 @@
+bbox w=10.6 h=13.7, placering (ostlig) x=9.81 y=6.84
+(a) POST status: 200
+(a) resp keys: ['run_id', 'files', 'zip', 'zip_bytes', 'zip_count', 'warnings', 'saknade', 'etjanst', 'etjanst_underlag', 'kundguide', 'kundguide_ej_verifierade', 'dop_meta']
+(a) zip: eldstad_taby_lahall_12_9_716b0405/taby_lahall_12_9_eldstad.zip
+(a) zip members: ['kundguide.pdf', '1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf']
+--- (a) INSPEKTION ---
+a fasad "Fasad mot öster": True
+a fasad "Krav enligt NVI 3000": True
+a kontrollplan sida mm: 210.0 x 297.0
+a kontrollplan staende (h>w): True
+a kontrollplan fonter: ['Inter-Bold', 'Inter-Medium', 'Inter-Regular', 'Inter-SemiBold']
+a kontrollplan har Inter: True
+a kontrollplan har BFS 2024:7: True
+a kontrollplan antal av 7 facit-rader: 2
+a kontrollplan ingen "{'": True
+a kontrollplan ingen "docs/regler/": True
+a kontrollplan ingen ".,": True
+a kontrollplan celler som rinner over kolumn: 0
+a: ingen Kundguide i zip
+(b) POST status: 200
+(b) resp keys: ['run_id', 'files', 'zip', 'zip_bytes', 'zip_count', 'warnings', 'saknade', 'etjanst', 'etjanst_underlag', 'kundguide', 'kundguide_ej_verifierade', 'dop_meta']
+(b) zip: eldstad_taby_lahall_12_9_1044fe69/taby_lahall_12_9_eldstad.zip
+(b) zip members: ['kundguide.pdf', '1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf']
+--- (b) INSPEKTION ---
+b fasad "Fasad mot öster": True
+(c) POST status: 200
+(c) resp keys: ['run_id', 'files', 'zip', 'zip_bytes', 'zip_count', 'warnings', 'saknade', 'etjanst', 'etjanst_underlag', 'kundguide', 'kundguide_ej_verifierade', 'dop_meta']
+(c) zip: eldstad_taby_lahall_12_9_22818bcc/taby_lahall_12_9_eldstad.zip
+(c) zip members: ['kundguide.pdf', '1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf']
+--- (c) INSPEKTION ---
+c svar innehaller "branschstandard": True
+--- (d) RIVNING LAGRUM ---
+d rivning utanfor 40 kvm status: 200 legal_type: lovfri
+d rivning utanfor 40 kvm reason (first 220): Byggnaden har en byggnadsarea på högst 50,0 kvm utanför detaljplan – varken rivningslov eller rivningsanmälan krävs enligt plan- och byggförordningen 6 kap. 1 §.
+d rivning utanfor 40 kvm saknar "PBL PBL": True
+d rivning utanfor 40 kvm varken lov eller anmalan: True
+d rivning utanfor 60 kvm status: 200 legal_type: anmalan
+d rivning utanfor 60 kvm reason (first 220): Rivningsanmälan krävs enligt plan- och byggförordningen 6 kap. 1 § eftersom byggnadens area är större än 50,0 kvm utanför detaljplan. Handlingar: kontrollplan för rivning, materialinventering.
+d rivning utanfor 60 kvm saknar "PBL PBL": True
+d rivning utanfor 60 kvm anmalan + PBF 6 kap 1: True
+d rivning inom detaljplan 120 kvm status: 200 legal_type: bygglov
+d rivning inom detaljplan 120 kvm reason (first 220): Rivningslov krävs inom detaljplan enligt PBL 9 kap. 43 §. Handlingar: situationsplan, foto, kontrollplan för rivning, materialinventering.
+d rivning inom detaljplan 120 kvm saknar "PBL PBL": True
+d rivning inom detaljplan 120 kvm bygglov + PBL 9 kap 43: True
+d rivning inom + far_uppforas_utan_bygglov status: 200 legal_type: lovfri
+d rivning inom + far_uppforas_utan_bygglov reason (first 220): Byggnaden får uppföras utan bygglov i dag och är inte särskilt värdefull – varken rivningslov eller rivningsanmälan krävs enligt PBL 9 kap. 45 §.
+d rivning inom + far_uppforas_utan_bygglov saknar "PBL PBL": True
+d rivning inom + far_uppforas_utan_bygglov inget lov + 9 kap 45: True

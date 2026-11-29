@@ -1,0 +1,1 @@
+Fortsätt session 239 där den slutade: läs output/spec/239b_materialsteg_rattning.md och output/korningar/239/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

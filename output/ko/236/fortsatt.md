@@ -1,0 +1,1 @@
+Fortsätt session 236 där den slutade: läs output/spec/236_rivning_karta_som_eldstad.md och output/korningar/236/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

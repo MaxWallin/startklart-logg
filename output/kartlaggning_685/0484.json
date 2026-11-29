@@ -1,0 +1,63 @@
+{
+  "antal_hamtningar": 13,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "innehall",
+      "url": "https://www.eskilstuna.se/fragor-och-svar/bygga-bo-och-miljo/2022-06-16-jag-har-flera-eldstader-sotas-de-samtidigt"
+    },
+    {
+      "skal": "innehall",
+      "url": "https://www.eskilstuna.se/fragor-och-svar/bygga-bo-och-miljo/2022-06-16-jag-har-ett-hus-med-eldstad-hur-ofta-maste-jag-sota"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "installera en eldstad eller rökkanal om åtgärden innebär en bygglovspliktig fasadändring.",
+      "rubrik": "installera en eldstad eller rökkanal om åtgärden innebär en bygglovspliktig fasa",
+      "url": ""
+    },
+    {
+      "citat": "montera en rökkanal på utsidan av en byggnad som inte är ett en- eller tvåbostadshus, en komplementbyggnad eller ett komplementbostadshus, om byggnaden ligger inom detaljplanerat område och rökkanalen",
+      "rubrik": "montera en rökkanal på utsidan av en byggnad som inte är ett en- eller tvåbostad",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan",
+      "rubrik": "Situationsplan",
+      "url": "https://www.eskilstuna.se/bygga-bo-och-miljo/bygga-och-planera/bygga-installera-eller-riva/ritningar-och-handlingar#Situationsplan"
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": "https://www.eskilstuna.se/bygga-bo-och-miljo/bygga-och-planera/bygga-installera-eller-riva/ritningar-och-handlingar#Planritning"
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": "https://www.eskilstuna.se/bygga-bo-och-miljo/bygga-och-planera/bygga-installera-eller-riva/ritningar-och-handlingar#Fasadritning"
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden där CO utsläpp och verkningsgrad framgår eller ECO Design deklaration.",
+      "rubrik": "Prestandadeklaration för eldstaden där CO utsläpp och verkningsgrad framgår elle",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för rökkanalen (vid nyinstallation).",
+      "rubrik": "Prestandadeklaration för rökkanalen (vid nyinstallation).",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.eskilstuna.se/bygga-bo-och-miljo/bygga-och-planera/bygga-installera-eller-riva/vad-ska-du-bygga-installera-eller-riva/installation-eller-andring-av-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0484",
+  "metod": "sitemap",
+  "namn": "Eskilstuna",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "eskilstuna",
+  "webb": "https://www.eskilstuna.se/",
+  "webb_titel": "Eskilstuna kommun"
+}

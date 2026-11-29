@@ -1,0 +1,13 @@
+{
+  "matt": "i51Nominell effekt8 kWVerkningsgrad80 %Rökgastemperatur334 °CRökrörsdiameter150 mm (tillverkarens uppgift)Provad enligtEN 16510-2-1:2022PrestandadeklarationCi51-CPR-251015Uppgifterna kommer ur tillverkarens prestandadeklaration.",
+  "fakta": "",
+  "rokror_wrap_hidden": false,
+  "rokror_wrap_display": "none",
+  "varumarken": [
+    "Contura",
+    "Jøtul",
+    "Annan tillverkare"
+  ],
+  "modell": "i51",
+  "fastighet_sektion": false
+}

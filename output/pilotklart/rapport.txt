@@ -1,0 +1,40 @@
+Pilot-kontroll 2026-11-23
+=========================
+
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+| Kod    | Namn           | Fastighet            | Fält OK  | Bilagor OK | Fasad OK  | HTTP  | Resultat  |
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+| 0160   | Täby           | LAHÄLL 12:9          | JA       | JA         | JA        | 200   | PASS      |
+| 0188   | Norrtälje      | MARUM 8:32           | JA       | JA         | JA        | 200   | PASS      |
+| 0162   | Danderyd       | MENJA 6              | JA       | JA         | JA        | 200   | PASS      |
+| 0117   | Österåker      | MARGRETELUND 13:4    | JA       | JA         | JA        | 200   | PASS      |
+| 0115   | Vallentuna     | HACKSTA 1:14         | JA       | JA         | JA        | 200   | PASS      |
+| 0163   | 0163           | EREMITEN 20          | JA       | JA         | JA        | 200   | FAIL      |
+| 0123   | 0123           | VIKSJÖ 5:43          | JA       | JA         | JA        | 200   | FAIL      |
+| 0186   | 0186           | JÄRVEN 3             | JA       | JA         | JA        | 200   | FAIL      |
+| 2380   | 2380           | MÅSEN 6              | JA       | JA         | JA        | 200   | FAIL      |
+| 2580   | 2580           | ERSNÄS 18:22         | JA       | JA         | JA        | 200   | FAIL      |
+| 2321   | 2321           | LIEN 3:18            | JA       | JA         | JA        | 200   | FAIL      |
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+
+Totalt: 5/11 PASS
+
+Fel:
+  0163 0163: Okand kommun_kod i MATRIS: 0163
+  0123 0123: Okand kommun_kod i MATRIS: 0123
+  0186 0186: Okand kommun_kod i MATRIS: 0186
+  2380 2380: Okand kommun_kod i MATRIS: 2380
+  2580 2580: Okand kommun_kod i MATRIS: 2580
+  2321 2321: Okand kommun_kod i MATRIS: 2321
+
+ZIP 0160 (Täby): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0188 (Norrtälje): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0162 (Danderyd): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Kontrollplan.pdf, 4_Prestandadeklaration_eldstad.pdf
+ZIP 0117 (Österåker): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Prestandadeklaration_eldstad.pdf, 4_Situationsplan.pdf, 5_Kontrollplan.pdf
+ZIP 0115 (Vallentuna): kundguide.pdf, 1_Fasadritning.pdf, 2_Planritning.pdf, 3_Situationsplan.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0163 (0163): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Kontrollplan.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Situationsplan.pdf
+ZIP 0123 (0123): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 0186 (0186): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 2380 (2380): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Situationsplan.pdf, 4_Prestandadeklaration_eldstad.pdf
+ZIP 2580 (2580): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Prestandadeklaration_eldstad.pdf
+ZIP 2321 (2321): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf

@@ -1,0 +1,1 @@
+565b: flytta ytterveggspilarnas mattexter utanfor byggnadens kontur som mattkedja. Krav: uppdatera `tests/test_pdf_layout_370.py::test_pil_etikett_inom_inner` sa yttervagg-labels forvantas utanfor inre polygon (eller skippa dem helt). Implementationsreferens finns i min rev-reverterade `placera_utanfor`-grengrej i `planritning_inomhus.py` (git log av commit ee99d4e for diff).

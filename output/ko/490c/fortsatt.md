@@ -1,0 +1,1 @@
+Fortsätt session 490c där den slutade: läs output/spec/490c_deploy_data_permeter25_kandidat.md och output/korningar/490c/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kommandot under XW körs aldrig två gånger — kontrollera i k.log och med SELECT om det redan körts. Avsluta aldrig turen medan något kör.

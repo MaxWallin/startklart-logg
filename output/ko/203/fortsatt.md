@@ -1,0 +1,1 @@
+Fortsätt session 203 där du slutade. Läs om /Users/max/StartKlart/output/spec/203_deploy_201.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om IJ redan är gjord), och rapportera under II, IJ, IK, IL, IM, IN.

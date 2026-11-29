@@ -1,0 +1,1 @@
+Fortsätt session 304 där den slutade: läs output/spec/304_deploy_302.md och output/korningar/304/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka som redan körts. Avsluta aldrig turen medan något kör.

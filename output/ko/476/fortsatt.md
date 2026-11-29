@@ -1,0 +1,1 @@
+Fortsätt session 476 där den slutade: läs output/spec/476_server_blockerar_ej.md och output/korningar/476/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsätt session 261 där den slutade: läs output/spec/261_deploy_260.md och output/korningar/261/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka RD-kommandon som redan körts. Avsluta aldrig turen medan något kör.

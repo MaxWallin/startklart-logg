@@ -1,0 +1,89 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "åtgärden avsevärt påverkar byggnadens yttre utseende. Läs mer på sidan fasadändring",
+      "rubrik": "fasadändring",
+      "url": "https://www.solna.se/bygga-bo--miljo/bygga/guide/vanliga-byggatgarder/fasadandring"
+    },
+    {
+      "citat": "• Förslag till kontrollplan • Planritning • Beskrivning, produktblad, typgodkännande för eldstad och rökkanal • Beskrivning av förstärkningsåtgärder av vägg/golv i samband med installationen, konstruk",
+      "rubrik": "kontrollplan",
+      "url": "https://www.solna.se/bygga-bo--miljo/bygga/genomforande/kontrollplan"
+    },
+    {
+      "citat": "Behövs kontrollplan och kontrollansvarig? Visa Dölj",
+      "rubrik": "Behövs kontrollplan och kontrollansvarig? Visa Dölj",
+      "url": ""
+    },
+    {
+      "citat": "Ja, du behöver en kontrollplan.",
+      "rubrik": "Ja, du behöver en kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "Vid vissa åtgärder måste du utse en certifierad kontrollansvarig . Några av den kontrollansvariges uppgifter är att hjälpa till med att ta fram förslag till kontrollplan .",
+      "rubrik": "kontrollansvarig",
+      "url": "https://www.solna.se/bygga-bo--miljo/bygga/genomforande/kontrollansvarig"
+    },
+    {
+      "citat": "Vid mindre ändringar kan du lämna in kontrollplanen tillsammans med din anmälan av byggåtgärd, till exempel om du ska installera en eldstad.",
+      "rubrik": "Vid mindre ändringar kan du lämna in kontrollplanen tillsammans med din anmälan ",
+      "url": ""
+    },
+    {
+      "citat": "I vanliga fall behöver du skicka in ett förslag till kontrollplan. och ett antal ritningar som beskriver åtgärden. Ibland behöver du också ha en kontrollansvarig . Ofta behöver du även beställa kartor",
+      "rubrik": "kontrollplan.",
+      "url": "https://www.solna.se/bygga-bo--miljo/bygga/genomforande/kontrollplan"
+    },
+    {
+      "citat": "När vi gått igenom din bygganmälan och anser att den är komplett meddelar vi dig vem som handlägger den. Om något saknas skickar vi ett brev till dig. Det kallas för ”föreläggande om komplettering”. A",
+      "rubrik": "Klar: Skicka in din ansökan",
+      "url": "https://stadsbyggnad.solna.se/SOL-BYGG-PBL"
+    },
+    {
+      "citat": "I startbeskedet fastställer byggnadsnämnden byggherrens förslag till kontrollplan. AppRegistry.registerBootstrapData('12.100b002218a2119eefa327d0','12.100b002218a2119eefa327d0','AGNOSTIC_RENDERER'); A",
+      "rubrik": "I startbeskedet fastställer byggnadsnämnden byggherrens förslag till kontrollpla",
+      "url": ""
+    },
+    {
+      "citat": "Vid större åtgärder gör vi arbetsplatsbesök under tiden bygget pågår. Tillsammans med dig och kontrollansvarig granskar vi att bygget följer startbeskedet och kontrollplanen samt gällande lagar och re",
+      "rubrik": "Vid större åtgärder gör vi arbetsplatsbesök under tiden bygget pågår. Tillsamman",
+      "url": ""
+    },
+    {
+      "citat": "Du ska i god tid meddela när ditt byggprojekt börjar bli färdigt. Boka en tid för slutsamråd tillsammans med din kontrollansvarige. På slutsamrådet går vi igenom byggnationen, den dokumentation som be",
+      "rubrik": "Du ska i god tid meddela när ditt byggprojekt börjar bli färdigt. Boka en tid fö",
+      "url": ""
+    },
+    {
+      "citat": "Om slutbesked föregås av en teknisk prövning och utfärdas när alla krav som ställts i bygglov, kontrollplan och startbesked är uppfyllda. Byggnadsnämndens slutbesked innebär att ett byggnadsverk får b",
+      "rubrik": "Om slutbesked föregås av en teknisk prövning och utfärdas när alla krav som stäl",
+      "url": ""
+    },
+    {
+      "citat": "Då skickar vi ut ett brev och frågar vad som har hänt. Du behöver svara oss och tala om ifall åtgärden har utförts eller inte. Om du har utfört åtgärden ska du skicka in de handlingar som behövs för a",
+      "rubrik": "Då skickar vi ut ett brev och frågar vad som har hänt. Du behöver svara oss och ",
+      "url": ""
+    },
+    {
+      "citat": "Ändra bärande konstruktion",
+      "rubrik": "Ändra bärande konstruktion",
+      "url": "https://www.solna.se/bygga-bo--miljo/bygga/anmalan/andra-barande-konstruktion"
+    }
+  ],
+  "eldstad_url": "https://www.solna.se/bygga-bo--miljo/bygga/anmalan/eldstad-kamin-och-skorsten",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0184",
+  "metod": "startsida",
+  "namn": "Solna",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "solna",
+  "webb": "https://www.solna.se/",
+  "webb_titel": "Solna stad - Solna stad"
+}

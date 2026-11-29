@@ -1,0 +1,1 @@
+Fortsätt session 260 där den slutade: läs output/spec/260_rivning_karttext_gult.md och output/korningar/260/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

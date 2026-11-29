@@ -1,0 +1,212 @@
+[
+  {
+    "kod": "0160",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450",
+    "sk_produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+    "run_id": "eldstad_taby_lahall_12_9_c0cbdd32",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0160",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "sk_produkt_id": "d9236cd2-7653-43ee-a8f5-d73ff740532b",
+    "run_id": "eldstad_taby_lahall_12_9_d942d5c7",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0188",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450",
+    "sk_produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+    "run_id": "eldstad_norrtalje_marum_8_32_345b6ee6",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0188",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "sk_produkt_id": "d9236cd2-7653-43ee-a8f5-d73ff740532b",
+    "run_id": "eldstad_norrtalje_marum_8_32_9377bdc6",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0162",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450",
+    "sk_produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+    "run_id": "eldstad_danderyd_menja_6_e69cb94b",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0162",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "sk_produkt_id": "d9236cd2-7653-43ee-a8f5-d73ff740532b",
+    "run_id": "eldstad_danderyd_menja_6_35cdc11b",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0117",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450",
+    "sk_produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+    "run_id": "eldstad_osteraker_margretelund_13_4_7e288417",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0117",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "sk_produkt_id": "d9236cd2-7653-43ee-a8f5-d73ff740532b",
+    "run_id": "eldstad_osteraker_margretelund_13_4_29ae789b",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0115",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450",
+    "sk_produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+    "run_id": "eldstad_vallentuna_hacksta_1_14_9bd95974",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0115",
+    "lage": "montor",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "sk_produkt_id": "d9236cd2-7653-43ee-a8f5-d73ff740532b",
+    "run_id": "eldstad_vallentuna_hacksta_1_14_e285b390",
+    "zip_fil": null,
+    "med": false,
+    "sha_lika": false,
+    "guide_har": false,
+    "resultat_har": true,
+    "saknade_txt": []
+  },
+  {
+    "kod": "0160",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0160",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0188",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0188",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0162",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0162",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0117",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0117",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0115",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  },
+  {
+    "kod": "0115",
+    "lage": "kundflode",
+    "sk_modell": "NVI 3000 T450 Combi",
+    "resultat": "STOPP_gen",
+    "orsak": 400,
+    "text": "{\"detail\":\"Entreprenörens namn saknas\"}"
+  }
+]

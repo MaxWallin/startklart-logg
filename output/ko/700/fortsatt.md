@@ -1,0 +1,1 @@
+Fortsatt session 700: las output/spec/700_kartlaggning_backup_logg.md, output/korningar/700/ och output/kartlaggning_700/. Gor inte om git ls-remote om det redan korts. Inga commits. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

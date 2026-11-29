@@ -1,0 +1,29 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://enkoping.se/kommun-och-politik/anslagstavla/anslag/2026-11-18-nybyggnad-av-enbostadshus--och-garage-samt-installation-eldstad.html"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://enkoping.se/download/18.69411aa41837ddd0e95a37be/1666783862599/kontrollplan-eldstad.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0381",
+  "metod": "okand",
+  "namn": "Enköping",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "enkoping",
+  "webb": "https://enkoping.se/",
+  "webb_titel": "Välkommen till Enköping – Enköpings kommun"
+}

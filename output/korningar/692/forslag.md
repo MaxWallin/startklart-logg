@@ -1,0 +1,1 @@
+Samma fel som i 691 ("Invalid username or token" -> nu "could not read Username ... Device not configured"). Utan credential-helper finns ingen anonym push-vag; Max far antingen (a) konfigurera credentials manuellt utanfor sessionen, eller (b) byta remote till SSH. Ingen atgard i sessionen enligt spec.

@@ -1,0 +1,1 @@
+Fortsätt session 505c där den slutade: läs output/spec/505c_test475_dator_fel.md och output/korningar/505c/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash. Avsluta aldrig turen medan något kör.

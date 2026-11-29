@@ -1,0 +1,1 @@
+Fortsatt session 639d dar den slutade: las output/spec/639d_deploy_skydd_c1.md och output/korningar/639d/ (claude.jsonl, k.log). Kor aldrig om ett serverkommando som redan gjorts (las k.log); bygget och taggen gors aldrig tva ganger. Sviten kors inte om. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

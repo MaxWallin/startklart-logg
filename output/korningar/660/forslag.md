@@ -1,0 +1,3 @@
+Utoka "Tillatna testandringar:"-raden i framtida prompts med samtliga filnamn som ska kunna andras, eller satt dem i specens Bakgrund pa en rad som hooken ocksa parsar. Nuvarande "de godkanda testfilerna" tolkas inte av `_tillatna_tester()` i `scripts/hooks/sparra_kommando.py:282`.
+Eftersom BCR applicerades och parkerades utan datafrlust, rar en ny session med korrekt "Tillatna testandringar:"-rad starta direkt fran `output/parkerat_647_648/660.patch` (19931 bytes) eller `658.patch` (samma innehall).
+Alternativt kan hooken utokas att las parkpath (t.ex. "Godkanda testfiler:" eller en separat lista) sa Max-godkanda filer i Bakgrund fangas automatiskt, utan att behova upprepas i Tillatna-raden.

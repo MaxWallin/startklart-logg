@@ -1,0 +1,1 @@
+Fortsatt session 615 dar den slutade: las output/spec/615_kommunprofil_are.md och output/korningar/615/ (claude.jsonl, k.log). Borja med git status, git branch --show-current (main) och git log --oneline -3. Inget mot Neon utom SELECT, inget mot servern. Doda aldrig processer utom via server.sh stop. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

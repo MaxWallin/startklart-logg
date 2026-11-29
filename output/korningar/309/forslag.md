@@ -1,0 +1,3 @@
+Rotorsak till Chrome-hanget ligger uppenbart djupare an Chrome-flaggor; samre a dyka ner i macOS Network Framework / mDNSResponder efter Max omstart och gora halveringssokning av sviten med `pytest --collect-only --co` + `-k` for att identifiera felet.
+Overvag att installera Playwrights webkit (`playwright install webkit`) som fallback-browser for e2e-prod — da kan `scripts/pw_prod.py` ha en `webkit`-variant som sista utvag nar Chrome ar oanvandbar efter sviten.
+Netlog visar `QUIC_CONNECTION_CANCELLED` fastan `--disable-quic` ar satt — vart att kolla om Chrome gor ett `h3_ok` -check mot HTTPS-RR innan flaggan tilltampas. Kan bli en separat Chrome-bugg-rapport om det bekraftas.

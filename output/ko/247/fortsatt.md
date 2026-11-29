@@ -1,0 +1,1 @@
+Fortsätt session 247 där den slutade: läs output/spec/247_kontroll_prod_lasande.md och output/korningar/247/ (claude.jsonl, k.log). Inget mot servern, ingen ny commit av samma ändring. Avsluta aldrig turen medan något kör.

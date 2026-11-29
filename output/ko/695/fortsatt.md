@@ -1,0 +1,1 @@
+Fortsatt session 695: las output/spec/695_pilotkontroll_11.md och output/korningar/695/. Borja med git status och git log --oneline -3. Ingen push. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

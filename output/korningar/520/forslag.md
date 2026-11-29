@@ -1,0 +1,2 @@
+**Skipped-raderna sedan länge (6 st, 9 fall)** är inte lokala regressioner utan KARTBAKGRUND-styrda eller miljöberoende (`ingen innervagg` i 370, qrcode-paketet i r5). Går att städa i en separat session om Max vill ha noll skipped.
+**`test_fasad_forhandsvisning_463::test_bild_laddas_inom_5s_och_nockhojd_har_siffra`** föll i fas A (5000 ms timeout för `window.onload` på bilden) men grön på omkörning utan KUNDFLODE. Playwright-test; kan läggas till i listan över kända instabila (tillsammans med 362/355) om det faller igen.

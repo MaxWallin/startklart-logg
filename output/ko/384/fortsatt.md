@@ -1,0 +1,1 @@
+Fortsätt session 384 där den slutade: läs output/spec/384_kartlagg_rokror_faktaruta.md och output/korningar/384/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

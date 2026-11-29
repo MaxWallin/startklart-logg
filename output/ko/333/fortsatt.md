@@ -1,0 +1,1 @@
+Fortsätt session 333 där den slutade: läs output/spec/333_stavning_yttervagg_ui.md och output/korningar/333/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

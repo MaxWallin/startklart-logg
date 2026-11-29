@@ -1,0 +1,3 @@
+`scripts/granska.py` filtrerar redan `grep`/`rg` utan traff; samma logik kunde galla `lsof -ti:PORT` som avslutar med 1 nar inget lyssnar (sant pa 11:00:30 ovan) sa att forvantade tomma lsof-anrop inte visas som fallna kommandon.
+Testet `test_cache_busting_js_har_version` kunde flyttas till `scripts/forseiningsregler` eller en liten precommit-check sa att en delvis ?v=-uppdatering spars tidigare an i hela svitens 20-minutersforfall.
+En hjalpfunktion `bumpa_cache_buster(ny_version)` i t.ex. `scripts/bumpa_cache.py` kunde skriva samma ?v= till alla CSS- och JS-radar i `static/index.html` i en operation — minskar risken for att gamla versioner lamnas kvar vid framtida bump.

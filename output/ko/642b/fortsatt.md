@@ -1,0 +1,1 @@
+Fortsatt session 642b dar den slutade: las output/spec/642b_eldstad_invandig_befintlig.md och output/korningar/642b/. Borja med git status och git log -3. Sviten kors inte om om den redan korts (las k.log). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

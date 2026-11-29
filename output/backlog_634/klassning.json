@@ -1,0 +1,3732 @@
+[
+  {
+    "id": 9,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Deploy steg 1 (631+632): SPAR_SALT i serverns miljo kravs (Max); kundguide_la...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 10,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Sla ihop natt/2026-11-25 (627, 627b) till main, ff d9baa85 -> 34fc6fa",
+    "bevis": "main 34fc6fa",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 11,
+    "klass": "AKTIV",
+    "byggsten": "Plan290/skordare",
+    "prio": 2,
+    "titel": "Skordare: 2580 Luleå valjer pressmeddelande (pressrum)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 12,
+    "klass": "AKTIV",
+    "byggsten": "Plan290/skordare",
+    "prio": 2,
+    "titel": "Skordare: rubrik-/bilagetraff mot profilerna svag (0-3 av 4-7)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 13,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Sessionen nekades bash scripts/k.sh wc -c pa specen (behorighet)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 14,
+    "klass": "AKTIV",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Accessloggen: logga X-Forwarded-For (hash) + pilotkod-hash per generate, sa a...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 15,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Deployspecens ERROR/Traceback: ordagrant kommando som visar 3 rader (grep -c...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 16,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Steg 0 backup: kartlagg Mac-unika filer, arbetsfiler (utan hemligheter) till...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "avvaktar Max beslut"
+  },
+  {
+    "id": 17,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Steg 1 kopieringsskydd tekniskt (logik till servern, ingen klumpdata, pilotko...",
+    "bevis": "main ffc360d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 18,
+    "klass": "AKTIV",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Steg 2 StartKlart OS v2 live-sida: byggstenskarta, pipeline, kommuner per niv...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 19,
+    "klass": "AKTIV",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Steg 3 backlogstadning (Claude foreslar, Max godkanner); steg 4 GitHub-nav (C...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 20,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Deploy 623 (konstruktionshandling Luleå/Åre + fastighetsnamn ur LM)",
+    "bevis": "session 625",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 21,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Fastighetsnamn ur LM aven i rivning (rivning.py:117/273) och fullmakt (eldsta...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 22,
+    "klass": "KLAR",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Serverloggar: antal genereringar per testare/IP (las-bara, efter 623)",
+    "bevis": "session 625",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 23,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "Kopieringsskydd: logik/K-texter fran eldstad.js till servern + minifiering; k...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 24,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "Lidingö mattskisser = produktblad + migration 006",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 25,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Sla ihop natt/2026-11-24 (620, 621, 621b) till main, ff bc46fb8 -> 9a16460",
+    "bevis": "main 9a16460",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 26,
+    "klass": "KLAR",
+    "byggsten": "Plan290/skordare",
+    "prio": 2,
+    "titel": "Skordare steg 3b: gzip-sitemaps (.xml.gz), WebSearch-vag site:<doman> eldstad...",
+    "bevis": "session 627",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 27,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Bevakaren skriver AVBRUTEN (processen finns inte) efter fullbordad session (6...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 28,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Sessioner skriver Status OK pa kartlaggning utan att resultatet nar malet (ig...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 29,
+    "klass": "KLAR",
+    "byggsten": "Plan290/skordare",
+    "prio": 1,
+    "titel": "Plan 290 kommuner (output/spec/plan_290_kommuner.md): steg 1 grundprofil + ni...",
+    "bevis": "session 620",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 30,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Luleå 2580 och Åre 2321 saknar plats for konstruktionshandling i profilen (tu...",
+    "bevis": "session 623",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 31,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Åre 2321: prestandadeklaration for rokror ar valfri i profilen men kravs av k...",
+    "bevis": "session 623",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 32,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Åre-kundguiden i produktion: e-tjanst/BankID/ladda upp + ASCII-text",
+    "bevis": "session 617",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 33,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Not 1 skriver att skorsten under nock (fall 2) ar tillaten enligt tillverkarn...",
+    "bevis": "session 618",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 34,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Fastighetsnamn i handlingarna tas ur sokandens inmatning (LAHALL -> 'Lahall')",
+    "bevis": "session 623",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 35,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Åre (blankettkommun): kundguidens knapp heter 'Öppna e-tjänsten' och sokander...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 36,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "Deploy 616",
+    "bevis": "session 616",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 37,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Åre 2321 in i piloten fore deploy",
+    "bevis": "main 1b9edf2",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 38,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Åre: verifiera e-tjanstens steg och bilagerubriker inloggat (Max BankID)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "BankID-session"
+  },
+  {
+    "id": 39,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasad blad 2 planskiss: markeringen heter 'Eldstad / skorsten' men visar bara...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 40,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Langsidesfasad: skorsten pa motsatt takfall med topp under nock ritas helt sy...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 41,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Kontroll vaderstreck pa fasadritningar: LAHALL 12:9 eldstad SO, genomforing NV",
+    "bevis": "session 612",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 42,
+    "klass": "AKTIV",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "pilotklart.py MATRIS saknar 2380/2580 (5/10 PASS)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 43,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Produktion: 1 ERROR/Traceback efter deploy (som 600)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 44,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "Fler kallor for taklutning och skorstenens placering/hojd: leta i andra tillv...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 45,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Jotul produktblad (documents.jotulgroup.com)",
+    "bevis": "main 73a722d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 46,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Natt-specar: rapport.md maste namna natt/<datum> for att granskningen ska fol...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 47,
+    "klass": "AKTIV",
+    "byggsten": "Produktregister",
+    "prio": 2,
+    "titel": "Produktblad steg 2: Schiedel (lanktext-filter, eget tak), Nordpeis (EPREL-pro...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 48,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Deploy 594-609b",
+    "bevis": "session 610b",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 49,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Planritningens teckenforklaring klipps i hogerkanten (A3, Lulea)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 50,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Stada if False-block i tests/test_etjanst.py:256 och tests/test_karta_byggnad...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 51,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Lulea planritning 1:100 (blev 1:200)",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 52,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "mejl/upload.py ej_tillamplig_text anvander kn+s i st f officiellt_namn (block...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 53,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Sparrhooken tvingar sessioner att behalla gamla assert-texter (docstring 591,...",
+    "bevis": "session 603",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 54,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Kommunspecifika handlingar: bara det profilen mappar; kontrollplan bort i 238...",
+    "bevis": "session 602",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 55,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Produktregister",
+    "prio": 2,
+    "titel": "Danderyd 0162 Broschyr: produktblad i st f DoP nar de ar hamtade (som Ostersund)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 56,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Produktion: 1 ERROR/Traceback inom 10 min efter deploy 600",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 57,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "eldFasadStegOppnas: avbryt debouncen fore eget eldFasadForhandsvisa (dubbla a...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 58,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "Ostersund 2380 rubriken Produktbeskrivning: byt prestandadeklarationen mot ti...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 59,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Ostersund 2380 i piloten (profil, bilagerubriker, sotarprotokoll-not, skorste...",
+    "bevis": "session 106",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 60,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Lulea 2580 i piloten (Open ePlatform 8 steg, fasad alltid 1:100, testfastighe...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 61,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 2,
+    "titel": "Produktblad: hitta tillverkarnas produktblad + lokal modellmatchning",
+    "bevis": "session 594",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 62,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Output-volym (601): forst las-bara inspektion av docker-compose pa servern, s...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 63,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Deploy 593",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 64,
+    "klass": "UTANFOR_SCOPE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Attefall-routen tar emot och SKRIVER UT montor_namn/telefon/epost (attefall.p...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 65,
+    "klass": "IDE",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "conftest-fixture MEJL_TRANSPORT=mock for mejl-tester (15-19 fel utanfor svit.sh)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 66,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Entreprenor: bara foretagsnamnet",
+    "bevis": "main 65c7ff1",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 67,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Fasadvarningen visar varfor (NVI-fall, lutning, avstand till nock) + kontroll...",
+    "bevis": "main ec7fbd0",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 68,
+    "klass": "KLAR",
+    "byggsten": "Plan290/skordare",
+    "prio": 2,
+    "titel": "Lidingo produktinformation: ny doktyp produktblad + skordning produktblad/mon...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 69,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "Output-volym i docker-compose for output/kund_lankar (reservlanken overlever...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 70,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Koen kor granska.py efter sessionen pa main och skriver over granskning/<NNN>...",
+    "bevis": "main 73a722d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 71,
+    "klass": "IDE",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "svit.sh KUNDFLODE-vagran anvander ps -E (bara macOS); vill man ha den pa Linu...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 72,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Fasad: nar genomforingen ligger vinkelratt mot fasadplanet visar mattlinjen ~...",
+    "bevis": "main 488b1fc",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 73,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "Fasadvarningen visar varfor (NVI-fall, lutning, avstand till nock)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 74,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "svit.sh fas A ska starta egen server med KUNDFLODE=0 och vagra om en server m...",
+    "bevis": "main 7034fee",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 75,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Granskning: kor alltid alla testfiler som anvander eldWizStep/#eld-btn-gen/#e...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 76,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Produktregister",
+    "prio": 2,
+    "titel": "Lidingo 0186 Produktinformation: lagg tillverkarens produktblad + monteringsa...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 77,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Genomforing i tak, forslag A (eget steg, eldstaden last, gummiband med avstan...",
+    "bevis": "main 18eb61a",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 78,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Deploy 575 (572, 572b, 574, 574b), sedan sla ihop natt/2026-11-21 (ff)",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 79,
+    "klass": "IDE",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "tests/test_mejl_kund_542.py ger 7 failed (503 Mejlutskick ar inte konfigurera...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 80,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Natt-specar: granska.py ska koras med --bas <main-HEAD> pa natt-grenen FORE g...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 81,
+    "klass": "AKTIV",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Lidingö 0186: profilrubriken 'Produktinformation' har ingen fil i zip",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 82,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Spärrhooken: lång 'Tillåtna teständringar'-rad släpper inte assert-ändringar;...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 83,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Genomföring i tak: eget steg under eldstadssteget; eldstaden låst/grå; genomf...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 84,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Planritning: röd streckad cirkel (gamla brandavståndsschablonen) bort; texten...",
+    "bevis": "session 314",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 85,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "Fasadvarning '1,5 m över taktäckningen': visa varför (NVI fall 2, lutning, av...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 86,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Luckans riktning behålls",
+    "bevis": "beslut, Max",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 87,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Natt: för in 564:s scripts/e2e_prod.py --befintlig-hojd manuellt ovanpå main...",
+    "bevis": "main bc817fc",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 88,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Deploy 565j (562-567f) Godkanns, KOR 08:20 -> sedan slå ihop natt/2026-11-19...",
+    "bevis": "prod 573dfe9",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 89,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Kommunprofiler: profilformat data/kommuner/<kod>.json utan beteendeändring (5...",
+    "bevis": "main 62ad37a",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 90,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "Kontrollera påståendet att login.grandid.com redan finns i config/playwright_...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 91,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Bolagsverkets \"Mina ombud\" för byggärenden: firmatecknare delar fullmakt så a...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 92,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Utöka eldstadsflödet med Östersund 2380 och Luleå 2580",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 93,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Fasad: eldstad + streckad rökkanal ritas alltid (även rakt ovanför)",
+    "bevis": "session 573d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 94,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Skorstenshöjd: ta bort allt gammalt (nock + 1,0)",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 95,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "svit.sh: PID-låsfil /tmp/svit_<NNN>.pid + vägra start om en svit redan körs;...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 96,
+    "klass": "AKTIV",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Fel väderstreck: Lahäll 12:9 långsida nord-syd men ritas mot söder",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 97,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Fasad: vinkeln vid takfot (inte vid skorstenen), rökkanalen märks schematisk",
+    "bevis": "session 194",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 98,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "A-mått: eldstad på golvet i fasaden, a-mått tydligare i planritningen (mått u...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 99,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "svit.sh: egen seriell fas C för Playwright 355/362/463/475",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 100,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "A-mått: genomföring i tak på annat ställe än ovanför eldstaden; streckad invä...",
+    "bevis": "main 169028a",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 101,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "svit.sh MEJL_TRANSPORT=mock i hela sviten + känd regelförekomst 559b",
+    "bevis": "main 2ff04bd",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 102,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Skorstenshöjd = gamla regeln nock + 1,0 m i fasadritningen",
+    "bevis": "main 4419cd9",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 103,
+    "klass": "AKTIV",
+    "byggsten": "Formular",
+    "prio": 1,
+    "titel": "Fasadtest i prod på iPhone: förhandsvisning + Justera tak i riktigt flöde",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 104,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "OUTPUT_DIR en mapp + DB_POOL_TIMEOUT 30 s",
+    "bevis": "main 71fa5ba",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 105,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Samlad deploy 555-560 när sviten är grön",
+    "bevis": "prod 2ff04bd",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 106,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "Slå ihop natt/2026-11-18 (ecd67ee, example.com i mejl_demo_541) i main fast-f...",
+    "bevis": "main ecd67ee",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 107,
+    "klass": "IDE",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "Instabila Playwright 355/362/463/475: 5 varv per fil isolerat mot server KUND...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 108,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadritning: snyggare, mörkare tak (grå fyllning #8c8c8c + pannrader) -> 556...",
+    "bevis": "main 3257f33",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 109,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "Kvar @example.se i scripts/mejl_demo_541.py (kan skicka) och test_mejl_d3/d4/...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 110,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "Testerna skickade riktiga mejl till kund@example.se (riktig domän) när server...",
+    "bevis": "main 9046912",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 111,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Produktionen: samma Neon",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 112,
+    "klass": "AKTIV",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "config OUTPUT_DIR (startklart/config/__init__.py:26) pekar på startklart/outp...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 113,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Död kod _SKORSTEN_FOTAVTRYCK_TAK_M + defaultfallet i _takbelaggning_hojd; krä...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 114,
+    "klass": "ERSATT",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "svit.sh: förkontroll av DB/DNS innan sviten startar (sparar ~30 min vid Neon-...",
+    "bevis": "",
+    "ersatt_av": "ingar i 551",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 115,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Mätpunkt = verklig skorstensbredd överallt + kundmejlets ämne med fastighet -...",
+    "bevis": "main 9423e96; prod f464df3",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 116,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Fasadsteget: varning 'Skorstenen uppfyller inte branschstandard (minst 1,0 m...",
+    "bevis": "main 605b354",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 117,
+    "klass": "ERSATT",
+    "byggsten": "Kundflode/mejl",
+    "prio": 1,
+    "titel": "scripts/svit.sh fas B startar servern utan MEJL_TRANSPORT=mock -> test_mejl_k...",
+    "bevis": "",
+    "ersatt_av": "ingar i 553",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 118,
+    "klass": "ERSATT",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Kundmejlets ämne saknar fastighet i riktigt flöde: arende.json (routes/eldsta...",
+    "bevis": "",
+    "ersatt_av": "ingar i 548",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 119,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Kundmejlet: BILAGOR-texten listar 3_Fasadritning_1.pdf + 4_Fasadritning_2.jso...",
+    "bevis": "main b6b1879; prod bd3da51",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 120,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "Beständig volym för output/ (kund_lankar, körningar) i docker-compose.yml på VPS",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 121,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Planritning hörnfall (eldstad i hörn): två måttetiketter överlappar 0,067 m²...",
+    "bevis": "main 3bcad0e",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 122,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Samlad deploy 536 STOPP -> 539 KLAR (tester) -> Max 19:00 '2': 540 rättar hör...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 123,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Planritningen saknar namnruta/ritningshuvud, norrpil och skalstock (fasadritn...",
+    "bevis": "main f381d46",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 124,
+    "klass": "AKTIV",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Teckenförklaring ny eldstad vs befintlig vägg; läsbarhet fasad blad 1 vid A4-...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 125,
+    "klass": "KLAR",
+    "byggsten": "Formular",
+    "prio": 3,
+    "titel": "Traktfältets exempeltext 't.ex. STOCKHOLM' -> 't.ex. BRYGGAN'",
+    "bevis": "main 75d2dc8",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 126,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Innervägg 'vänster/höger' = eldstadens egen höger (rg 180: höger = söder)",
+    "bevis": "main 23577ea",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 127,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Planritning: måttetiketter hamnar vid fel pil (exempel_530)",
+    "bevis": "main 5af7b58",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 128,
+    "klass": "IDE",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Takform automatiskt ur Lantmäteriets laserdata (höjdmodell/punktmoln): takfal...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 129,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Planritningen: exakt avstånd till innervägg (t.ex. 0,80 m) i stället för fast...",
+    "bevis": "main 661d711",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 130,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Skorstensbredd ur produktregistret (skorsten_bredd_m per modell ur DoP/teknis...",
+    "bevis": "main ae20323",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 131,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Fasadritning: måttsätt skorstenens bredd i båda vyerna (Danderyd kräver bredd...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 132,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Fasadritning 1:100 för Vallentuna (vi ritar 1:50 på A3)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 133,
+    "klass": "AKTIV",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Kontroll av detaljplanens skyddsbestämmelser/utökad lovplikt + fråga om kultu...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 134,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Frågor om fasadritning till kommunerna",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 135,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "iPhone steg 5: pillret '6 handlingar klara' ligger över bannerns högra del oc...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 136,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Kommunmejlet om planritning: 4 Gmail-utkast med exempelritning (Lahäll 12:9)...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max skickar mejl/godkannande"
+  },
+  {
+    "id": 137,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Regelgaranti-lucka: tröskeln 400 kg för tung eldstad (konstruktionshandling)...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 138,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Planritningsutredning klar (Claude Docs FaN7o498urdoaacaruz3j1): mejl till de...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 139,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Ritningar ur kommunens arkiv",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 140,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 1,
+    "titel": "Konstruktionshandling i kundflödet: ingen uppladdning efter eldstadsvalet; gu...",
+    "bevis": "prod a9bf157",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 141,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "test_fasad_forhandsvisning_463 (timeout 5 s) föll en gång i svit 520, grön vi...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 142,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "Skorstens-DoP-uppladdningen för NVI 3000: cacheversion ?v=20261113a + test_ca...",
+    "bevis": "prod 2e6833e",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 143,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Hooken (516) behåller cwd när den ligger under $TMPDIR (för tmp_path-tester)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 144,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "'NVI 3000' och 'NVI 3000 Combi' i Neon (DoP-rubrikerna)",
+    "bevis": "session 518",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 145,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "test_steg3_355 drag_mot_vagg föll en gång i svit 515 (nan-koordinater), grön...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 146,
+    "klass": "IDE",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "kontrollera_integritet.py: 3 kända FEL (Smooth AIR kandidat, DOPSE-format NVI...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 147,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "514 + deploy 515 (510 + 512c + 514): NVI 3000 i listan, skorstens-DoP i zip",
+    "bevis": "prod 0f706ec",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 148,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "512c KLAR (main 119c25d): skorstenslistan ofiltrerad + NVI-DoP via sk_produkt_id",
+    "bevis": "main 119c25d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 149,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Hela sviten tar ner Macens nätverk mitt i körningen",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 150,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "510 fasadritning blad 2 textkrockar",
+    "bevis": "main ae371c3",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 151,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "test_etiketter_overlapp_362 instabil (dator_mitt, iphone_inzoomat_vast)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 152,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "test_skorsten_nock_475 dator",
+    "bevis": "session 505c",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 153,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "test_skorsten_nock_475 (och andra kundflödestester): skippa eller kräva /api/...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 154,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Skicka handlingarna till kunden i sista steget som val bredvid Ladda ner allt...",
+    "bevis": "main 2580de5; prod 2580de5",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 155,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Hookarna i .claude/settings.json med absolut sökväg + hooken räknar roten själv",
+    "bevis": "main c51d8c9",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 156,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Samlad deploy 508: 499-501f (fasad två blad) + 504 + 505 + 506 + 507",
+    "bevis": "prod 29f333a",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 157,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "506 Leaflet självhostad",
+    "bevis": "main 661ac8e",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 158,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "utanpåliggande skorsten utanför gaveln",
+    "bevis": "main 514b0ce",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 159,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadritning blad 1, utanpåliggande vid gavel A: takfotsmåttets streckade hjä...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 160,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "507 NVI 4 skorstenar som kandidat i Neon",
+    "bevis": "main 515aed6",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 161,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadritning blad 1, utanpåliggande skorsten vid gaveln: nivåtrianglarna (+4,...",
+    "bevis": "main 25be524",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 162,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Kön släpper deploy bara 07:00-22:59 Stockholm; Max nattundantag i chatten gäl...",
+    "bevis": "main 0df2571",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 163,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "API-fel 'Stream idle timeout' (501e) lämnar ändringar ocommittade",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 164,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Ritningar från kommunens bygglovsarkiv",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 165,
+    "klass": "IDE",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Boverkets energideklarationer som datakälla (ventilationstyp FTX/frånluft, by...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 166,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Mätverktyg avstånd/area på planritningen i steg 3; lager ovanpå planen (t.ex....",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 167,
+    "klass": "IDE",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Villkor: kundens data ägs av kunden, anonymiserad data till StartKlart, rätt...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 168,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Fasadritning ny layout: två A3-blad",
+    "bevis": "main 488af25",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 169,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "Ordning: 488 (KOR) -> 489 DoP-skrivskript + dry-run (Premodul, Schiedel, NVI...",
+    "bevis": "prod 150a86c",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 170,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadsteget visar cc skorsten–nock 4,05 m men PDF:en 3,75 m (Lahäll 12:9, 494)",
+    "bevis": "prod 1005343; deploy 498",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 171,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "PDF-texten 'Skorsten över nock -0,59 m' när skorstenen står under nock (fall 2)",
+    "bevis": "prod 1005343; deploy 498",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 172,
+    "klass": "IDE",
+    "byggsten": "Formular",
+    "prio": 3,
+    "titel": "e2e-hjälparen las_stegmatare: känn igen eldp1-eldp4f",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 173,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Formular",
+    "prio": 3,
+    "titel": "Kartbakgrund i webbgränssnittet från OpenStreetMap (static/js/map.js:336) ->...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 174,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Leaflet självhostad i static/ i stället för unpkg.com (sajten beroende av tre...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 175,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Bevakaren skriver AVBRUTEN 'processen finns inte' efter avslutade körningar",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 176,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "test_etiketter_overlapp_362 iphone instabil i parallell svit",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 177,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "Skicka NVI-mejlet (output/spec/nvi_mejl_utkast_2026-11-11.md)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 178,
+    "klass": "IDE",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "omvardera_status.py: respektera kandidat när DoP saknas (vill göra Smooth AIR...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 179,
+    "klass": "AKTIV",
+    "byggsten": "Produktregister",
+    "prio": 2,
+    "titel": "DoP-nummerparsern: acceptera DOPSE-... (NVI) och 009-DOP-2018-06-04 (Schiedel)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 180,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "PERMETER 25 Bet.5 (T200, O00 utan sotbrandsbeständighet) ligger som utkast",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 181,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Spara Logga_in_Claude_Code som Program (.app) så att dubbelklick räcker; efte...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 182,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Täby LAHÄLL 12:9: skorstenen ritas på västra långsidan fast eldstaden placera...",
+    "bevis": "deploy 491",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 183,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Premodul: läs in och spara skorstenarnas DoP (https://www.premodul.com/se/lad...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 184,
+    "klass": "AKTIV",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Schiedel Permeter: samma (https://www.schiedel.com/se/produkter/skorstenar/st...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 185,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "NVI:s skorstensregister: läs in hela (ex. DoP https://www.nvi.se/files/genera...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 186,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Klicktest i produktion: Chrome-preflight faller sedan 446",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 187,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Egna innerväggar i planritningen går igenom ytterväggen",
+    "bevis": "main 25bad2c; deploy 483",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 188,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Hemlighålla sajten:",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 189,
+    "klass": "KLAR",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "robots.txt (Disallow: /)",
+    "bevis": "deploy 491",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 190,
+    "klass": "KLAR",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "CORS bara https://startklart.ai (i dag '*')",
+    "bevis": "deploy 491",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 191,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Gräns för anrop: 30 genereringar/dygn per pilotkod (/api/generate/*), 60 sök/...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 192,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Åtkomstlogg logs/access.jsonl: rad per /api-anrop med sha256(IP+salt) och pil...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 193,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "Larm till Max vid onormalt många anrop/min (mejl via startklart/mejl)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 194,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Minifiera static/js (eldstad.js 159 kB m.fl.) med esbuild som byggsteg i Dock...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 195,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Statiska filer (/static, /) kräver pilotkod",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 196,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Pilotkod-cookie Secure + SameSite=strict; rotera pilotkod efter N användningar",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 197,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Flytta klientkonstanter (ELD_TUNG_ELDSTAD_KG 400, ELD_INRE_LINJE_M 0,3, ELD_G...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 198,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Göra kommuner.js svårläst",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 199,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Blockera /api-anrop utan Referer från egen sajt",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 200,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Rotera CLIENT_SECRET/API-nycklar efter piloten",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 201,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "GitHub-lagret privat, inga hemligheter i git-historiken, .gitignore/.dockerig...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 202,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "Skydd juridiskt: varumärke StartKlart hos PRV (sökning först), NDA med pilotf...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 203,
+    "klass": "IDE",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "Skorstensregistret saknar material och ytterdiameter (0/14)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 204,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Visa skorstensinformation",
+    "bevis": "deploy 483",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 205,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "Kundflödet: dölj Justera för skorstenshöjd i fall 2/3",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 206,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "test_token_scope reload bryter lantmateriet.token_manager-bindningen",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 207,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Bevakaren: vägra KOR när prompten anger fel bytes för specen eller är äldre ä...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 208,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Antal våningar/höjd/takform ur LM Höjddata",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 209,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "BBR 6:741 + BFS 2024:7/8 till källbiblioteket (Blazor blockerar hämtning)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 210,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Samlad deploy 459-482",
+    "bevis": "prod 20dafb5; deploy 483",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 211,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "fasadritning.py: meta.skorsten_over_nock_m blir -0,3 (Lahäll, eldstad nära vä...",
+    "bevis": "main 79548a3; deploy 483",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 212,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Sviten fas B: kör test_samtidighet_476 seriellt (gör test_skorsten_nock_475 i...",
+    "bevis": "main 47e5b2d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 213,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "test_steg3_355 instabil i hela sviten (föll i 481, grön vid omkörning)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 214,
+    "klass": "IDE",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "test_frontend_eldstad_behavior c3/a7 faller med KUNDFLODE=1 på servern (teste...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 215,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Flödet 'Ny invändig rökkanal'",
+    "bevis": "main d6cb2b2",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 216,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Produktion: fasadstegets förhandsvisning visar trasig bild + 'Nockhöjd",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 217,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "scripts/e2e_prod.py: --placering ost för invändig Lahäll så att 454-fallet (s...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 218,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "rivning.js byter bannerrubrik genom att matcha serverns reason-text",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 219,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "svit.sh skriver redan 'SVIT STOPP'",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 220,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Kundens handlingar utan 'Åkersberga Vedspisar' (internt kvar) + modern bock i...",
+    "bevis": "main 2839bfb",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 221,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Max prio 1 + Godkänns B-1109-3] Webbläsar-e2e i produktion efter deploy 454 (...",
+    "bevis": "session 460",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 222,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Rivning: tom byggnadsarea ger bannern 'Kontakta kommunen'",
+    "bevis": "main 5984e18",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 223,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Rivningens kontrollplan: underrubriken 'Enligt PBL 10 kap. 6–8 §§' indragen 2...",
+    "bevis": "main 47d4623",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 224,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Flytta data/regler/_sparrar ut ur data/regler",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 225,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadritning: A-pilens etikett syns inte i 456-bilden (rektangel, sadeltak_no...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 226,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Omställningsplan ur svaret 'från scratch': pilotfirmor tidigt, molnet/GitHub...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 227,
+    "klass": "KLAR",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Servern: /api/generate/eldstad är async men gör LM-hämtning och PDF synkront...",
+    "bevis": "main 94c7e56; deploy 483",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 228,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Skorstenens höjd över taket: reglage som 'justera taklutning', default 100 cm",
+    "bevis": "session 449",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 229,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadritningen: flytta allt till vänster så att texten får plats",
+    "bevis": "session 449",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 230,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "'enligt NVI 3000' -> 'enligt branschstandard' + ruta 'Visa detaljer för brans...",
+    "bevis": "session 449",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 231,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Täby LAHÄLL 12:9: B-pilen går igenom väggen i planskissen; eldstad på östra s...",
+    "bevis": "session 449",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 232,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Kontrollplanen (PDF) i modern design som kundguiden",
+    "bevis": "session 450",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 233,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Rättning efter 443: 'PBL' före '9 kap. 45 §'; byggnadsarean ur vald byggnad (...",
+    "bevis": "session 449",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 234,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Kön: bevakaren ignorerar mappar med bokstav",
+    "bevis": "session 449",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 235,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "Fasadritning bara vid utanpåliggande skorsten (kunden beställer från kommunen...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 236,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Åkersberga Vedspisar: murade spisar får stå invid vägg, andra kaminer och rök...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 237,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Fasad: fasadmaterial (träpanel/puts m.m.) och takutsprång (t.ex. 20 cm) som f...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 238,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Google Maps för fasadritning och takform?",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 239,
+    "klass": "IDE",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Boverkets data som indata?",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 240,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Planläge för Claude före bygge (Claude Code plan mode)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 241,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Testa effektivare utan att gå mot produktion: testmiljö (staging) med egen bi...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 242,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Oberoende av Macen: kartlägg allt som bara finns/körs på Macen (kön/launchd,...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 243,
+    "klass": "AKTIV",
+    "byggsten": "Formular",
+    "prio": 1,
+    "titel": "StartKlart OS (claude.ai-app, chatt per kategori): steg 1 kunskapsindex docs/...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 244,
+    "klass": "AKTIV",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Ny arbetsstruktur steg 3 (filstruktur output/STRATEGI.md, ARBETSSATT.md, spar...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 245,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Kön: bevakaren håller Macen vaken under körning (caffeinate -i -w <pid>)",
+    "bevis": "session 449",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 246,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "BBR (BFS 2011:6), EKS, BFS 2024:7/2024:8 saknas i källbiblioteket (Boverkets...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 247,
+    "klass": "AKTIV",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Steg 4-bilden i e2e 428 (0160) visar takform 'Valmat tak' markerad trots --ta...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 248,
+    "klass": "AKTIV",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Läsande e2e Danderyd (0162) i produktion efter deploy 428 (goto-timeout x2 i...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 249,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "scripts/e2e_prod.py: fyll fältet befintlig_skorsten_hojd_over_tak_m (t.ex. --...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 250,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Skalkontroll planritning i produktion: mät en känd yttervägg i 2_Planritning....",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 251,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "test_frontend_klick::test_max_handlingar_tom_localstorage faller i Chrome uta...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 252,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "takplansritning: PNG med bbox_inches=tight",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 253,
+    "klass": "AKTIV",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Mått för sneddragning: fritt avstånd skorsten-nockbalk och skorsten-yttervägg...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 254,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "Hög fri skorsten (t.ex. 2,3 m vid 45 gr tak långt från nock): krävs stagning/...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 255,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Fasadritningens NVI-rad är 5 pt grå och roterad vid sidkanten",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 256,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Regelregister + bevakning av regelverk (källa, version, ikraft, senast kontro...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 257,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Kommunernas byggarkiv (plan- och fasadritningar bakom BankID)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "BankID-session"
+  },
+  {
+    "id": 258,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Steg 3: etiketterna 0,6/1,6 m täcker eldstaden delvis när den står nära ytter...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 259,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "'Nyinstallation av eldstad' (static/index.html #eld-atgard, data-value instal...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 260,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Nattchatten skriver alltid output/natt/<datum>.md, även 'inget kört + skäl'",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 261,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Pilotkoder för Åkersberga Vedspisar och Eldabutiken Norrtälje",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 262,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Planritningens PDF, eldstad i hörn: vänstra '0,0 m'-etiketten strax utanför y...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 263,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "393 svit.sh: server före insamling + errors-räkning (gren natt/2026-11-04)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 264,
+    "klass": "AKTIV",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "tests/test_ag2_pilotrutan.py:95/:111 skippas när localhost:8000 inte är uppe...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 265,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Övriga Contura utan rökrörsdiameter: läs stosmåttet ur Contuas anvisningar; 1...",
+    "bevis": "session 392",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 266,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "Kartläggningar: grep även efter rubriktexter/sektionsnamn i tests/",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 267,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Steg 3 på dator: med två valda innerväggar hamnar en '< 1 m'-etikett en bit f...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 268,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Pilen visar '0,0 m' när raden säger '5 cm' (dm resp. cm nedåt). Förslag: pila...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 269,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Produktregister",
+    "prio": 2,
+    "titel": "test_pdf_layout_370: de 4 planerade skip (ingen innervägg) gör om till parame...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 270,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "e2e_prod.py: läge som postar direkt mot /api/generate/eldstad med requests",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 271,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Gemensamma Playwright-hjälpare för lokala skärmbilder (scripts/ui_lokal_hjalp...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 272,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Nattuppgiften: 'Kräv den här datorn' + automatiskt godkännande (Max ställer in)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 273,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "chrome_preflight: använd https://startklart.ai/health i stället för example.c...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 274,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "test_frontend_klick: räkna byggnadsval på kartan + 'Nästa' i steg 1 som handl...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 275,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "(Max Godkänns 2026-11-03, 366) [2, Max] Planritningen: när innervägg framför/...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 276,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "map.js: slå ihop rivningens och eldstadens parallella kartfunktioner (354) ti...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 277,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Deployspec: e2e som eget jobb efter vila i stället för direkt efter sviten",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 278,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "svit.sh: räkna även 'N errors' i SVIT RESULTAT och stoppa (342-rest); granska...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 279,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Med KARTBAKGRUND=flygbild faller 4 rivningstester",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 280,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Planritningen: rumsnamnet (VARDAGSRUM) ritas över ytterväggens linje när elds...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 281,
+    "klass": "IDE",
+    "byggsten": "Formular",
+    "prio": 3,
+    "titel": "inner_coords även i rivningsflödet; fasa ut _eldPolygonInat",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 282,
+    "klass": "ERSATT",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "(ingår i 339) [3] Invid vägg: UI visar 0 cm, planritningens PDF 5 cm (servern...",
+    "bevis": "",
+    "ersatt_av": "ingar i 339",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 283,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Varning i kön när Macens uptime > X h eller efter hel svit: be Max starta om",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 284,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadritning: streckade hjälplinjen för 'över takbeläggning' korsar texten 'S...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 285,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "test_frontend_kontrakt.py (statisk kontroll routes vs eldstad.js) med i berör...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 286,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Norrtäljes exempelritning (bifogad i mejlet) till inbox/kommun/norrtalje/ så...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "avvaktar Max beslut"
+  },
+  {
+    "id": 287,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Planritning: övervåningsfrågan döljs när eldstaden står på övervåningen; avst...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 288,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "316 förslag: förklaring under skalan räcker (legend \"Ytterväggens insida\" fin...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 289,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Mejl till de fem pilotkommunerna om planritningen (innerväggar? övervåning? r...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max skickar mejl/godkannande"
+  },
+  {
+    "id": 290,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "BankID-kartläggning av rivningsformuläret 0115/0117/0162",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "BankID-session"
+  },
+  {
+    "id": 291,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Ihopslagningssessioner: docs/ref/ko.md",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 292,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Halvera sviten för att hitta testfilen som slår ut webbläsarnas nät (felet må...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 293,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "requirements-dev.txt: httpx, pdfplumber, pymupdf, playwright; test_k_sh_proj_...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 294,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Vanliga sessioner: bara berörda tester; hela sviten en gång i deployen. Samla...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 295,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Produktregister",
+    "prio": 2,
+    "titel": "Contura: mejl om rökrörets invändiga diameter för de 48 med stos 150 mm utvän...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max skickar mejl/godkannande"
+  },
+  {
+    "id": 296,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "baslinje.py: grenläge",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 297,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Kvällschatten lägger 1–2 nattsessioner i kön på grenen natt/<datum> vid sista...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 298,
+    "klass": "AKTIV",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "Deployspec-mallen: kör migrate.py (dry-run + körning) före koddeploy när migr...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 299,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "/pilotkoder: visa Senast använd/Antal tydligt så Max ser vilka firmor som kom...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 300,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Pilotkod: felförsöksgränsen läser cf-connecting-ip",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 301,
+    "klass": "AKTIV",
+    "byggsten": "Formular",
+    "prio": 2,
+    "titel": "e2e-extra steg 3 på iPhone: skriptet måste klicka varumärke före modell",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 302,
+    "klass": "IDE",
+    "byggsten": "Formular",
+    "prio": 3,
+    "titel": "scripts/sess284_shot.py till scripts/arkiv/ + test som prövar riktig dold/syn...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 303,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Rökrörsdiametern syns inte i handlingarnas text",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 304,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Chrome efter sviten: orsak ej fastställd (curl OK, inga processer kvar)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 305,
+    "klass": "AKTIV",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "e2e_prod.py: klick i planritningen landar utanför byggnaden i 0115/0117",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 306,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "granska.py: --sedan <tid> så att deploysessioner inte listar äldre sessioners...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 307,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "273 förslag: gemensam fdAppendMontor i eldstad.js; smoke-test rökrör visas/dö...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 308,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Chrome i kön når inte internet efter hela testsviten",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 309,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Testerna från 268: ta bort if False-blocken, låt Playwright-mockarna skicka k...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 310,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 2,
+    "titel": "Lokala servern hänger på /api/generate/eldstad efter upprepade testkörningar...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 311,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "scripts/e2e_prod_proxyfri.py (omslaget från output/e2e_prod_259/kor.py) + gem...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 312,
+    "klass": "UTANFOR_SCOPE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Attefall (kbInitMap) har samma grå byggnadsstil",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 313,
+    "klass": "IDE",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "Mejlflödets bilagestorlek (eldstad.js bytes_total, KUNDFLODE=0) visar fortfar...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 314,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Bevakarens AVBRUTEN_KVOT väntar fast 24 h",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 315,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Macen: TLS-mellanhand (självsignerat certifikat) för curl/urllib mot lantmate...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 316,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "_ortofoto_<hash>.png samlas i OUTPUT_DIR (en per fastighet)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 317,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Ersätt networkidle i alla Playwright-tester med domcontentloaded + explicit v...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 318,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "favicon.ico i static/",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 319,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Hooken/kön: spärra verktygen Monitor och ScheduleWakeup i köade headless-sess...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 320,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Vallentunas felstavade URL (marklov-och-rivingslov) i en liten ordlista kommu...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 321,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Bevakaren: KLAR efter max försök utan rapport ska heta AVBRUTEN (220, 227 fic...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 322,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Specmallen: vänta på sviten med sleep 500 + tail i förgrunden (Monitor/Schedu...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 323,
+    "klass": "IDE",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "regression_kommuner.py: --modell/--rokror, normalisera koordinater, nattlig k...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 324,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Ospårade skript från 203 (scripts/e2e_203_kakelugn.py, tid_203.py) fäller bas...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 325,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Rapporter skriver rubriker med \\u-escape (F\\u00f6rslag) i markdown; _rubrik_s...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 326,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "neon_vakt.log roteras/töms vid k.sh --ny; hookens felmeddelande visar träffat...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 327,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "scripts/kommunval_184.py, steg3_nock_184.py, tid_184.py till scripts/arkiv/ (...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 328,
+    "klass": "IDE",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Kall generate-tid i produktion mäts aldrig vid deploy",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 329,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Långlivad inloggning för kön",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 330,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Gamla engångsskript",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 331,
+    "klass": "IDE",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "docs/ref/produktregister_dop.md beskriver gammal tung_eldstad-regel; e2e för...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 332,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Instabila Playwright-tester (8 föll i 209, passerade vid omkörning): test_mej...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 333,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "baslinje.py och ospårade loggar",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 334,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Dokumentkonsistens",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 335,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "e2e sista sidan",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 336,
+    "klass": "IDE",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "resultatsida_text.txt saknar pilotrutans text",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 337,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": ".1-loggarna",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 340,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Långa sessioner får API-timeout",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 342,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "granska.py SKIPPADE med testnamn ur pytest-utdata",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 343,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "baslinje.py: --head default git rev-parse HEAD",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 345,
+    "klass": "IDE",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "byggr-sökväg: hjälpfunktion byggr_path(kod) så att grep inte träffar fel katalog",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 347,
+    "klass": "IDE",
+    "byggsten": "Formular",
+    "prio": 3,
+    "titel": "(tas i 223 för rivning; attefall kvar) Svenska texter skrivna i ASCII utan å/...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 348,
+    "klass": "AKTIV",
+    "byggsten": "Affar/juridik",
+    "prio": 2,
+    "titel": "(prio 2, från 164) Gör scripts/e2e_164.py (standardvärden/Justera i fasadsteg...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 351,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "poppler (pdftotext/pdftoppm) saknas på Macen",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 353,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "e2e_166/e2e_170: argument --bas så mobilbevis kan köras mot produktion",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 355,
+    "klass": "IDE",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Okänd 404 i konsolen på fasadsteget i produktion",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 357,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 1,
+    "titel": "Nattkontroll: räkna i serverloggen raderna 'discarding closed connection', 'D...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 358,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Load failed i iPhone 13:40 ej förklarad (servern gav 200)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 360,
+    "klass": "IDE",
+    "byggsten": "Server/drift",
+    "prio": 2,
+    "titel": "Ortofoto-cache på disk (24 h) så att första Handlingar efter omstart också bl...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 361,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "tests/test_etjanst.py::test_okand_kommun_422_pilottext: ta bort if False-bloc...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 364,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "Rättning 250: rivningens \"Nästa steg\" (byggnadsnämndskontor → e-tjänst enligt...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 365,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kundflode/mejl",
+    "prio": 3,
+    "titel": "Rivningens pilotruta säger \"din installatör skapar och följer då anmälan\"",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 366,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Läsande kontroll i produktion: Österåkers rivningshandlingar + fem kommuner",
+    "bevis": "session 247",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 367,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Kartläggning med Max BankID av rivningsformuläret i 0115, 0117, 0162 (alterna...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "BankID-session"
+  },
+  {
+    "id": 368,
+    "klass": "KLAR",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Guiden påminner om fasadfoton i Danderyd/Norrtälje när inga foton laddats upp",
+    "bevis": "deploy 249",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 369,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 1,
+    "titel": "Kundguide för rivning + startsidekortets text",
+    "bevis": "deploy 249",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 370,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Nattens prio 1 dagtid på gren natt/2026-10-22 (bevakaren AVBRUTEN/AVBRUTEN_KV...",
+    "bevis": "main 9ea5e4b",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 371,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Rivningens kartsteg: laddningsindikator/förvärmning av ortofoto (kall hämtnin...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 372,
+    "klass": "UTANFOR_SCOPE",
+    "byggsten": "Formular",
+    "prio": 2,
+    "titel": "Attefall (kbInitMap i static/js/map.js) använder tile.openstreetmap.org",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 373,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ritmotor",
+    "prio": 2,
+    "titel": "Rivningsanmälan saknar situationsplan i zip (bara lov har den)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 374,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Samlad deploy 240 av rivningen (KLAR 2026-10-21 19:08: produktion 83469cd, do...",
+    "bevis": "session 202",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 375,
+    "klass": "AKTIV",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 2,
+    "titel": "Leaflet laddas från unpkg.com (extern CDN) i produktion",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 376,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Formular",
+    "prio": 1,
+    "titel": "Rivningskartan (static/js/map.js) använder tile.openstreetmap.org",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 377,
+    "klass": "IDE",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 3,
+    "titel": "Jøtul kvar utan rökrörsmått (11): F 100 ECO.2 ×4 (150/125), F 200/205 V2 ×4 (...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 378,
+    "klass": "AKTIV",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "Session 227: rivning pilotruta, heltal, snurra, regressionstest",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 379,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kundflode/mejl",
+    "prio": 2,
+    "titel": "Rivning: 228 texter/avgift, 229 zip+nedladdning, 230 fotosteg, 231 kartläggni...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 380,
+    "klass": "AKTIV",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Verifiera Jøtul F 602 ECO (125 mm) i produktion i nästa deploy",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 381,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "40 Jøtul SAKNAS (F 100, F 105, F 164-167, F 170, F 200, F 405, F 500, F 520,...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 382,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Förifyll rökrörsdiametern: DoP-värdet (77, läses in) annars stosens ytterdiam...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 383,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 3,
+    "titel": "Pilotmaterial (mejl/instruktion till två firmor, Täby och Norrtälje)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 384,
+    "klass": "AKTIV",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Bara siffror i fasadfälten, streckad mittlinje i planritningssteget, mätning...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 385,
+    "klass": "AKTIV",
+    "byggsten": "Server/drift",
+    "prio": 1,
+    "titel": "Snabbare Handlingar",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 386,
+    "klass": "AKTIV",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Bara pilotkommunerna i listan",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 387,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Skydd",
+    "prio": 3,
+    "titel": "Utanpåliggande skorsten inom detaljplan: bygglov enligt resolver.py, men PBL-...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "avvaktar Max beslut"
+  },
+  {
+    "id": 388,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Fasadsteget i mobil: 'ritningen till höger ändras direkt' stämmer inte (ritni...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max beslutar"
+  },
+  {
+    "id": 389,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Kommunprofiler",
+    "prio": 2,
+    "titel": "Pilotstart med två firmor (Täby, Norrtälje)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "kraver Max"
+  },
+  {
+    "id": 390,
+    "klass": "VANTAR_MAX",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Sök på adress",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": "Max godkanner"
+  },
+  {
+    "id": 391,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 1,
+    "titel": "Nytt flöde: kunden gör allt själv",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 392,
+    "klass": "KLAR",
+    "byggsten": "Server/drift",
+    "prio": 3,
+    "titel": "Väggvarningen (163, klar ej deployad) kräver avstånd till brännbart material...",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 393,
+    "klass": "IDE",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Sök på adress (önskemål av Max 2026-10-12)",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 395,
+    "klass": "AKTIV",
+    "byggsten": "Kommunprofiler",
+    "prio": 1,
+    "titel": "Guiden rättas efter kartläggningen 2026-10-15 (output/spec/kartlaggning_*_202...",
+    "bevis": "",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  }
+]

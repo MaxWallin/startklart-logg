@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "rubrik": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "Planritning (vid nyinstallation)",
+      "rubrik": "Planritning (vid nyinstallation)",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning (vid nyinstallation)",
+      "rubrik": "Fasadritning (vid nyinstallation)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för vald kamin och vald rökkanal",
+      "rubrik": "Prestandadeklaration för vald kamin och vald rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "En beskrivning av eldstaden och rökkanalen som intygar att de är CE-märkta, samt visar verkningsgrad och utsläppsvärden. Detta kan du visa genom att bifoga en prestandadeklaration från tillverkaren av",
+      "rubrik": "En beskrivning av eldstaden och rökkanalen som intygar att de är CE-märkta, samt",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningens syfte är att visa byggnadens utseende och var skorstenen / rökkanalen är placerad. Om du ska installera en ny skorsten behöver du även måttsätta hur hög skorstenen är.",
+      "rubrik": "Fasadritningens syfte är att visa byggnadens utseende och var skorstenen / rökka",
+      "url": ""
+    },
+    {
+      "citat": "Planritningens syfte är att redovisa var eldstaden / braskaminen samt rökkanalen placeras i ditt hus. Om rökkanalen går igenom flera våningsplan i ditt hus ska du redovisa planritningar för alla de vå",
+      "rubrik": "Planritningens syfte är att redovisa var eldstaden / braskaminen samt rökkanalen",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.morbylanga.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "0840",
+  "metod": "startsida",
+  "namn": "Mörbylånga",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "morbylanga",
+  "webb": "https://www.morbylanga.se/",
+  "webb_titel": "Startsida - Mörbylånga kommun"
+}

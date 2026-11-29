@@ -1,0 +1,1 @@
+Fortsätt session 501e där den slutade: läs output/spec/501e_fasadritning_standardskala.md och output/korningar/501e/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

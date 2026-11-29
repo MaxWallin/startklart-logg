@@ -1,0 +1,269 @@
+diff --git a/startklart/routes/eldstad.py b/startklart/routes/eldstad.py
+index 622dfd3..d24fc17 100644
+--- a/startklart/routes/eldstad.py
++++ b/startklart/routes/eldstad.py
+@@ -1728,6 +1728,13 @@ def api_fasad_forhandsvisning(
+     except ValueError as _e:
+         raise HTTPException(400, 'fasadritning: %s' % str(_e))
+     import base64 as _b64
++    from startklart.rules.fasad_text import bygg_fasad_texter as _fasad_texter
++    _texter = _fasad_texter(
++        rokkanal_typ,
++        meta.get('nvi_min_over_taktackning_m'),
++        meta.get('nvi_fall'),
++        meta.get('skorsten_topp_m'),
++        meta.get('nockhojd_m'))
+     return {
+         'png_base64': _b64.b64encode(png_bytes).decode('ascii'),
+         'meta': {
+@@ -1763,5 +1770,10 @@ def api_fasad_forhandsvisning(
+             'avstand_cc_nock_m': meta.get('avstand_cc_nock_m'),
+             'befintlig_hojd_over_tak_m': meta.get('befintlig_hojd_over_tak_m'),
+             'nvi_krav_over_tak_m': meta.get('nvi_krav_over_tak_m'),
++            'bfs_skorsten_rad': _texter['bfs_skorsten_rad'],
++            'bfs_varning_ny': _texter['bfs_varning_ny'],
++            'bfs_krav_befintlig': _texter['bfs_krav_befintlig'],
++            'bfs_varning_befintlig': _texter['bfs_varning_befintlig'],
++            'mynning_rad': _texter['mynning_rad'],
+         },
+     }
+diff --git a/static/index.html b/static/index.html
+index eb87ed3..8870170 100644
+--- a/static/index.html
++++ b/static/index.html
+@@ -6,7 +6,7 @@
+ <title>StartKlart</title>
+ <link rel='stylesheet' href='/static/vendor/leaflet/1.9.4/leaflet.css'/>
+ <script src='/static/vendor/leaflet/1.9.4/leaflet.js'></script>
+-<link rel='stylesheet' href='css/main.css?v=20261127h'>
++<link rel='stylesheet' href='css/main.css?v=20261127i'>
+ </head>
+ <body>
+ 
+@@ -1408,16 +1408,16 @@
+   </div>
+ </div>
+ 
+-<script src='js/pilot.js?v=20261127h'></script>
+-<script src='js/ui.js?v=20261127h'></script>
+-<script src='js/api.js?v=20261127h'></script>
+-<script src='js/map.js?v=20261127h'></script>
+-<script src='js/kommuner.js?v=20261127h'></script>
+-<script src='js/wizard.js?v=20261127h'></script>
+-<script src='js/attefall.js?v=20261127h'></script>
+-<script src='js/eldstad.js?v=20261127h'></script>
+-<script src='js/byggval.js?v=20261127h'></script>
+-<script src='js/rivning.js?v=20261127h'></script>
+-<script src='js/solceller.js?v=20261127h'></script>
++<script src='js/pilot.js?v=20261127i'></script>
++<script src='js/ui.js?v=20261127i'></script>
++<script src='js/api.js?v=20261127i'></script>
++<script src='js/map.js?v=20261127i'></script>
++<script src='js/kommuner.js?v=20261127i'></script>
++<script src='js/wizard.js?v=20261127i'></script>
++<script src='js/attefall.js?v=20261127i'></script>
++<script src='js/eldstad.js?v=20261127i'></script>
++<script src='js/byggval.js?v=20261127i'></script>
++<script src='js/rivning.js?v=20261127i'></script>
++<script src='js/solceller.js?v=20261127i'></script>
+ </body>
+ </html>
+diff --git a/static/js/eldstad.js b/static/js/eldstad.js
+index 77cb96f..aeb2f4f 100644
+--- a/static/js/eldstad.js
++++ b/static/js/eldstad.js
+@@ -2773,17 +2773,17 @@ function eldFasadStegNext() {
+ var _eldFasadJust = { vagghojd: false, taklutning: false, nockhojd: false, skorsten: false, skorstenbredd: false };
+ var _eldFasadGenomforing = null;
+ var _eldFasadNvi = null;
++var _eldFasadTexter = null;
+ 
+ function _eldFasadVisaSkorstenVarning() {
+   var w = document.getElementById('eld-skorsten-varning');
+   var mv = document.getElementById('eld-skorsten-motivering');
+   var mr = document.getElementById('eld-skorsten-monterings-rad');
+   if (!w) return;
++  var varningTxt = _eldFasadTexter ? _eldFasadTexter.bfs_varning_ny : null;
+   if (_eldFasadJust && _eldFasadJust.skorsten && _eldFasadNvi &&
+-      typeof _eldFasadNvi.uppfyllt === 'boolean' && _eldFasadNvi.uppfyllt === false &&
+-      typeof _eldFasadNvi.hojd === 'number') {
+-    var hT = _eldFmtKomma(_eldFasadNvi.hojd, 1);
+-    w.textContent = 'Under kravet (BFS 2024:7 4 kap. 16 \u00a7): minst ' + hT + ' m \u00f6ver takt\u00e4ckningen enligt tillverkarnas anvisningar.';
++      _eldFasadNvi.uppfyllt === false && varningTxt) {
++    w.textContent = varningTxt;
+     w.style.display = '';
+     if (mv) {
+       if (_eldFasadNvi.motivering) {
+@@ -2799,12 +2799,9 @@ function _eldFasadVisaSkorstenVarning() {
+   }
+   if (mr) {
+     var rkv = _eldRokkanalVald();
+-    var nyUnderNock = (rkv !== 'befintlig' && _eldFasadNvi
+-        && typeof _eldFasadNvi.topp === 'number'
+-        && typeof _eldFasadNvi.nock === 'number'
+-        && _eldFasadNvi.topp < _eldFasadNvi.nock);
+-    if (nyUnderNock) {
+-      mr.textContent = 'Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska n\u00e5 \u00f6ver nock. Kontrollera monteringsanvisningen f\u00f6r den skorsten du monterar.';
++    var mynningTxt = _eldFasadTexter ? _eldFasadTexter.mynning_rad : null;
++    if (rkv !== 'befintlig' && mynningTxt) {
++      mr.textContent = mynningTxt;
+       mr.style.display = '';
+     } else {
+       mr.style.display = 'none';
+@@ -2843,6 +2840,7 @@ function eldFasadStegOppnas() {
+ function _eldFasadNollstallRader() {
+   _eldFasadJust = { vagghojd: false, taklutning: false, nockhojd: false, skorsten: false, skorstenbredd: false };
+   _eldFasadNvi = null;
++  _eldFasadTexter = null;
+   _eldFasadGenomforing = null;
+   var sw = document.getElementById('eld-skorsten-varning');
+   if (sw) sw.style.display = 'none';
+@@ -2967,27 +2965,14 @@ function _eldFasadVisaBefintligFalt() {
+     if (skLnk) skLnk.style.display = 'none';
+     if (apW) apW.style.display = 'none';
+     if (beW) beW.style.display = '';
+-    if (beKrav && _eldFasadNvi && typeof _eldFasadNvi.hojd === 'number'
+-        && _eldFasadNvi.fall) {
+-      var h = _eldFmtKomma(_eldFasadNvi.hojd, 1);
+-      beKrav.textContent = 'Krav (BFS 2024:7 4 kap. 16 \u00a7): minst ' + h
+-        + ' m \u00f6ver takt\u00e4ckningen (fall ' + _eldFasadNvi.fall
+-        + ' enligt tillverkarnas anvisningar).';
+-    } else if (beKrav) {
+-      beKrav.textContent = '';
+-    }
++    var kravTxt = _eldFasadTexter ? _eldFasadTexter.bfs_krav_befintlig : null;
++    if (beKrav) beKrav.textContent = kravTxt || '';
+     if (beWarn) {
+       var beMot = document.getElementById('eld-befintlig-motivering');
+       var har = bhEl && bhEl.value && !isNaN(parseFloat(String(bhEl.value).replace(',', '.')));
+-      if (har && _eldFasadNvi
+-          && typeof _eldFasadNvi.uppfyllt === 'boolean'
+-          && _eldFasadNvi.uppfyllt === false
+-          && typeof _eldFasadNvi.hojd === 'number') {
+-        var hT = _eldFmtKomma(_eldFasadNvi.hojd, 1);
+-        beWarn.textContent = 'Skorstenen uppfyller inte kravet '
+-          + '(BFS 2024:7 4 kap. 16 \u00a7, minst '
+-          + hT + ' m \u00f6ver takt\u00e4ckningen). Fr\u00e5ga kommunen '
+-          + 'om den godtar befintlig skorsten eller om den m\u00e5ste h\u00f6jas.';
++      var beWarnTxt = _eldFasadTexter ? _eldFasadTexter.bfs_varning_befintlig : null;
++      if (har && _eldFasadNvi && _eldFasadNvi.uppfyllt === false && beWarnTxt) {
++        beWarn.textContent = beWarnTxt;
+         beWarn.style.display = '';
+         if (beMot) {
+           if (_eldFasadNvi.motivering) {
+@@ -3031,11 +3016,9 @@ function _eldFasadUppdateraRadtexter() {
+   }
+   var skRad = document.getElementById('eld-skorsten-rad');
+   if (skRad) {
+-    if (_eldFasadNvi && typeof _eldFasadNvi.hojd === 'number' && _eldFasadNvi.fall) {
+-      var hT = _eldFmtKomma(_eldFasadNvi.hojd, 1);
+-      skRad.textContent = 'Skorstenens h\u00f6jd \u00f6ver taket ber\u00e4knas enligt '
+-        + 'BFS 2024:7 4 kap. 16 \u00a7: ' + hT + ' m \u00f6ver takt\u00e4ckningen (fall '
+-        + _eldFasadNvi.fall + ' enligt tillverkarnas anvisningar).';
++    var skTxt = _eldFasadTexter ? _eldFasadTexter.bfs_skorsten_rad : null;
++    if (skTxt) {
++      skRad.textContent = skTxt;
+     } else {
+       skRad.textContent = 'Ber\u00e4knas n\u00e4r eldstaden \u00e4r placerad.';
+     }
+@@ -3185,6 +3168,13 @@ function eldFasadForhandsvisa() {
+             motivering: (typeof d.meta.motivering === 'string') ? d.meta.motivering : null
+           };
+         }
++        _eldFasadTexter = {
++          bfs_skorsten_rad: (typeof d.meta.bfs_skorsten_rad === 'string') ? d.meta.bfs_skorsten_rad : null,
++          bfs_varning_ny: (typeof d.meta.bfs_varning_ny === 'string') ? d.meta.bfs_varning_ny : null,
++          bfs_krav_befintlig: (typeof d.meta.bfs_krav_befintlig === 'string') ? d.meta.bfs_krav_befintlig : null,
++          bfs_varning_befintlig: (typeof d.meta.bfs_varning_befintlig === 'string') ? d.meta.bfs_varning_befintlig : null,
++          mynning_rad: (typeof d.meta.mynning_rad === 'string') ? d.meta.mynning_rad : null
++        };
+         _eldFasadGenomforing = {
+           a_punkt_m: (typeof d.meta.a_punkt_m === 'number') ? d.meta.a_punkt_m : 0,
+           orsak: d.meta.genomforing_orsak || null,
+diff --git a/tests/test_befintlig_skorsten_424.py b/tests/test_befintlig_skorsten_424.py
+index 7ee6a68..992027c 100644
+--- a/tests/test_befintlig_skorsten_424.py
++++ b/tests/test_befintlig_skorsten_424.py
+@@ -220,16 +220,19 @@ def test_10_stavning_med_aao():
+     assert 'Skorstenens h\u00f6jd \u00f6ver taket vid skorstenen' in h
+     assert 'M\u00e4t lodr\u00e4tt fr\u00e5n takytan' in h
+ 
+-    # Varningstext i JS
++    # Session 666: varningen byggs pa servern (bfs_varning_befintlig),
++    # JS laser falt fran meta och visar den.
++    from startklart.rules.fasad_text import bygg_fasad_texter
++    _t = bygg_fasad_texter('befintlig', 1.0, 1, 3.0, 4.0)
++    varning = _t['bfs_varning_befintlig']
++    assert varning and 'Skorstenen uppfyller inte kravet' in varning
++    assert '(BFS 2024:7 4 kap. 16 \u00a7, minst' in varning
++    assert 'Fr\u00e5ga kommunen' in varning
++    assert 'eller om den m\u00e5ste h\u00f6jas' in varning
+     js_path = os.path.join(os.path.dirname(__file__), '..', 'static', 'js',
+                             'eldstad.js')
+-    import codecs as _codecs
+     src = open(js_path, encoding='utf-8').read()
+-    norm = _codecs.decode(src, 'raw_unicode_escape')
+-    assert 'Skorstenen uppfyller inte kravet' in norm
+-    assert '(BFS 2024:7 4 kap. 16 \u00a7, minst' in norm
+-    assert 'Fr\u00e5ga kommunen' in norm
+-    assert 'eller om den m\u00e5ste h\u00f6jas' in norm
++    assert 'bfs_varning_befintlig' in src
+ 
+ 
+ _URL = 'http://localhost:8000'
+diff --git a/tests/test_fasad_nvi3000_408.py b/tests/test_fasad_nvi3000_408.py
+index 964654b..19a4769 100644
+--- a/tests/test_fasad_nvi3000_408.py
++++ b/tests/test_fasad_nvi3000_408.py
+@@ -156,14 +156,28 @@ def test_js_sander_inte_skorsten_utan_justera():
+ 
+ 
+ def test_js_laser_nvi_fall_fran_meta():
++    # Session 666: BFS-strangen byggs pa servern. JS laser bfs_skorsten_rad
++    # och expornerar ingen regelstrang sjalv.
+     s = open(_JS, encoding='utf-8').read()
+     assert 'nvi_fall' in s
+-    assert 'BFS 2024:7' in s
++    assert 'bfs_skorsten_rad' in s
++    assert 'BFS 2024:7' not in s
+ 
+ 
+-def test_js_varning_under_krav():
+-    s = open(_JS, encoding='utf-8').read()
+-    assert 'Under kravet (BFS 2024:7' in s
++def test_servern_bygger_under_krav_strang():
++    # Session 666: varningen 'Under kravet (BFS 2024:7...' kommer fran routen.
++    c = TestClient(app)
++    r = c.post('/api/eldstad/fasad_forhandsvisning', data={
++        'kommun_kod': '0160', 'beteckning': 'LAHALL 12:9',
++        'rokkanal_typ': 'invandig',
++        'polygon_json': json.dumps(_polygon_lahall()),
++        'placement_x': '6.2', 'placement_y': '4.17',
++        'takform': 'sadeltak', 'vagghojd_m': '2,75',
++        'nockhojd_m': '4,92',
++    })
++    assert r.status_code == 200, r.text
++    m = r.json()['meta']
++    assert m.get('bfs_varning_ny', '').startswith('Under kravet (BFS 2024:7')
+ 
+ 
+ def test_bas_dict_saknar_skorsten_over_nock_m():
+diff --git a/tests/test_fasadvarning_varfor_589.py b/tests/test_fasadvarning_varfor_589.py
+index 74e7899..fae05fa 100644
+--- a/tests/test_fasadvarning_varfor_589.py
++++ b/tests/test_fasadvarning_varfor_589.py
+@@ -121,6 +121,14 @@ _INJ = ('() => {'
+         'd\u00e4rf\u00f6r m\u00e5ste mynningen n\u00e5 minst 1,8 m '
+         '\u00f6ver takt\u00e4ckningen (2,3 m horisontellt x tan 38) '
+         '(fall 2 enligt tillverkarnas anvisningar)." };'
++        ' _eldFasadTexter = {'
++        ' bfs_skorsten_rad: null,'
++        ' bfs_varning_ny: "Under kravet (BFS 2024:7 4 kap. 16 \u00a7): '
++        'minst 1,8 m \u00f6ver takt\u00e4ckningen enligt tillverkarnas '
++        'anvisningar.",'
++        ' bfs_krav_befintlig: null,'
++        ' bfs_varning_befintlig: null,'
++        ' mynning_rad: null };'
+         ' _eldFasadVisaSkorstenVarning();'
+         ' document.getElementById("eld-skorsten-varning")'
+         '.scrollIntoView();'

@@ -1,0 +1,1 @@
+Fortsätt session 209 där du slutade. Läs om /Users/max/StartKlart/output/spec/209_vikter_in_i_registret.md och logs/k.log, kör inget som redan är klart (skrivningen under IX görs bara en gång; kontrollera med SELECT om den redan är gjord), och rapportera under IV, IW, IX, IY.

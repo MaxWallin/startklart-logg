@@ -1,0 +1,107 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.kristianstad.se/download/18.372da8391945626d65e50300/1737043120006/Bygglov-%20Exempel%20riskbed%C3%B6mning%20Eldstad%20250116.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.kristianstad.se/download/18.372da8391945626d65e50301/1737043120039/Bygglov-%20Exempel%20kontrollplan%20Eldstad%20250116.pdf"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.kristianstad.se/images/18.33a459461a1302ce537215/1791810535083/Mysig%20braskamin%20med%20sprakande%20eld.webp"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Prestandadeklaration/Redovisning CE-märkning",
+      "rubrik": "Prestandadeklaration/Redovisning CE-märkning",
+      "url": ""
+    },
+    {
+      "citat": "Redovisning behöver göras för eldstadens koldioxidutsläpp, verkningsgrad samt att den är CE-märkt. Detta framgår i produktens prestandadeklarationen. Dokumentet tillhandahålls av produkttillverkaren.",
+      "rubrik": "Redovisning behöver göras för eldstadens koldioxidutsläpp, verkningsgrad samt at",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar",
+      "rubrik": "Fasadritningar",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar behövs bara om byggnaden inte sedan tidigare har en skorsten/rökkanal.",
+      "rubrik": "Fasadritningar behövs bara om byggnaden inte sedan tidigare har en skorsten/rökk",
+      "url": ""
+    },
+    {
+      "citat": "Om ny skorsten installeras, skickas en fasadritning in. Lämplig skala 1:100. En fasadritning beskriver hur byggnaden ser ut utvändigt, sett framifrån.",
+      "rubrik": "Om ny skorsten installeras, skickas en fasadritning in. Lämplig skala 1:100. En ",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på riskbedömning och kontrollplan är endast i sällsynta fall aktuella för bostäder. För installation i andra lokaler, till exempel restauranger, storkök och liknande, är handlingarna oftast et",
+      "rubrik": "Förslag på riskbedömning och kontrollplan är endast i sällsynta fall aktuella fö",
+      "url": ""
+    },
+    {
+      "citat": "Att välja kontrollpunkter till sin &quot;kontrollplan enligt PBL&quot; förutsätter att man i förväg försöker ta reda på vilka de kritiska momenten för projektet är via en riskbedömning. Åtgärderna för",
+      "rubrik": "Att välja kontrollpunkter till sin &quot;kontrollplan enligt PBL&quot; förutsätt",
+      "url": ""
+    },
+    {
+      "citat": "Guide för kontrollplan och riskbedömning pdf, 323.7 kB. (pdf, 323.7 kB)",
+      "rubrik": "Guide för kontrollplan och riskbedömning",
+      "url": "https://www.kristianstad.se/download/18.66a3e57418b848d8a59559b1/1699018177164/Bygglov-%20Guide%20f%C3%B6r%20riskbed%C3%B6mning%20och%20kontrollplan%20231103.pdf"
+    },
+    {
+      "citat": "Läs mer om kontrollplan och riskbedömning här",
+      "rubrik": "Läs mer om",
+      "url": "https://www.kristianstad.se/byggaboochmiljo/bygganyttandraellerriva/bygglovsguiden/kontrollplanochriskbedomning.5926.html"
+    },
+    {
+      "citat": "Förslag till kontrollplan",
+      "rubrik": "Förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplanen är en typ av lista med kontrollpunkter för projektet när det sedan är dags att bygga. Den är till för att säkerställa att bygget blir korrekt utfört och att det kommer att hålla över ti",
+      "rubrik": "Kontrollplanen är en typ av lista med kontrollpunkter för projektet när det seda",
+      "url": ""
+    },
+    {
+      "citat": "Exempel: Ifylld kontrollplan för eldstad pdf, 270.9 kB. (pdf, 270.9 kB)",
+      "rubrik": "Exempel: Ifylld kontrollplan för eldstad",
+      "url": "https://www.kristianstad.se/download/18.372da8391945626d65e50301/1737043120039/Bygglov-%20Exempel%20kontrollplan%20Eldstad%20250116.pdf"
+    },
+    {
+      "citat": "Att ladda ner: Exempelmall för kontrollplan pdf, 130.3 kB. (pdf, 130.3 kB)",
+      "rubrik": "Att ladda ner: Exempelmall för kontrollplan",
+      "url": "https://www.kristianstad.se/download/18.66a3e57418b848d8a59559ad/1699017973759/Bygglov-%20Kontrollplan%20exempelmall%20att%20ladda%20ner%20231103.pdf"
+    },
+    {
+      "citat": "Ifyllningsbar mall för kontrollplan pdf, 240.1 kB. (pdf, 240.1 kB)",
+      "rubrik": "Ifyllningsbar mall för kontrollplan",
+      "url": "https://www.kristianstad.se/download/18.372da8391945626d65e502dc/1737043036157/Bygglov-%20Ifyllbar%20mall%20f%C3%B6r%20Kontrollplan%20250116.pdf"
+    },
+    {
+      "citat": "Verifierad/ifylld kontrollplan",
+      "rubrik": "Verifierad/ifylld kontrollplan",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.kristianstad.se/byggaboochmiljo/bygganyttandraellerriva/bygglovsguiden/eldstadochrokkanal.5914.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1290",
+  "metod": "sitemap",
+  "namn": "Kristianstad",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "kristianstad",
+  "webb": "https://www.kristianstad.se/",
+  "webb_titel": "Kristianstads kommun"
+}

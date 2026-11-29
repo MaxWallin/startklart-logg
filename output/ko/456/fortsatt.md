@@ -1,0 +1,1 @@
+Fortsätt session 456 där den slutade: läs output/spec/456_femton_fallna_tester.md och output/korningar/456/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,74 @@
+{
+  "koder": [
+    "0115",
+    "0117",
+    "0123",
+    "0160",
+    "0162",
+    "0163",
+    "0186",
+    "0188",
+    "2321",
+    "2380",
+    "2580"
+  ],
+  "kommunkrav_nycklar": {
+    "0115": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "0117": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "0123": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "0160": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "0162": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "0163": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "0186": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "0188": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "2321": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "2380": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "2580": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ]
+  },
+  "saknade_zip_i_633e": [],
+  "zip_fillistor_lika": true
+}

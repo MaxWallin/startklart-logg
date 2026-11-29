@@ -1,0 +1,82 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslag",
+      "url": "https://www.vallentuna.se/bygga-bo-och-miljo/bygglov-och-anmalan/anslag-bygglov/bygglov/2026-10-26-ansokan-om-bygglov-for-nybyggnad-av-enbostadshus-bya-bta-120-193-kvm-och-installation-av-eldstad-samt-komplementbyggnad-bya-bta-49-49-kvm"
+    },
+    {
+      "skal": "vag:anslag",
+      "url": "https://www.vallentuna.se/bygga-bo-och-miljo/bygglov-och-anmalan/anslag-bygglov/bygglov/2026-10-26-ansokan-om-bygglov-for-nybyggnad-av-fritidshus-bya-bta-167-149-kvm-och-installation-av-eldstad-samt-rivning-av-befintligt-fritidshus"
+    },
+    {
+      "skal": "vag:anslag",
+      "url": "https://www.vallentuna.se/bygga-bo-och-miljo/bygglov-och-anmalan/anslag-bygglov/bygglov/2026-11-18-ansokan-om-bygglov-for-nybyggnad-av-enbostadshus-bya-bta-81-81-kvm-och-installation-av-eldstad-samt-nybyggnad-av-komplementbyggnad-bya-bta-62-62-kvm"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Innan installationen får påbörjas måste du ha fått ett startbesked. Innan du börjar elda måste du ha fått ett slutbesked. Du får ett slutbesked när du har lämnat in en ifylld kontrollplan och ett sota",
+      "rubrik": "Innan installationen får påbörjas måste du ha fått ett startbesked. Innan du bör",
+      "url": ""
+    },
+    {
+      "citat": "Bygglov krävs när en ny skorsten ska placeras på fasaden eller då en befintlig utanpåliggande skorsten ska ändras.",
+      "rubrik": "Bygglov krävs när en ny skorsten ska placeras på fasaden eller då en befintlig u",
+      "url": ""
+    },
+    {
+      "citat": "Tomtkarta eller situationsplan i skala 1:500.",
+      "rubrik": "Tomtkarta eller situationsplan i skala 1:500.",
+      "url": ""
+    },
+    {
+      "citat": "Planritningar i skala 1:100. På planritningarna ska eldstadens placering redovisas.",
+      "rubrik": "Planritningar i skala 1:100. På planritningarna ska eldstadens placering redovis",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning i skala 1:100. Rita in skorstenen/rökrör placering.",
+      "rubrik": "Fasadritning i skala 1:100. Rita in skorstenen/rökrör placering.",
+      "url": ""
+    },
+    {
+      "citat": "Produktinformation (Prestandadeklaration): Eldstad.",
+      "rubrik": "Produktinformation (Prestandadeklaration): Eldstad.",
+      "url": ""
+    },
+    {
+      "citat": "Produktinformation (Prestandadeklaration): Skorsten.",
+      "rubrik": "Produktinformation (Prestandadeklaration): Skorsten.",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan.",
+      "rubrik": "Kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "Norrpil ska finnas på situationsplanen.",
+      "rubrik": "Norrpil ska finnas på situationsplanen.",
+      "url": ""
+    },
+    {
+      "citat": "Planritningar ska vara möblerade så att tillgängligheten kan granskas.",
+      "rubrik": "Planritningar ska vara möblerade så att tillgängligheten kan granskas.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.vallentuna.se/bygga-bo-och-miljo/bygglov-och-anmalan/behover-jag-bygglov/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0115",
+  "metod": "sitemap",
+  "namn": "Vallentuna",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "vallentuna",
+  "webb": "https://www.vallentuna.se/",
+  "webb_titel": "Vallentuna kommun"
+}

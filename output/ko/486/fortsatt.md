@@ -1,0 +1,1 @@
+Fortsätt session 486 där den slutade: läs output/spec/486_nvi_register_utredning.md och output/korningar/486/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

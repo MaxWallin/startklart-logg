@@ -1,0 +1,1 @@
+Fortsätt session 337 där den slutade: läs output/spec/337_luckans_riktning_text.md och output/korningar/337/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

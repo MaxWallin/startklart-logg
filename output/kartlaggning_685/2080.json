@@ -1,0 +1,56 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.falun.se/images/18.6e442ca916cb2eea3c334109/1566809895480/eldstad.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Beställ betyg och intyg",
+      "rubrik": "Beställ betyg och intyg",
+      "url": "https://www.falun.se/utbildning--barnomsorg/bestall-betyg-och-intyg.html"
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.falun.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/fasadandring.html"
+    },
+    {
+      "citat": "I vissa fall, om skorstenen tydligt påverkar byggnadens utseende, kan det även behövas ett bygglov för fasadändring. Det gäller främst om skorstenen placeras nära takfoten eller dras utanpå en fasad.",
+      "rubrik": "I vissa fall, om skorstenen tydligt påverkar byggnadens utseende, kan det även b",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar eldstadens placering",
+      "rubrik": "Planritning som visar eldstadens placering",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning med skorsten (om du ska installera ny skorsten)",
+      "rubrik": "Fasadritning med skorsten (om du ska installera ny skorsten)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration över eldstaden och rökkanalen",
+      "rubrik": "Prestandadeklaration över eldstaden och rökkanalen",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.falun.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/eldstad.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2080",
+  "metod": "sitemap",
+  "namn": "Falun",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "falun",
+  "webb": "https://www.falun.se/",
+  "webb_titel": "Startsida - Falu kommun"
+}

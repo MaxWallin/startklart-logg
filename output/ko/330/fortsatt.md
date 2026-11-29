@@ -1,0 +1,1 @@
+Fortsätt session 330 där den slutade: läs output/spec/330_fasad_takbelaggning_placering.md och output/korningar/330/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

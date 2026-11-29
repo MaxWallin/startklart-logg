@@ -1,0 +1,17 @@
+# 606 — Produktblad Jotul: hitta och skorda Jotuls produktblad/datablad (eldstader). Inget mot Neon. Ingen deploy.
+
+Dagsession 2026-11-23. Max: 'hamta Jotul och darefter deploy'. 594 (49e740e) hittade att Jotuls produktblad ligger pa documents.jotulgroup.com men bara lankas fran JS-renderade produktsidor (Next.js); katalog.py fangar via sitemap bara DoP. GREN dag/606 fran main 49e740e. INGET committas eller pushas pa main, ingen merge (deploy 604 kors efter denna och kraver main = 49e740e). Sist: git checkout main (ren). Ingen deploy, inga mejl, inget mot produktionen eller VPS. MOT NEON INGENTING. data/regler, docs/regler, data/byggr och startklart/data/kommuner rors inte. Natverk: bara GET mot jotul.com/jotul.se, documents.jotulgroup.com och deras sitemap (robots.txt, minst 1 s mellan anrop, katalog.py:s User-Agent). Headless Playwright-chromium far anvandas for att lasa renderade produktsidor (bara lasning, inga formular).
+
+## ATC — Gren och kallor
+1. git status ren, git branch --show-current = main, HEAD = 49e740e. git checkout -b dag/606. Las katalog.py (_KALLOR Jotul, hamta_produktblad), scripts/skorda_produktinfo.py och data/produkt_modeller_lokal.json (Jotul-modeller).
+2. Hitta Jotuls dokumentmonster: sitemap + 3 renderade produktsidor. Klassa PDF-lankarna (produktblad/datablad/'Product sheet'/'Teknisk data', monteringsanvisning, bruksanvisning, DoP, ovrigt) pa lanktext/filnamn; monstret '/documents/<nr>/<nn>_<modell>_SE.pdf' som inte borjar med DO ar kandidat. Redovisa URL-monster, antal per klass, 1 exempel-URL per klass. Svenska (SE) forst, annars engelska (EN), annars STOPP for den modellen.
+
+## ATD — Skorda och matcha
+1. Lagg till Jotul-kalla i hamta_produktblad (doktyp produktblad; monteringsanvisningar ocksa om de syns pa samma sidor). Rendering med Playwright far ligga i en egen hjalpfunktion; utan Playwright ska katalog.py fungera som fore.
+2. FORE skordningen: kopiera output/produktinfo/manifest.json till output/korningar/606/manifest_fore.json. skorda_produktinfo far INTE skriva over manifestet: nya poster laggs till, befintliga (Contura/Schiedel) ligger kvar - kontrollera antal poster fore/efter (efter >= fore). Ratta skriptet om det skriver over.
+3. Skorda bara Jotul. Ladda inte ner filer med samma sha256 som redan finns. Tak: 150 filer och 200 MB; nas taket: STOPP for resten, redovisa.
+4. Matcha mot data/produkt_modeller_lokal.json (Jotul) pa normaliserat modellnamn. Redovisa matchningsgrad och 8 stickprov (fil -> modell, ratt/fel efter att ha last forsta sidan). Modeller som saknas i listan: redovisa, lagg inte till pa gissning.
+5. Tester tests/test_jotul_produktblad_606.py (mockat natverk, ingen Playwright): klassning pa 6 lanktexter/filnamn (produktblad, DoP, bruksanvisning), manifestet skrivs inte over (2 poster fore + 1 ny = 3), matchning pa 4 filnamn.
+
+## ATE — Avslut
+output/produktinfo/ committas inte; manifest.json kopieras till output/korningar/606/manifest.json. Kor tests/test_katalog.py, tests/test_skorda_produktinfo_592.py, tests/test_produktblad_kallor_594.py och den nya filen. Commit 'Jotul produktblad (606)' pa dag/606 + git push -u origin dag/606. granska.py --session 606 --bas 49e740e. git checkout main (ren, HEAD 49e740e). Rapport output/korningar/606/rapport.md: ATC-ATD, tabell (modell / produktblad / monteringsanvisning / sprak), stickprov, manifest fore/efter, forslag sist. Sist: HEAD dag/606, origin/dag/606, HEAD main, origin/main, git branch --show-current (main), git status, raden 'SAMLAT: OK' eller 'SAMLAT: STOPP'.

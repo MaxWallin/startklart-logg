@@ -1,0 +1,30 @@
+{
+  "pil": [
+    "0,0 m",
+    "0,0 m"
+  ],
+  "innerv": [],
+  "placement": {
+    "x": 1.2602538499106375,
+    "y": 11.71082801754282
+  },
+  "ex_canvas_px": [
+    280,
+    200
+  ],
+  "cv_rect": {
+    "x": 0,
+    "y": 282.359375,
+    "w": 390,
+    "h": 278.5625,
+    "cvW": 560,
+    "cvH": 400
+  },
+  "fl_rect": {
+    "x": 183,
+    "y": 409.640625,
+    "w": 24,
+    "h": 24
+  },
+  "naravagg": "✓Yttervägg inom 1 m: bakom 5 cm; höger 4 cmMätt på ritningen"
+}

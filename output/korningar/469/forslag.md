@@ -1,0 +1,3 @@
+Reservvagen (Komplementbyggnad/Ovrig byggnad) aktiveras i 0115 och 0117 pa provexemplen. Om detta visar sig ovanligt i produktion (de flesta bygganmaler skickas av bostadsbyggnadens agare), skulle en varning i UI "Byggnaden du valt ar inte en bostadsbyggnad — stamma det?" kunna hjalpa, men det laggs utanfor 469.
+JS- och Python-mappningen `bostad;sm*/fritidshus/flerbostadshus/flerfamilj` dubbelras. Nasta pass kan flytta till en gemensam konfig (JSON) om produkten skal lagga till fler mappningar. Nu racker spegel-logiken.
+`tilluft_resultat.png` visar steg 2 (placement kravs for resultatsida). Om riktig resultat-bild behovs: skripta en hard-codad placement_x/_y i `scripts/bilder_469.py` nar canvas ar renderat — inte nodvandigt for session 469.

@@ -1,0 +1,34 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.danderyd.se/bygga-bo-och-miljo/energi/eldning_och_sotning/kaminer-och-eldstader/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Checklista f&#246;r eldstad/r&#246;kkanal Fasadritning - Redovisa alla fasader som p&aring;verkas av skorstenens placering. - Markera den nya skorstenen tydligt. - M&aring;tts&auml;tt skorstenens bred",
+      "rubrik": "F&ouml;rslag till kontrollplan",
+      "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/exempelritningar-och-kontrollplaner/"
+    },
+    {
+      "citat": "Exempelritningar &amp; kontrollplaner",
+      "rubrik": "Exempelritningar &amp; kontrollplaner",
+      "url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/exempelritningar-och-kontrollplaner/"
+    }
+  ],
+  "eldstad_url": "https://www.danderyd.se/bygga-bo-och-miljo/bygga-andra-riva/checklistor/checklista-eldstad-och-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0162",
+  "metod": "sitemap",
+  "namn": "Danderyd",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "danderyd",
+  "webb": "https://www.danderyd.se/",
+  "webb_titel": "Startsida – Danderyds kommun"
+}

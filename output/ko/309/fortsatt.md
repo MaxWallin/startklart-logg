@@ -1,0 +1,1 @@
+Fortsätt session 309 där den slutade: läs output/spec/309_chrome_quic_prov.md och output/korningar/309/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,6 @@
+Latent flakighet: `test_skorsten_nock_475` i fas B kors parallellt med `test_samtidighet_476` via xdist. Samtidighetstestet kor tva tunga genereringar + `/health`-polling var 0,1 s, vilket halkar `test_skorsten_nock_475`:s `/api/eldstad/fasad_forhandsvisning` bakom tidsgransen for `rad_text`-uppdateringen. Alternativ:
+Markera `test_samtidighet_476` eller `test_skorsten_nock_475` med `@pytest.mark.serial` + conftest-logik sa de inte kors samtidigt (teständring; inte denna session).
+Separera fas B i tva underfaser (-n 1 + -n 4) sa samtidighetstestet kors seriellt (inte "samma xdist-installning").
+Lagga ett maxWarmup+paus i `test_samtidighet_476` fore samtidighetsdelen.
+`scripts/svit.sh` stoppar nu servern efter fas B aven nar fas B hoppas over pa grund av tom `FAS_B_ARG` (server-start/stop sker bara om `FAS_B_ARG` har innehall). Rekommendation: lagg en eksplicit `scripts/server.sh stop` sist oavsett fas B-korning sa svit.sh alltid lamnar servern stoppad. Inte gjort i denna session (kraver koldre teständring eller ny designregel).
+Pilotflodet mot produktion kor `KUNDFLODE=1`; sviten standar i `KUNDFLODE=0` som montorsvy. Overvag att byta default i svit.sh till `KUNDFLODE=1` nar pilotbeslutet inte langre tacker montorsflodet — men da maste alla tester som tidigare antog montorsflodet sattas i en ny fas eller fa sitt eget patchstod.

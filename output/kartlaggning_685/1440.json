@@ -1,0 +1,104 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://ale.se/download/18.6748d818afe5e87c01869/1696590445910/Kontrollplan%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://ale.se/images/18.6748d818afe5e87c0188b/1696591171583/43389971-braskamin-med-eld-och-hoga-lagor.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://ale.se/images/18.6748d818afe5e87c01898/1696591246922/43389971-braskamin-med-eld-och-hoga-lagor.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://ale.se/images/18.6748d818afe5e87c01899/1696591256626/43389971-braskamin-med-eld-och-hoga-lagor.jpg"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://ale.se/images/18.6748d818afe5e87c01884/1698920280850/43389971-braskamin-med-eld-och-hoga-lagor.webp"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://ale.se/download/18.5429d2d118bfb355f915267/1701269624077/2.1%20-%20KP%20-%20Eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://ale.se/bygga-och-bo/bygga-nytt-andra-eller-riva/bygglovsguide/fasadandring.html"
+    },
+    {
+      "citat": "Riskbedömning, kontrollplan och kontrollansvarig",
+      "rubrik": "Riskbedömning, kontrollplan och kontrollansvarig",
+      "url": "https://ale.se/bygga-och-bo/bygga-nytt-andra-eller-riva/riskbedomning-kontrollplan-och-kontrollansvarig.html"
+    },
+    {
+      "citat": "AppRegistry.registerBootstrapData('12.5fc07afd188516723153030d','12.5fc07afd188516723153030d','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.5fc07afd188516723153030d',{\"portletName\":\"Under",
+      "rubrik": "AppRegistry.registerBootstrapData('12.5fc07afd188516723153030d','12.5fc07afd1885",
+      "url": ""
+    },
+    {
+      "citat": "Om skorstenen tydligt påverkar byggnadens utseende kan du även behöva söka ett bygglov för den. Det gäller främst om skorstenen dras utanpå en fasad.",
+      "rubrik": "Om skorstenen tydligt påverkar byggnadens utseende kan du även behöva söka ett b",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som redovisar eldstadens placering i byggnaden, i skala 1:100.",
+      "rubrik": "Planritning som redovisar eldstadens placering i byggnaden, i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som redovisar rökkanal och skorstenens höjd och placering, i skala 1:100.",
+      "rubrik": "Fasadritning som redovisar rökkanal och skorstenens höjd och placering, i skala ",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration som redovisar och uppfyller Boverkets byggregler för både eldstaden och rökkanalen (skorstenen). Prestandadeklaration kan du ofta få från leverantören.",
+      "rubrik": "Prestandadeklaration som redovisar och uppfyller Boverkets byggregler för både e",
+      "url": ""
+    },
+    {
+      "citat": "Ett förslag till kontrollplan.",
+      "rubrik": "Ett förslag till kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan är en plan för kontrollen av en bygg- eller rivningsåtgärd, ofta utformad som en slags checklista. I den ska bland annat anges vilka kontroller som ska göras, vad kontrollerna ska avse",
+      "rubrik": "kontrollplan",
+      "url": "https://ale.se/bygga-och-bo/bygga-nytt-andra-eller-riva/riskbedomning-kontrollplan-och-kontrollansvarig.html"
+    },
+    {
+      "citat": "När du har fått ett startbesked får du påbörja din installation. Kontakta gärna en sotare innan installationen påbörjas. När du är klar ska en sotare besikta din installation. Om det ser bra ut får du",
+      "rubrik": "eldning, sotning och brandskydd",
+      "url": "https://ale.se/bygga-och-bo/brandskydd-sotning.html"
+    },
+    {
+      "citat": "Vill du till exempel bygga en skorsten som sitter utanpå fasaden eller på annat sätt ändra ditt hus utseende så kan du även behöva ett bygglov för fasadändring.",
+      "rubrik": "Vill du till exempel bygga en skorsten som sitter utanpå fasaden eller på annat ",
+      "url": ""
+    },
+    {
+      "citat": "Söka bygglov för fasadändring",
+      "rubrik": "Söka bygglov för fasadändring",
+      "url": "https://ale.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/fasadandring.html"
+    }
+  ],
+  "eldstad_url": "https://ale.se/bygga-och-bo/bygga-nytt-andra-eller-riva/bygglovsguide/kaminer-och-eldstader.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1440",
+  "metod": "sitemap",
+  "namn": "Ale",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "ale",
+  "webb": "https://www.ale.se/",
+  "webb_titel": "Ale kommun"
+}

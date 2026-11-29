@@ -1,0 +1,1 @@
+Fortsätt session 391 där den slutade: läs output/spec/391_contura_stos_kartlaggning.md och output/korningar/391/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

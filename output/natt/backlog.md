@@ -1,0 +1,93 @@
+# Nattbacklog — StartKlart
+
+Sådant som kan vänta till nattkörningen. Fylls på under dagen av Claude i chatten. Nattchatten tar de översta punkterna som ryms före 05:00, och stryker dem när de är granskade och ihopslagna.
+Format: - [prio 1–3] rubrik — vad som ska göras — skäl — tillagd <datum>
+
+Regler för nattarbete: gren natt/<datum> (aldrig main), ingen deploy, inga mejl, inga ändrade flöden eller texter som Max ska se, kommunernas krav ändras inte, inga ändrade testförväntningar.
+
+Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): ca 370 rader -> 37. Allt aldre ligger i output/arkiv/backlog_klara.md (avsnitt Arkiverat 2026-11-25); klassning med bevis i output/backlog_634/klassning.json. Samma lista visas i StartKlart OS (fliken Backlog).
+
+## Aktiv
+- [1, Max + Claude, Kommunprofiler] (Max 2026-11-29) Inloggad kartlaggning: forst de 11 helt klara, sedan norra Sthlm + Uppsala (0191, 0139, 0184, 0183, 0114, 0187, 0380), sedan efter smahus/storlek, 0180 exkluderad — plan output/spec/plan_kartlaggning_inloggad.md; 694 forberedelse KOR; kvall med Max BankID — 2026-11-29
+- [1, Claude, Server och drift] (Max 2026-11-29 prio 1 i dag, 1c) A-matt hogst 6,0 m valideras pa servern — 687 KLAR f75f165, 689-rattning (mat fran oklampad placering) STOPP 689/690 av miljofel (live_server/Neon), 691 KOR; deploy separat med Max Godkanns — 2026-11-29
+- [1, Claude, deploy du, Formular] (Max 2026-11-29 Godkanns: de 120 niva 1-kandidaterna ur 685 far niva 1, ovriga 170 niva 0 med varning) Alla 290 i formularet — Max valjer varningstext; deploy med Godkanns — 2026-11-29
+- [1, Claude, deploy du, Kopieringsskydd] HOGST PRIO (Max 2026-11-26, bekraftat 11-27: samla deploy) Skydd del C2 (C1 klar 639d): regellogiken från webbläsaren till servern + minifierad kod — Det sista stora skyddssteget; ritmotorn och reglerna blir då osynliga för testare. — 2026-11-25 649 kartlaggning i kvall.
+  - 2026-11-27: Max Godkanns testandringar C2a + 647/648. 658 STOPP (21 fler tester) -> Max Godkanns 08:35 -> 647/648 KLAR 664 main d65af5a. C2a KLAR 663 main d74fe11 (svit 4501/0). C2a + 647/648 i PRODUKTION d65af5a (deploy 665b). C2a + C2c i PRODUKTION 73badda (deploy 669). C2a + C2b + C2c i PRODUKTION bec139b (deploy 672). Kvar (Max 2026-11-28: 1a hogst upp, C2f Godkanns, C2d/C2e utgar): C2f I PRODUKTION 08e81a3 (deploy 679). Kvar: minifiering (Max Godkanns 2026-11-28) minifiering I PRODUKTION 353c876 (deploy 682), larm. A-matt-servervalidering prio 2 (eget facit).
+- [1, Claude, natt, Skördare 290] (Max 2026-11-28 Godkanns: 0117 'fasadritning' raknas aven som sektionsritning i kalibrera.py skord_ord) Skördaren: rätt sida för Luleå och Sollentuna, bilagerubriker per kommun — Mål: 11 av 11 i kalibreringen innan vi kör alla 290. — 2026-11-25
+  - 640 natt 2026-11-26 (natt/2026-11-26, ej ihopslagen): 9/10 eldstadsspecifik, bilagetraff 69,4 %. Kvar: 0186 sektionsritning under h2 Fasadandring utanfor sektionen; 2380 ingen eldstadssida (guide-sidans h3 Eldstad och kamin har 1 handlingsord) - troskelval; sok_ostersund.py kan generaliseras till sok_<kommun>.py. — 2026-11-26
+  - 653 natt 2026-11-27 (ihopslagen 656, main 3b1769e): sok_kommun.py klar; komplettering ur sidan; bilagetraff fortfarande 69,4 % - saknade bilagor finns inte pa sidorna. Kvar (forslag): PDF-filnamn som bilageindikation (0123 Kontrollplan_installation_eldstad.pdf), 2380 kandidat via sok_kommun.py, malet 70 % kan behova omprovas. — 2026-11-27
+  - 673 natt 2026-11-28 (ihopslagen 675, main 4f4bf8c): PDF-filnamn som indikation + 2380 BAST/CITAT. Fortfarande 69,4 %. Kvar (forslag 673): PDF-lankar pa mellansidor (0123/0160), 0117 fasad- och sektionsritning (regelbeslut), 2380 folj 'Las mer har' en niva djupare, omprova malet 70 %. — 2026-11-28
+- [1, Claude natt + dig, Skördare 290] (KLAR 685 natt/2026-11-29: 290 skordade, 153 eldstadsspecifika, 120 niva 1-kandidater, 273 avvikelser i output/kartlaggning_685/rapport.md - Max granskar avvikelser) (Max 2026-11-28 Godkanns START: kor skordaren for alla 290 i natt, gren natt/<datum>, rapport med avvikelser till Max; mal 70 % ersatt av 'inget samre + avvikelser') Nivå 1 för alla 290: skördaren läser kommunernas checklistor, du granskar bara avvikelser — Plan 290 steg 3. Det som snabbast ökar antalet kommuner. — 2026-11-25
+- [1, Claude, deploy du, Formulär] Alla 290 kommuner valbara i formuläret med nivåvarning — Plan 290 steg 4. Du väljer ordalydelsen i varningen. — 2026-11-25
+- [1, Claude, deploy du, Formulär] (BYA-text + Vald byggnad KLAR i produktion 665b) Ändringar från Kommentera sajten in i sajten — Godkända texter samlas och går ut med nästa deploy. — 2026-11-25
+- [1, Claude, deploy du, Kopieringsskydd] (KLAR 683, PRODUKTION a743ab7 (684); mottagare LARM_MEJL_TILL i mejl.env; otestat mot riktig leverans) Larm till dig vid onormal användning (många kommuner eller hög takt från en pilotkod) — Bygger på den nya spårloggen. — 2026-11-25
+- [2, Claude via chatten, Kopieringsskydd] Dolt id även i kundguiden — Filen får bara ändras från chatten enligt projektreglerna. — 2026-11-25
+- [2, Claude, Översikt] Användning per testare och vecka i StartKlart OS — Kommer när spårloggen har data efter deployen. — 2026-11-25
+- [2, Claude, Produktregister] Produktblad från Schiedel, Nordpeis och Jøtul — Behövs för Östersund och Danderyd (produktblad i stället för prestandadeklaration). — 2026-11-25
+- [2, Claude, Kommunprofiler] Pilotkontrollen saknar Östersund och Luleå — Testverktyget visar 5 av 10. — 2026-11-25
+  - 657 KLAR main (11 kommuner i listan; 6 saknar detaljkrav i MATRIS -> 5/11 PASS)
+- [2, Claude, deploy du, Server och drift] Reservlänken överlever inte omstart (beständig lagring på servern) — Ändring i serverns docker-compose kräver ditt godkännande. — 2026-11-25
+- [2, Claude, Server och drift] Ett återkommande fel i serverloggen efter varje deploy — Läses i nästa deploy; troligen ofarligt men okänt. — 2026-11-25
+- [2, Claude, Regler] Kontroll av detaljplanens skyddsbestämmelser innan utanpåliggande skorsten öppnas — Risk för fel besked om anmälan räcker. — 2026-11-25
+- [3, Claude, Ritmotor] Planskissen: två markeringar när eldstad och skorsten ligger långt isär — Du ser resultatet före deploy. — 2026-11-25
+- [3, Claude, Ritmotor] Skorsten på motsatt takfall under nock ska ritas dold — Du ser resultatet före deploy. — 2026-11-25
+- [3, Claude, Ritmotor] Planritningens teckenförklaring klipps i Luleås format — 2026-11-25
+- [3, Claude, natt, Ritmotor] Fastighetsnamn från Lantmäteriet även i rivning och fullmakt — 2026-11-25
+- [3, Claude, natt, Kö och arbetssätt] Instabila webbläsartester (fyra filer) körs för sig — 2026-11-25
+- [3, Claude, Regler] BBR och BFS 2024:7 in i källbiblioteket — 2026-11-25
+
+- [2, Claude, natt, Skördare 290] Andra pass for de 128 utan eldstadssida: folj lanken med flest handlingsord fran generiska bygglovssidor (forslag 685) — fler niva 1-kandidater — 2026-11-29
+- [3, Claude, natt, Skördare 290] 17 kommuner med webbplats som inte nas (robots/fel) + 6 utan webbplats i kommun_register.csv (0114, 0821, 1256, 1292, 1438, 1863) — config rors bara med beslut — 2026-11-29
+
+## Kraver Max
+- [1, Du, Affär och juridik] Pilotstart: två firmor (Täby, Norrtälje) börjar använda tjänsten — Användningen i loggen visar bara våra egna tester. Utan riktiga användare vet vi inte vad som saknas. — 2026-11-25
+- [1, Du: ett klick, Kö och arbetssätt] Gör repot startklart-logg privat (i kväll), sedan nattlig backup — Macen har ingen backup i dag. — 2026-11-25
+- [KLAR Max 2026-11-29, se Aktiv] Vilka kommuner ska upp till nivå 2 (inloggad kartläggning) först? — Förslag: de största per plattform, så en kartläggning täcker många kommuner. — 2026-11-25
+- [2, Du: pengar, Server och drift] Testserver + GitHub som nav (automatiska tester, deploy-knapp), högst 500 kr/mån — Plan steg 4. Gör oss oberoende av Macen. — 2026-11-25
+- [2, Du, Kö och arbetssätt] Backup av stora filer till R2 — Avvaktar enligt ditt beslut i morse. — 2026-11-25
+- [2, Du, Produktregister] Lidingö: måttskisser som produktblad + databasändring — Du sa vänta 2026-11-24. — 2026-11-25
+- [3, Du: BankID, Kommunprofiler] Åre: kontrollera e-tjänstens steg inloggat — 2026-11-25
+- [3, Du, Formulär] Kartbakgrund från Lantmäteriet i stället för OpenStreetMap — Du sa avvakta 2026-11-11. — 2026-11-25
+
+## Klart 2026-11-29
+- [KLAR 688] Kontrollerat larmtest: testlarm TEST-688 levererat till info-inkorgen (Gmail, INBOX) — 2026-11-29
+- [KLAR 687 main f75f165, rattning 689 kor] A-matt hogst 6,0 m pa servern — 2026-11-29
+- [KLAR 686 main aab4184] Ihopslagning natt/2026-11-29 (685) ff pa main, grenen raderad — 2026-11-29
+- [KLAR 685, ihopslagen 686 main aab4184] Regel 0117 i kalibrera.py (fasad = aven sektionsritning) + niva 1-skord for alla 290 — 2026-11-29
+
+## Klart 2026-11-28
+- [KLAR 683, PRODUKTION a743ab7 (684)] Larm vid onormal anvandning per pilotkod (mejl, halva sparren)
+- [STOPP 680] Minifiering: 78 kallkodstester foll med minifierade filer i repot -> 681 klassar och lagger Dockerfile-bygget om inga beteendetester foll
+- [KLAR 681, PRODUKTION 353c876 (682)] Minifiering av static/js i Docker-bygget (esbuild) — 2026-11-28
+- [KLAR 678, PRODUKTION 08e81a3 (679)] Skydd C2f: kommunkrav-routen svarar {} (svit 4556/0) — 2026-11-28
+- [KLAR 676] Kartlaggning C2d/C2e + C2f: C2d/C2e lagt varde, C2f lagt-medel (~30 testfiler); A-matt saknar servervalidering. Max fragas 5/6
+- [KLAR 677] parkerat_647_648/651/666 bevisat INNE i main, arkiverade — 2026-11-28
+- [KLAR 675 main 4f4bf8c] Ihopslagning natt/2026-11-28 (673 skordaren) ff pa main — 2026-11-28
+- [KLAR 674] Stada output/parkerat_*: 670/671 (tomma) arkiverade; 647_648/651/666 kvar - patchar gar inte att reverse-applicera, jamfor manuellt mot commits 647-667 i dagchatt — 2026-11-28
+
+## Klart 2026-11-27
+- [KLAR 670+671, PRODUKTION bec139b (672)] Skydd C2b: fasadval per rokkanal + hint pa servern — 2026-11-27
+- [KLAR 668, PRODUKTION 73badda (669)] Skydd C2c: BFS/NVI-texterna pa servern — 2026-11-27
+- [KLAR 664, PRODUKTION d65af5a] Vald byggnad (byggnadstyp + BYA), ny BYA-text, inget registret i produktvalet — 2026-11-27
+- [KLAR 663, PRODUKTION d65af5a] Skydd C2a: konstruktionshandling-regeln pa servern — 2026-11-27
+- [KLAR 657 main 89fafdb] Pilotkontrollen datadriven (11 kommuner) — 2026-11-27
+- [KLAR 654+655+656, main 3b1769e] Kon skriver AVBRUTEN fast sessionen blev klar: vakt.py sag inte suffix-sessioner (regex) - rattat 3b1769e — 2026-11-27
+
+## Klart 2026-11-26
+- [KLAR 646 PRODUKTION a850dcd] Not 1 skrivs inte vid befintlig skorsten (Max klickfraga 2026-11-26) — 2026-11-26
+- [KLAR 644b PRODUKTION ee7b7d9] Eldstad + schematisk rokkanal syns invandigt aven vid befintlig skorsten (Max skarmdump 09:10) — 2026-11-26
+- [KLAR 639d PRODUKTION 402a4cd] Skydd C1: rivningens regler pa servern — 2026-11-26
+- [KLAR 643] Skordaren 640 ihopslagen pa main — 2026-11-26
+
+## Klart 2026-11-25
+- [KLAR 636 PRODUKTION aadd9ec] Plan 290 steg 2: kommunprofilerna som skillnader mot grundprofilen (30-41 rader per kommun), datadrivna tester, alla 11 oforandrade i produktion — 2026-11-25
+- [KLAR 633e PRODUKTION 0bec146] Kopieringsskydd del A+B: pilotkod for adressokning/flygbild, hashad sparlogg, kod-id i PDF, kommunkrav-vitlista, tak 40/12 per pilotkod och dygn — 2026-11-25
+
+## Ideer (inget beslut)
+- [3, Utredning, Ritmotor] Takform och höjd automatiskt ur Lantmäteriets laserdata — 2026-11-25
+- [3, Utredning, Formulär] Ritningar ur kommunens byggarkiv (bakom BankID) — 2026-11-25
+- [3, Utredning, Formulär] Ventilationstyp ur Boverkets energideklarationer — 2026-11-25
+- [3, Idé, Ritmotor] Mätverktyg och import av befintliga ritningar (IFC/DWG) — 2026-11-25
+- [3, Idé, Affär och juridik] Fas 2: Bolagsverkets ombudstjänst för fullmakt — 2026-11-25
+- [3, Idé, Ritmotor] Fasadritning bara vid utanpåliggande skorsten (utreds per kommun) — 2026-11-25
+- [3, Idé, Regler] Regelregister med bevakning av ändrade regler — 2026-11-25

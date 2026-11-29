@@ -1,0 +1,2 @@
+**Dop_nummer-parserns format**. `scripts/kontrollera_integritet.py` rapporterar fortfarande att `DOPSE-T450-CPR-265403` (NVI 3000 + Combi) och `009-DOP-2018-06-04` (Permeter 25 Bet.1-7) inte matchar parserns regex. Felen ar sedan 490b och inte nya; kan ryckas i en liten session nar nagon annan datarattning anda gors (sprids over 2+7 rader).
+**ScriptsHygien**. `tests/__pycache__` innehaller gamla .pyc efter namnbytet, syns i grep. Rensning via `find tests scripts -name __pycache__ -exec rm -rf {} +` nasta gang kon vaknar.

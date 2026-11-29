@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.filipstad.se/download/18.306a6cc112ece8158dc800014936/1380273793679/Information%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.filipstad.se/download/18.2f475fb614aeb743df4190/1422430613339/Att-sakert-installera-eldstad_tryck.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.filipstad.se/download/18.17f61a7e142df7f3e2934c/1389191526222/Eldstadsexempel.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.filipstad.se/download/18.17f61a7e142df7f3e29595/1389273573690/Kontrollplanen-eldstad_Filipstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.filipstad.se/download/18.5492ee2c18360f0dff615e4b/1666873085961/Mall%20eldstad%20aktuell.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.filipstad.se/download/18.306a6cc112ece8158dc800014935/1380273793819/Kontrollplan%20eldstad%202.pdf"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.filipstad.se/images/18.a412adc16194e16aae15a/1705583531305/skorsten_pixabay_925.webp"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1782",
+  "metod": "okand",
+  "namn": "Filipstad",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "filipstad",
+  "webb": "https://www.filipstad.se/",
+  "webb_titel": "Filipstads kommun - Filipstads kommun"
+}

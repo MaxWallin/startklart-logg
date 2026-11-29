@@ -1,0 +1,1 @@
+Fortsätt session 376 där den slutade: läs output/spec/376_steg2_stegmatare_granspunkter.md och output/korningar/376/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

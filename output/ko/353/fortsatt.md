@@ -1,0 +1,1 @@
+Fortsätt session 353 där den slutade: läs output/spec/353_snabbfixar_steg1_0188_kommer_snart.md och output/korningar/353/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

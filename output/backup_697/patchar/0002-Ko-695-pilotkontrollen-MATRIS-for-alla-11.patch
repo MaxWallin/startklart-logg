@@ -1,0 +1,115 @@
+From a3e3439eb7179900a3d02976c48821cec15da547 Mon Sep 17 00:00:00 2001
+From: Max Wallin <max@Maxs-MBP.lan>
+Date: Sun, 29 Nov 2026 14:43:18 +0100
+Subject: [PATCH 2/3] Ko 695: pilotkontrollen MATRIS for alla 11
+
+---
+ scripts/pilotklart.py    | 75 ++++++++++++++++++++++++++++++++++++++++
+ tests/test_pilotklart.py |  5 ++-
+ 2 files changed, 79 insertions(+), 1 deletion(-)
+
+diff --git a/scripts/pilotklart.py b/scripts/pilotklart.py
+index 748e00c..8bbefb1 100644
+--- a/scripts/pilotklart.py
++++ b/scripts/pilotklart.py
+@@ -90,6 +90,81 @@ MATRIS: dict[str, dict[str, Any]] = {
+         'bilagor_n_falt': 4,
+         'fasad_check': False,
+     },
++    '0123': {
++        'namn': 'J\u00e4rf\u00e4lla',
++        'url': 'bygglov.jarfalla.se/JA-BYGG-PBL',
++        'etjanst_falt_med_id': [
++            'atgard', 'byggnadstyp', 'fasad_paverkas', 'marke_modell',
++            'vikt', 'konstruktion', 'forbranningsluft', 'tilluftsintag',
++        ],
++        'fasad_rokkanal_typer': ['invandig', 'utanpaliggande', 'befintlig'],
++        'fasad_paverkas_invandig': 'Nej',
++        'bilagor_format': 'separata',
++        'bilagor_n_falt': 5,
++        'fasad_check': True,
++    },
++    '0163': {
++        'namn': 'Sollentuna',
++        'url': 'samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL',
++        'etjanst_falt_med_id': [
++            'atgard', 'byggnadstyp', 'fasad_paverkas', 'marke_modell',
++            'vikt', 'konstruktion', 'installator', 'forbranningsluft', 'tilluftsintag',
++        ],
++        'fasad_rokkanal_typer': ['invandig', 'utanpaliggande', 'befintlig'],
++        'fasad_paverkas_invandig': 'Nej',
++        'bilagor_format': 'separata',
++        'bilagor_n_falt': 5,
++        'fasad_check': True,
++    },
++    '0186': {
++        'namn': 'Liding\u00f6',
++        'url': 'eservice.lidingo.se/PBL',
++        'etjanst_falt_med_id': [
++            'atgard', 'byggnadstyp', 'fasad_paverkas', 'marke_modell',
++            'vikt', 'konstruktion', 'installator', 'forbranningsluft', 'tilluftsintag',
++        ],
++        'fasad_rokkanal_typer': ['invandig', 'utanpaliggande', 'befintlig'],
++        'fasad_paverkas_invandig': 'Nej',
++        'bilagor_format': 'separata',
++        'bilagor_n_falt': 7,
++        'fasad_check': True,
++    },
++    '2321': {
++        'namn': '\u00c5re',
++        'url': 'are.se (blankett byggenheten@are.se)',
++        'etjanst_falt_med_id': [],
++        'fasad_rokkanal_typer': ['invandig', 'utanpaliggande'],
++        'fasad_paverkas_invandig': None,
++        'bilagor_format': 'separata',
++        'bilagor_n_falt': 5,
++        'fasad_check': True,
++        'kalla': 'profil',
++    },
++    '2380': {
++        'namn': '\u00d6stersund',
++        'url': 'minut.ostersund.se/PBL',
++        'etjanst_falt_med_id': [
++            'atgard', 'byggnadstyp', 'fasad_paverkas', 'marke_eldstad',
++            'marke_rokkanal', 'vikt', 'konstruktion', 'installator',
++            'forbranningsluft', 'tilluftsintag',
++        ],
++        'fasad_rokkanal_typer': ['invandig', 'utanpaliggande', 'befintlig'],
++        'fasad_paverkas_invandig': 'Nej',
++        'bilagor_format': 'separata',
++        'bilagor_n_falt': 7,
++        'fasad_check': True,
++    },
++    '2580': {
++        'namn': 'Lule\u00e5',
++        'url': 'sjalvservice.lulea.se/eldstad',
++        'etjanst_falt_med_id': [],
++        'fasad_rokkanal_typer': ['invandig', 'utanpaliggande', 'befintlig'],
++        'fasad_paverkas_invandig': None,
++        'bilagor_format': 'separata',
++        'bilagor_n_falt': 4,
++        'fasad_check': True,
++        'kalla': 'profil',
++    },
+ }
+ 
+ 
+diff --git a/tests/test_pilotklart.py b/tests/test_pilotklart.py
+index 6a16f79..2d4d155 100644
+--- a/tests/test_pilotklart.py
++++ b/tests/test_pilotklart.py
+@@ -34,7 +34,10 @@ from scripts.pilotklart import (
+ # ---------------------------------------------------------------------------
+ 
+ def test_matris_har_alla_fem_kommuner():
+-    assert set(MATRIS.keys()) == {'0115', '0117', '0160', '0162', '0188'}
++    assert set(MATRIS.keys()) == {
++        '0115', '0117', '0160', '0162', '0188',
++        '0123', '0163', '0186', '2321', '2380', '2580',
++    }
+ 
+ 
+ def test_matris_obligatoriska_nycklar():
+-- 
+2.39.2 (Apple Git-143)
+

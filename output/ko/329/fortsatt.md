@@ -1,0 +1,1 @@
+Fortsätt session 329 där den slutade: läs output/spec/329c_iphone_steg3_flamma_abc.md och output/korningar/329/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

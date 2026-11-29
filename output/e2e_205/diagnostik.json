@@ -1,0 +1,139 @@
+{
+  "console": [
+    "kakelugn error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "kakelugn DIAG_STEG3: {\"has_coords\": true, \"coords_len\": 13, \"eldBW\": 10.613000000012107, \"eldBH\": 13.671000000089407, \"p3_active\": \"wiz-panel active\"}",
+    "kakelugn PT: [2.5513076923357754, 6.778769230541702, 217.1209128821955, 201.2947114391647]",
+    "kakelugn DIAG_EFTER_KLICK: {\"placement\": {\"x\": 2.546009615372616, \"y\": 6.807429537304135}}",
+    "kakelugn DIAG_PRE_FASAD: {\"kundflode\": true, \"eldData_byggnader\": 20, \"on_property\": 2, \"placement\": {\"x\": 2.546009615372616, \"y\": 6.807429537304135}, \"takform_vald\": \"sadeltak\", \"vagghojd_val\": \"2,7\", \"_eldFasadEgen\": false, \"p4f_class\": \"wiz-panel active\", \"fv_status_class\": \"fasad-fv-status loading\", \"fv_status_text\": \"Uppdaterar…\"}",
+    "kakelugn DIAG_POST_FASAD: {\"placement\": {\"x\": 2.546009615372616, \"y\": 6.807429537304135}, \"on_property\": 2, \"bldg_sel\": \"0\", \"takform_vald\": \"sadeltak\", \"vagghojd\": \"2,7\", \"kommun\": \"Täby\", \"trakt\": \"LAHÄLL\", \"block\": \"12\", \"enhet\": \"9\", \"KOMMUN_KOD_lookup\": \"0160\"}",
+    "kamin DIAG_STEG3: {\"has_coords\": true, \"coords_len\": 13, \"eldBW\": 10.613000000012107, \"eldBH\": 13.671000000089407, \"p3_active\": \"wiz-panel active\"}",
+    "kamin PT: [2.5513076923357754, 6.778769230541702, 217.1209128821955, 201.2947114391647]",
+    "kamin DIAG_EFTER_KLICK: {\"placement\": {\"x\": 2.546009615372616, \"y\": 6.807429537304135}}",
+    "kamin DIAG_PRE_FASAD: {\"kundflode\": true, \"eldData_byggnader\": 20, \"on_property\": 2, \"placement\": {\"x\": 2.546009615372616, \"y\": 6.807429537304135}, \"takform_vald\": \"sadeltak\", \"vagghojd_val\": \"2,7\", \"_eldFasadEgen\": false, \"p4f_class\": \"wiz-panel active\", \"fv_status_class\": \"fasad-fv-status loading\", \"fv_status_text\": \"Uppdaterar…\"}",
+    "kamin DIAG_POST_FASAD: {\"placement\": {\"x\": 2.546009615372616, \"y\": 6.807429537304135}, \"on_property\": 2, \"bldg_sel\": \"0\", \"takform_vald\": \"sadeltak\", \"vagghojd\": \"2,7\", \"kommun\": \"Täby\", \"trakt\": \"LAHÄLL\", \"block\": \"12\", \"enhet\": \"9\", \"KOMMUN_KOD_lookup\": \"0160\"}"
+  ],
+  "requests": [
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427021.9783628
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427021.981738
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427022.651094
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427023.892264
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427026.219449
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427046.9914858
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427046.994982
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427047.562432
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427048.773616
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "tid": 1792427051.056981
+    }
+  ],
+  "responses": [
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427023.9409869,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427023.94539,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427023.950189,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427025.7773042,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kakelugn",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427032.421133,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427047.586792,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427048.797848,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427048.8022559,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427050.6390898,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    },
+    {
+      "pfx": "kamin",
+      "url": "http://localhost:8000/api/eldstad/fasad_forhandsvisning",
+      "status": 200,
+      "tid": 1792427056.2510998,
+      "body_prefix": "{\"png_base64\":\"iVBORw0KGgoAAAANSUhEUgAADW0AAAlRCAYAAACGTCBUAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjEsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvctoD+AAAAAlwSFlzAAAuIwAALiMBeKU/dgABAABJREFUeJzs3QeUVeX1N+BNExVUFEFAg0JQRCxYMfZosHewYMMSUaMmNtQUe02ixt4ldmKLHRv2hl1QEbugYIEgYEHqfOt9/2vmo8wMxQNzZ3ietc667Zw7+x6Xa13uPr931ysrKysLAAAAAAAAAAAAAAAAAApRv5i3AQAAAAAAAAAAAAAAACAR2gIAAAAAAAAAAAAAAAAokNAWAAAAAAAAAAAAAAAAQIGEtgAAAAAAAAAAAAAAAAAKJLQFAAAAAAAAAAAAAAAAUCChLQAAAAAAAAAAAAAAAIACCW0BAAAAAAAAAAAAAAAAFEhoC"
+    }
+  ]
+}

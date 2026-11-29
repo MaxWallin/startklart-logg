@@ -1,0 +1,3 @@
+Vitlistan i `startklart/skydd/urval.py` ar nu tom. Namnet "vitlista" ger skenbild - overvag att doda `urval.py` helt i nasta session och lata routen bara gora tak/spar-rakning + 404/429. `filtrera` anvands inte langre.
+Testet `test_axv_vitlista_bara_de_som_frontend_laser` (test_skydd_632.py) passerar nu trivialt (set() == set()). Overvag att doda eller slaa ihop med 678-testerna.
+44 testfiler i tests/ grep:ar 'kommunkrav'. De som mockar routen har mock-data med fasad_text och fasadritning_niva_per_rokkanal. Mockarna stammer inte med vad routen gor nu - men det stor inte testerna. Overvag en upprensning.

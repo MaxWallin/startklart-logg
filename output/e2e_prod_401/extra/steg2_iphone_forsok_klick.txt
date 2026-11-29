@@ -1,0 +1,13 @@
+{
+  "invandig": {
+    "fore": false,
+    "efter": false,
+    "disabled": true
+  },
+  "utanpaliggande": {
+    "fore": false,
+    "efter": false,
+    "disabled": true
+  },
+  "befintlig_checked": true
+}

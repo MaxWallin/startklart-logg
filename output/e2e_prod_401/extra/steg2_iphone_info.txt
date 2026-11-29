@@ -1,0 +1,26 @@
+vald_modell: 510 Style
+{
+  "matt_ruta_text": "510 Style\nNominell effekt\n5 kW\nVerkningsgrad\n80 %\nRökgastemperatur\n359 °C\nRökrörsdiameter\n150 mm (tillverkarens uppgift)\nVikt\n105 kg (tillverkarens uppgift)\nProvad enligt\nEN 16510-2-1:2022\nPrestandadeklaration\nC510-CPR-251015\nUppgifterna kommer ur tillverkarens prestandadeklaration.",
+  "matt_ruta_syns": true,
+  "rokkanal": [
+    {
+      "value": "befintlig",
+      "checked": true,
+      "disabled": false
+    },
+    {
+      "value": "invandig",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "value": "utanpaliggande",
+      "checked": false,
+      "disabled": true
+    }
+  ],
+  "kommer_snart_etiketter_i_steg2": [
+    "Kommer snart",
+    "Kommer snart"
+  ]
+}

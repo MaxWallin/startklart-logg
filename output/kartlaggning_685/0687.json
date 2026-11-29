@@ -1,0 +1,26 @@
+{
+  "antal_hamtningar": 14,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://tranas.se/wp-content/dokument/71aa529e822e00e2/anmalan-byggarende/Kontrollplan-Installation-av-eldstad.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0687",
+  "metod": "okand",
+  "namn": "Tranås",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "tranas",
+  "webb": "https://www.tranas.se/",
+  "webb_titel": "Startsida"
+}

@@ -1,0 +1,2 @@
+`output/e2e_461/bilder.py` har inget fallback for att hitta OUTPUT_DIR — om `STARTKLART_OUTPUT_DIR` satts eller `_SRC` andras bryts skriptet. En hjalpare som hamtar OUTPUT_DIR fran serverns `/api/config` (eller liknande) skulle gora framtida bilder-skript robustare.
+`rb-reason`-elementet finns kvar i DOM aven nar `sReason=''`, vilket ger en tom div som sprider marginal. Kan forbattras om det visar sig stora visuellt genom att dolja elementet med CSS nar det ar tomt.

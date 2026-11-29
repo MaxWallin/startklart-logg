@@ -1,0 +1,1 @@
+Fortsätt session 164 där du slutade. Läs om /Users/max/StartKlart/output/spec/164_ux_justeringar_a.md och logs/k.log, kör inget som redan är klart, och rapportera under CA, CB, CC, CD, CE, CF, CG, CH.

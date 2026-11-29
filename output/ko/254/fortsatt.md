@@ -1,0 +1,1 @@
+Fortsätt session 254 där den slutade: läs output/spec/254_instabila_tester.md och output/korningar/254/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

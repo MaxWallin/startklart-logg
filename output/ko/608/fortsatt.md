@@ -1,0 +1,1 @@
+Fortsatt session 608 dar den slutade: las output/spec/608_svit_efter_594_603.md och output/korningar/608/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (main). svit.sh kors bara om den inte redan korts i denna session. Inget mot Neon eller servern. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

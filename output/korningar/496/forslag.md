@@ -1,0 +1,2 @@
+Testet `test_cc_samma_...nara_vaggen_...` anvander lokala koordinater (10.34, 1.71) som ar funna via Python-scan mot LAHALL 12:9. Om polygonen nagon gang byts maste placeringen las om; ett test som skannar polygonens exteriors inre-bbox efter en sakert klampbar punkt skulle vara mer robust.
+`_klampa_placement_till_inre` lever i `startklart/routes/eldstad.py`. Om fler routes framover ska klampa (t.ex. en ny API) ar en enklare flytt till `startklart/rules/placering_zoner.py` (dar alla koordinattransformationer redan bor) rimlig.

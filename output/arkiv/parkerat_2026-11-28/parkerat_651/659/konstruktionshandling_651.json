@@ -1,0 +1,299 @@
+[
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": null,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": null,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": null,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "0",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": 0,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "0",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": 0,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "0",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": 0,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "200",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": 200,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "200",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": 200,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "200",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": 200,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "399",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": 399,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "399",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": 399,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "399",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": 399,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "400",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": 400,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "400",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": 400,
+    "tung_eldstad": null,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "400",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": 400,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "400.5",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": 400.5,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "400.5",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": 400.5,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "400.5",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": 400.5,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "401",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": 401,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "401",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": 401,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "401",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": 401,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "600",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": 600,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "600",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": 600,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "empty",
+    "vikt_input": "600",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": 600,
+    "tung_eldstad": null,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "idx_empty",
+    "vikt_input": "",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": null,
+    "tung_eldstad": false,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "idx_empty",
+    "vikt_input": "",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": null,
+    "tung_eldstad": false,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "idx_empty",
+    "vikt_input": "",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": null,
+    "tung_eldstad": false,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "mod_false",
+    "vikt_input": "",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": null,
+    "tung_eldstad": false,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "mod_false",
+    "vikt_input": "",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": null,
+    "tung_eldstad": false,
+    "visa": false,
+    "text": ""
+  },
+  {
+    "pid_scenario": "mod_false",
+    "vikt_input": "",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": null,
+    "tung_eldstad": false,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  },
+  {
+    "pid_scenario": "mod_true",
+    "vikt_input": "",
+    "rokkanal_typ": "befintlig",
+    "vikt_kg": null,
+    "tung_eldstad": true,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "mod_true",
+    "vikt_input": "",
+    "rokkanal_typ": "invandig",
+    "vikt_kg": null,
+    "tung_eldstad": true,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg."
+  },
+  {
+    "pid_scenario": "mod_true",
+    "vikt_input": "",
+    "rokkanal_typ": "utanpaliggande",
+    "vikt_kg": null,
+    "tung_eldstad": true,
+    "visa": true,
+    "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten."
+  }
+]

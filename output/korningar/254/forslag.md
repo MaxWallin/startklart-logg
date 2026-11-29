@@ -1,0 +1,3 @@
+Produkt-race i `/api/generate/eldstad` när det anropas efter flera test-körningar — servern blockeras utan att dö. Rekommendation: separat utredning av varför en POST-request kan hänga; kan vara trådblockering eller resurs-lock. Hög nytta (låser upp A7-testet).
+Lägg till en pytest-fixture `_live_server_health` med scope='session' som verifierar `/health` svarar innan testsessioner mot localhost:8000 börjar — undviker att hela testfiler skippas pga trög uppstart. Medelstor nytta.
+Flytta uvicorn-tråd + port-polling från `test_rivning_default_223.py` till en delad fixture (t.ex. i conftest.py), så andra tester kan använda samma mönster utan att duplicera 25 rader. Låg nytta, viss risk att röra conftest.

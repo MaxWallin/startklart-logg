@@ -1,0 +1,10 @@
+kundflode 0160 OK handlingar=6 guide_sidor=1
+kundflode 0188 OK handlingar=6 guide_sidor=1
+kundflode 0115 OK handlingar=6 guide_sidor=1
+kundflode 0117 OK handlingar=6 guide_sidor=1
+kundflode 0162 OK handlingar=6 guide_sidor=1
+montorsflode 0160 OK handlingar=5 guide_sidor=1
+montorsflode 0188 OK handlingar=5 guide_sidor=1
+montorsflode 0115 OK handlingar=5 guide_sidor=1
+montorsflode 0117 OK handlingar=5 guide_sidor=1
+montorsflode 0162 OK handlingar=5 guide_sidor=1

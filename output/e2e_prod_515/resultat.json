@@ -1,0 +1,40 @@
+{
+  "preview_cc": 3.66,
+  "pdf_cc": 3.66,
+  "diff_m": 0.0,
+  "preview_png_w": 2480,
+  "preview_png_h": 3506,
+  "generate_tid_s": 4.058087229997909,
+  "health_svar_antal": 8,
+  "health_min_s": 0.13086579699302092,
+  "health_max_s": 0.40922526700160233,
+  "zip_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "planskiss_skala": 200,
+  "blad2_marginal_mm": 3.863480801052517,
+  "nvi_modeller": [
+    "NVI 3000 T450",
+    "NVI 3000 T450 Combi"
+  ],
+  "t450_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+  "t450_has_dop": true,
+  "combi_has_dop": true,
+  "generate_g_tid_s": 4.096139070003119,
+  "zip_namn_g": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Prestandadeklaration_skorsten.pdf",
+    "6_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "skorsten_sha256": "106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6",
+  "registret_sha256": "106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6"
+}

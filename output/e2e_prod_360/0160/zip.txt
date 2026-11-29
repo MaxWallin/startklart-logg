@@ -1,0 +1,11 @@
+Archive:  output/e2e_prod_360/0160/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    50531  11-02-2026 16:27   kundguide.pdf
+    16152  11-02-2026 16:27   1_Situationsplan.pdf
+    15383  11-02-2026 16:27   2_Planritning.pdf
+    15724  11-02-2026 16:27   3_Fasadritning.pdf
+   537334  11-02-2026 16:27   4_Prestandadeklaration_eldstad.pdf
+     2779  11-02-2026 16:27   5_Kontrollplan.pdf
+---------                     -------
+   637903                     6 files

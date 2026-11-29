@@ -1,0 +1,29 @@
+{
+  "aw_utfall": [
+    {
+      "vikt_kg": 600,
+      "rokkanal_typ": "invandig",
+      "tung_eldstad": null,
+      "visa": true,
+      "text": "Konstruktionshandling tillkommer — eldstadens vikt är över 400 kg.",
+      "banner_text_okand_vikt": "Om eldstaden väger mer än 400 kg måste du bifoga en konstruktionshandling till din ansökan till kommunen."
+    },
+    {
+      "vikt_kg": 200,
+      "rokkanal_typ": "invandig",
+      "tung_eldstad": null,
+      "visa": false,
+      "text": "",
+      "banner_text_okand_vikt": "Om eldstaden väger mer än 400 kg måste du bifoga en konstruktionshandling till din ansökan till kommunen."
+    },
+    {
+      "vikt_kg": 200,
+      "rokkanal_typ": "utanpaliggande",
+      "tung_eldstad": null,
+      "visa": true,
+      "text": "Konstruktionshandling tillkommer — utanpåliggande skorsten.",
+      "banner_text_okand_vikt": "Om eldstaden väger mer än 400 kg måste du bifoga en konstruktionshandling till din ansökan till kommunen."
+    }
+  ],
+  "ax": "OK"
+}

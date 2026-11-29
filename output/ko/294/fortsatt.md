@@ -1,0 +1,1 @@
+Fortsätt session 294 där den slutade: läs output/spec/294_kontroll_vps_php.md och output/korningar/294/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka som redan körts. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsatt session 613 dar den slutade: las output/spec/613_kallor_skorstenshojd.md och output/korningar/613/ (claude.jsonl, k.log, kallor). Ladda inte ner PDF:er som redan finns. Inga kodandringar. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

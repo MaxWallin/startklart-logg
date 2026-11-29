@@ -1,0 +1,20 @@
+Jamforelse zip-lista och sidantal fore/efter 179 (LAHALL 12:9, KUNDFLODE=1).
+
+Zip-lista (bade zip_ny.txt och zip_befintlig.txt):
+  kundguide.pdf
+  1_Situationsplan.pdf
+  2_Planritning.pdf
+  3_Fasadritning.pdf
+  4_Prestandadeklaration_eldstad.pdf
+  5_Kontrollplan.pdf
+
+Fore (output/e2e_166/) = Efter (output/e2e_167/)
+Ingen skillnad.
+
+Sidantal PDF (fore = efter):
+  kundguide.pdf: 1 sida
+  1_Situationsplan.pdf: 1 sida
+  2_Planritning.pdf: 1 sida
+  3_Fasadritning.pdf: 1 sida
+  4_Prestandadeklaration_eldstad.pdf: 1 sida
+  5_Kontrollplan.pdf: 1 sida

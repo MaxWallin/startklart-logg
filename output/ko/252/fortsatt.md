@@ -1,0 +1,1 @@
+Fortsätt session 252 där den slutade: läs output/spec/252_specmall_regler_baslinje.md och output/korningar/252/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

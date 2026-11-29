@@ -1,0 +1,32 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Eldstad, braskamin eller vedspis AppRegistry.registerBootstrapData('12.3972ffd9195366dee53df8e4','12.3972ffd9195366dee53df8e4','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.3972ffd9195366",
+      "rubrik": "Eldstad, braskamin eller vedspis",
+      "url": "https://www.nynashamn.se/service/boende--miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/eldstad-braskamin-eller-vedspis"
+    },
+    {
+      "citat": "Skorstenen placeras utanpå en fasad som är vänd mot allmän plats och byggnaden ligger inom detaljplan.",
+      "rubrik": "Skorstenen placeras utanpå en fasad som är vänd mot allmän plats och byggnaden l",
+      "url": ""
+    },
+    {
+      "citat": "Bärande konstruktion: Om du är osäker på om konstruktionen är bärande ska du kontakta en konstruktör. Ritningar som visar byggnadens bärande delar kan ibland finnas i kommunens bygglovsarkiv. Visa mer",
+      "rubrik": "Bärande konstruktion: Om du är osäker på om konstruktionen är bärande ska du kon",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.nynashamn.se/service/boende--miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/eldstad-braskamin-eller-vedspis",
+  "inskicksvag": "e-tjanst",
+  "kod": "0192",
+  "metod": "startsida",
+  "namn": "Nynäshamn",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "slug": "nynashamn",
+  "webb": "https://www.nynashamn.se/",
+  "webb_titel": "Nynäshamns kommun"
+}

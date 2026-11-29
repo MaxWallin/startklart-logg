@@ -1,0 +1,1 @@
+Fortsatt session 567f dar den slutade: las output/spec/567f_test475.md och output/korningar/567f/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (ska vara main). Kor inte om det som redan ar klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

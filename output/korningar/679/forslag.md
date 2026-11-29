@@ -1,0 +1,4 @@
+**Migration 006 fortfarande okord sedan session 600** - `006_doktyp_produktblad.sql` har vantat i 12 deploys. Innan den kors behover den granskas (effekt, aterstallbarhet) och koras separat med `--apply --bekrafta`. Max maste godkanna specifikt.
+**ERROR/Traceback 10m-rutan efter deploy = 0** i session 679 (var konstant 1 sedan 600, dokumenterat i 672 Forslag). Ingen aktiv atgard, men varden kan folj as framover - om den ater stiger till 1 kan den fil som loggar undersokas nar tid finns.
+(ac)/(h)/(k)/(l)-AVVIKELSEN aterkommer varje deploy sedan flera sessioner. Overvag att stryka kontrollerna ur e2e-mallen eller realisera dem.
+678 bekraftar att klienten inte langre far nagon fasaddata ur `/api/actions/kommunkrav/{kod}` (routen svarar `{}` + `VITLISTA = ()`). I nasta steg kan `fasadritning_niva_per_rokkanal`-formatet skordas bort helt ur `startklart/routes/actions.py` och/eller flyttas till en intern diagnostik-route, eftersom frontenden inte lanlge laser faltet.

@@ -1,0 +1,798 @@
+[
+  {
+    "id": "05d21eab-90d8-4105-ae9d-de054272cdef",
+    "modell": "110",
+    "en_standard": "",
+    "dop": "C110-CPR-251015",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.21edef14198b71b091936a/1789029773460/iav_contura_110_global.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "fa047bfe-dcab-4901-9881-43b0a4190519",
+    "modell": "130",
+    "en_standard": "",
+    "dop": "C130-CPR-240201",
+    "stos": "",
+    "stos_data": {
+      "rokror": {
+        "value": 150,
+        "stos_ytterdiameter_mm": 125,
+        "confidence": 1.0,
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm alternativt invändigt Ø150 mm."
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.55f29b941915201d14619c1/1740731684974/iav_Contura_130_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "c16b0a03-7816-498c-9f46-dba7dbc1e3de",
+    "modell": "130",
+    "en_standard": "",
+    "dop": "C130-CPR-251015",
+    "stos": "",
+    "stos_data": {
+      "rokror": {
+        "value": 150,
+        "stos_ytterdiameter_mm": 125,
+        "confidence": 1.0,
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm alternativt invändigt Ø150 mm."
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.55f29b941915201d14619c1/1740731684974/iav_Contura_130_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "2ab8c635-b924-4413-8553-4b53516520ef",
+    "modell": "210",
+    "en_standard": "",
+    "dop": "C210-CPR-220901",
+    "stos": "125",
+    "stos_data": {
+      "stos_ytter": {
+        "value": 125,
+        "flaggor": [
+          "endast_ytterdiameter"
+        ],
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm. Som tillbehör finns anslutsningsstos för skorstensrör invändigt",
+        "confidence": 0.9
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.30730b10182a1520c2cdc4/1759234580688/iav_Contura_210_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "e51fb73b-6eaf-4da4-a2ea-a20ad492b2d9",
+    "modell": "210",
+    "en_standard": "",
+    "dop": "C210-CPR-251015",
+    "stos": "125",
+    "stos_data": {
+      "stos_ytter": {
+        "value": 125,
+        "flaggor": [
+          "endast_ytterdiameter"
+        ],
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm. Som tillbehör finns anslutsningsstos för skorstensrör invändigt",
+        "confidence": 0.9
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.30730b10182a1520c2cdc4/1759234580688/iav_Contura_210_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "dd72c1dd-5cb0-451b-9eb9-59009c2414b1",
+    "modell": "26K",
+    "en_standard": "",
+    "dop": "C26K-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "dbd45cde-dcdd-4dba-bb27-3cc230b5ea2c",
+    "modell": "26T",
+    "en_standard": "",
+    "dop": "C26T-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "5dd803dc-49aa-446d-b048-fe055d87c994",
+    "modell": "320",
+    "en_standard": "",
+    "dop": "C320-CPR-251015",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "fadc8a7a-0aac-4d28-af53-c43a78809ebe",
+    "modell": "330",
+    "en_standard": "",
+    "dop": "C330-CPR-251015",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "a04ff77b-26bc-4133-a34d-fec1e54ee5e5",
+    "modell": "330",
+    "en_standard": "",
+    "dop": "C330-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "967aa214-ff1d-4943-afb8-575e86e8d14a",
+    "modell": "450",
+    "en_standard": "",
+    "dop": "C450-CPR-130605-SE-1",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b06/1541686945604/iav_Contura_450_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "c7b7b529-cc66-42bf-ad9e-25fc792a874c",
+    "modell": "450T",
+    "en_standard": "",
+    "dop": "C450-CPR-130605-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "2beed1fa-a9e5-4c5b-9093-16ac2ec7165a",
+    "modell": "460",
+    "en_standard": "",
+    "dop": "C460-CPR-130605-SE-1",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b07/1541686945823/iav_Contura_460_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "d0edef34-a033-49fa-a384-228379ba91e7",
+    "modell": "470T",
+    "en_standard": "",
+    "dop": "C470T-CPR-130605-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "c17cf21b-470c-4b28-9b08-2817186ae904",
+    "modell": "480",
+    "en_standard": "",
+    "dop": "C480-CPR-130605-SE-1",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b09/1541686946158/iav_Contura_480_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "ae039dd4-d2ae-4922-94fe-f4c9d703c7e5",
+    "modell": "51",
+    "en_standard": "",
+    "dop": "C51-CPR-220901",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9aab/1790596458364/iav_contura_510_style_global.pdf"
+    ],
+    "lokala": [
+      "inbox/dop/contura_iav_281/iav_contura_510_style_global.pdf"
+    ]
+  },
+  {
+    "id": "9ff386fc-bb60-4bf0-ac3a-7686b68bc2a8",
+    "modell": "510",
+    "en_standard": "",
+    "dop": "C510-CPR-220901",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9aab/1790596458364/iav_contura_510_style_global.pdf"
+    ],
+    "lokala": [
+      "inbox/dop/contura_iav_281/iav_contura_510_style_global.pdf"
+    ]
+  },
+  {
+    "id": "b10dd17f-f3cb-4f14-a8b5-19fdf225ffc1",
+    "modell": "510 TL Style",
+    "en_standard": "",
+    "dop": "C510TL-CPR-260501",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.2454657e177887517b51f3d/1788430897039/iav_contura_510tl_style_global.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "bff834bf-8ede-40a7-a1c0-37772ae29813",
+    "modell": "510 TL Style",
+    "en_standard": "",
+    "dop": "C510TL-CPR-220901",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.2454657e177887517b51f3d/1788430897039/iav_contura_510tl_style_global.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "4c3681a9-4225-4d22-aeaa-2d83eaac887f",
+    "modell": "52",
+    "en_standard": "",
+    "dop": "C51-CPR-220901",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9aac/1788521223836/iav_contura_520_style_global.pdf"
+    ],
+    "lokala": [
+      "inbox/dop/contura_iav_281/iav_contura_520_style_global.pdf"
+    ]
+  },
+  {
+    "id": "bed396d7-74e5-48c6-8658-5cf3b3d485d1",
+    "modell": "52T",
+    "en_standard": "",
+    "dop": "C51-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "21e42aff-a617-4403-a875-8d14582b27b3",
+    "modell": "53",
+    "en_standard": "",
+    "dop": "C53-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "f7be68f6-113a-4f39-b92f-c6a5694a5824",
+    "modell": "54",
+    "en_standard": "",
+    "dop": "C53-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "c47aaf36-8537-4659-b73c-979e1c5f8231",
+    "modell": "54T",
+    "en_standard": "",
+    "dop": "C53-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "bc6ba815-4079-4791-a906-b3eb9787c9c0",
+    "modell": "556 TL Style",
+    "en_standard": "",
+    "dop": "C556TL-CPR-260501",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.2454657e177887517b51f3e/1788430897190/iav_contura_556tl_style_global.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "c8bbec52-0f38-403c-8cb1-f20fa7fb324f",
+    "modell": "556 TL Style",
+    "en_standard": "",
+    "dop": "C556TL-CPR-220901",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.2454657e177887517b51f3e/1788430897190/iav_contura_556tl_style_global.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "c3b13f56-a5c5-4191-942c-ea70f17ab072",
+    "modell": "580 Classic",
+    "en_standard": "",
+    "dop": "C580-CPR-130601-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "96829b21-2b89-4dcb-8e43-128df7e840ef",
+    "modell": "586",
+    "en_standard": "",
+    "dop": "C586-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "a13f22d1-7959-48d4-b7bc-f6af62774822",
+    "modell": "590T",
+    "en_standard": "",
+    "dop": "C590T-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "c64924d2-06eb-4195-a4de-9251e154713c",
+    "modell": "610 Style",
+    "en_standard": "",
+    "dop": "C610-CPR-251015",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "882194ac-6677-482a-82f7-d6b77b4667f7",
+    "modell": "620S",
+    "en_standard": "",
+    "dop": "C620-C660-CPR-130608-SE-1",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9ab7/1770817042402/iav_contura_620_style_global.pdf"
+    ],
+    "lokala": [
+      "inbox/dop/contura_iav_281/iav_contura_620_style_global.pdf"
+    ]
+  },
+  {
+    "id": "ad6deb7d-71ad-4f9f-b50d-7bb126cff700",
+    "modell": "620T",
+    "en_standard": "",
+    "dop": "C620-C660-CPR-130608-SE-1",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9ab8/1770817042660/iav_contura_620t_style_global.pdf"
+    ],
+    "lokala": [
+      "inbox/dop/contura_iav_281/iav_contura_620t_style_global.pdf"
+    ]
+  },
+  {
+    "id": "824fcb0c-b1c2-4c3d-97ae-f2643d4507de",
+    "modell": "660T",
+    "en_standard": "",
+    "dop": "C620-C660-CPR-130608-SE-1",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b0a/1541687290673/iav_Contura_620S_620T_660T_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "f81a8d8e-d3f0-4668-b3fe-1384446d081d",
+    "modell": "690 Style",
+    "en_standard": "",
+    "dop": "C690-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "94c074ca-1d97-41ee-a448-99aee7bc9325",
+    "modell": "690 Style",
+    "en_standard": "",
+    "dop": "C690-CPR-251015",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "f9efcb1d-6bac-45ba-99e7-a168dd96acb5",
+    "modell": "Allmoge 520",
+    "en_standard": "",
+    "dop": "C500-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "caa87354-6647-4e7b-b8b1-8600be5a9307",
+    "modell": "Allmoge 521",
+    "en_standard": "",
+    "dop": "C500-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "ddc893a5-f1ec-4d4f-be44-ad5bb1b54b69",
+    "modell": "Allmoge 523",
+    "en_standard": "",
+    "dop": "C500-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "080284f8-9204-4245-b08c-28d2262c398d",
+    "modell": "Allmoge 524",
+    "en_standard": "",
+    "dop": "C500-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "a0e4f0be-218c-4cb4-8094-b04b9f7bafa8",
+    "modell": "Carina 522",
+    "en_standard": "",
+    "dop": "C500-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "a13e2518-ea98-403f-afb0-fa76cd5413cb",
+    "modell": "Duo 103",
+    "en_standard": "",
+    "dop": "C200-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "673d84df-8dd9-4028-974e-b45d9d1a11ed",
+    "modell": "Herrgård Classic 201",
+    "en_standard": "",
+    "dop": "C200-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "b79d53ba-20a0-4125-834b-2e923e779768",
+    "modell": "Rustik 101",
+    "en_standard": "",
+    "dop": "C200-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "3426096b-f6ef-4eee-a50f-64390d77b035",
+    "modell": "Safir Classic 205",
+    "en_standard": "",
+    "dop": "C200-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "999b8d40-6c05-4fbc-b6ee-0301399c7c11",
+    "modell": "Sonya 503",
+    "en_standard": "",
+    "dop": "C500-CPR-130625-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "b0f94878-f04d-400b-95d8-7248733a654d",
+    "modell": "i1",
+    "en_standard": "",
+    "dop": "Ci1-CPR-240108",
+    "stos": "",
+    "stos_data": {
+      "rokror": {
+        "value": 150,
+        "stos_ytterdiameter_mm": 125,
+        "confidence": 1.0,
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm alternativt invändigt Ø150 mm."
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.1e24a2d619275abc03e504/1740731560988/iav_Contura_i1_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "5c401366-ca0d-41b2-9230-aed6e904f003",
+    "modell": "i1",
+    "en_standard": "",
+    "dop": "Ci1-CPR-251015",
+    "stos": "",
+    "stos_data": {
+      "rokror": {
+        "value": 150,
+        "stos_ytterdiameter_mm": 125,
+        "confidence": 1.0,
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm alternativt invändigt Ø150 mm."
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.1e24a2d619275abc03e504/1740731560988/iav_Contura_i1_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "966de140-fd8d-4d9f-89ca-40012af471da",
+    "modell": "i10",
+    "en_standard": "",
+    "dop": "Ci10-CPR-130614-SE-2",
+    "stos": "200",
+    "stos_data": {
+      "stos_ytter": {
+        "value": 200,
+        "flaggor": [
+          "endast_ytterdiameter"
+        ],
+        "diameter_kalltext": "Anslutningsstosens diameter Ø200 mm utv.",
+        "confidence": 0.9
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b17/1541688083111/iav_Contura_i10_i20_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "657c44c5-2f04-4080-9f5d-aa650a6c559b",
+    "modell": "i11",
+    "en_standard": "",
+    "dop": "C11-CPR-130614-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "0168ed76-e9a8-4cb6-9748-77f1b6756380",
+    "modell": "i2",
+    "en_standard": "",
+    "dop": "Ci2-CPR-251015",
+    "stos": "",
+    "stos_data": {
+      "rokror": {
+        "value": 150,
+        "stos_ytterdiameter_mm": 125,
+        "confidence": 1.0,
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm alternativt invändigt Ø150 mm."
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.30730b10182a1520c2cdc7/1729603577609/iav_Contura_i2_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "14aae654-d5f7-4fd8-83aa-428d07d45cf0",
+    "modell": "i2",
+    "en_standard": "",
+    "dop": "Ci2-CPR-220901",
+    "stos": "",
+    "stos_data": {
+      "rokror": {
+        "value": 150,
+        "stos_ytterdiameter_mm": 125,
+        "confidence": 1.0,
+        "diameter_kalltext": "• Anslutningsstosens diameter är anpassad för skorstensrör med utvändig  Ø125 mm alternativt invändigt Ø150 mm."
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.30730b10182a1520c2cdc7/1729603577609/iav_Contura_i2_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "7c874433-d15f-4fdc-8671-62ea741bc653",
+    "modell": "i20",
+    "en_standard": "",
+    "dop": "Ci20-CPR-130614-SE-2",
+    "stos": "200",
+    "stos_data": {
+      "stos_ytter": {
+        "value": 200,
+        "flaggor": [
+          "endast_ytterdiameter"
+        ],
+        "diameter_kalltext": "Anslutningsstosens diameter Ø200 mm utv.",
+        "confidence": 0.9
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b17/1541688083111/iav_Contura_i10_i20_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "592f0ae1-cb26-485e-96fe-f047936c2fc2",
+    "modell": "i21",
+    "en_standard": "",
+    "dop": "C21-CPR-130614-SE-1",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "e5846042-804f-4e91-83ef-3f2ae797b3b6",
+    "modell": "i4",
+    "en_standard": "",
+    "dop": "Ci4-CPR-220901",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b20/1742823850074/iav_contura_i4_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "56c8dd86-c002-4f82-9e21-c6637d6c865e",
+    "modell": "i4",
+    "en_standard": "",
+    "dop": "Ci4-CPR-251015",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b20/1742823850074/iav_contura_i4_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "21129ae2-a568-4afe-bc86-baa2c12cfa7b",
+    "modell": "i5",
+    "en_standard": "",
+    "dop": "Ci5-CPR-251015",
+    "stos": "125",
+    "stos_data": {
+      "stos_ytter": {
+        "value": 125,
+        "flaggor": [
+          "endast_ytterdiameter"
+        ],
+        "diameter_kalltext": "•  Anslutningsstosens ytterdiameter är 125 mm.",
+        "confidence": 0.9
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b21/1667300182752/iav_Contura_i5_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "2af7ab5a-084a-476d-af4f-429e1ea425cb",
+    "modell": "i5",
+    "en_standard": "",
+    "dop": "Ci5-CPR-220901",
+    "stos": "125",
+    "stos_data": {
+      "stos_ytter": {
+        "value": 125,
+        "flaggor": [
+          "endast_ytterdiameter"
+        ],
+        "diameter_kalltext": "•  Anslutningsstosens ytterdiameter är 125 mm.",
+        "confidence": 0.9
+      }
+    },
+    "urls": [
+      "https://www.contura.eu/download/18.df0648a1665f384bb9b21/1667300182752/iav_Contura_i5_se.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "d523573f-5548-4abc-a47e-4fa45be70cf5",
+    "modell": "i51",
+    "en_standard": "",
+    "dop": "Ci51-CPR-251015",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "7a6df768-ec25-4a6e-ac2d-999b303d583d",
+    "modell": "i51",
+    "en_standard": "",
+    "dop": "Ci51-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "b5e1ef27-bad6-4b4b-b798-2e560ac36000",
+    "modell": "i6",
+    "en_standard": "",
+    "dop": "Ci6-CPR-251015",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.788720f1843c48d89d4d/1667465706869/iav_Contura_i6_SE.pdf"
+    ],
+    "lokala": []
+  },
+  {
+    "id": "81d5e2bc-a349-44bf-a7c9-00bbcf379607",
+    "modell": "i6",
+    "en_standard": "",
+    "dop": "Ci6-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "74907ca8-2fdf-47b1-9e89-053f6ce1e8cb",
+    "modell": "i8 B",
+    "en_standard": "",
+    "dop": "Ci8 B-CPR-250801",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "f532b978-f4e8-4bdd-b8e8-f377c0378f7c",
+    "modell": "i8 Cosi",
+    "en_standard": "",
+    "dop": "Ci8 Cosi-CPR-220901",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "55cee337-d7e0-4688-bc45-1f69a8363337",
+    "modell": "i8 Cosi Low",
+    "en_standard": "",
+    "dop": "Ci8 Cosi Low-CPR-220901",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.2dab32f7171c2a0e522dddf/1751977378492/iav_Contura_i8_se.pdf"
+    ],
+    "lokala": [
+      "inbox/dop/contura_iav_281/iav_Contura_i8_se.pdf"
+    ]
+  },
+  {
+    "id": "d5bb52c4-5d41-4f36-9b21-1fcdbcf7de9d",
+    "modell": "i8 FS",
+    "en_standard": "",
+    "dop": "Ci8 FS-CPR-250801",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "e879e068-f78c-4136-9ec3-79eb25b4f46e",
+    "modell": "i8 FS L",
+    "en_standard": "",
+    "dop": "Ci8 FS L&R-CPR-250801",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  },
+  {
+    "id": "504007e4-b12e-4dc9-8f8c-5da4fe7b9943",
+    "modell": "i8 FS R",
+    "en_standard": "",
+    "dop": "Ci8 FS L&R-CPR-250801",
+    "stos": "",
+    "urls": [
+      "https://www.contura.eu/download/18.2dab32f7171c2a0e522dddf/1751977378492/iav_Contura_i8_se.pdf"
+    ],
+    "lokala": [
+      "inbox/dop/contura_iav_281/iav_Contura_i8_se.pdf"
+    ]
+  },
+  {
+    "id": "22c17322-1f02-486d-a248-0f786a964740",
+    "modell": "i8 W",
+    "en_standard": "",
+    "dop": "Ci8 W-CPR-250801",
+    "stos": "",
+    "urls": [],
+    "lokala": []
+  }
+]

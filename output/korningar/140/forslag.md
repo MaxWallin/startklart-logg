@@ -1,0 +1,3 @@
+Lägg till en `.pilot-box`-CSS-klass i `main.css` som ersätter de inline-stilarna på både `#pilot-info` och `#eld-pilot-info` — enklare att hålla stilen ihop och färre inline-attribut.
+Rendera pulpettakets flip också i långsidesvyn: idag ritar långsidesvyn pulpet som en rektangel upp till nock oavsett riktning — speglingen är korrekt men visar inte vilken ände som är hög; en liten triangel-indikering vid den höga sidan skulle göra ritningen enklare att läsa.
+Grep i `scripts/k.sh`-loggen efter `is a directory` eller `exit=2` som varnar om `grep -l`/`grep -r` utan `-R` användes mot kataloger — fallhjälp som fångar den vanligaste felkällan.

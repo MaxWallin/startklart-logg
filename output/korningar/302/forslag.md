@@ -1,0 +1,2 @@
+Lagga en pre-commit-kontroll som verifierar att hashar i `startklart/config/pilotadmin.json` kan matcha nagon normaliserad kod (format-check pa sha256-hex, inte innehall) — fangar om nagon lagger in en okand strang som hash. Nytta: hindra 302:s rotorsak igen. Risk: lag — bara hex-regex.
+`scripts/pilotkod.py lista-admin` som skriver ut `id` + forsta 8 tecknen i hashen for varje adminpost. Nytta: Max kan verifiera att ratt hash ligger i `pilotadmin.json` utan att oppna filen. Risk: ingen (ingen hemlighet lacker).

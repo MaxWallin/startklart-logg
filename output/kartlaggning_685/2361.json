@@ -1,0 +1,63 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.herjedalen.se/download/18.44f42bd1958d23db764c37/1741857118451/Anm%C3%A4lan%20om%20eldstad-r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.herjedalen.se/images/18.20dbd5951a0add6244c39eea/1790329197347/Kamin_20250209.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Bygglov kan krävas för en fasadändring ifall skorstenen/rökkanalen väsentligt påverkar byggnadens yttre utformning. Det gäller inom detaljplanerat område för en- och tvåbostadshus. För andra byggnader",
+      "rubrik": "E-tjänst: Ansöka om bygglov, förhandsbesked och/eller anmäla en åtgärd",
+      "url": "https://eservice.berg.se/oversikt/overview/15"
+    },
+    {
+      "citat": "Prestandadeklaration på eldstaden/rökkanalen",
+      "rubrik": "Prestandadeklaration på eldstaden/rökkanalen",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning, skala 1:100",
+      "rubrik": "Fasadritning, skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Planritning, skala 1:100",
+      "rubrik": "Planritning, skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan, skala 1:400",
+      "rubrik": "Situationsplan, skala 1:400",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på kontrollplan ( Kontrollplan – berg.se , Kontrollplan – herjedalen.se )",
+      "rubrik": "Kontrollplan – berg.se",
+      "url": "https://berg.se/bygga-bo-och-miljo/bygga-nytt-andra-och-riva/ritningar-och-andra-handlingar/kontrollplan"
+    },
+    {
+      "citat": "Läs mer om ritningar och andra handlingar på sidan Ritningar och andra handlingar – berg.se Ritningar och andra handlingar – herjedalen.se AppRegistry.registerBootstrapData('12.66537f0d195fbe83e04df9c",
+      "rubrik": "Ritningar och andra handlingar – berg.se",
+      "url": "https://berg.se/bygga-bo-och-miljo/bygga-nytt-andra-och-riva/ritningar-och-andra-handlingar"
+    }
+  ],
+  "eldstad_url": "https://www.herjedalen.se/bygga-bo-och-miljo/bygga-nytt-andra-och-riva/vad-ska-du-bygga/kaminer-och-eldstader.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2361",
+  "metod": "sitemap",
+  "namn": "Härjedalen",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "harjedalen",
+  "webb": "https://www.harjedalen.se/",
+  "webb_titel": "Härjedalens kommun - Härjedalens kommun"
+}

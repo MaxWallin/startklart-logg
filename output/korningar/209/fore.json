@@ -1,0 +1,241 @@
+[
+  {
+    "id": "ae039dd4-d2ae-4922-94fe-f4c9d703c7e5",
+    "varumarke": "Contura",
+    "modell": "51",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "9ff386fc-bb60-4bf0-ac3a-7686b68bc2a8",
+    "varumarke": "Contura",
+    "modell": "510",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "katalog",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "4c3681a9-4225-4d22-aeaa-2d83eaac887f",
+    "varumarke": "Contura",
+    "modell": "52",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "882194ac-6677-482a-82f7-d6b77b4667f7",
+    "varumarke": "Contura",
+    "modell": "620S",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "ad6deb7d-71ad-4f9f-b50d-7bb126cff700",
+    "varumarke": "Contura",
+    "modell": "620T",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "824fcb0c-b1c2-4c3d-97ae-f2643d4507de",
+    "varumarke": "Contura",
+    "modell": "660T",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "2d7d7e82-65c4-4f25-adaa-a3485bba0ef1",
+    "varumarke": "Contura",
+    "modell": "810 Classic",
+    "en_standard": "EN 16510-2-1:2022",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "katalog",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "55cee337-d7e0-4688-bc45-1f69a8363337",
+    "varumarke": "Contura",
+    "modell": "i8 Cosi Low",
+    "en_standard": "EN 13229:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "504007e4-b12e-4dc9-8f8c-5da4fe7b9943",
+    "varumarke": "Contura",
+    "modell": "i8 FS R",
+    "en_standard": "EN 16510-2-2:2022",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "serie": "katalog",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop"
+    }
+  },
+  {
+    "id": "1752bf0b-a35b-4378-8e8d-ab3b3c57b339",
+    "varumarke": "Jøtul",
+    "modell": "F 163 C",
+    "en_standard": "EN 13240:2003",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop",
+      "rokror_diameter_mm": "dop"
+    }
+  },
+  {
+    "id": "5ae9e72c-3a3d-4294-bb92-bbf80aec025a",
+    "varumarke": "Jøtul",
+    "modell": "F 176",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop",
+      "rokror_diameter_mm": "dop"
+    }
+  },
+  {
+    "id": "fe3fb4a4-400c-47e9-9d4c-649d04dae67b",
+    "varumarke": "Jøtul",
+    "modell": "F 520 HT",
+    "en_standard": "EN 13240:2001",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop",
+      "rokror_diameter_mm": "dop"
+    }
+  },
+  {
+    "id": "660e1cab-b183-44e4-8382-aba9588e56af",
+    "varumarke": "Jøtul",
+    "modell": "I 320 FRL",
+    "en_standard": "EN 13229",
+    "vikt_kg": null,
+    "vikt_kg_kalla": null,
+    "kalla_falt": {
+      "typ": "dop",
+      "modell": "dop",
+      "effekt_kw": "dop",
+      "varumarke": "katalog",
+      "en_standard": "dop",
+      "tillverkare": "dop",
+      "rokgas_temp_c": "stos",
+      "verkningsgrad": "dop",
+      "rokror_diameter_mm": "dop"
+    }
+  }
+]

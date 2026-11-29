@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.stenungsund.se/download/18.4bd52b3818e5519a80b41bb2/1710923511016/Kontrollplan%20f%C3%B6r%20eldstad%20med%20r%C3%B6kkanal_utskriftsversion%20190416.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Efter att installationen är klar ska en sotare (sakkunnig brandkonsult) godkänna installationen. När du fått besiktningsintyget från sakkunnig ska du skicka in det tillsammans med styrkt kontrollplan ",
+      "rubrik": "Efter att installationen är klar ska en sotare (sakkunnig brandkonsult) godkänna",
+      "url": ""
+    },
+    {
+      "citat": "2. Eventuellt en situationsplan",
+      "rubrik": "2. Eventuellt en situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "Du beställer din situationsplan genom kommunens e-tjänst Beställ situationsplan AppRegistry.registerApp({applicationId:'button|1.0.0',htmlElementId:'svid12_7424d2c419ac32bd418b54a4',route:'/',portletI",
+      "rubrik": "Du beställer din situationsplan genom kommunens e-tjänst Beställ situationsplan ",
+      "url": ""
+    },
+    {
+      "citat": "3. Kontrollplan",
+      "rubrik": "3. Kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": "https://www.stenungsund.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/tekniska-krav-kontroller-ritningar-och-besked/kontrollplan"
+    },
+    {
+      "citat": "4. Prestandadeklaration",
+      "rubrik": "4. Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver skicka in följande prestandadeklarationer:",
+      "rubrik": "Du behöver skicka in följande prestandadeklarationer:",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.stenungsund.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/behover-jag-bygglov/eldstad-kamin-och-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1415",
+  "metod": "sitemap",
+  "namn": "Stenungsund",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "stenungsund",
+  "webb": "https://www.stenungsund.se/",
+  "webb_titel": "Stenungsunds kommun"
+}

@@ -1,0 +1,3 @@
+`inbox/dop/rokror_204.csv` kan konverteras till `scripts/skriv_rokror_204.py --apply --bekrafta 48` som skriver `specs.rokror_diameter_mm=150` + `kalla_falt.rokror_diameter_mm='anvisning'` för de 48 Contura-produkter där anvisningens källtext finns (varje rad kräver mänsklig verifiering innan `--apply`).
+För Jøtul (72) + Schiedel (5) krävs en separat skördstrategi: Jøtul publicerar produktdatablad som JSON i produktsidorna (samma väg som `vikt_kg` hämtades i session 202) och Schiedel har installationsanvisning som PDF — ett `scripts/skorda_rokror_jotul_204b.py` kan skriva `inbox/dop/rokror_jotul_204b.csv`.
+Stosens yttermått (150 mm) kan också föreslås som rokror-förval med lägre konfidens, så att 82 ytterligare Contura-rader kan markeras i Granska-admin innan `--apply`.

@@ -1,0 +1,1 @@
+Fortsätt session 426 där den slutade: läs output/spec/426_deploy_424_425.md och output/korningar/426/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

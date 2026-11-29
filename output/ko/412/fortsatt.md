@@ -1,0 +1,1 @@
+Fortsätt session 412 där den slutade: läs output/spec/412_skala_ovriga_ritningar.md och output/korningar/412/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

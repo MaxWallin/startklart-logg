@@ -1,0 +1,1 @@
+Fortsätt session 237 där den slutade: läs output/spec/237_rivning_materialsteg.md och output/korningar/237/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Inga. Patchen ligger i output/parkerat_651/651.patch (6179 bytes) med de tre otrackade filerna som kopior. Återapplicering: `git apply output/parkerat_651/651.patch` och `cp` tillbaka de tre otrackade filerna.

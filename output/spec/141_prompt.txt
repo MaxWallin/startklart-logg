@@ -1,0 +1,43 @@
+Session 141 — Deploy av session 120–140 till produktion med KUNDFLODE=1, kontroll i fem kommuner. Godkänd av Max i chatten 2026-10-14.
+Loggkrav: ja
+Nyckelordskrav: ja
+Granskningskrav: ja
+
+Specifikation: /Users/max/StartKlart/output/spec/141_deploy_kundflode_fasad.md (5558 bytes). Läs hela filen först och kontrollera storleken med bash scripts/k.sh wc -c på filen. Fel storlek: STOPP.
+
+Regler i korthet: All körning via bash scripts/k.sh. Ingen kod ändras. Mot servern körs bara kommandona nedan, ordagrant, vid sin beteckning. Inga mejl. Hemligheter skrivs aldrig ut. Fel under deploy: redovisa, rätta inte. /health svarar inte inom två minuter efter AH2: kör återställningen och STOPP. Status OK bara när det prövats, skrivs exakt 'Status: OK'. Commit och push utan fråga, avsluta utan frågor.
+
+Kommandon mot servern:
+AH2 (i ordning):
+ssh root@89.167.47.25 'cd /opt/startklart && git rev-parse --short HEAD'
+ssh root@89.167.47.25 "grep -q '^KUNDFLODE=' /opt/startklart-secrets/mejl.env || echo 'KUNDFLODE=1' >> /opt/startklart-secrets/mejl.env; cut -d= -f1 /opt/startklart-secrets/mejl.env"
+ssh root@89.167.47.25 'cd /opt/startklart && git pull && docker compose up -d --build && git rev-parse --short HEAD'
+ssh root@89.167.47.25 'cd /opt/startklart && docker compose exec -T web python3 scripts/migrate.py --dry-run'
+ssh root@89.167.47.25 'cd /opt/startklart && docker compose exec -T web ls startklart/generators/fonts static/img/takform'
+ssh root@89.167.47.25 'cd /opt/startklart && docker compose logs --since 10m web | grep -c -E "ERROR|Traceback"'
+Återställning (bara om /health inte svarar inom två minuter):
+ssh root@89.167.47.25 'cd /opt/startklart && git checkout e0afc27 && docker compose up -d --build'
+AH5:
+ssh root@89.167.47.25 'cd /opt/startklart && git pull'
+Nödbroms för kundflödet (skrivs in i CLAUDE.md, körs inte):
+ssh root@89.167.47.25 "sed -i 's/^KUNDFLODE=1/KUNDFLODE=0/' /opt/startklart-secrets/mejl.env && cd /opt/startklart && docker compose up -d"
+
+Beteckningar:
+AH1 — förkontroll
+AH2 — deploy
+AH3 — kontroll i fem kommuner
+AH4 — montörsflödet stängt
+AH5 — dokumenten
+AH6 — avslut
+
+Nyckelord:
+AH1: passed
+AH2: KUNDFLODE
+AH3: e2e_prod_141
+AH4: 404
+AH5: f6c69ba
+AH6: granska
+
+AVSLUTSRAPPORT enligt ## Avslutsrapport i CLAUDE.md, med ett avsnitt Förslag sist. Skriv rapporten även till output/korningar/141/rapport.md.
+Rapportrad: AH1, AH2, AH3, AH4, AH5, AH6
+Sist i rapporten: HEAD lokalt, origin/main och VPS.

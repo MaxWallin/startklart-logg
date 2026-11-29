@@ -1,0 +1,1 @@
+Fortsatt session 693: las output/spec/693_kartlaggning_290_formular.md, output/korningar/693/ och output/kartlaggning_693/. Fortsatt dar du slutade. Las-bar, inga commits. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

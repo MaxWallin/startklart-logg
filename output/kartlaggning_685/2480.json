@@ -1,0 +1,85 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/arkivanslagbygglov/meddelandeombeslutiarendebygglovfortillbyggnadavenbostadshusinstallationaveldstadsamtrivningdelavbefintligbyggnadsormjole71.5.4d7873bf1a17610f88d4574a.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/lamnasynpunkterpaansokanombygglovfornybyggnadavenbostadshusochgaragesamtinstallationaveldstadnyprovningbaggbole346.5.3253967a19c6448f9c164ba.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/lamnasynpunkterpaansokanombygglovfornybyggnadavpanncentralsamtinstallationaveldstadsavar611.5.3253967a19c6448f9c13623.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/lamnasynpunkterpaansokanombygglovfornybyggnadavenbostadshusrivningavbefbyggnadsamtinstallationaveldstadstocksjo2048stocksjokustvag94.5.614b310a19b49079cff9a21d.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/lamnasynpunkterpaansokanombygglovfornybyggnadavfritidshusochgaragerivningavbefintligbyggnadsamtinstallationaveldstadobbola21146berga102.5.63e7f8f819b43e23b49dce74.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/meddelandeombeslutgallandebygglovfornybyggnadavfritidshussamtinstallationaveldstadsamtkomplementbyggnadnyprovningvasteraker119vasteraker222.5.614b310a19b49079cff89d58.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/meddelandeombeslutgallandebygglovfornybyggnadavfritidshussamtinstallationaveldstadsormjole481mathallanvagen43.5.614b310a19b49079cff87e31.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/meddelandeombeslutgallandebygglovfornybyggnadavenbostadshusochkomplementbyggnadsamtinstallationaveldstadinnertavle267innertavle608.5.63e7f8f819b43e23b49a703c.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/meddelandeombeslutgallandebygglovfornybyggnadavenbostadshussamtinstallationaveldstadnyprovningtaftea3107fiskebyvagen13c.5.63e7f8f819b43e23b49a4895.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.umea.se/kommunochpolitik/overklagabeslutrattssakerhet/anslagstavlaofficiell/anslagbygglov/tidigareanslagbygglov/anslagbygglovtidigare/meddelandeombeslutgallandebygglovfornybyggnadavenbostadshussamtinstallationaveldstadsamtkomplementbostadshusrodderskan1.5.63e7f8f819b43e23b497d2d7.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Du behöver då göra en egen bedömning, gärna med stöd av produktens prestandadeklaration. Fundera också på:",
+      "rubrik": "Du behöver då göra en egen bedömning, gärna med stöd av produktens prestandadekl",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan (med berörd byggnad markerad)",
+      "rubrik": "Situationsplan (med berörd byggnad markerad)",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning (med skorsten utritad och måttsatt)",
+      "rubrik": "Fasadritning (med skorsten utritad och måttsatt)",
+      "url": ""
+    },
+    {
+      "citat": "Planritning (med eldstad och rökkanal markerade)",
+      "rubrik": "Planritning (med eldstad och rökkanal markerade)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration (eller en bedömning av utsläpp och påverkan på omgivningen)",
+      "rubrik": "Prestandadeklaration (eller en bedömning av utsläpp och påverkan på omgivningen)",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.umea.se/byggaboochmiljo/bygganyttandraellerriva/bygglovsguide/kaminerocheldstader.4.7d7d901172bb372c5d2d2a.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2480",
+  "metod": "sitemap",
+  "namn": "Umeå",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "umea",
+  "webb": "https://www.umea.se/",
+  "webb_titel": "Umeå kommun - Umeå kommun"
+}

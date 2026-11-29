@@ -1,0 +1,5 @@
+De 2 oprovocerade failen (`test_kh_c6_tung_invandig_synlig`, `test_kh_c6_manuellt_450kg_synlig`) har samma async-timingorsak som de 7 i spec. Tva vagar framat:
+(a) Lagg dessa 2 pa spec-listan over tillatna testandringar sa de kan skrivas om med `_vanta_kh(page, True)`. Snabbast och minst kodandring.
+(b) Istallet modifiera `_setup_register`-helpern i test_frontend_eldstad_behavior.py sa den vantar pa `/api/eldstad/konstruktionshandling`-svaret innan returen; alla 11 `test_kh_c6`-tester blir synkrona utan radbrytning.
+Overvag att utoka `kanda_instabila`-listan i scripts/svit.sh / specerna med dessa 2 tester for ko 659 (de blir deterministiskt failer efter async-flytten), som en overgangsatgard tills (1) kors.
+En init-POST mot `/api/eldstad/konstruktionshandling` fran `eldKundflodeSidtexter` kors nu vid varje sidladdning. Overvag en ren GET-ande texter-endpoint i stallet (eller en tydligare konstant under t.ex. `/api/eldstad/texter`), for att undvika forvirrning om att `/api/eldstad/konstruktionshandling` anvands ocksa i rent-text-syfte.

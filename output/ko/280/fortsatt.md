@@ -1,0 +1,1 @@
+Fortsätt session 280 där den slutade: läs output/spec/280_chrome_aterhamtning.md och output/korningar/280/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Hela sviten med nohup + disown och sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

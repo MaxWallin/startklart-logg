@@ -1,0 +1,1 @@
+Fortsätt session 321 där den slutade: läs output/spec/321_natt_e2e_klick_integritet.md och output/korningar/321/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

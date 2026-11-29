@@ -1,0 +1,1 @@
+Fortsatt session 689 dar den slutade: las output/spec/689_amatt_oklampad.md och output/korningar/689/. Borja med git status och git log --oneline -3. Sviten kors hogst en gang totalt - finns /tmp/svit_689.log med SVIT RESULTAT, anvand den. Inga mejl, inget mot servern. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

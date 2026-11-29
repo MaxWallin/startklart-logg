@@ -1,0 +1,1 @@
+{"innerv_labels": [{"text": "Innervägg", "hidden": false}, {"text": "Innervägg", "hidden": false}], "ruta": "AFinns det en innervägg inom område A?Inom 1 m från eldstaden.JaNejÅt vilket håll?FramförVänsterHögerÄr väggen av brännbart material (t.ex. trä eller gips på träregel)?JaNejVet ej"}

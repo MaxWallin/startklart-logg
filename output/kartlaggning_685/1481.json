@@ -1,0 +1,60 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.molndal.se/bygga-bo-och-miljo/brandskydd-och-sotning/elda-i-kamin"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.molndal.se/bygga-bo-och-miljo/brandskydd-och-sotning/elda-i-kamin/att-elda"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.molndal.se/bygga-bo-och-miljo/brandskydd-och-sotning/elda-i-kamin/att-sota"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.molndal.se/images/18.24ecca8419ae7c7212111ef/1765880193011/eldikamin-majwet.webp"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.molndal.se/images/18.b98800c19e6349fce73362c/1780676104977/kamin-pexels.webp"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadritning skala 1:100. Om ny skorsten installeras ska skorstenen redovisas på fasadritningen, måttsättas med en höjd över taktäckningen. Tänk på att skorstenen ska mynna minst 1 meter över taktäckn",
+      "rubrik": "Fasadritning",
+      "url": "https://www.molndal.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/ansokningsunderlag#Fasadritning"
+    },
+    {
+      "citat": "Planritning med eldstaden inritad.",
+      "rubrik": "Planritning",
+      "url": "https://www.molndal.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/ansokningsunderlag#Planritning"
+    },
+    {
+      "citat": "Prestandadeklaration . Redovisning behöver göras för eldstadens koldioxidutsläpp, verkningsgrad samt att den är CE-märkt. Detta framgår i produktens prestandadeklaration. Dokumentet tillhandahålls av ",
+      "rubrik": "Prestandadeklaration . Redovisning behöver göras för eldstadens koldioxidutsläpp",
+      "url": ""
+    },
+    {
+      "citat": "Verifierad/ifylld kontrollplan.",
+      "rubrik": "Verifierad/ifylld kontrollplan.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.molndal.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/eldstad-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1481",
+  "metod": "sitemap",
+  "namn": "Mölndal",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "molndal",
+  "webb": "https://www.molndal.se/",
+  "webb_titel": "Mölndals stad"
+}

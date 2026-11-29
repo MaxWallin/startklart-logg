@@ -1,0 +1,1 @@
+selected=True sub=Friliggande småhus  —  Byggnadsarea (BYA): ca 101 m² har_byggnader=True

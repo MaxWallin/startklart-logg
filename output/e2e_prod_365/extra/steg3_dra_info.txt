@@ -1,0 +1,1 @@
+{"av4": {"bakom": 0.05483684324115149, "framfor": 7.497553523449159, "vanster": 0.2848881635204073, "hoger": 1.1693197217604299}, "pil": ["0,0 m", "0,0 m"], "kand": "✓Yttervägg inom 1 m: bakom 5 cm; vänster 28 cmMätt på ritningen"}

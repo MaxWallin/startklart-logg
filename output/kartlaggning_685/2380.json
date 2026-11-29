@@ -1,0 +1,41 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.ostersund.se/images/18.4250acdf1602ff48d2967ff6/1597991259262/Kamin,%20gitarr%20och%20sittandes%20person.jpg"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.ostersund.se/images/18.4e85c07a17322f505b72edfe/1599211663106/skorsten.png"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ostersund.se/kommun-och-politik/beslut-insyn-och-rattssakerhet/officiell-anslagstavla-plan--och-bygglagen-pbl/anslagstavla-pbl/2026-11-18-beslut----sinnberg-224-----bygglov-for-nybyggnad-av-enbostadshus-installation-av-eldstad-nybyggnad-av-komplementbyggnad-samt-avflytt-av-fritidshus-och-friggebod.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ostersund.se/kommun-och-politik/beslut-insyn-och-rattssakerhet/officiell-anslagstavla-plan--och-bygglagen-pbl/anslagstavla-pbl/2026-11-19-beslut----bledang-123-----bygglov-for-nybyggnad-av-enbostadshus-samt-installation-av-eldstad-samt-komplementbyggnad.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Ändra i en byggnad så att bärande konstruktioner berörs.",
+      "rubrik": "Ändra i en byggnad så att bärande konstruktioner berörs.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.ostersund.se/bygga-bo-klimat-och-miljo/bygga/bygga-nytt-andra-eller-riva/anmala-byggatgard.html",
+  "eldstadsspecifik": false,
+  "inskicksvag": "e-tjanst",
+  "kod": "2380",
+  "metod": "websearch",
+  "namn": "Östersund",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "ostersund",
+  "webb": "https://www.ostersund.se/",
+  "webb_titel": "Östersund.se - Startsida"
+}

@@ -1,0 +1,83 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a218aa/1758710138991/Exempel%20-%20Enkel%20kontrollplan%20-%20Eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.orust.se/images/18.3e5b94a11842c396a7212e7/1667226562603/Eldstad.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "rubrik": "Bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan",
+      "rubrik": "Situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "Plan- och fasadritningar",
+      "rubrik": "Plan- och fasadritningar",
+      "url": ""
+    },
+    {
+      "citat": "Du kan beställa äldre ritningar på ditt hus från kommunens arkiv, det kostar ingenting. Kontakta kommunens kontaktcenter så hjälper vi dig. Dessa handlingar kan du sedan använda när du tar fram nytt u",
+      "rubrik": "Du kan beställa äldre ritningar på ditt hus från kommunens arkiv, det kostar ing",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning behövs om du ska göra en ny rökkanal. Markera 2. Ta fram en situationsplan som klar",
+      "rubrik": "Fasadritning behövs om du ska göra en ny rökkanal. Markera 2. Ta fram en situati",
+      "url": ""
+    },
+    {
+      "citat": "2. Ta fram en situationsplan",
+      "rubrik": "2. Ta fram en situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "En situationsplan visar placering och läge för det du vill göra sett ovanifrån. Beroende på vart någonstans din fastighet är belägen är det olika krav på vilken karta som behövs som underlag.",
+      "rubrik": "En situationsplan visar placering och läge för det du vill göra sett ovanifrån. ",
+      "url": ""
+    },
+    {
+      "citat": "Min karta, karttjänst Länk till annan webbplats, öppnas i nytt fönster. Markera 3. Ta fram prestandadeklaration som klar",
+      "rubrik": "Min karta, karttjänst",
+      "url": "https://minkarta.lantmateriet.se/"
+    },
+    {
+      "citat": "3. Ta fram prestandadeklaration",
+      "rubrik": "3. Ta fram prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Det är en beskrivning av eldstaden som intygar att den är godkänd genom EUs lagstiftning (CE-märkt). Oftast finns detta som en broschyr från tillverkaren. Markera 4. Skicka in din ansökan som klar",
+      "rubrik": "Det är en beskrivning av eldstaden som intygar att den är godkänd genom EUs lags",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.orust.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglov/2022-10-31-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1421",
+  "metod": "sitemap",
+  "namn": "Orust",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "orust",
+  "webb": "https://www.orust.se/",
+  "webb_titel": "Orust kommun"
+}

@@ -1,0 +1,182 @@
+{
+  "_meta": {
+    "datum": "2026-11-19",
+    "session": "569",
+    "kalla": "eservice.lidingo.se/PBL (Max BankID, kartlaggning 2026-11-19 — inga falt-id:n verifierade)",
+    "status": "kartlagd — eldstad privatperson",
+    "platform": "Sokigo ByggR",
+    "login_url": "https://eservice.lidingo.se/PBL",
+    "service_id": "PBL",
+    "idp": "login.grandid.com",
+    "field_id_format": "PBL_{fieldDefId}_field"
+  },
+  "bilagelagen": {
+    "situationsplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://eservice.lidingo.se/PBL",
+        "citat": "Situationsplan"
+      }
+    },
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://eservice.lidingo.se/PBL",
+        "citat": "Planritning"
+      }
+    },
+    "fasadritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://eservice.lidingo.se/PBL",
+        "citat": "Fasadritning"
+      }
+    },
+    "kontrollplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://eservice.lidingo.se/PBL",
+        "citat": "F\u00f6rslag till kontrollplan"
+      }
+    },
+    "prestandadeklaration": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://eservice.lidingo.se/PBL",
+        "citat": "Prestandadeklaration"
+      }
+    },
+    "produktinformation": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://eservice.lidingo.se/PBL",
+        "citat": "Produktinformation"
+      }
+    },
+    "ovriga": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://eservice.lidingo.se/PBL",
+        "citat": "\u00d6vriga bilagor"
+      }
+    }
+  },
+  "steg": {
+    "0_frivilligtlov": {
+      "page_id": "frivilligtLov",
+      "rubrik": "Typ av ans\u00f6kan/anm\u00e4lan",
+      "obs": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd | Frivillig ans\u00f6kan"
+    },
+    "1_fastighet": {
+      "page_id": "Fastighet",
+      "rubrik": "V\u00e4lj fastighet",
+      "obs": "Autocomplete fastighetsbeteckning (JARVEN 3, LIDINGO) | adress | karta"
+    },
+    "2_fastighetsinfo": {
+      "page_id": "propertyinfo",
+      "rubrik": "Information om fastigheten",
+      "obs": "Adressen INTE forkryssad. Lagfarna agare visas. Karta: peka ut eller kryssa 'Jag har inte mojlighet att ange punkt i kartan'."
+    },
+    "3_atgardval": {
+      "page_id": "choosetypeofaction",
+      "rubrik": "Vad ska du g\u00f6ra?",
+      "eldstad_text": "Eldstad",
+      "typ": "radio",
+      "obs": "Beskrivning: 'Nyinstallation eller andring av eldstad/rokror.'"
+    },
+    "4_eldstad": {
+      "page_id": "eldstad_typeOfBuilding",
+      "rubrik": "Eldstad",
+      "obs": "Byggnadstyper: Enbostadshus | Flerbostadshus | Tvabostadshus | Annat (+ rullista Fritidshus, Komplementbyggnad m.fl.). Falt for marke/modell, vikt, konstruktion, installator, forbranningsluft, tilluftsintag — alla valfria."
+    },
+    "5_bilagor": {
+      "page_id": "attachments_page",
+      "rubrik": "Bilagor"
+    },
+    "6_sokanderoll": {
+      "page_id": "privatorforetag",
+      "rubrik": "Ans\u00f6ker du som privatperson eller f\u00f6retag?",
+      "obs": "Privatperson | Ombud f\u00f6r privatperson | F\u00f6retag + Mina ombud Ja/Nej"
+    }
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf",
+      "gif",
+      "jpeg",
+      "jpg",
+      "png",
+      "tif",
+      "tiff",
+      "doc",
+      "docx"
+    ],
+    "obs": "Alla fault valfria i e-tjansten. Rubriker i ordning fran e-tjansten. Field_def_id:n ej kartlagda. Arenden kan inte foljas pa Mina sidor (annat handlaggningssystem).",
+    "falt": [
+      {
+        "label": "Situationsplan",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "situationsplan"
+        ]
+      },
+      {
+        "label": "Planritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "label": "Fasadritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "label": "F\u00f6rslag till kontrollplan",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "kontrollplan"
+        ]
+      },
+      {
+        "label": "Produktinformation",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "konstruktionshandling"
+        ]
+      },
+      {
+        "label": "\u00d6vriga bilagor",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": []
+      },
+      {
+        "label": "Prestandadeklaration",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten"
+        ]
+      }
+    ]
+  }
+}

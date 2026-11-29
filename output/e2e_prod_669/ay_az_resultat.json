@@ -1,0 +1,27 @@
+{
+  "ay": [
+    {
+      "namn": "over_nock",
+      "hojd": 1.0,
+      "fall": 1,
+      "topp": 5.73,
+      "nock": 4.92,
+      "over_nock": true,
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,0 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "mynning_rad": null,
+      "fixtur_namn": "ny_invandig_fall1_uppfyllt"
+    },
+    {
+      "namn": "under_nock",
+      "hojd": 1.2,
+      "fall": 2,
+      "topp": 3.99,
+      "nock": 4.92,
+      "over_nock": false,
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,2 m över taktäckningen (fall 2 enligt tillverkarnas anvisningar).",
+      "mynning_rad": "Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.",
+      "fixtur_namn": null
+    }
+  ],
+  "az": "OK"
+}

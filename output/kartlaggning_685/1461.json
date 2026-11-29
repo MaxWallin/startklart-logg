@@ -1,0 +1,79 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Use Google to translate the web site. We take no responsibility for the accuracy of the translation. function googleTranslateElementInit() { new google.translate.TranslateElement({ pageLanguage: 'sv',",
+      "rubrik": "Bygglovsguide",
+      "url": "https://www.mellerud.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/"
+    },
+    {
+      "citat": "du exempelvis ska dra skorstenen på utsidan av fasaden. Du beh&#xF6;ver g&#xF6;ra en anm&#xE4;lan om",
+      "rubrik": "du exempelvis ska dra skorstenen på utsidan av fasaden. Du beh&#xF6;ver g&#xF6;r",
+      "url": ""
+    },
+    {
+      "citat": "En planritning visar själva byggnaden uppifrån.",
+      "rubrik": "En planritning visar själva byggnaden uppifrån.",
+      "url": ""
+    },
+    {
+      "citat": "Planritningarna ska vara i skala 1:100.",
+      "rubrik": "Planritningarna ska vara i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Det ska finnas skalangivelse och skalstock (ett måttsatt skalstreck som visar skalan) på ritningen. Fasadritning",
+      "rubrik": "Det ska finnas skalangivelse och skalstock (ett måttsatt skalstreck som visar sk",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna är till för att visa att skorstenen är tillräckligt hög och var den ska placeras.",
+      "rubrik": "Fasadritningarna är till för att visa att skorstenen är tillräckligt hög och var",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar ska vara i skala 1:100 och visa byggnaden från alla berörda väderstreck, väderstrecken ska stå med vid sin respektive fasad.",
+      "rubrik": "Fasadritningar ska vara i skala 1:100 och visa byggnaden från alla berörda väder",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna behöver inte vara måttsatta, men det ska finnas skalangivelse och skalstock (ett måttsatt skalstreck som visar skalan). Prestandadeklaration",
+      "rubrik": "Fasadritningarna behöver inte vara måttsatta, men det ska finnas skalangivelse o",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration är en deklaration av att eldstaden uppfyller angivna egenskaper.",
+      "rubrik": "Prestandadeklaration är en deklaration av att eldstaden uppfyller angivna egensk",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklarationen krävs för att produkten ska få CE-märkas och säljas inom EU och Norge efter 1 juli 2013. Deklarationen ska finnas hos återförsäljaren. Kontrollplan",
+      "rubrik": "Prestandadeklarationen krävs för att produkten ska få CE-märkas och säljas inom ",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver alltid ta fram en kontrollplan, oavsett om du ska ansöka om bygglov eller göra en anmälan. Kontrollplanen är till för att säkerställa att bygget blir korrekt utfört och att det kommer att h",
+      "rubrik": "Du behöver alltid ta fram en kontrollplan, oavsett om du ska ansöka om bygglov e",
+      "url": ""
+    },
+    {
+      "citat": "Exempelmall enligt Boverkets nya föreskrifter Riskbedömning och kontrollplan för eldstad/rökkanal",
+      "rubrik": "Riskbedömning och kontrollplan för eldstad/rökkanal",
+      "url": "https://www.mellerud.se/media/jmldzice/mall-till-riskbedomning-och-kontrollplan-2025_eldstad-nya-bbr.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.mellerud.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/eldstad-eller-braskamin/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1461",
+  "metod": "startsida",
+  "namn": "Mellerud",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "mellerud",
+  "webb": "https://www.mellerud.se/",
+  "webb_titel": "Melleruds kommun"
+}

@@ -1,0 +1,1 @@
+Fortsätt session 298 där den slutade: läs output/spec/298_deploy_292_297_omstart.md och output/korningar/298/ (claude.jsonl, k.log). Kör inget serverkommando två gånger (utom uptime enligt specen): kontrollera i k.log vilka som redan körts. Avsluta aldrig turen medan något kör.

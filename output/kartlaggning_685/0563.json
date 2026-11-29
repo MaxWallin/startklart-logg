@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0563",
+  "metod": "okand",
+  "namn": "Valdemarsvik",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "valdemarsvik",
+  "webb": "https://www.valdemarsvik.se/",
+  "webb_titel": "Valdemarsviks kommun - Valdemarsviks kommun"
+}

@@ -1,0 +1,1 @@
+Fortsätt session 420 där den slutade: läs output/spec/420_test_416_stabil_efter_svit.md och output/korningar/420/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

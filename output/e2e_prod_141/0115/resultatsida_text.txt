@@ -1,0 +1,13 @@
+MARKE: 5 handlingar klara
+PILOTRUTA: 
+OBSERVERA:
+Observera:
+Fält "Fasadritningar med marklinjer" saknar handling — kontrollera uppladdning
+BILAGOR: 6 filer • 1,8 MB
+DOC_LIST:
+  - Situationsplan | PDF | PNG
+  - Planritning | Skala 1:100 | PDF | PNG
+  - Fasadritning | PDF
+  - Prestandadeklaration eldstad | Contura i8 · EN 16510 · 2025-10-15 | PDF
+  - Kontrollplan | Förslag till kontrollplan | PDF
+  - Kundguide | Steg för steg för dig | PDF

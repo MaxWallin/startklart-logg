@@ -1,0 +1,1 @@
+Fortsätt session 331 där den slutade: läs output/spec/331_mobilzoom_steg3.md och output/korningar/331/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

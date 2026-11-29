@@ -1,0 +1,1 @@
+Fortsätt session 226 där du slutade. Läs om /Users/max/StartKlart/output/spec/226_deploy_219_223.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om LS redan är gjord). Använd aldrig ScheduleWakeup; sviten i en process med run_in_background och Monitor enligt specens Bakgrund. Rapportera under LR, LS, LT, LU, LV, LW.

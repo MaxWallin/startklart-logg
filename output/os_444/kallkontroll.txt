@@ -1,0 +1,35 @@
+Kallkontroll kallkontroll.py
+Totalt antal kallhanvisningar: 609
+Trasiga: 0
+
+[OK] spar-drift
+[OK] spar-produkt
+[OK] spar-fakta
+[OK] spar-affar
+[OK] flode-eldstad
+[OK] flode-rivning
+[OK] regel-pbl-pbf
+[OK] regel-bbr-bfs
+[OK] regel-nvi-3000
+[OK] regel-kontrollplan
+[OK] regel-produktregister-dop
+[OK] kommun-taby-0160
+[OK] kommun-norrtalje-0188
+[OK] kommun-vallentuna-0115
+[OK] kommun-osteraker-0117
+[OK] kommun-danderyd-0162
+[OK] delprojekt-sneddragning
+[OK] delprojekt-befintlig-skorsten
+[OK] delprojekt-fasadritning
+[OK] delprojekt-planritning
+[OK] delprojekt-situationsplan
+[OK] delprojekt-kundflode-bankid
+[OK] delprojekt-pilot
+[OK] delprojekt-pilotkod
+[OK] delprojekt-regelgaranti
+[OK] delprojekt-ko-och-natt
+[OK] delprojekt-deploy-och-hosting
+[OK] delprojekt-oberoende-av-macen
+[OK] delprojekt-testmiljo
+[OK] delprojekt-startklart-os
+[OK] delprojekt-fas2-ombud

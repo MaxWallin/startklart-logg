@@ -1,0 +1,1 @@
+Nar 647/648 ska tas upp igen: `git apply output/parkerat_647_648/647_648.patch` + `cp output/parkerat_647_648/test_*.py tests/`. Testerna sparrade ursprungligen pa borttagna texter — Max beslutar om texterna ska uppdateras eller testerna justeras innan ny korning.

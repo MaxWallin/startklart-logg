@@ -1,0 +1,1 @@
+Fortsätt session 301 där den slutade: läs output/spec/301_deploy_300.md och output/korningar/301/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka som redan körts. Avsluta aldrig turen medan något kör.

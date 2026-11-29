@@ -1,0 +1,3 @@
+Lägg till en Materialinventering-sektion i rivningsformulärets steg 2 (eller eget steg) där kunden kryssar Ja/Nej/Vet ej per kategori och fritext för "Var" och "Hantering". Nytta: PDF:en speglar faktiska uppgifter istället för "Ej angivet". Risk: fler steg kan ge fler avhopp.
+När kunden angett asbest/PCB/köldmedier: visa en varningsruta i steg 3 om att dessa kräver certifierad entreprenör. Nytta: skyddar kunden från olaglig egenhantering. Risk: skrämmer bort folk med små, lovfria rivningar.
+Lägg till en kontroll i `generate_materialinventering` som ber om kommunnamn och trimmar whitespace. Nytta: snyggare PDF om datan är smutsig. Risk: ingen.

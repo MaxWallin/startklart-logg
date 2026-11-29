@@ -1,0 +1,3 @@
+Kor skrivning av `specs.rokror_diameter_mm=150` for de 8 F 305-raderna med `--apply --bekrafta 8` (kraver Max `Godkanns`), samma monster som session 210.
+Utvidga `inbox/dop/jotul/nobb_dokument.csv` med fler Jotul-serier (F 100, F 162, F 200, F 400, F 500, F 600). nobb.no:s verify-steg ar en terms-of-use-cookie — kan losas med Playwright efter Max OK, men ar ingen personuppgiftsinskickning.
+Fallet kommando-radet `cmd: lsof -i :8000` i granskningsrapporten (exit=1 nar inget matchar) ar en falsk positiv i vart falldetektions-flode — `scripts/granska.py` kan filtrera `lsof -i :<port>` som returnerar exit=1 utan feldata, eftersom det ar en normal `inga tratfar`-signal.

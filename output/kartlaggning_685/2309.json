@@ -1,0 +1,63 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://krokom.se/bo-trafik-och-miljo/bygga-nytt-andra-eller-riva/anslagstavla-bygg--och-miljo/kungorelser-lov-forhandsbesked-strandskyddsdispens-och-grannehoranden/2026-11-13-bygglov-for-nybyggnad-av-raststuga-inkl-installation-av-eldstad-och-anmalan-rivning.html"
+    },
+    {
+      "skal": "vag:pressmeddelande",
+      "url": "https://krokom.se/kommun-och-demokrati/press-och-informationsmaterial/pressmeddelanden/pressmeddelanden/2023-01-30-elkrisen-undvik-onodiga-avgifter-nar-kamin-eller-eldstad-installeras.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Kontrollplanen och godkänt protokoll ska du skicka till kommunen som utfärdar slutbesked. Efter det får du börja använda din eldstad.",
+      "rubrik": "Kontrollplanen och godkänt protokoll ska du skicka till kommunen som utfärdar sl",
+      "url": ""
+    },
+    {
+      "citat": "Planritning i skala 1:100.",
+      "rubrik": "Planritning i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning i skala 1:100.",
+      "rubrik": "Fasadritning i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritning i skala 1:100 där man ser skorstenens höjd över tak och nock, genomföringar genom bjälklag och tak.",
+      "rubrik": "Sektionsritning i skala 1:100 där man ser skorstenens höjd över tak och nock, ge",
+      "url": ""
+    },
+    {
+      "citat": "Produkternas prestandadeklaration och CE-märkning.",
+      "rubrik": "Produkternas prestandadeklaration och CE-märkning.",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan.",
+      "rubrik": "Kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "Eventuellt foton istället för ritningar. Till exempel om du ska sätta in en kassett i tidigare öppen spis. Då ska fotona visa den befintliga öppna spisen där kassetten ska stå. Även fasaden som visar ",
+      "rubrik": "Eventuellt foton istället för ritningar. Till exempel om du ska sätta in en kass",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://krokom.se/bo-trafik-och-miljo/energi--och-klimatradgivningen/installera-eldstad.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2309",
+  "metod": "sitemap",
+  "namn": "Krokom",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "krokom",
+  "webb": "https://www.krokom.se/",
+  "webb_titel": "Krokoms kommun - Krokoms kommun"
+}

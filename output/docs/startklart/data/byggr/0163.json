@@ -1,0 +1,158 @@
+{
+  "_meta": {
+    "datum": "2026-11-19",
+    "session": "569",
+    "kalla": "samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL (Max BankID, kartlaggning 2026-11-19 — inga falt-id:n verifierade)",
+    "status": "kartlagd — eldstad privatperson",
+    "platform": "Sokigo ByggR",
+    "login_url": "https://samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL",
+    "service_id": "SOLL-BYGG-PBL",
+    "idp": "login.grandid.com",
+    "field_id_format": "SOLL-BYGG-PBL_{fieldDefId}_field"
+  },
+  "bilagelagen": {
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL",
+        "citat": "Planritning"
+      }
+    },
+    "fasadritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL",
+        "citat": "Fasadritning"
+      }
+    },
+    "kontrollplan": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL",
+        "citat": "Kontrollplan"
+      }
+    },
+    "prestandadeklaration": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL",
+        "citat": "Prestandadeklaration"
+      }
+    },
+    "ovriga": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://samhallsbyggnad.sollentuna.se/SOLL-BYGG-PBL",
+        "citat": "\u00d6vriga filtyper"
+      }
+    }
+  },
+  "steg": {
+    "0_frivilligtlov": {
+      "page_id": "frivilligtLov",
+      "progress": "5%",
+      "rubrik": "Typ av ans\u00f6kan/anm\u00e4lan",
+      "obs": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd | Frivillig ans\u00f6kan"
+    },
+    "1_fastighet": {
+      "page_id": "Fastighet",
+      "progress": "7%",
+      "rubrik": "V\u00e4lj fastighet",
+      "obs": "Autocomplete fastighetsbeteckning (EREMITEN 20, SOLLENTUNA)"
+    },
+    "2_fastighetsinfo": {
+      "page_id": "propertyinfo",
+      "rubrik": "Information om fastigheten",
+      "obs": "Adressen f\u00f6rkryssad. Lagfarna \u00e4gare visas. Karta: peka ut eller kryssa 'Jag har inte m\u00f6jlighet att ange punkt i kartan'."
+    },
+    "3_atgardval": {
+      "page_id": "choosetypeofaction",
+      "progress": "18%",
+      "rubrik": "Vad ska du g\u00f6ra?",
+      "eldstad_text": "Eldstad",
+      "typ": "radio"
+    },
+    "4_eldstad": {
+      "page_id": "eldstad_typeOfBuilding",
+      "progress": "39%",
+      "rubrik": "Eldstad",
+      "obs": "Byggnadstyper: Enbostadshus | Flerbostadshus | Tv\u00e5bostadshus | Annat. Falt for marke/modell (ett falt), vikt, konstruktion, installator, forbranningsluft, tilluftsintag — alla valfria."
+    },
+    "5_bilagor": {
+      "page_id": "attachments_page",
+      "progress": "57%",
+      "rubrik": "Bilagor"
+    },
+    "6_sokanderoll": {
+      "page_id": "privatorforetag",
+      "progress": "68%",
+      "rubrik": "Ans\u00f6ker du som privatperson eller f\u00f6retag?"
+    },
+    "7_sokande": {
+      "page_id": "DinaUppgifter",
+      "progress": "73%",
+      "rubrik": "Uppgifter om s\u00f6kande"
+    }
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf",
+      "jpeg",
+      "jpg",
+      "png",
+      "doc",
+      "docx"
+    ],
+    "obs": "Alla fault valfria i e-tjansten. Kommunens checklista: planritning, fasadritning, prestandadeklaration, kontrollplan. Field_def_id:n ej kartlagda.",
+    "falt": [
+      {
+        "label": "Planritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "label": "Fasadritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "label": "Kontrollplan",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "kontrollplan"
+        ]
+      },
+      {
+        "label": "Prestandadeklaration",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten"
+        ]
+      },
+      {
+        "label": "\u00d6vriga filtyper",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "situationsplan",
+          "konstruktionshandling"
+        ]
+      }
+    ]
+  }
+}

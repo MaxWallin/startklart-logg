@@ -1,0 +1,77 @@
+login ok
+
+=== (a) preview ===
+preview avstand_cc_nock_m = 3.66
+preview PNG: w=2480 h=3506
+(a1) OK: preview PNG hojd > bredd
+
+=== varmup generate ===
+varmup: status=200 tid=11.10s
+
+=== (a) generate + /health-polling (c) ===
+generate: status=200 tid=5.68s
+11 /health-svar; min=0.135s max=0.366s
+(c) OK: alla /health < 1,5 s
+
+=== (a) zip ===
+zip-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf', 'kundguide.pdf']
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+sida 1: 420.00 x 297.00 mm
+sida 2: 420.00 x 297.00 mm
+PDF cc = 3.66; PREVIEW cc = 3.66
+(a) OK: 2 sidor A3, cc-diff 0.0000
+(b) OK: kontrollplan
+(d) status 200 pa generate + zip
+
+=== (e) index.html + eldstad.js ===
+alla ?v=-varden: ['20261118a']
+lokal ?v=-varden: ['20261118a']
+(e1) OK: ?v=20261118a overensstammer
+(e2) OK: eld-trakt placeholder BRYGGAN
+(e3) OK: ingen STOCKHOLM-placeholder
+(e4) OK: eld-kund-btn med "Skicka handlingarna till kunden"
+(e5) OK: zip-lanken finns kvar
+(e6) OK: alla text-markorer finns i eldstad.js + index.html
+
+=== (f) NVI 3000 yttermatt_bredd_m ===
+NVI 3000: {"produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1", "visningsnamn": "NVI 3000", "ce_modell": "NVI 3000", "ar_alias": false, "varumarke": "NVI", "tillverkare": "Näldens Värmeindustri AB", "modell": "NVI 3000", "en_standard": "EN 1856-1:2009", "rokror_diameter_mm": 125, "yttermatt_bredd_m": 0.224, "yttermatt_form": "rund", "yttermatt_djup_m": 0.224, "temperaturklasser": ["T450"], "max_temp_c": 45
+(f) OK: NVI 3000 yttermatt_bredd_m = 0.224
+
+=== (g) generate NVI 3000 + innervagg hoger 0,60 m ===
+generate (g): status=200 tid=6.76s
+zip_g: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Prestandadeklaration_skorsten.pdf', '6_Kontrollplan.pdf', 'kundguide.pdf']
+(g.pr) OK: planritning har PLANRITNING, A-01, Taby kommun, 0,60 m, sett framifran; ingen Stockholm
+(g.fp) OK: fasadritning har "Skorsten 0,22 m" och Taby kommun
+
+=== (h) skorsten-DoP sha256 mot registret ===
+zip DoP sha256 = 106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6
+(h) AVVIKELSE: inget dop_sha256 eller dop_url i modeller-API
+
+=== (i) ogiltig e-post ===
+(i) status=400 body=b'{"detail":"Ogiltiga tecken i e-postadress"}'
+(i) OK: 4xx med svensk text; inget skickat
+
+=== (j) 1,0 m -> uppfyllt=true ; 0,95 m -> false ===
+(j) 1,0: meta uppfyllt=True, over_nock=0.66, over_tak=1.0, cc=0.8
+(j1) OK: 1,0 m uppfyllt=true, ingen "Uppfyller inte kravet"
+(j) 0,95: meta uppfyllt=False, over_nock=0.61, over_tak=0.95
+(j2) OK: 0,95 m uppfyllt=false
+
+=== (k) arende.json innehaller LAHALL 12:9 ===
+(k) AVVIKELSE: arende.json saknas i zip:en
+
+=== (l) index.html har inget value 1.0/1,0 pa skorsten-over-nock ===
+(l) OK: inga forvalda 1.0/1,0 pa skorsten-over-nock-r/-m
+
+=== (m) Lahall fall 2, utan skorsten_over_nock_m ===
+(m) preview: cc=3.64 fall=2 topp=4.33 over_tak=1.2 nock=4.92
+(m.preview) OK: topp=4.33 nock=4.92 over_tak=1.2
+(m) generate status=200
+(m) renderade 2 sidor; sida2=/Users/max/StartKlart/output/e2e_prod_561c/3_Fasadritning_m_sida2.png
+(m) OK: zip innehaller fasadritning, 2 sidor renderade
+
+=== (n) ogiltig e-post inte 503 (MEJL_TRANSPORT finns) ===
+(n) status=400 body=b'{"detail":"Ogiltiga tecken i e-postadress"}'
+(n) OK: 4xx (ej 503)
+
+=== (a)-(n) OK, (k)=AVVIKELSE, (n) OK ===

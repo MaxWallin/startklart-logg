@@ -1,0 +1,95 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.svalov.se/download/18.11d8975317a759ce299748/1625578138719/Anm%C3%A4lan%20om%20installation%20eldstad%20GDPR.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.svalov.se/download/18.5f6bfd6b17dc23cbe8b38e6b/1643294161533/Anm%C3%A4lan%20om%20installation%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.svalov.se/download/18.6178039019d82af116191d4b/1776176918639/Exempel%20eldstad%20REV.pdf"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.svalov.se/images/18.2645322119cd4bb4d91cb284/1773324668262/PBL_Eldstad.png"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.svalov.se/images/18.14f7b17b192716e396a3a95a/1729002164996/Braskamin_web.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "I vissa fall kan det även innebära att du behöver söka bygglov för din installation eller ändring till exempel om skorstenen placeras utvändigt på fasaden.",
+      "rubrik": "I vissa fall kan det även innebära att du behöver söka bygglov för din installat",
+      "url": ""
+    },
+    {
+      "citat": "Om du ska installera en ny rökkanal som ligger utanpå fasaden kan det krävas bygglov. Skorstenar är generellt inte bygglovspliktiga, men om din fastighet ligger inom värdefull kulturmiljö kan det kräv",
+      "rubrik": "Om du ska installera en ny rökkanal som ligger utanpå fasaden kan det krävas byg",
+      "url": ""
+    },
+    {
+      "citat": "Planritning skala 1:100 . På planritningen ska du markera ut placeringen av din kamin eller eldstad med ett kryss. Exempelritning",
+      "rubrik": "Planritning skala 1:100 . På planritningen ska du markera ut placeringen av din ",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan 1:400 eller 1:500. Om ni har flera byggnader på tomten ska det markeras ut vilken byggnad det gäller.",
+      "rubrik": "Situationsplan 1:400 eller 1:500. Om ni har flera byggnader på tomten ska det ma",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för vald eldstad/kamin. Prestandadeklaration ska bland annat redovisa rumsvärmarens utsläpp av kolmonoxid (CO) och verkningsgrad (%).",
+      "rubrik": "Prestandadeklaration för vald eldstad/kamin. Prestandadeklaration ska bland anna",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan.",
+      "rubrik": "Förslag till kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritning 1:100 , som visar höjd skorsten från nock samt från takfall.",
+      "rubrik": "Sektionsritning 1:100 , som visar höjd skorsten från nock samt från takfall.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning skala 1:100. På fasadritningen ritar du in skorstenen och anger skorstenens höjd.",
+      "rubrik": "Fasadritning skala 1:100. På fasadritningen ritar du in skorstenen och anger sko",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för vald skorsten. Prestandadeklaration ska bland annat redovisa rumsvärmarens utsläpp av kolmonoxid (CO) och verkningsgrad (%).",
+      "rubrik": "Prestandadeklaration för vald skorsten. Prestandadeklaration ska bland annat red",
+      "url": ""
+    },
+    {
+      "citat": "Det finns krav på verkningsgrad och utsläpp av kolmonoxid för eldstäder. Till exempel får en braskamin max släppa ut 0,12 volym % och ska ha en verkningsgrad på minst 65%. En pelletseldad kamin ska kl",
+      "rubrik": "Det finns krav på verkningsgrad och utsläpp av kolmonoxid för eldstäder. Till ex",
+      "url": ""
+    },
+    {
+      "citat": "Beroende på om du vill göra en fasadändring, ändra användningen eller göra tekniska installationer, kan det krävas bygglov eller en bygganmälan. Detsamma gäller för ändringar eller underhåll av en bev",
+      "rubrik": "Beroende på om du vill göra en fasadändring, ändra användningen eller göra tekni",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.svalov.se/bo-bygg--miljo/bygglov/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1214",
+  "metod": "sitemap",
+  "namn": "Svalöv",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "svalov",
+  "webb": "https://www.svalov.se/",
+  "webb_titel": "Svalövs kommun"
+}

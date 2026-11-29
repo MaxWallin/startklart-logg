@@ -1,0 +1,34 @@
+{
+  "antal_hamtningar": 13,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.hoor.se/bygga-bo-miljo/brandskydd-sotning/sotning/kaminer-och-eldstader/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Bärande konstruktion, ändring",
+      "rubrik": "Bärande konstruktion, ändring",
+      "url": "https://www.hoor.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/bygglov/andring-av-barande-konstruktion/"
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.hoor.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/bygglov/fasadandring/"
+    }
+  ],
+  "eldstad_url": "https://www.hoor.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/bygglov/installation-av-eldstad-eller-kamin/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1267",
+  "metod": "sitemap",
+  "namn": "Höör",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "hoor",
+  "webb": "https://www.hoor.se/",
+  "webb_titel": "Höörs kommun"
+}

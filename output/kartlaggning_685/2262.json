@@ -1,0 +1,37 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "http://www.timra.se/download/18.35d08db31658febffbe52c0/1540465186472/Installation%20av%20braskamin.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.timra.se/download/18.48ff27ec16df76a85d01ac32/1573633065229/kontrollplan-eldstad-rev-140225.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.timra.se/download/18.48ff27ec16df76a85d01ac44/1576221563648/installation-av-braskamin.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Med anmälningsblanketten ska du bifoga en plan- och fasadritning i skala 1:100, där eldstaden och skorstenen finns inritade. En situationsplan över fastigheten där du markerar i vilken byggnad eldstad",
+      "rubrik": "Med anmälningsblanketten ska du bifoga en plan- och fasadritning i skala 1:100, ",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.timra.se/byggabomiljo/bygglovochtillstand/installeraeldstad.4.48ff27ec16df76a85d019619.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2262",
+  "metod": "sitemap",
+  "namn": "Timrå",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "timra",
+  "webb": "https://www.timra.se/",
+  "webb_titel": "timra.se - Timrå kommun"
+}

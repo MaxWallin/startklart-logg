@@ -1,0 +1,1 @@
+Fortsätt session 259 där den slutade: läs output/spec/259_deploy_257_258.md och output/korningar/259/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka QU-kommandon som redan körts. Avsluta aldrig turen medan något kör.

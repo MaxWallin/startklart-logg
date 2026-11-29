@@ -1,0 +1,1 @@
+Fortsätt session 299 där den slutade: läs output/spec/299_pilotruta_bara_startsidan.md och output/korningar/299/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

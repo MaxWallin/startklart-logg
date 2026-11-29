@@ -1,0 +1,84 @@
+{
+  "antal_hamtningar": 13,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Situationsplan/lokaliseringskarta (kartunderlag) som tydligt visar hela fastigheten och byggnaden där eldstaden/rökkanalen ska placeras. Flygfoton är inte tillräckliga.",
+      "rubrik": "Situationsplan/lokaliseringskarta (kartunderlag) som tydligt visar hela fastighe",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar som visar hela byggnaden och skorstenens placering utifrån. Om den befintliga skorstenen ska användas, behövs oftast inga fasadritningar. Istället räcker det med fotografier som visar h",
+      "rubrik": "Fasadritningar som visar hela byggnaden och skorstenens placering utifrån. Om de",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar eldstadens placering inuti byggnaden.",
+      "rubrik": "Planritning som visar eldstadens placering inuti byggnaden.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration som visar verkningsgrad och utsläpp av kolmonoxid (CO). Kraven gäller inte köksspisar avsedd för matlagning, öppna spisar, bastuaggregat, kakelugnar och sättugnar.",
+      "rubrik": "Prestandadeklaration som visar verkningsgrad och utsläpp av kolmonoxid (CO). Kra",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan",
+      "rubrik": "Förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Alla bygglovs- och anmälningspliktiga projekt måste ha en kontrollplan. Detta dokument beskriver vilka kontroller du som byggherre ska genomföra under byggprocessen.",
+      "rubrik": "Alla bygglovs- och anmälningspliktiga projekt måste ha en kontrollplan. Detta do",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplaner är framtagna för mindre och enklare åtgärder och kan användas när du inte behöver en kontrollansvarig. De är generellt utformade för att de ska passa flera olika projekt. D",
+      "rubrik": "Förslag till kontrollplaner är framtagna för mindre och enklare åtgärder och kan",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan för installation eller väsentlig ändring av eldstad (Boverkets gamla byggregler (2011:6) )",
+      "rubrik": "Förslag till kontrollplan för installation eller väsentlig ändring av eldstad (B",
+      "url": ""
+    },
+    {
+      "citat": "H&auml;r kan du h&auml;mta blankett f&ouml;r f&ouml;rslag till kontrollplan f&ouml;r installation eller v&auml;sentlig &auml;ndring av eldstad.",
+      "rubrik": "H&auml;r kan du h&auml;mta blankett f&ouml;r f&ouml;rslag till kontrollplan f&ou",
+      "url": ""
+    },
+    {
+      "citat": "Klicka här för att läsa mer om kontrollplan och kontrollansvarig . Föregående Nästa",
+      "rubrik": "Klicka här för att läsa mer om kontrollplan och kontrollansvarig",
+      "url": "https://www.gavle.se/?p=7340"
+    },
+    {
+      "citat": "Skicka anmälan, kontrollplanen, prestandadeklarationen samt ritningarna till oss. Detta kan du göra direkt i e-tjänsten.",
+      "rubrik": "Skicka anmälan, kontrollplanen, prestandadeklarationen samt ritningarna till oss",
+      "url": ""
+    },
+    {
+      "citat": "När installationen är färdig måste en sotare anlitas för besiktning av installationen ur brand- och taksäkerhetssynpunkt. Vid godkänd besiktning får du ett intyg på att installationen är godkänd.",
+      "rubrik": "När installationen är färdig måste en sotare anlitas för besiktning av installat",
+      "url": ""
+    },
+    {
+      "citat": "För att få använda din eldstad/rökkanal behöver du ansöka om slutbesked. Det gör du genom att lämna in godkänt intyg från sotare till Gävle kommun tillsammans med kompletterande handlingar som framgår",
+      "rubrik": "För att få använda din eldstad/rökkanal behöver du ansöka om slutbesked. Det gör",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.gavle.se/bygga-trafik-och-miljo/bygga-nytt-andra-eller-riva/installation-av-eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2180",
+  "metod": "sitemap",
+  "namn": "Gävle",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "gavle",
+  "webb": "https://www.gavle.se/",
+  "webb_titel": "Gävle kommun &#8211; Kommunens service"
+}

@@ -1,0 +1,3 @@
+Automatisera fasad-förhandsvisningen för kakelugnar så e2e_203_kakelugn.py kan köras hela vägen i produktion. Nyttan: fullständig regressions­kontroll av den nya EN 15250-regeln inkl. resultsida och kundguide. Risken: fler beroenden i e2e-skripten.
+Byt ut --vagghojd/--taklutning/--skorsten-over-nock mot ett `--standardvarden` i e2e_prod.py så steg4-bilden visar "(standard)" i stället för "(justerat)" när inga anpassningar är avsedda. Nyttan: speglar faktisk kundupplevelse i rapporten. Risken: ändrar skarp e2e.
+Lägg till `pypdf`-rendering av bilaga-PDF:er som fasttest (output/e2e_prod_<NNN>/<kod>/fasadritning.png) i e2e_prod.py så granskaren slipper manuell PyMuPDF-körning. Nyttan: ett steg mindre per deploy. Risken: ökar skarp e2e med PDF-rendering.

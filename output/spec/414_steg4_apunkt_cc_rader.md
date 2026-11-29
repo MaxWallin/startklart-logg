@@ -1,0 +1,21 @@
+# Session 414 — Steg 4 (fasadsteget) visar A-punkt-raden och cc-avstandet + kontroll av NVI-raden och stavning i fasadritningen. Dagtid pa main. Ingen deploy.
+
+Bakgrund: Max 2026-11-06 prio 1a. 412 MG (output/e2e_412/steg4_*_panel.png): fasadsteget visar bara NVI-raden; 'Skorstenen sneddras X,XX m (A-punkt) ...' och 'Avstånd cc skorsten–nock X,XX m' syns bara i forhandsvisningens ritning, fast 410c-specen kraver dem i steg 4. Backlog: NVI-raden i fasadritningen var 5 pt gra roterad (408) — 411 flyttade den till textblocket 'Skorsten'; kontrollera. 412-rapporten beskriver titelrutan som 'LAHALL 12:9' — kontrollera att a/a/o finns i fastighetsbeteckningen i alla ritningar.
+
+Las om den har filen efter varje kontextsammanfattning. Rapportera under ML, MM, MN, MO, exakt de och inga andra.
+
+## Regler
+Som session 406 ## Regler (las output/spec/406_regelregister_kontrollplan.md). HELA SVITEN KORS INTE (pytest tests/ ar forbjudet, inte scripts/svit.sh). Inga befintliga tester andras, tas bort eller skippas; laser ett befintligt test nuvarande panel-text sa att andringen inte gar: STOPP efter ML med lista. Nya tester i tests/test_steg4_rader_414.py. Nya texter med a/a/o (unicode-escapes i Python, riktiga tecken i HTML/JS) och test for stavningen. Bilder ENDAST via riktigt flode (lokal server, KUNDFLODE=1) och /api/generate/eldstad (zip), utan skorsten_over_nock_m. Montorsflodet (KUNDFLODE=0) far samma rader. Hanger eller misslyckas git push: STOPP och rapportera; las aldrig inloggningsuppgifter, dod inga processer.
+
+## ML — baslinje och kartlaggning
+Krav output/ko/413/KLAR. git switch main, git pull --ff-only, HEAD = origin/main (alla 40 tecken). Baslinje. Las static/index.html (#eldp4f, NVI-raden), static/js/eldstad.js (dar NVI-raden fylls fran forhandsvisningen), routes/eldstad.py (forhandsvisningens svar: finns a_punkt_m, genomforing_orsak, avstand_cc_nock_m?). grep i tests/ efter NVI-radens text, 'eldp4f', 'A-punkt', 'cc skorsten' och lista traffar per fil. grep i fasadritning.py, planritning*.py, situationsplan*.py, kontrollplan*.py efter hur fastighetsbeteckningen skrivs i titelrutan (upper()? ASCII-normalisering?). Skriv BASLINJE.
+
+## MM — raderna i steg 4
+Under NVI-raden i fasadsteget, samma stil: (1) nar a_punkt_m > 0: samma text som i ritningen, 'Skorstenen sneddras X,XX m (A-punkt) för att inte gå genom nocken.' resp. '... för att gå genom taket innanför väggen.'; (2) 'Avstånd cc skorsten–nock X,XX m' (pulpettak 'Avstånd cc skorsten–hög takfot X,XX m', platt tak: ingen rad). Varden fran samma backend-svar som ritningen (ingen egen berakning i JS). Uppdateras nar placeringen eller Justera andras. Fattas backend-falten: lagg dem i forhandsvisningens svar (meta finns sedan 410). Nyckelord: A-punkt.
+
+## MN — tester och ritningskontroll
+tests/test_steg4_rader_414.py (Playwright, lokal server, KUNDFLODE=1 och 0, dator 1440x900 och iPhone 390x844): Lahall 12:9 (byggnad 12,4 x 8,7 m, trakt 'LAHÄLL'), placering mitt -> ingen A-punkt-rad, cc-rad med samma varde som PDF-texten; pa nocklinjen -> A-punkt-rad 0,35 m och cc 0,35 m; platt tak -> ingen cc-rad; stavning. Fasadritningens PDF (via zip): NVI-, A-punkt- och cc-raderna vagrata (rotation 0), minst 7 pt, svart, inga overlappande textrutor. Fastighetsbeteckningen i titelrutan pa fasadritning, planritning, situationsplan och kontrollplan innehaller 'LAHÄLL' (inte 'LAHALL') — ar den ASCII: ratta och testa; ar det skriptets indata: rapportera. Kor nya + alla filer fran ML + test_frontend_kontrakt + test_skala_ritningar_409 + test_skala_ovriga_412 + test_genomforing_410 + test_docs_storlek: 0 failed, 0 skipped. Nyckelord: cc.
+
+## MO — bilder och avslut
+Bilder EFTER -> output/e2e_414/: steg 4 dator + iPhone (mitt och nocklinje), fasadritningens textblock 150 dpi, titelrutorna. Oppna ALLA med Read och beskriv allt, aven det som ser fel ut. Commit med STATUS.md i SAMMA commit ('## Session 414 (2026-11-06) — A-punkt och cc-avstånd i fasadsteget' overst, 'Senast uppdaterad: 2026-11-06 (session 414)', under 20000 byte). Push main. spegla_docs.py. Servern stoppad. granska.py --session 414 --bas <HEAD fran ML, alla 40 tecken> sist; rapporten aven till output/korningar/414/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.
+Nyckelord: granska.

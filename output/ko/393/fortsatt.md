@@ -1,0 +1,1 @@
+Fortsätt session 393 där den slutade: läs output/spec/393_natt_svit_server_errors.md och output/korningar/393/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:docx",
+      "url": "https://www.lessebo.se/download/18.31111dcc19a0f4482511983b/1761558558850/Kontrollplan-%20Eldstad%20och%20skorsten%20LK.docx"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0761",
+  "metod": "okand",
+  "namn": "Lessebo",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "lessebo",
+  "webb": "https://www.lessebo.se/",
+  "webb_titel": "Lessebo kommun - Lessebo kommun"
+}

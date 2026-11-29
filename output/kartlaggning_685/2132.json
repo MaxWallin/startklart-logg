@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "innehall",
+      "url": "https://nordanstig.se/download/18.7a26f9821622412b0ec8323b/1521553741617/Kontrollplan-for-eldstader-och-rokkanaler.rtf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2132",
+  "metod": "okand",
+  "namn": "Nordanstig",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "nordanstig",
+  "webb": "https://www.nordanstig.se/",
+  "webb_titel": "Nordanstigs kommun"
+}

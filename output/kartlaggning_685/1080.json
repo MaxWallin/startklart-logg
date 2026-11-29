@@ -1,0 +1,21 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1080",
+  "metod": "okand",
+  "namn": "Karlskrona",
+  "osakert": [
+    "startsida:status:403",
+    "webb_ej_natt:status:403",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "karlskrona",
+  "webb": "kalla_saknas"
+}

@@ -1,0 +1,3 @@
+Granska-rapporten listar flera fallna kommandon (framför allt tidiga iterationer av `api_test.py` innan `produkt_id` och `placement_x/y` lades till). Loggen är sanningsenlig men kommer alltid se stökig ut i rapporten.
+`scripts/e2e_prod.py` lokalt mot `localhost:8000` fastnar på `page.goto(wait_until='load')` eftersom leaflet/unpkg.com-resurserna aldrig blir idle. Lägg in `page.route('**/unpkg.com/**', fulfill(204))` när `--bas` börjar med `http://localhost`, eller skifta till `wait_until='domcontentloaded'`.
+Session 356 lämnar `_rita_kand_vagg` kvar i `planritning_inomhus.py` men funktionen används inte längre. Städning sparas till ren refactor-session.

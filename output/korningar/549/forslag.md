@@ -1,0 +1,3 @@
+Neon DNS fallerade under sveit-koringen (lokalt). Infrastrukturproblem utan koppling till 548-koden. Ny deploy nar DNS ar stabilt: kor om 549 med samma spec; inget annat behover andras.
+Natverk-undantaget i framtida spec: lagg till 'failed to resolve host' / `nodename nor servname provided` som trafftrangar vid sidan av 'Network is unreachable' / 'No route to host'. Nuvarande ordalydelse missar DNS-utfall mot Neon trots samma rotorsak.
+Overvag en pre-flight i `scripts/svit.sh` som kor `curl -s http://127.0.0.1:8000/health` mot en server med `DB_SKA=1` innan sveit startar; vid DB-poolens PoolTimeout: avbryt med `SVIT STOPP: DB otillganglig` istallet for att kora hela svit-cykeln (sparar ~27 min nar Neon ar nere).

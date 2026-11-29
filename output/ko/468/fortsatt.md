@@ -1,0 +1,1 @@
+Fortsätt session 468 där den slutade: läs output/spec/468_deploy_459_466.md och output/korningar/468/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Kör ALDRIG om deploykommandot om UL redan påbörjats — kontrollera serverns HEAD först. Avsluta aldrig turen medan något kör.

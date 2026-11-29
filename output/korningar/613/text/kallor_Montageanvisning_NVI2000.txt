@@ -1,0 +1,3876 @@
+MONTERINGSANVISNING
+NVI 2000 Skorstenssystem
+
+2017-06-23 | FEB - 2021
+
+NVI SKORSTEN - ETT SÄKERT VAL!
+
+2
+
+www.nvi.seINLEDNING
+
+Grattis till ditt val av en skorsten från NVI
+En minst lika viktig del som eldstaden är valet av skorsten. NVI skorstenar passar alla kaminer och eldstäder,  
+är CE-märkta samt uppfyller alla EU:s hälso-, miljö och säkerhetskrav – du kan tryggt lita på att skorstenen 
+transporterar bort rökgaserna på ett säkert sätt. Systemet är anpassat för det moderna hemmet och designen 
+gör att du gärna låter skorstenen vara en medveten detalj i inredningen. Valet av NVI ger dig en trygg och säker 
+produkt för dig och din familj.
+
+0402-CPD-265403
+
+SINTEF 123-023
+
+OBS! Läs igenom hela monteringsanvisningen innan du påbörjar monteringen
+
+Index
+
+Anpassning av skorstenslängd   ...................................... 27
+
+Regnkrage   .................................................................... 26
+
+Anslutningskanal Combi   .............................................. 31
+
+Regntoppskydd NVI 2000 Combi   .................................. 33
+
+Checklista   ..................................................................... 36
+
+Råd och bestämmelser   ................................................... 4
+
+Driftsättning   ................................................................... 7
+
+Sidodragen skorsten   ..................................................... 28
+
+Garantibestämmelser   ................................................... 35
+
+Skorstenens uppbyggnad   ............................................. 10
+
+Genomföringar   ............................................................. 13
+
+Skötselanvisning   ............................................................ 8
+
+Genomföring yttervägg   ................................................ 17
+
+Standardmontage invändigt   ........................................ 11
+
+Huvmantel   ................................................................... 21
+
+Stödben och beklädnadsrör   ......................................... 16
+
+Kondenstätning   ............................................................ 14
+
+Takgenomföring NVI 2000 Combi   ................................ 32
+
+Montering av täckplåt   .................................................. 12
+
+Taktätning   .................................................................... 24
+
+Montering NVI 2000 COMBI   ......................................... 31
+
+Tekniska specifikationer   ................................................ 6
+
+Montering ovan tak   ...................................................... 19
+
+Uppstigningsanordning   .................................................. 7
+
+Monteringsråd Aluduk   ................................................. 25
+
+Vinkeltabell   .................................................................. 38
+
+Nederbeslag   ................................................................. 20
+
+Väggkonsol   ................................................................... 18
+
+Prestandadeklaration   ................................................... 40
+
+Yttre beklädnadsrör Combi   .......................................... 34
+
+3
+
+NVI - Näldens Värmeidustri ABRÅD OCH BESTÄMMELSER
+
+Råd och bestämmelser
+
+Allmänt
+
+Denna monteringsanvisning beskriver hur du monterar, driftsätter och sköter din NVI-skorsten.  
+Monteringsanvisningen bör sparas, dels för att uppvisas för besiktningsmannen vid den första  
+besiktning som görs innan driftsättning, dels vid de efterföljande brandskyddskontroller som kommer  
+med jämna mellanrum. Det är viktigt att du fyller i relevanta uppgifter på sid 35 i denna monterings- 
+anvisning. Monteringsanvisningen bör förvaras tillsammans med fastighetens drift- och  
+skötselanvisningar. 
+
+Tänk på att underlaget som du placerar din eldstad på även skall klara vikten av skorstenen.
+
+Denna monteringsanvisning förutsätter att montaget utförs i en enfamiljsbostad.  
+Skall NVI-skorstenen monteras i flerfamiljsbostäder gäller i regel andra bestämmelser eftersom  
+byggnader har olika brandceller – oftast ställs det krav på ett brandskyddande schakt som utförs i lägst den 
+brandklass byggnaden har. Vid dessa fall skall alltid skorstensfejarmästare, räddningstjänst samt kommunens 
+byggnadsnämnd rådfrågas innan installation.
+
+Bygganmälan
+
+Det fodras alltid att en bygganmälan görs till din kommuns byggnadsnämnd innan installation och  
+uppförande av eldstad och skorsten. Alla nödvändiga uppgifter för bygganmälan finns i skorstenens  
+prestandadeklaration som finns i denna monteringsanvisning och går även att ladda ner på vår hemsida – 
+www.nvi.se.
+
+Brandskydd och säkerhetsavstånd
+
+Säkerhetsavstånd till närmast brännbara material är för:
+
+• Helisolerade skorstensmoduler – 50 mm.
+• Halvisolerade skorstensmoduler – 80 mm.
+• Oisolerade anslutningskanaler och vinklar   – 500 mm
+
+Det är av största vikt att de säkerhetsavstånd till brännbart material som anges i denna  
+monteringsanvisning följs.
+
+Avsedd användning
+
+NVI-skorsten är godkänd och CE-märkt enligt standard SS EN 1856-1 krav för metallskorstenar,  
+med standardiserade definitionen:
+
+SS-EN 1856-1: T450-N1-D/W-V2-L50100-G50
+
+SS-EN 1856-1  Gällande standard 
+T450 
+N1 
+D/W 
+V2 
+L50xxx 
+Lxx100 
+G50 
+
+Temperaturklass 
+Tryckklass 
+Driftsklass* 
+Korrosionsklass 
+Rostfritt stål EN 1.4404 (SS 2348, ANSI 316L) 
+Rökkanalens godstjocklek 1,0 mm 
+Soteldsresistent med säkerhetsavstånd 50 mm
+
+* NVI-skorsten är godkänd för rökgaser från förbränning av gas, lättolja och vedbränsle (inkl. träpellets) med en  
+maximal rökgastemperatur på 450°C. Eldstadens maximala effekt får högst vara 120 kW.
+
+Godkänd för 600º (T600) vid rak, helisolerad modul, med säkerhetsavstånd 50 mm. 
+
+4
+
+www.nvi.se 
+RÅD OCH BESTÄMMELSER
+
+Sidodragning av NVI 2000
+
+NVI 2000 kan sidodras med vinklar 15º - 90º. Är rörvinkeln större än 45º dvs. 46º - 90º skall renslucka/rensluck-
+or placeras så att rensning av första vertikala delen från eldstaden samt den diagonala delen mellan vinklarna 
+underlättas.
+
+Sidodragningen måste förankras med endera väggbeslag, upphängningskonsol, stödben, bärplatta eller en 
+kombination av dessa. Varje vinkel måste förses med någon av de angivna förankringarna. Maximalt inbördes 
+c/c avstånd mellan förankringar är 1500 mm.
+
+NVI 2000 har ingen begränsning vad gäller antal vinklar som kan användas, om flera vinklar än två används 
+skall rensluckor placeras så att rensning av hela rökkanalen kan ske utan besvär.
+
+Längdutvidgning 
+
+Rökkanalen i skorstensmodulen förlängs av varma rökgaser (längdutvidgning). Rökkanalen förlängs med  
+1 mm/m/100ºC. Detta är krafter som inte går att begränsa, därför skall rökkanalens längdutvidgning tas med 
+i beräkningen för säkerhetsavstånd till brännbart material, så att inte systemskorstenens säkerhetsavstånd 
+minskar när eldstaden är i drift. Exempel: Om rökgastemperaturen är 400º så förlängs rökkanalen med 4 mm/m 
+skorstensmodul. 
+
+Fler eldstäder på samma systemskorsten
+
+Med NVI skorstenssystem är det möjligt att ansluta flera eldstäder till samma skorsten. Vissa normativa regler 
+och krav, informativa riktlinjer och beräkningsmetoder finns i EN-standarder som måste följas. 
+Kontakta din sotarmästare för samråd gällande installation. Se sida 17 för mer information.
+
+Inbyggnad
+
+NVI2000 är godkänd för schaktfri montering 
+men i vissa fall kan det finnas behov av en  
+inbyggnad. Bygg då enligt gällande regler. 
+
+Inbyggnaden byggs upp med reglar. Finns 
+reglar invändigt måste avståndet på 50 mm 
+till skorstenens utsida beaktas (se skiss till 
+höger).
+
+Erforderligt säkerhetsavstånd till brännbart  
+material skall alltid uppfyllas. Inbyggnaden 
+skall vara avluftad med ventiler upptill och 
+nertill med en area av minst 30 cm².  
+En av inbyggnadens sidor ska gå att demon-
+tera eller förses med inspektionslucka så att 
+kontroll av rökkanalens utsida kan ske.
+
+Ventil 30 cm²
+
+Min. 50 mm från 
+utsida skorsten
+
+Min 50 mm från
+skorstenens utsida
+
+Ventil
+30 cm²
+
+Inspektionslucka alt. 
+demonterbar sida.
+
+Utvändiga 
+träreglar
+
+Ventil 30 cm²
+
+Min. 50 mm från
+utsida skorsten
+
+Inspektionslucka
+min. 300x300 mm
+
+Min 50 mm från
+skorstenens utsida
+
+Invändiga
+träreglar
+
+Vid behov av schakt se Boverkets regler för schakt i flerbostadshus eller småhus
+
+5
+
+NVI - Näldens Värmeidustri ABTEKNISKA SPECIFIKATIONER
+
+Tekniska specifikationer
+
+SÄKERHETSAVSTÅND TILL NÄRMAST BRÄNNBARA MATERIAL 
+
+Helisolerade moduler 
+
+Halvisolerade moduler
+
+Oisolerade moduler
+
+VERTIKALT
+
+HORISONTELLT
+
+(MM)
+
+50
+
+80
+
+500
+
+(MM)
+
+50
+
+80
+
+500
+
+MAXIMAL BELASTNING PÅ SKORSTENSELEMENT
+Samtliga dimensioner = 13 kN
+
+TRYCKFALL
+Tryckfall i vinklar och vinkelanslutning 90°=1,12
+
+MÅTT OCH VIKT HELISOLERAD SYSTEMSKORSTEN
+
+VÄRMEMOTSTÅND
+R = 0,40 (m² K/W) vid T450
+
+INV Ø MM
+
+UTV Ø MM
+
+VIKT KG / M
+
+125
+
+150
+
+190
+
+250
+
+260
+
+275
+
+315
+
+380
+
+11
+
+14
+
+17
+
+22
+
+VINDLAST
+Maximalt 1,8 meter över tak utan stag.  
+Maximal längd på fyrkantig huv = 4100 mm.
+
+BÖJMOTSTÅND
+Maximal last på upphängningsanordning 
+Stödben
+
+3 kN
+
+För byggmått på vinklar/vinkelanslutningar samt övriga sektioner,  
+se produktkatalog.
+
+Upphängningskonsol
+
+Väggbeslag
+
+Bärplatta
+
+0,7 kN
+
+1,5 kN
+
+0,9 kN
+
+SKORSTENSHÖJD ÖVER TAK
+Är avståndet från nock <2,3 meter rekommenderas en 
+monteringshöjd över nock på 0,4 meter.
+
+DIMENSION SKORSTENSINBYGGNAD
+
+MINSTA INVÄNDIGA MÅTT  
+INBYGGNAD (MM)
+
+360 X 360 (dock minst 50 mm till brännbart material)
+
+375 X 375 (dock minst 50 mm till brännbart material)
+
+415 X 415 (dock minst 50 mm till brännbart material)
+
+480 X 480 (dock minst 50 mm till brännbart material)
+
+RÖKRÖRS 
+DIAMETER 
+(MM)
+
+Ø125
+
+Ø150
+
+Ø190
+
+Ø250
+
+Skorstenshöjd över tak
+
+Skorstenar för eldstäder med märkeffekt upp till 60 kW bör dels mynna 300 mm över nock, dels minst 1,0  
+meter över taktäckningen, om inte särskilda förhållanden föreligger.
+
+Avstånd från nock
+
+300 mm över nock
+
+AVSTÅND FRÅN NOCK TILL CENTRUM RÖKRÖR
+
+0
+
+500
+
+1000
+
+1500
+
+2000
+
+2500
+
+3000
+
+L
+E
+K
+N
+I
+V
+K
+A
+T
+
+15°
+
+20°
+
+25°
+
+30°
+
+35°
+
+40°
+
+45°
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1160
+
+1160
+
+1160
+
+1160
+
+1160
+
+1000
+
+1030
+
+1270
+
+1500
+
+1500
+
+1500
+
+1500
+
+1000
+
+1080
+
+1370
+
+1660
+
+1850
+
+1850
+
+1850
+
+1000
+
+1150
+
+1500
+
+1850
+
+2200
+
+2250
+
+2250
+
+1000
+
+1220
+
+1640
+
+2060
+
+2480
+
+2700
+
+2700
+
+1000
+
+1300
+
+1800
+
+2300
+
+2800
+
+3210
+
+3210
+
+.
+
+m
+m
+0
+0
+0
+1
+n
+M
+
+i
+
+Takvinkel°
+
+6
+
+www.nvi.se 
+ 
+DRIFTSÄTTNING
+
+Driftsättning
+
+Besiktning av anläggning
+
+När systemskorstenen monterats enligt denna anvisning skall den besiktas ev en godkänd besiktningsman  
+innan anläggningen får tas i drift. 
+Det kan vara lämpligt att kontakta skorstensfejarmästaren innan du sätter igång med arbetet att montera 
+systemskorstenen. Detta beroende på att vissa eldstäder behöver en särskild besiktning av anslutningen mot 
+eldstaden, detta gäller främst eldstäder med lättbetongomramning.
+
+Skorstensskylt
+
+När monteringen av systemskorstenen är klar skall skorstensskylt  
+(etikett) appliceras på systemskorstenens övre del. Den andra kan med 
+fördel klistras in i denna monteringsanvisning och förvaras i din huspärm. 
+Två stycken Skorstensskyltar bipackas i installationssatsen.  
+Monteringsdatum skall anges på etiketten. 
+
+0402
+
+NVI, Näldenvägen 40, SE-835 40 Nälden
+04
+0402-CPR-265403
+NVI20151000 & NVI20151001
+
+SS EN 1856-1
+
+Flerväggig systemskorsten av metall
+
+NVI 2000 & NVI 2000 Combi: SS EN 1856-1:2009 T450-N1-D/W-V2-L50100-G50
+
+Tryckhållfasthet: Maximalt 20 m skorstenssektioner
+Flödesmotstånd: 0,15µm
+Värmemotstånd: 0,40 m²K/W vid T450
+Resistens mot soteld: Godkänd
+Böjhållfasthet: 2 m
+Draghållfasthet: 0,6 kN
+Icke vertikal installation:
+Maximalt 1,5 m mellan fästpunkter 15°-90°
+Hållfasthet för vindlast utomhus:
+Maximalt 1,8 m fristående över tak utan stag
+Resistens mot frysning/upptining: Godkänd
+
+MONTERINGSDATUM
+
+Första eldningen
+
+Det är vanligt att en lukt uppstår första gången man eldar. Orsaken är att rester av t.ex. färg, fetter och annat 
+från eldstadens tillverkning förbränns. Likaså avger systemskorstenens rörskålsisolering lukt vid de första eld-
+ningstillfällena. Vanligtvis försvinner dessa lukter efter några eldningar i din nya eldstad.
+
+Uppstigningsanordning
+
+Är skorstenens mynning högre än 1,2 m vid uppstigningsstället  
+skall det finnas en arbetsplattform monterad.  
+
+>1,2 meter
+
+7
+
+NVI - Näldens Värmeidustri AB 
+SKÖTSELANVISNING
+
+Skötselanvisning
+
+Drift
+
+Systemskorstenen NVI 2000 är konstruerad för att klara rökgastemperaturer med maximalt 450°C vid  
+kontinuerlig drift. Att med hjälp av olika förbränningsmetoder, bränslen och bränslemängd åsidosätta dessa 
+värden kan allvarligt skada eldstaden, systemskorstenen och i värsta fall din bostad. 
+
+Eldstaden får ej avge rökgaser som är varmare än 450°C vid normaldrift. 
+
+Det är viktigt att elda rätt se till att följa eldstadens instruktioner.   
+Det finns mycket att lära om eldning, titta in på www.brasvarmeforeningen.se eller på  
+www.eldaratt.se - där finns det en hel del tips och råd om eldning. 
+
+Skötsel och underhåll
+
+Lackerad yttermantel på systemskorstenen kan rengöras med de flesta rengöringsmedel som är avsedda  
+för lackerade ytor. OBS! Skilj på rengöringsmedel och lösningsmedel!  
+Lösningsmedel som thinner kan skada den pulverlackerade yttermanteln.
+
+Yttermantel av koppar eller mässingsplåt rengörs med vanlig koppar- eller mässingsputs.  
+Använd bara mjuka putstrasor så att inga slipmärken uppstår. 
+
+Fettfläckar som kan uppstå på yttermantel av borstad rostfri plåt rengörs med specialrengöringsmedel för  
+rostfria köksmaskiner. Observera att rengöringen bör ske i plåtens slipriktning, annars kan yttermantelns  
+ytstruktur förändras.
+
+I samband med det årliga underhållet av ditt tak se till att även kontrollera att allt står rätt till med din  
+skorsten. Kontrollera att skarvar är fortsatt täta och avlägsna mossa och annat skräp som hindrar att  
+avrinningen fungerar som det ska.  
+
+Kontrollera med din sotare hur och hur ofta din skorsten skall sotas.
+
+Soteld
+
+Skulle en soteld uppstå ring larmnumret 112. Har soteld uppstått i din NVI-skorsten skall systemet bytas i sin 
+helhet och besiktas innan eldstaden åter tas i bruk.
+
+8
+
+www.nvi.seVal av monteringssätt för skorsten
+
+MONTERINGSSÄTT
+
+Toppansluten 
+Halvisolerad
+
+Toppansluten 
+Helisolerad
+
+Bakansluten 
+Halvisolerad
+
+Bakansluten 
+Helisolerad
+
+Toppansluten 
+Oisolerad
+
+Bakansluten 
+Oisolerad
+
+Bakansluten  
+genom innervägg
+
+Bakansluten 
+genom yttervägg
+
+9
+
+NVI - Näldens Värmeidustri ABNVI 2000 UPPBYGGNAD OCH DELAR
+
+Skorstenens uppbyggnad och benämning av delar
+
+Regnbåge
+
+Droppstos
+
+Teleskopdel
+
+Stagplåt
+
+Mantel
+
+Nederbeslag
+
+Stagsvep
+
+Underbeslag
+
+Diffusionsspärr
+
+Droppstos
+
+Regnskydd
+
+Regnkrage
+
+Taktätning
+
+Stagplåt
+
+Diffusionsspärr
+
+Modul, helisolerad (rökkanal 
++ 60 mm isolering).
+
+Diffusionsspärr
+
+ Övergång från halvisolerad till helisolerad modul
+
+Täckplåt
+
+Övergång från oisolerad till 
+helisolerad modul
+
+Modul 
+Helisolerad
+
+Modul 
+Halvisolerad
+
+Modul, oisolerad
+
+Kopplingsstycke
+
+Kopplings- 
+stycke
+
+Modul
+
+Bakanslutning
+
+Bakanslutning, Oisolerad
+
+Vinkelanslutning
+
+Stödben
+
+10
+
+www.nvi.seStandardmontage invändigt 
+
+Isolerade moduler
+
+NVI 2000 STANDARDMONTAGE
+
+Täckplåt/Täckring
+
+(ev. adapter)
+
+(Kulfångare, tillbehör)
+
+Skorstenen monteras nedifrån och upp.
+
+Börja med att loda ut hålet i innertaket utifrån eld-
+stadens rökstos. Såga ut hålet i innertaket så att rätt 
+säkerhetsavstånd till brännbart material uppnås. 
+
+Montera sedan eventuell adapter mot eldstadens 
+rökstos. 
+
+Har inte eldstaden en kulfångare rekommenderas att 
+en sådan (tillbehör) läggs på plats i eldstadens stos.
+
+Vid förhöjd topp på eldstad såsom t.ex. täljstenstopp 
+skall ett startrör (tillbehör) kapas till rätt längd och 
+monteras innan nästa steg. 
+
+Lägg sedan täckplåten/-ring med den lackerade sidan 
+nedåt på eldstaden. Montera kopplingsstycket på eld-
+staden och därefter moduler, hel- eller halvisolerade. 
+
+Knacka ihop rökröret med en träkloss  
+under monteringens gång.
+
+Kopplingsstyckets breda svep monteras därefter över 
+kopplingsstycket för att dölja det nakna rökröret. 
+Lämna en luftspalt på 10 mm i underkant mot  
+eldstaden.  
+
+RÖKRÖR
+
+ISOLERING
+
+RÖKRÖR
+
+ISOLERING
+
+OBS! Se till att även hane/hona-systemet  
+i isoleringen trycks samman samt att  
+beklädnadsröret trycks samman.
+
+För anpassning av skorstensmodul - se sid. 22.
+
+11
+
+NVI - Näldens Värmeidustri ABNVI 2000 - TÄCKPLÅT
+
+Montering av täckplåt (rund/fyrkantig) 
+
+(Isolering)
+
+Skär ett hål i isoleringsskivan, som följer med täck- 
+plåten. Hålet skall vara lika stort som beklädnadsrö-
+ret. Dela den i två delar och trä upp den i bjälklaget 
+runt skorstenen. 
+
+För upp täckplåten mot innertaket utan  
+att skada lacken och fäst den centrerat genom att 
+trycka dit silikonlisten mellan skorstenen och  
+täckplåten.  
+
+Skruva därefter fast täckplåten med medföljande 
+skruvar och klipp av listen så den går jämt upp på 
+varvet.  
+
+Rund täckplåt är delbar genom att knäcka den 
+vid perforeringen.
+
+Montering av täckplåt för lutande innertak (rund/fyrkantig)
+
+CELLGUMMILIST
+
+SILIKONLIST
+
+Skär ett hål i isoleringsskivan, som följer med täck- 
+plåten. Hålet skall vara lika stort som beklädnadsrö-
+ret. Dela den i två delar och trä upp den i bjälklaget 
+runt skorstenen.
+
+RUND TÄCKPLÅT
+
+Skruva fast den tvådelade täckplåten med medföljan-
+de skruvar så att det uppstår en jämn spalt runt om  
+skorstenen på 3-4 mm. 
+
+Montera därefter listen i spalten enligt figur cellgum-
+milist/silikonlist (bilden överst - gäller den runda  
+täckplåten). Klipp av listen så att den går jämt upp  
+på varvet. 
+
+OBS! Vid montering av den runda täckplåten med cell-
+gummilist skall listen monteras med den runda delen 
+av listen in mot rummet. (se bild - cellgummilist).
+
+FYRKANTIG TÄCKPLÅT
+
+Fyrkantiga täckplåtar levereras tillsammans med en 
+gradmall. Denna används för att få rätt hålbild bero-
+ende på dimension och taklutning. 
+
+Leta rätt på den mall du ska använda, klipp ut den 
+och rita efter kanten. Klipp sedan efter markeringen 
+med en plåtsax. Kanten täcks sedan av den  
+medföljande listen. 
+
+Isolering
+
+NVI Gradmall              ART.NR 461333
+
+°
+5
+4
+
+°
+0
+4
+
+°
+5
+3
+
+°
+0
+3
+
+°
+5
+2
+
+°
+0
+2
+
+°
+5
+1
+
+°
+0
+1
+
+°
+5
+
+d
+a
+r
+e
+l
+o
+s
+i
+l
+e
+h
+-
+
+m
+m
+0
+5
+1
+
+°
+5
+4
+
+°
+0
+4
+
+°
+5
+3
+
+°
+0
+3
+
+°
+5
+2
+
+°
+0
+2
+
+°
+5
+1
+
+°
+0
+1
+
+°
+5
+
+d
+a
+r
+e
+l
+o
+s
+i
+l
+e
+h
+-
+
+m
+m
+0
+9
+1
+
+FIG. GRADMALL
+
+12
+
+www.nvi.se 
+ 
+ 
+ 
+ 
+ 
+ 
+NVI 2000 - GENOMFÖRINGAR
+
+Övergång halv - till helisolerad modul
+
+Om en halvisolerad modul helt eller delvis hamnar 
+i bjälklaget skall den tilläggsisoleras med en 30 mm 
+tjock nätmatta som följer med övergången. 
+
+Observera att den halvisolerade modulen samt  
+övergångens smalare del max får ligga 300 mm  
+in i bjälklaget.
+
+Tänk på att säkerhetsavståndet till brännbart  
+material alltid skall uppfyllas.  
+
+Diffusionsspärren måste täta helt runt skorstenen, 
+hålet i duken skall inte klippas upp.
+
+Genomföringar 
+
+Övergång i brännbart bjälklag
+
+Min. 50 mm
+
+Nätmatta
+
+Kallrasskydd/isolering
+
+Max. 300 mm
+
+Diffusionsspärr
+
+Innertaksring
+
+Beﬁntlig
+fuktspärr/
+plastfolie.
+
+Helisolerad modul i brännbart bjälklag
+
+70 mm
+
+Min 50 mm
+
+m
+m
+0
+0
+8
+
+x
+a
+M
+
+0
+0
+4
+
+x
+a
+M
+
+m
+m
+
+Helisolerad skorsten går genom ett brännbart bjälklag 
+upp till 300 mm isolering med erforderligt avstånd 
+utan tillbehör. Kallrasskydd (medföljer innertaksring) 
+används då närmast innertak. 
+
+Där bjälklagets isolering är upp till 400 mm högt  
+(ej lösull) kan ett kallrasskydd gjort av nätmatta av 
+105 kg/m3 (t=50 mm) användas närmast skorstenen 
+(tillägg) för extra kallrasskydd.  
+Det kallrasskydd som kommer med innertaksring an-
+vänds i detta fallet inte.
+
+Är  bjälklagets isolering (ej lösull) mellan 400-800 mm 
+högt kan skorstenen monteras med ett kallrasskydd 
+med nätmatta av typ 140 kg/m3 (t=100 mm) användas 
+närmast skorstenen för extra kallrasskydd. Det kallras-
+skydd som kommer med innertaksring använd i detta 
+fallet inte.
+
+Diffusionsspärren måste täta helt runt skorstenen, 
+hålet i duken skall inte klippas upp.
+
+13
+
+NVI - Näldens Värmeidustri AB 
+ 
+ 
+ 
+ 
+NVI 2000 - KONDENSTÄTNING
+
+Kondenstätning
+
+OBS! Skall ej användas tillsammans med Combiskorsten
+
+För att minska risken för kondensrinningar i skorstenen skall en kondenstätning (filtring) monteras i systemet 
+(ligger förpackad i installationssatsen). Kondensskyddet skall monteras på hanen på isoleringen på sista skarven 
+innan yttertak. Kondenstätningen är aningen större än innerdiametern på beklädnadsröret och  
+kommer på så vis att vikas upp mot insidan av röret för att ge maximal uppsugningsförmåga.
+
+Tätningens uppgift är att suga upp eventuell kondens som kommer rinnande längs insidan av beklädnadsröret.  
+Tätningen har en hög uppsugningsförmåga och klarar därför att hålla en stor mängd fukt som sedan förångas 
+vid nästa eldning.
+
+Från fabrik sitter det dessutom en förmonterad kondenstätning i övergången mellan halv- och helisolerad  
+modul samt i helisolerad vinkelanslutning. 
+
+OBS! Ovanstående gäller Ø150 mm helisolerad
+
+Monteras på sista skarven innan yttertaket. Monteras på hanen på isoleringen!
+
+Monteras på hanen på isoleringen
+
+Täcker insidan på modulröret
+
+14
+
+www.nvi.seNVI 2000 - GENOMFÖRINGAR
+
+Bjälklag med lösull
+
+Icke brännbart material
+
+När lösull används som isoleringsmaterial i bjälklag 
+rekommenderas att använda ett plåtschakt (tillbehör) 
+för att säkerställa att erforderligt ventilation närmast 
+skorstenen upprätthålls. 
+
+Vid genomföring i icke brännbart material av klass 
+EI60 krävs inget säkerhetsavstånd. Det krävs då bara 
+avstånd för frigång och utrymme för en eventuell 
+längdutvidgning. 
+
+Håltagning i vägg och tak
+
+Vid håltagning i hus är det mycket viktigt att montaget blir helt tätt annars riskerar kondens att bildas i tak- 
+konstruktionen, användning av diffusionsspärr är då ett måste.
+
+Diffusionsspärren måste täta helt runt skorstenen, hålet i duken skall inte klippas upp.
+
+Diffusionsspärren måste även täta runt hela montaget mot plastfolien. Rekommenderat är att klämma fast 
+diffusionsspärren och platsfolien med takkonstruktionen. Om dukens yttermått behöver klippas till mindre  
+storlek måste ytterligare tejp användas för att säkerställa tätheten, använd då tejp som föreslås av företaget 
+som tillverkar plastfolien.
+
+Vid genomföring i vägg där isoleringsmaterialet be-
+står av spån, lösull eller motsvarande skall ett schakt  
+byggas med mått enligt tabell på sidan 6.  
+
+Schaktet skall sedan isoleras med medföljande  
+stenullsmatta. 
+
+OBS! Använd alltid helisolerad modul vid  
+genomföringar. 
+
+Genomföring brännbar vägg 
+
+min. 50 mm
+
+min. 50 mm
+
+Täckplåt
+
+Diffspärr monteras
+mot fuktspärr på
+insidan.
+
+Täckplåt
+
+Diffspärr
+monteras
+mot
+vindskydd
+
+15
+
+NVI - Näldens Värmeidustri ABNVI 2000 - STÖDBEN
+
+Stödben och beklädnadsrör för stödben
+
+Börja att mäta upp avstånd från golv till centrum på eldstadens bakre anslutningsstos (A). 
+
+Montera stödbenet på bakanslutningen, anpassa stödbenets längd så att mått mellan golv och centrum på 
+bakanslutningens rökgasingång blir samma som på kaminen. Anpassningen kan ske genom att kapa benet eller 
+vid liten förändring skruva på muttern på foten. (se bild 2)
+
+Beklädnadsröret behövs längdanpassas till befintligt montage. 
+
+•  Börja med att plocka bort svep från botten på bakanslutningen. 
+
+• 
+
+Ställ beklädnadsröret bredvid bakanslutningen med gummirings-änden uppåt. 
+
+•  Kapa beklädnadsröret så att det precis når upp till bakanslutningens botten. 
+
+•  Vänd sedan beklädnadsröret så att den kapade sidan är vänd ner mot golvet. 
+
+•  Trä upp beklädnadsröret och lås fast det mot bakanslutningen med svepet. 
+
+Mot golvet skapas ett mellanrum som du döljer med det medföljande breda svepet. 
+
+A
+
+s
+a
+s
+s
+a
+p
+n
+a
+d
+g
+n
+ä
+L
+
+e
+d
+n
+ä
+
+a
+n
+n
+e
+d
+
+i
+
+A
+
+Längdanpassas 
+i denna ände
+
+16
+
+www.nvi.se 
+ 
+ 
+Genomföring yttervägg med väggkonsol
+
+50 mm
+
+Montering av väggkonsol
+
+)
+
+m
+m
+0
+5
+
+.
+
+i
+
+n
+m
+
+(
+
+B
+
+A
+
+NVI 2000 - VÄGGKONSOL
+
+•  Markera på väggen vart centrum av eldstadens 
+
+rökgasutgång är. 
+
+•  Om väggen är av obrännbart material, gör ett hål 
+tillräckligt stor för beklädnad och en drevning 
+mot kallras.  
+
+•  Provmontera ihop kopplingsstycke, skorstens- 
+modul och bakanslutning. Mät avståndet från 
+eldstad till den vertikala beklädnaden.
+
+•  Mät sedan motsvarande mått från eldstadens 
+
+anslutningsstos till utsida fasad och lägg till min 
+50 mm för säkerhetsavstånd. 
+Skillnaden mellan dessa mått kompenseras  
+genom att kapa skorstensmodulen, kapinstruk-
+tion sidan 26.  
+
+•  Efter kapningen är gjord provmontera och  
+kontrollera att säkerhetsavstådet 50 mm är  
+uppfyllt i hela montaget.  
+
+• 
+
+Fäst konsolen i väggen i de höjdjusterande  
+skårorna med avstånd A under mitten av hålet. 
+
+•  Placera bakanslutningen på den fyrkantiga 
+
+tappen, justera så att önskat B mått erhåll dock 
+minst 50 mm (max 550 mm).  
+Drag åt skruven på konsolens undersida. 
+
+•  Montera därefter 8 st. skruvar i de fasta hålen  
+
+på konsolen för att säkra infästningen mot fasad.
+
+•  Montera list i öppningen mellan täckplåt och 
+modulrör. Skruva därefter fast täckplåten. 
+
+DIAMETER RÖKRÖR 
+
+ø125
+
+ø150
+
+ø190
+
+ø250
+
+A (MM)
+
+255
+
+268
+
+288
+
+318
+
+17
+
+NVI - Näldens Värmeidustri AB 
+ 
+ 
+ 
+NVI 2000 - VÄGGKONSOL
+
+Väggkonsol för bakanslutning, fortsättning
+
+Väggkonsolen kommer med en lastavbärare  
+monterad. Den ger en avbäring av lasten ut mot de 
+starkare kanterna. Lastavbäraren skall användas vid 
+montage genom yttervägg.
+
+Behövs förlängare till väggkonsolen skall förlängaren 
+monteras samman med konsolen innan den monteras 
+på vägg. Observera att förlängare och konsol måste 
+monteras ihop med en jämn över-/underkant. Den 
+får alltså inte förskjutas eftersom det då kommer att 
+påverka konsolens bärighet.
+
+Konsolen skall fästas i väggen via de 8 fasta hålen i 
+bakkant på konsolen alt. förlängaren om en sådan 
+används.
+
+OBS!  
+Börja med att montera ihop väggkonsol och förlängare 
+med skruv och mutter i de fasta hålen. Observera att  
+de båda delarna skall monteras med jämn över-/ 
+underkant (förskjuts delarna riskeras en lägre  
+hållfasthet) . Lastfördelaren mellan konsol och modul 
+SKALL användas. 
+
+Observera också att B-måttet inte får  
+överstiga 550 mm. Se bild sid. 16.
+
+Skorsten med flera eldstäder
+
+Generella krav -  
+montering av flera eldstäder
+
+Vid montering av flera eldstäder på samma skorsten 
+ska alltid eldstad 2 toppmonteras mot t-stycket i 
+skorstenen.
+
+VIKTIGT! 
+När bara den ena av eldstäderna används skall de 
+andra eldstädernas luckor och spjäll vara stängda.
+
+Min. c/c-mått 250 mm
+
+18
+
+www.nvi.seMontering ovan tak
+
+Underbeslag
+
+Papptak / Sarnafil 
+
+Ny takbekledning
+Papp/Sarnafil
+
+Eksisterende takbekledning
+Papp/Sarnafil
+
+NVI 2000 - TAKHUV
+
+Bygg en ram runt underbeslagets stos i samma höjd 
+som takbeklädnaden. Lägg tillbaka takläkten och 
+därefter tak beklädnad. I vissa fall kan kapning av 
+takpannor vara nödvändig.
+
+Notera avståndet på 50 mm från beklädnad till  
+brännbart material.
+
+Skär ett hål i takpappen ovan håltagningen och trä in 
+underbeslaget ovan håltagningen för att säkerställa 
+att kondensvatten inte rinner in i takbjälklaget. 
+
+Montera därefter stagsvep för underbeslag.  
+(Vid montage av Ø250 skorsten finns inget stagsvep, 
+då fästs skorstenen direkt i underbeslag med hjälp av 
+skruvar).  
+
+Loda in skorstenen. Fäst sedan underbeslaget i un-
+dertaket, drag därefter fast skruvarna för stagringen i 
+underbeslaget. 
+
+Fortsättning, se sidan 18-20.
+
+Kontrollera med taktillverkaren att det är tillåtet 
+att göra en takgenomföring i det aktuella taket. Följ 
+därefter tillverkarens anvisningar för tak- 
+genomföring. 
+
+•  Vid fyrkantig huv använd endast  
+
+underbeslaget. 
+
+•  Vid rund huv använd både stagplåt och  
+
+taktätning.
+
+Allt arbete med denna typ av taktätningssystem  skall 
+göras av fackman enligt gällande regler. 
+
+19
+
+NVI - Näldens Värmeidustri ABNVI 2000 - TAKHUV
+
+Nederbeslag
+
+Tegelpannor
+
+Plåttak - förlängningsplåt
+
+Bygg en ram runt underbeslagets stos i samma höjd 
+som takbeklädnaden. Lägg tillbaka takläkten och 
+därefter tak beklädnad. I vissa fall kan kapning av 
+takpannor vara nödvändig. 
+
+Montera den medföljande tätningslisten i nederkant 
+på nederbeslaget för att förhindra inblåsning av väta. 
+
+Lägg därefter dit nederbeslaget, centrera över under-
+beslaget och skruva fast. 
+
+Se till att takpannorna och nederbeslaget är rent.  
+Klistra fast den aluminiumförstärkta gummiduken på 
+nederbeslagets överkant och trä in under  
+andra takpanneraden. Tryck fast duken på  
+toppen av takpannan forma därefter duken så den 
+sluter  tätt över hela raden takpannor. 
+
+Var uppmärksam på avrinningen! Se till så att 
+gummiduken är formad så att inget vatten kan bli 
+stillastående, speciellt försiktig i övergången mel-
+lan takpannor och nederbeslaget i överkant. 
+
+   Se monteringsråd på sidan 24 
+
+Vid plåttak skall nederbeslaget nå till nock.  
+Uppfylls inte detta skall förlängningsplåtar (tillbehör)  
+användas. 
+
+Lossa nockplåten. 
+
+Börja med att montera den medföljande  
+tätningslisten i nederkant på nederbeslaget för att 
+förhindra inblåsning av väta. Lägg därefter dit neder-
+beslaget, centrera över underbeslaget och skruva fast. 
+
+Förläng sedan med plåtar vid behov nerifrån och upp 
+mot nock, se till så att avrinning sker.  Sätt tillbaka 
+nockplåten över nederbeslag alt. Förlängningsplåt.  
+
+Montering på nock med Flexibeslag
+
+För montering på nock är under- och nederbeslaget utformade enligt fig. 1 och 2. Själva montaget följer anvisning på sid 
+19 och 20.  I de fall mått och taklutning är kända levereras måttillverkade under- och nederbeslag.
+
+Fig 1
+
+Fig 2
+
+20
+
+www.nvi.seHuvmantel
+
+A=
+
+A
+
+NVI 2000 - TAKHUV
+
+Manteln består av fyra plåtar och en stagplåt. Plåtar-
+na till manteln fästs ihop med hjälp av en så kallad 
+snäppfals som inte går att ta isär när dom monterats 
+ihop, så se till att ändarna på plåtarna är absolut 
+jämn innan du monterar ihop plåtarna. 
+
+Ta hjälp av en träklubba eller liknande men se till att 
+skydda plåten så den inte skadas när du monterar 
+ihop plåtarna.
+
+Tag sedan fram stagplåt för manteln. Böj ner långsi-
+dorna för hand. Böj upp låsläpparna med hjälp av en 
+skruvmejsel. För ned stagplåten i manteln.
+
+Passa in stagplåten i manteln, drag därefter upp 
+stagplåten mot mantelns överkant och vik låsläpparna 
+över mantelns översta plåtkant.
+
+Montera ihop mantlarna med stagplåtarna. 
+
+Manteln ska sen snedkapas efter taklutningen enligt 
+tabell. Eftersom huven är rektangulär se till att kapa 
+på mantelns långsida. 
+
+Montera därefter manteln på nederbeslaget .  
+Rikta in manteln så att den står rakt innan den fästs i 
+medföljande skruvar på långsida mot nederbeslaget. 
+Förborra gärna med Ø3 mm borr.  
+Om flera mantlar används monteras dessa upp och 
+fäst i skarven med  skruvar på alla sidor. 
+
+Taklutning
+
+mm*
+
+10°
+
+80
+
+15°
+
+120
+
+20°
+
+160
+
+25°
+
+210
+
+30°
+
+260
+
+35°
+
+310
+
+40°
+
+380
+
+45°
+
+450
+
+*
+m
+m
+
+450 mm
+
+410 mm
+
+21
+
+NVI - Näldens Värmeidustri ABNVI 2000 - TAKHUV
+
+Nederbeslag Aluduk för takpannor, skiffer, takstensprofiler i plåt och tak i kanalplast 
+
+Bygg en ram runt stos i samma höjd som  
+takbeklädnaden. 
+
+Lägg tillbaka takläkten och därefter tak beklädnad. I 
+vissa fall kan kapning av takpannor vara nödvändig. 
+
+Lägg därefter dit nederbeslaget, centrera över under-
+beslaget och skruva fast. 
+
+Se till att takpannorna är rena.  
+Rulla ut aluduken och  avlägsna skyddstejp,  
+tryck fast duken på toppen av takpannan forma där-
+efter duken så den sluter tätt över hela raden takpan-
+nor. 
+
+Var uppmärksam på avrinningen! Se till att den 
+aluminiumförstärkta gummiduken är formad så  
+att inget vatten kan bli stillastående,  
+speciellt i övergången mellan nederbeslaget och 
+takpannor i överkant.  
+
+   Se monteringsråd på sidan 24 
+
+Teleskopdelen kommer förmonterad med tak.  
+Taket har anvisningar vart regnbågen skall monteras, 
+det finns två riktningar att välja på. 
+
+Innan teleskopdelen monteras på mantelsats eller  
+på nederbeslag, notera vilken regnbågsplacering som 
+är bäst lämpat beroende på vindriktning.  
+Trä teleskopdelen ner över manteln så att taket  
+bottnar mot isoleringen. Nu ska innerröret vara i 
+jämnhöjd med huvens ovankant (max 10 mm över).
+
+Skruva fast teleskopdelen i huvmanteln med  
+medföljande skruv.
+
+Skruva därefter fast regnbågen på teleskopdelens 
+huvtak i de anvisade hålen. 
+
+Avsluta med att skruva fast regnbågens låsning  
+på motsatt sida, i anvisade hål.  
+Lägg droppstosen i rökröret.
+
+TAKFOT
+
+Takfot
+
+Montering av teleskopdel och regnskydd
+
+Utsätts skorstenen för mycket vind 
+– placera regnbågen mot vind- 
+riktningen för bästa skydd.
+
+Max 10 mm
+
+22
+
+www.nvi.se  
+Montering ovan tak rund huv, stagplåt
+
+50 mm
+
+NVI 2000 - TAKHUV
+
+Efter håltagning i taket undersök underlaget och 
+säkerställ att stagplåten får en bärande och stabil 
+infästning, om inte bygg en raminfästning . 
+
+Montera stagplåtens nedre stagplåtshalva  
+(den utan uppvikt kant). Loda skorstenen rak  
+och fäst den därefter i taket.
+
+Skär ett hål i takpappen och trä in stagplåtens övre 
+stagplåtshalva, detta för att förhindra att kondens- 
+vatten rinner in i takbjälklaget. Fäst den sedan i taket.
+
+Bygg därefter en ram runt underbeslagets stos  
+i samma höjd som takbeklädnaden.
+
+Lägg tillbaka takläkten och därefter  
+takbeklädnad.
+
+Trä sedan taktätningen över skorstensmodulen och 
+för den försiktigt (så att inte systemskorstenens  
+lackering skadas) ner mot takpannorna.
+
+Fortsättning: se sid: 23-24 beroende på  
+takbeklädnad.
+
+50 mm
+
+Konan
+
+Stämmer inte konans öppning med takvinkeln 
+klipps denna vågrätt innan konan/taktätningen 
+skruvas fast.
+
+50 mm
+
+23
+
+NVI - Näldens Värmeidustri AB       NVI 2000 - TAKHUV 
+
+Taktätning
+
+Tegelpannor
+
+Skiffer, takstensprofiler i plåt, och tak 
+
+24
+
+Bygg en ram runt takplåten stos i samma höjd som 
+takbeklädnaden. 
+
+Lägg tillbaka takläkten och därefter takbeklädnad. I 
+vissa fall kan kapning av takpannor vara nödvändig. 
+
+Montera den medföljande tätningslisten i nederkant, 
+för att förhindra inblåsning av väta. Lägg därefter dit 
+taktätningen, centrera runt skorstenen och skruva 
+fast. 
+
+Se till att takpannorna och taktätning är rent.  Klistra 
+fast den aluminiumförstärkta gummiduken på taktät-
+ningens överkant och trä in under första takpanne- 
+raden. Tryck fast duken på toppen av takpannan  
+forma därefter duken så den sluter tätt över hela 
+raden takpannor och taktätningen. 
+
+Var uppmärksam på avrinningen och se till så 
+att gummiduken är formad så att inget vatten 
+kan bli stillastående. Var speciellt uppmärksam i 
+övergången mellan takpannor och taktätningen i 
+överkant.  
+
+    Se monteringsråd på sidan 24 
+
+Trä sedan taktätningen över skorstensmodulen och 
+för den försiktigt (så att inte systemskorstenens  
+lackering skadas) ner mot takpannorna.
+
+Bygg en ram runt  stos i samma höjd som  
+takbeklädnaden. 
+
+Lägg tillbaka takläkten och därefter takbeklädnad. I 
+vissa fall kan kapning av takpannor vara nödvändig. 
+
+Lägg därefter dit taktätningen, centrera över takplåten 
+och skruva fast. 
+
+Se till att takpannorna är rena. Rulla ut aluduken 
+och  avlägsna skyddstejp, tryck fast duken på toppen 
+av takpannan forma därefter duken så den sluter tätt 
+över hela raden takpannor och taktätningen. 
+
+Var uppmärksam på avrinningen och se till så  
+att gummiduken är formad så att inget vatten 
+kan bli stillastående. Var speciellt uppmärksam i 
+övergången mellan takpannor och taktätningen i 
+överkant.  
+
+Trä sedan taktätningen över skorstensmodulen och 
+för den försiktigt (så att inte systemskorstenens  
+lackering skadas) ner mot takpannorna.
+
+www.nvi.se   
+Plåttak
+
+NVI 2000 - TAKHUV
+
+Lossa nockplåten. 
+
+Börja med att montera den medföljande  
+tätningslisten i nederkant på taktätningen  
+för att förhindra inblåsning av väta. 
+
+Lägg därefter dit taktätningen, centrera runt 
+skorstenen, stämmer inte konans öppning med 
+takvinkel kan den klippas vågrät (se bild sid 22).  
+Skruva fast taktätningen.
+
+Vid plåttak skall taktätningen nå upp till nock.  
+Uppfylls inte detta skall förlängningsplåtar  
+användas.  
+
+Förläng sedan med plåtar vid behov nerifrån och 
+upp mot nock, se till så att avrinning sker.  
+
+Sätt tillbaka nockplåten över taktätning eller 
+förlängningsplåt.  
+
+Monteringsråd Aluduk
+
+Det är viktigt att täta övergångar mellan taktäckning och skorsten, vägg, taklucka eller andra delar av taket där 
+krav finns på en formbar lösning. Vår aluduk med självhäftande tätningskant ger ett säkert skydd mot inträng-
+ande snö och regn. 
+
+Duken får inte avslutas med öppen kant mot takfallets riktning. 
+Där skall den alltid överlappas av ytmaterialet.
+
+Det får inte förekomma fickor där vatten kan bli stående. 
+Det är särskilt viktigt i bakkant på större genomföringar.
+
+25
+
+NVI - Näldens Värmeidustri ABNVI 2000 - TAKHUV
+
+Regnkrage
+
+Modulrör
+
+minst 100 mm
+
+Vulkband
+
+Taktätning
+
+Gummilist
+
+Regnkrage
+
+Vulkband
+
+Fästbult
+
+Montageskruv
+
+Regntoppskydd (ej Combi)
+
+Max 10 mm
+
+3 x
+
+26
+
+Placera vulkbandet över taktätning och modulrör 
+för att täta det mellanrum som uppstår. Bandet 
+ska sträckas så att ett tryck uppstår runt hela 
+skorstenen.  
+
+Bandet fästs genom att överlappa ändarna, se till 
+att ha minst 100 mm överlappning i skarven.
+
+Trä på gummilisten på modulröret, se till att den 
+längre delen sitter mot modulröret. 
+
+Montera sedan ihop regnkragen och gummilisten 
+på modulröret ovanför vulkbandet.
+
+Montera regnkragen så nära vulkbandet som 
+möjligt utan att det klämmer åt vulkbandet. 
+Justera in regnkragens höjd och läge. 
+
+Fäst därefter montageskruven i den nedre skar-
+ven på regnkragen. Detta måste göras innan fäst-
+bulten är helt åtdragen för att inte regnkragen 
+ska dra snett och otätheter uppstå.  Dra till sist 
+åt fästbulten så mycket det går utan att påverka 
+modulrörets form.
+
+Placera regntoppskyddet på det översta modul- 
+röret, fäst med de 3 medföljande skruvarna  
+enligt bild. Skyddet skall monteras så att det  
+slutar i jämnhöjd med innerröret.
+
+Öppna regntoppskyddet och placera droppstosen 
+i rökröret. Stäng regntoppskyddet och kontrollera 
+montaget.
+
+Innerröret får max sticka upp 10 mm ovanför 
+toppskyddet (se bild).
+
+www.nvi.seNVI 2000 - ANPASSNING MODUL
+
+När längdanspassning av moduler krävs  
+skall alla komponenter i modulen kapas lika 
+mycket. 
+
+Anpassningsbar ände är den nedre delen se bild, 
+gummiringen på beklädnadsröret skall sparas. 
+
+Beklädnadsrör och rökkanal kan kapas med  
+vinkelslip, sticksåg eller bågfil. 
+
+Kapa beklädnadsröret med omsorg  
+eftersom denna del är visuell. 
+
+Isoleringen kan kapas med isoleringssåg eller 
+kniv. Kapa isolering på ”hane”-sidan då den är 
+enklare att utforma. 
+
+Efter kapning av isolering, återskapa hanen i den 
+nedre änden enligt ritning. 
+
+Anpassning av skorstenslängd
+
+Ände som kapas
+
+Yttermantel
+
+Isolering
+
+Rökrör
+
+=
+Ø
+A
+
+50
+
+Ø
+A
+
+27
+
+NVI - Näldens Värmeidustri ABNVI 2000 - SIDODRAGNING
+
+Montering av sidodragen skorsten
+
+Max 1500 mm
+
+28
+
+Om skorstenen vinklas mer än 45° från 
+lodlinjen krävs det rensluckor. Det bör vara 
+högst 3 meter mellan rensluckorna. 
+
+Börja med att montera eventuell innertaks-
+ring/plåt.  
+
+Vid montage med upphängningskonsol som 
+avlastning skall dessa monteras innan  
+skorstensmodulerna sätts på plats. 
+
+Används väggbeslag som avlastning kan dessa 
+monteras samtidigt som skorstensmodulerna. 
+
+Montera den första vinkeln på skorstens- 
+modulen i rätt position. 
+
+Fortsätt sedan med att montera raka skor-
+stenssektioner med eventuella resluckors  
+placeringar i beaktning så de är lätt tillgäng-
+liga. OBS! Vid utvändigt montage skall en 
+speciell renslucka användas.
+
+Montera nästa vinkel där skorstenen skall gå 
+vertikalt igen. Överväg montering av en even-
+tuell innertaksring/plåt innan du går igenom 
+taket. 
+
+Stagning av skorsten skall ske i anslutning till 
+varje vinkel. Maxavstånd mellan stagningarna 
+är 1500 mm. 
+
+Används NVI’s essningsmodul med sido- 
+förskjutning 50 mm eller 80 mm behövs  
+ingen extra stagning. Detsamma gäller  
+montage ”vinkel i vinkel” där sidoförskjut-
+ningen är mindre än diametern på  
+modulröret. 
+
+Montera till sist dit medföljande plåtskruv 
+i alla skarvar från den första till den sista 
+vinkeln. Minst två skruvar per skarv. Om möj-
+ligt tre, så jämnt fördelade över varvet som 
+möjligt.
+
+www.nvi.seNVI 2000 COMBI
+
+NVI 2000 Combi
+
+Speciella råd och bestämmelser för NVI2000 Combi
+
+•  NVI 2000 Combi är endast godkänd som toppansluten skorsten.
+
+•  NVI2000 COMBI är godkänd och CE-märkt enligt standard SS EN 1856-1 krav för metallskorstenar,  
+
+med standardiserade definitionen: NVI 2000 COMBI SS EN 1856-1:2009 T450-N1-D/W-V2 L50100-G50*
+
+•  NVI 2000 Combi är inte avsedd för användning med flera eldstäder på samma skorsten. 
+
+• 
+
+I övrigt gäller samma råd och bestämmelser som NVI2000
+
+*   För att godkännande/CE-märkning skall gälla måste NVI 2000 Combi användas som tilluftsskorsten  
+
+och anslutas till eldstad med medföljande tilluftskanal.
+
+Påminnelse om säkerhetsavstånd
+
+SÄKERHETSAVSTÅND TILL NÄRMAST BRÄNNBARA MATERIAL 
+
+Helisolerade moduler 
+
+Halvisolerade moduler
+
+VERTIKALT
+
+HORISONTELLT
+
+(MM)
+
+50
+
+80
+
+(MM)
+
+50
+
+80
+
+29
+
+NVI - Näldens Värmeidustri ABNVI 2000 COMBI
+
+NVI2000 Combi (integrerad tilluft)uppbyggnad och benämning av delar
+
+Regnbåge
+
+Droppstos
+
+Teleskopdel
+
+Stagplåt
+
+Mantel
+
+Nederbeslag
+
+Stagsvep
+
+Underbeslag
+
+Diffusionsspärr
+
+Täckplåt
+
+Combimodul 
+Helisolerad
+
+Kopplingsstycke
+
+Tilluftskanal
+
+30
+
+Droppstos
+
+Regntopp
+
+Regnkrage
+
+Taktätning
+
+Stagplåt
+
+Diffusionsspärr
+
+Combimodul, helisolerad
+
+Diffusionsspärr
+
+Övergång, från halvisolerad till helisolerad modul
+
+Täckplåt
+
+Combimodul, halvisolerad
+
+Kopplingsstycke
+
+Tilluftskanal
+
+www.nvi.seMontering NVI2000 COMBI
+
+Invändigt montage 
+
+Innertaksplåt
+
+(ev.adapter)
+
+(kulfångare vid behov)
+
+Anslutningskanal
+
+4
+
+10 mm
+
+2
+
+3
+
+2 x
+
+2 x
+
+NVI 2000 COMBI - STANDARDMONTAGE
+
+Börja montaget med kopplingsstycket,  
+montera den rektangulära stosen i den riktning som 
+anslutningskanalen sedan ska monteras.  
+Om skillnaden mellan kaminens stos och  
+skorstenen är för stor, använd då passande  
+adapter. 
+
+Fortsätt uppåt med moduler, hel- eller halv- 
+isolerade beroende på montaget. 
+
+Isoleringen till NVI2000 COMBI är inte säkrad i leve-
+rans var därför försiktig vid hantering av moduler så 
+att inte isoleringen skadas. 
+
+Se till att distansbrickan ligger på plats mellan  
+isolering och yttermantel för varje modul så att  
+isoleringen blir fixerad vid montering.
+
+Distansbricka
+
+Kontrollera så att ingen isolering täpper  
+igen hålet i kopplingsstycket.
+
+Läs igenom eldstadstillverkarens anvisningar  
+för tilluft. 
+
+Anslutnigskanalens avstånd till brännbart  
+material är min. 5 mm och ska uppfyllas för att  
+möjliggöra luftning av ingående delar. 
+Rekommenderat avstånd mellan tilluftskanalen och kami-
+nen är 5 mm.
+
+1  Fäst stosen i nederkant på tilluftskanalen med fyra med-
+följande skruvar samt packning. 
+
+2  Fäst sedan den övre stosen med två medföljande skruvar.
+
+3  När anslutningskanalen är injusterad skall den  
+fästas mot kopplingsstycket (på skorstenen) med de två 
+medföljande skruvarna.
+
+För bästa stabilitet på anslutningskanalen på kamin utan 
+pelare - använd montaget med ”haken” - se bild 2. Sätt 
+haken över kanten på hålet för luftintaget alt. skruva fast 
+den i kaminen.
+
+4  Kapa till den medföljande isoleringen (i överkant) så 
+att den kommer i jämnhöjd med svepets underkant med 
+bibehållen luftspalt.
+
+Montera slutligen svepet över kopplingsstycket så att det är 
+ca 10 mm luftspalt mot kaminen. Svepet har perforerade 
+brytanvisningar. Bryt loss 2-3 slitsar så det stämmer med 
+anslutningskanalen och avståndet mot kaminen - se bild 3.
+
+Viktigt att hela montaget är tätt i alla skarvar  
+för att minimera risk för kondensbildning. Använd gärna 
+pannkitt i anslutningen mot kopplingsstycket.
+
+31
+
+Bild 2
+
+Bild 3
+
+x 4
+
+1
+
+NVI - Näldens Värmeidustri AB 
+NVI 2000 COMBI - GENOMFÖRING
+
+Takgenomföring övergång halv- till helisolerad
+
+Min. 50 mm
+
+Nätmatta
+
+Kallrasskydd/isolering
+
+Max. 300 mm
+
+Diffusionsspärr
+
+Innertaksring
+
+Beﬁntlig
+fuktspärr/
+plastfolie.
+
+Om en halvisolerad modul, helt eller delvis  
+hamnar i bjälklaget skall den tilläggsisoleras  
+med en 30 mm tjock nätarmerad matta som 
+följer med övergången.
+
+Tänk på att säkerhetsavståndet till brännbart 
+material alltid ska uppfyllas.
+
+Vid håltagning kan den tätande plastfolien bli 
+öppnad. Använd där diffusionstätningen som  
+träs över modulen och därefter fästs mot plast- 
+folien. 
+
+Viktigt! Hålet i diffusionsduken skall inte  
+klippas upp utan träs utan på modulen.
+
+Används helisolerade Combi-moduler behövs  
+ingen extra tilläggsisolering men tänk på att  
+säkerhetsavståndet på 50 mm till brännbart  
+material alltid ska uppfyllas.
+
+Använd isoleringen som följer med innertaks- 
+plåten då den tjänar som kallrasskydd.
+
+Vid håltagning kan den tätande plastfolien bli 
+öppnad. Använd där diffusionstätningen som  
+träs över modulen och därefter fästs mot plast- 
+folien. 
+
+Viktigt! Hålet i diffusionsduken skall inte  
+klippas upp utan träs utan på modulen.
+
+Takgenomföring helisolerad modul
+
+Diffusionsspärr
+
+Diffusionsspärr
+
+Kallrasskydd/isolering
+
+Innertaksring
+
+Existerande 
+fuktspärr/
+platsfolie.
+
+För takgenomföring - se sidan 18-21
+
+32
+
+www.nvi.seRegntoppskydd rund huv
+
+10 mm
+
+30 mm
+
+NVI 2000 COMBI - TAKHUV
+
+Det är viktigt att tänka på vid anpassning av  
+skorstenslängd att tilluften får fri passage i  
+skorstenstoppen. Lämna ett avstånd på minst  
+30 mm mellan taket och beklädnadsrörets slut.   
+
+Montera regntoppskyddet genom att trä det över 
+det översta beklädnadsröret.
+
+Rökrör
+
+Beklädnadsrör
+
+Yttre beklädnadsrör
+
+Takhuv rektangulär huv
+
+10 mm
+
+30 mm
+
+Det är viktigt att tänka på vid anpassning av  
+skorstenslängd att tilluften får fri passage i  
+skorstenstoppen. Lämna ett avstånd på minst  
+30 mm mellan taket och beklädnadsrörets slut.
+
+Låt huvtoppen vila mot isolerings-hanen som 
+sticker upp för att lämna tillräckligt stor luftspalt 
+för tilluftsskorstenen. 
+
+33
+
+NVI - Näldens Värmeidustri AB  
+NVI 2000 COMBI - BEKLÄDNADSRÖR
+
+Yttre beklädnadsrör Combi, rund huv
+
+Avståndsremsor
+
+Avståndsremsor
+
+Ett extra beklädnadsrör i dimension Ø275  
+medföljer leveransen av NVI2000 Combi vid val 
+av rund skorstenshuv. Röret har som funktion att 
+minska risken för kondens.  
+
+Detta beklädnadsrör ska sitta som ett extra 
+beklädnadsrör ovan tak.  
+
+Det extra beklädnadsröret ska sluta i samma höjd 
+som det existerande röret och vila på regnkragen 
+som redan är monterad på skorstenen. Kapa där-
+för röret i den övre kanten för att  
+anpassa längden, så gummiringen kapas bort. 
+
+Montera de medskickade avståndsremsorna in-
+vändigt i röret, tre stycken med samma  
+mellanrum nere och lika i den övre kanten. 
+
+Montera sedan det extra beklädnadsröret över 
+befintlig skorsten,  se till att den ligger hela vägen 
+ner mot regnkragen. 
+
+Täta med silikon utvändigt i nederkant med 3-4 
+stycken öppna punkter för luftning.
+
+Avslutningsvis monteras regntoppskyddet.
+
+NVI 2000 Combi med rund huv kan inte använ-
+das tillsammans med takstege. Därmed är högsta 
+höjd över tak med NVI 2000 Combi, rund huv = 
+1,2 meter.
+
+Monteringsanvisningar tillbehör NVI2000
+
+För enskilda produkter finns separata installations-/monteringsanvisningar.  
+Dessa anvisningar finns att ladda ner på vår hemsida www.nvi.se.
+
+LÄS MER OM NVI SKORSTENSMODULER PÅ WWW.NVI.SE
+
+34
+
+www.nvi.seNVI 2000 - GARANTIBESTÄMMELSER
+
+Garantibestämmelser
+
+NVI 2000 skorstenssystem är tillverkad av material i högsta kvalitet, således kan vi garantera att NVI 2000  
+skorstenssystem har lång livslängd vid rätt hantering och att vår monteringsanvisning har följts.
+
+GARANTI
+
+1.  Denna 25 års garanti baseras på att vårt skorstenssystem är komplett samt att det har besiktats och god-
+känts av en behörig fackman innan det tas i bruk. 25 års garantin omfattar hel- och halvisolerade skor-
+stensmoduler. Övriga delar i skorstenen omfattas av 10 års garanti. 
+
+2.  Garantin gäller från leveransdatum till kund och omfattar bara den felaktiga delen vilket innebär att NVI 
+levererar en felfri ersättningsdel. NVI har inget ansvar för kostnader på grund av stillestånd eller andra di-
+rekta eller indirekta kostnader samt skador. En utbytt ersättningsdel innebär inte en förnyad eller förlängd 
+garantitid. Det är heller ingen separat garantitid på ersättningsdelen.
+
+3.  Garantierna gäller under förutsättning att skorstenen är ansluten till en CE-certifierad, typgodkänd-  
+
+eller miljögodkänd eldstad. Brukandet av eldstaden skall följa tillverkarens rekommendationer och att eld-
+staden eldas med för skorstenen godkända bränslen samt att skorstenen ej utsätts för rökgastemperaturer 
+överstiger 450°C vid kontinuerlig drift.  
+Garantin gäller förutsatt att:  
+- Installation och driftstart är utförd enligt monteringsanvisningen. 
+- Produkten används, underhålls och sköts enligt monteringsanvisningen. 
+- Produkten har förvarats i ett uppvärmt och torrt utrymme innan installation.
+
+4.  Viktigt! Garantin avser ej skorstenskronor såsom regnskydd, regnbågar, ballerinor, spirovac, rökgasfläktar 
+
+eller motsvarande detaljer monterade på skorstenens topp.
+
+5.  Garantin gäller inte: 
+
+- Färgförändringar och färgskador 
+- Fel som orsakats av kompletterande produkter som inte ingår i NVI’s system. 
+- Skador till följd av soteld 
+- Korrosionsskador som följd av felmontering, bristande underhåll eller annan påverkan av produkten. 
+- Force majeure - som t.ex. ändrade regler i bygglov, brand, blixtnedslag eller andra händelser som NVI inte      
+  råder över.
+
+REKLAMATION
+
+1.  Reklamationskrav skall ställas till den återförsäljare som sålt produkten, senast 14 dagar  
+
+från dagen då felet uppdagades. Köparen skall vid reklamationstillfället kunna uppvisa kvitto/faktura som 
+styrker att produkten är köpt hos respektive säljare samt tidpunkten för köpet.
+
+TRANSPORTSKADA
+
+1.  Vid leverans skall kunden undersöka produkten. Skador som uppstått i samband med transport av  
+
+produkten skall anmälas till transportören när produkten levereras eller senast 7 dagar efter leverans. 
+
+35
+
+NVI - Näldens Värmeidustri AB 
+ 
+CHECKLISTA/MONTERINGSPROTOKOLL
+
+Checklista och bekräftelse på utförd kontroll av skorstensmontering
+
+Fastighetens adress:
+
+Adress
+
+Ägarens namn
+
+Montör (företag)
+
+Adress
+
+Skorstensuppgifter:
+
+Postnr
+
+Ort
+
+Namn
+
+Postnr
+
+Ort
+
+Typ av skorsten
+
+Dimension
+
+Ant. eldstäder på skorstenen
+
+Höjd på skorstenen
+
+Sidoförskjutning
+
+Takbeläggning
+
+Installationen är kontrollerad av montör under installationen:
+
+JA
+
+NEJ
+
+Är skorstenen monterad enligt monteringsanvisningen?
+
+KOMMENTAR:
+
+Är avståndet till brännbart material kontrollerat?
+
+KOMMENTAR:
+
+Är höjd över tak kontrollerat?
+
+KOMMENTAR:
+
+Är utrymmen/tillgänglighet för sotning kontrollerad?
+
+KOMMENTAR:
+
+Är taksäkerheten för sotning kontrollerad (stegar/plattform)?
+
+KOMMENTAR:
+
+Är eldstaden lämplig för anslutning till skorstenen?
+
+KOMMENTAR:
+
+Noteringar
+
+Kontroll
+
+Installationen är kontrollerad med hjälp av ifylld checklista och visuell kontroll. Installationen er kontrollerad och godkänd:
+
+Ort
+
+36
+
+Datum
+
+Montörens signatur
+
+www.nvi.seCHECKLISTA/MONTERINGSPROTOKOLL
+
+Förutsättningen för att skorstenen kan tas i bruk är att det finns en bekräftelse på kontroll av installationen. 
+Korrekt montering och kontroll kommer att ligga till grund för gällande garantivillkor.  
+Se till att dessa sidor fylls i och att en kopia sparas till ditt sotarbolag.
+
+Spara originalet i din bo-pärm, det är en värdehandling för fastigheten.
+
+CE-märkning
+
+I installationssatsen följer det med CE-märkningar. 
+Dekalerna skall placeras på skorstenen i samband 
+med installationen. Etiketten skall förses med 
+datum för montage. En av etiketterna skall klistras 
+in i denna monteringsanvisning.
+
+[Plats för CE-etikett]
+
+NVI Ordernummer:
+
+Installationsdatum:
+
+Återförsäljare:
+
+Återförsäljarens ordernummer:
+
+Installerad av:
+
+Besiktad av:
+
+Datum för besiktning :
+
+Protokoll nr:
+
+37
+
+NVI - Näldens Värmeidustri AB0402NVI, Näldenvägen 40, SE-835 40 Nälden040402-CPR-265403NVI20151000 & NVI20151001SS EN 1856-1Flerväggig systemskorsten av metallNVI 2000 & NVI 2000 Combi: SS EN 1856-1:2009 T450-N1-D/W-V2-L50100-G50MONTERINGSDATUMTryckhållfasthet: Maximalt 20 m skorstenssektionerFlödesmotstånd: 0,15µmVärmemotstånd: 0,40 m²K/W vid T450Resistens mot soteld: GodkändBöjhållfasthet: 2 mDraghållfasthet: 0,6 kNIcke vertikal installation:Maximalt 1,5 m mellan fästpunkter 15°-90°Hållfasthet för vindlast utomhus:Maximalt 1,8 m fristående över tak utan stagResistens mot frysning/upptining: GodkändNVI 2000 - VINKELTABELL
+
+Vinklar och mått för dimensionerna Ø125 - Ø190 
+D = 165 mm för alla vinklar.
+
+Måttbeskrivning
+
+D = 165 mm för alla vinklar.
+
+Vinkel 90°, tvåsegment
+
+Bygglängd A och B 275 mm gäller för 
+dimensionerna 125, 150 och 190 halv- 
+och helisolerad vinkel. Renslucka kan 
+monteras i vinkel 90°. Vid beställning 
+
+- ange placering 1 eller 2 enligt skiss. 
+
+Vinkel 90°, tresegment
+Byggmått A = 310 mm för hel-  
+respektive halvisolerad vinkel till  
+och med diameter 190 mm. 
+
+Combivinkel endast 15°, 30°  
+
+och 45°.
+
+125-190
+
+Renslucka
+placering 2
+
+B mm
+
+Renslucka
+placering 1
+(STANDARD)
+
+Vinkel 15°
+
+Vinkel 30°
+
+Vinkel 45°
+
+A
+
+85
+
+150
+
+230
+
+290
+
+380
+
+450
+
+525
+
+590
+
+680
+
+B 
+
+650
+
+890
+
+1180
+
+1420
+
+1760
+
+2000
+
+2290
+
+2530
+
+2870
+
+C
+
+330
+
+580
+
+880
+
+1130
+
+1480
+
+1730
+
+2030
+
+2280
+
+2630
+
+A
+
+165
+
+290
+
+440
+
+565
+
+740
+
+865
+
+1015
+
+1140
+
+1315
+
+B
+
+615
+
+830
+
+1090
+
+1310
+
+1610
+
+1830
+
+2090
+
+2300
+
+2600
+
+C
+
+330
+
+580
+
+880
+
+1130
+
+1480
+
+1730
+
+2030
+
+2280
+
+2630
+
+Vinkel 52° (för taklutning 38°)
+
+Vinkel 63° (för taklutning 27°)
+
+A
+
+260
+
+460
+
+690
+
+890
+
+1170
+
+1360
+
+1600
+
+1800
+
+2070
+
+2980
+
+3885
+
+4790
+
+5700
+
+B
+
+535
+
+690
+
+870
+
+1025
+
+1240
+
+1400
+
+1580
+
+1730
+
+1950
+
+2660
+
+3370
+
+4070
+
+4780
+
+C
+
+330
+
+580
+
+880
+
+1130
+
+1480
+
+1730
+
+2030
+
+2280
+
+2630
+
+3780
+
+4930
+
+6080
+
+7230
+
+A
+
+295
+
+515
+
+750
+
+1010
+
+1320
+
+1540
+
+1810
+
+2030
+
+2340
+
+3370
+
+4380
+
+5420
+
+6440
+
+B
+
+480
+
+590
+
+730
+
+840
+
+1000
+
+115
+
+1250
+
+1370
+
+1520
+
+2050
+
+2570
+
+3090
+
+3610
+
+C
+
+330
+
+580
+
+880
+
+1130
+
+1480
+
+1730
+
+2030
+
+2280
+
+2630
+
+3780
+
+4930
+
+6080
+
+7230
+
+A
+
+235
+
+410
+
+620
+
+800
+
+1050
+
+1220
+
+1440
+
+1610
+
+1860
+
+2670
+
+3490
+
+4300
+
+5110
+
+C
+
+330
+
+580
+
+880
+
+1130
+
+1480
+
+1730
+
+2030
+
+2280
+
+2630
+
+3780
+
+4930
+
+6080
+
+7230
+
+B
+
+565
+
+740
+
+950
+
+1130
+
+1380
+
+1550
+
+1770
+
+1940
+
+2190
+
+3000
+
+3820
+
+4630
+
+5440
+
+C
+
+330
+
+580
+
+880
+
+1130
+
+1480
+
+1730
+
+2030
+
+2280
+
+2630
+
+3780
+
+4930
+
+6080
+
+7230
+
+Byggdelar
+
+Delar
+
+2 x V°
+
+2 x V° + 250
+
+2 x V° + 550
+
+2 x V° + 250 + 250
+
+2 x V° + 1150
+
+2 x V° + 1150 + 250
+
+2 x V° + 1150 + 550
+
+2 x V° + 1150 + 250 + 550
+
+2 x V° + 2 x 1150
+
+2 x V° + 3 x 1150
+
+2 X V° + 4 x 1150
+
+2 x V° + 5 x 1150
+
+2 x V° + 6 x 1150
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+Vinklar och mått för dimensionerna Ø250 
+D = 275 mm för alla vinklar.
+
+NVI 2000 - VINKELTABELL
+
+250
+
+Måttbeskrivning
+
+D = 275 mm för alla vinklar.
+
+Vinkel 90°, tresegment
+
+Byggmått A = 350 mm
+
+Vinkel 15°
+
+Vinkel 30°
+
+Vinkel 45°
+
+A
+
+142
+
+210
+
+285
+
+350
+
+440
+
+500
+
+580
+
+650
+
+740
+
+B
+
+1081
+
+1322
+
+1610
+
+1850
+
+2190
+
+2430
+
+2720
+
+2960
+
+3300
+
+C
+
+550
+
+800
+
+1100
+
+1350
+
+1700
+
+1950
+
+2250
+
+2500
+
+2850
+
+A
+
+275
+
+400
+
+550
+
+675
+
+850
+
+975
+
+1125
+
+1250
+
+1425
+
+B
+
+1025
+
+1240
+
+1500
+
+1720
+
+2020
+
+2240
+
+2500
+
+2715
+
+3020
+
+C
+
+550
+
+800
+
+1100
+
+1350
+
+1700
+
+1950
+
+2250
+
+2500
+
+2850
+
+Vinkel 52° (för taklutning 38°)
+
+Vinkel 63° (för taklutning 27°)
+
+A
+
+435
+
+630
+
+870
+
+1065
+
+1340
+
+1540
+
+1770
+
+1970
+
+2245
+
+3150
+
+4060
+
+4965
+
+5870
+
+B
+
+890
+
+1040
+
+1230
+
+1380
+
+1600
+
+1750
+
+1935
+
+2090
+
+2305
+
+3010
+
+3720
+
+4430
+
+5140
+
+C
+
+550
+
+800
+
+1100
+
+1350
+
+1700
+
+1950
+
+2250
+
+2500
+
+2850
+
+4000
+
+5150
+
+6300
+
+7450
+
+A
+
+490
+
+710
+
+980
+
+1200
+
+1515
+
+1740
+
+2005
+
+2230
+
+2540
+
+3565
+
+4590
+
+5615
+
+6640
+
+B
+
+800
+
+910
+
+1050
+
+1160
+
+1320
+
+1435
+
+1570
+
+1685
+
+1845
+
+2370
+
+2890
+
+3410
+
+3930
+
+C
+
+550
+
+800
+
+1100
+
+1350
+
+1700
+
+1950
+
+2250
+
+2500
+
+2850
+
+4000
+
+5150
+
+6300
+
+7450
+
+A
+
+390
+
+565
+
+780
+
+955
+
+1200
+
+1379
+
+1590
+
+1770
+
+2015
+
+2830
+
+3640
+
+4455
+
+5270
+
+C
+
+550
+
+800
+
+1100
+
+1350
+
+1700
+
+1950
+
+2250
+
+2500
+
+2850
+
+4000
+
+5150
+
+6300
+
+7450
+
+B
+
+940
+
+1115
+
+1330
+
+1500
+
+1750
+
+1930
+
+2140
+
+2320
+
+2565
+
+3380
+
+4190
+
+5005
+
+5820
+
+C
+
+550
+
+800
+
+1100
+
+1350
+
+1700
+
+1950
+
+2250
+
+2500
+
+2850
+
+4000
+
+5150
+
+6300
+
+7450
+
+Byggdelar
+
+Delar
+
+2 x V°
+
+2 x V° + 250
+
+2 x V° + 550
+
+2 x V° + 250 + 250
+
+2 x V° + 1150
+
+2 x V° + 1150 + 250
+
+2 x V° + 1150 + 550
+
+2 x V° + 1150 + 250 + 550
+
+2 x V° + 2 x 1150
+
+2 x V° + 3 x 1150
+
+2 X V° + 4 x 1150
+
+2 x V° + 5 x 1150
+
+2 x V° + 6 x 1150
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+=
+
+NVI 2000 - PRESTANDADEKLARATION
+
+PRESTANDADEKLARATION T450
+Nr: DOPSE-T450-CPR-265403 
+
+Produkttypens identifi kationskod:
+Flerväggig systemskorsten av metall, modell NVI2000: T450 – N1 – D/W – V2 – L50100 – G50
+
+Avsedd användning:
+Skorsten för att leda bort rökgaser från eldstäder som eldas med ved, pellets, lättolja, gas, torv och kol 
+som avger maximal rökgastemperatur 450ºC.
+
+Tillverkare:
+Näldens Värmeindustri AB
+Näldenvägen 40
+835 40 Nälden
+
+System för bedömning och fortlöpande kontroll av prestanda:
+2+
+
+Harmoniserad standard:
+EN 1856-1:2009 
+
+Tillverkningskontroll av godkänt organ:
+SP Sveriges Tekniska Forskningsinstitut, NB 0402
+Rapportnummer: 0402-CPR-265403, 2004-06-21
+
+Deklarerad prestanda:
+
+Väsentlig egenskap
+
+Tryckhållfasthet
+
+Brandmotstånd
+
+Gastäthet/läckage
+
+Flödesmotstånd
+
+Prestanda
+
+Max skorstenslängd: 20m 
+
+T450-G50
+
+N1
+
+0,15 µm 
+Rördelar(fl ödesmotståndskoeffi cient)
+- Böj 45º : 0,4
+- Böj 90º : 1,6
+
+0402
+
+NVI, Näldenvägen 40, SE-835 40 Nälden
+04
+0402-CPR-265403
+NVI20151000 & NVI20151001
+
+SS EN 1856-1
+
+Flerväggig systemskorsten av metall
+
+NVI 2000 & NVI 2000 Combi: SS EN 1856-1:2009 T450-N1-D/W-V2-L50100-G50
+
+Tryckhållfasthet: Maximalt 20 m skorstenssektioner
+Flödesmotstånd: 0,15µm
+Värmemotstånd: 0,40 m²K/W vid T450
+Resistens mot soteld: Godkänd
+Böjhållfasthet: 2 m
+Draghållfasthet: 0,6 kN
+Icke vertikal installation:
+Maximalt 1,5 m mellan fästpunkter 15°-90°
+Hållfasthet för vindlast utomhus:
+Maximalt 1,8 m fristående över tak utan stag
+Resistens mot frysning/upptining: Godkänd
+
+MONTERINGSDATUM
+
+Harmonisk teknisk 
+specifi kation
+
+Värmemotstånd
+
+0,4 m2k/w beräknad vid T450 
+
+EN 1856-1
+
+Motstånd mot termiskchock (Soteld)
+
+Draghållfasthet
+
+Icke vertikal installation
+
+Hållfasthet för vindlast
+
+Uppfyller
+
+0,6kN
+
+Maximalt 1,5 m mellan fästpunkter 15º - 90º
+
+Maximalt 1,8 m fristående över tak utan stag
+
+Resistens mot vatten och ångdiffusion
+
+Resistens mot kondensat
+
+Resistens mot korrosion
+
+Resistens frysning/upptining
+
+Uppfyller
+
+Uppfyller
+
+Uppfyller, V2
+
+Uppfyller
+
+Prestandan för ovanstående produkt överensstämmer med den angivna prestandan. Denna prestandadeklaration 
+har utfärdats i enlighet med förordning (EU) nr 305/2001 på eget ansvar av Näldens värmeindustri AB.
+
+Undertecknat för tillverkaren av:
+
+Nälden den 1 mars 2018
+
+Maria Hallström 
+VD Näldens Värmeindustri AB
+
+40
+
+www.nvi.se 
+NVI 2000 COMBI - PRESTANDADEKLARATION
+
+PRESTANDADEKLARATION NVI 2000 COMBI
+Nr: DOPSE-T450-CPR-265403 
+
+Produkttypens identifi kationskod:
+Flerväggig systemskorsten av metall, modell NVI 2000 COMBI: T450 – N1 – D/W – V2 – L50100 – G50
+
+Avsedd användning:
+Skorsten för att leda bort rökgaser från eldstäder som eldas med ved, pellets, lättolja, gas, torv och kol 
+som avger maximal rökgastemperatur 450ºC.
+
+Tillverkare:
+Näldens Värmeindustri AB
+Näldenvägen 40
+835 40 Nälden
+
+System för bedömning och fortlöpande kontroll av prestanda:
+2+
+
+Harmoniserad standard:
+EN 1856-1:2009 
+
+Tillverkningskontroll av godkänt organ:
+SP Sveriges Tekniska Forskningsinstitut, NB 0402
+Rapportnummer: 0402-CPR-265403, 2004-06-21
+
+Deklarerad prestanda:
+
+Väsentlig egenskap
+
+Tryckhållfasthet
+
+Brandmotstånd
+
+Gastäthet/läckage
+
+Flödesmotstånd
+
+Prestanda
+
+Max skorstenslängd: 20m 
+
+T450-G50
+
+N1
+
+0,15 µm 
+Rördelar(fl ödesmotståndskoeffi cient)
+- Böj 45º : 0,4
+
+0402
+
+NVI, Näldenvägen 40, SE-835 40 Nälden
+04
+0402-CPR-265403
+NVI20151000 & NVI20151001
+
+SS EN 1856-1
+
+Flerväggig systemskorsten av metall
+
+NVI 2000 COMBI: SS EN 1856-1:2009 T450-N1-D/W-V2-L50100-G50
+
+Tryckhållfasthet: Maximalt 20 m skorstenssektioner
+Flödesmotstånd: 0,15µm
+Värmemotstånd: 0,40 m²K/W vid T450
+Resistens mot soteld: Godkänd
+Böjhållfasthet: 2 m
+Draghållfasthet: 0,6 kN
+Icke vertikal installation:
+Maximalt 1,5 m mellan fästpunkter 15°- 45°
+Hållfasthet för vindlast utomhus:
+Maximalt 1,8 m fristående över tak utan stag
+Resistens mot frysning/upptining: Godkänd
+
+MONTERINGSDATUM
+
+Harmonisk teknisk 
+specifi kation
+
+Värmemotstånd
+
+0,4 m2k/w beräknad vid T450 
+
+Motstånd mot termiskchock (Soteld)
+
+Draghållfasthet
+
+Icke vertikal installation
+
+Hållfasthet för vindlast
+
+Uppfyller
+
+0,6kN
+
+Maximalt 1,5 m mellan fästpunkter 15º - 45º
+
+Maximalt 1,8 m fristående över tak utan stag
+
+EN 1856-1
+
+Resistens mot vatten och ångdiffusion
+
+Resistens mot kondensat
+
+Resistens mot korrosion
+
+Resistens frysning/upptining
+
+Uppfyller
+
+Uppfyller
+
+Uppfyller, V2
+
+Uppfyller
+
+Prestandan för ovanstående produkt överensstämmer med den angivna prestandan. Denna prestandadeklaration 
+har utfärdats i enlighet med förordning (EU) nr 305/2001 på eget ansvar av Näldens värmeindustri AB.
+
+Undertecknat för tillverkaren av:
+
+Nälden den 1 mars 2018
+
+Maria Hallström 
+VD Näldens Värmeindustri AB
+
+41
+
+NVI - Näldens Värmeidustri AB 
+NVI 2000 - PRESTANDADEKLARATION
+
+PRESTANDADEKLARATION T600
+
+Produkttyp:
+Flerväggig systemskorsten av metall.
+
+Typ enligt standard:
+NVI 2000: SS EN 1856-1:2009 T600-N1-D/W-V2-L50100-G50
+
+Avsedd användning:
+Skorsten för att leda bort rökgaser från eldstäder som eldas med ved, pellets, lättolja, 
+gas och torv med maximal rökgastemperatur 600ºC.
+
+Tillverkare:
+Näldens Värmeindustri AB
+Näldenvägen 40
+835 40 Nälden
+
+System för bedömning och fortlöpande kontroll av prestanda:
+2+
+
+0402
+
+NVI, Näldenvägen 40, SE-835 40 Nälden
+04
+0402-CPR-265403
+NVI20151004
+
+SS EN 1856-1
+
+Flerväggig systemskorsten av metall
+
+NVI 2000: SS EN 1856-1:2009 T600-N1-D/W-V2-L50100-G50
+
+Tryckhållfasthet: Maximalt 20 m skorstenssektioner
+Flödesmotstånd: 0,15µm
+Värmemotstånd: 0,40 m²K/W vid T600
+Resistens mot soteld: Godkänd
+Böjhållfasthet: 2 m
+Draghållfasthet: 0,6 kN
+Icke vertikal installation: N/A
+Hållfasthet för vindlast utomhus:
+Maximalt 1,8 m fristående över tak utan stag
+Resistens mot frysning/upptining: Godkänd
+Resistens mot korrosion: Godkänd, V2
+Resistens mot regnvatten: Godkänd
+Resistens mot vatten och ångdiffusion: Godkänd
+
+MONTERINGSDATUM
+
+Harmoniserad standard:
+EN 1856-1:2009 
+
+Tillverkningskontroll av godkänt organ:
+SP Sveriges Tekniska Forskningsinstitut
+Box 857, SE-501 15 BORÅS
+Rapportnummer: 
+0402-CPR-265403, 2004-06-21
+
+Deklarerad prestanda:
+
+Väsentlig egenskap
+
+Tryckhållfasthet
+
+Brandmotstånd
+
+Gastäthet/läckage
+
+Flödesmotstånd
+
+Värmemotstånd
+
+Termisk prestanda
+
+Böjhållfasthet
+
+Draghållfasthet
+
+Icke vertikal installation
+
+Hållfasthet för vindlast
+
+Resistens mot vatten och ångdiffusion
+
+Resistens mot kondensat
+
+Resistens mot korrosion
+
+Resistens frysning/upptining
+
+Prestanda
+
+Max skorstenslängd: 20m 
+
+Harmonisk teknisk 
+specifi kation
+
+T600-G50
+
+N1
+
+0,15 µm 
+
+0,4 m2k/w 
+
+SS EN 1859-1
+
+2 m
+
+0,6kN
+
+N/A
+
+Maximalt 1,8 m fristående över tak utan stag
+
+Uppfyller
+
+Uppfyller
+
+Uppfyller, V2
+
+Uppfyller
+
+EN 1856-1
+
+Prestandan för ovanstående produkt överensstämmer med den angivna prestandan. Denna prestandadeklaration 
+har utfärdats i enlighet med förordning (EU) nr 305/2001 på eget ansvar av Näldens värmeindustri AB.
+
+Undertecknat för tillverkaren av:
+Nälden den 1 mars 2018
+
+Maria Hallström 
+VD Näldens Värmeindustri AB
+
+42
+
+www.nvi.se 
+43
+
+NVI - Näldens Värmeidustri ABNVI SKORSTEN - ETT SÄKERT VAL!
+
+Näldens Värmeindustri AB | Näldenvägen 40, 835 40 NÄLDEN | info@nvi.se | www.nvi.se
+
+

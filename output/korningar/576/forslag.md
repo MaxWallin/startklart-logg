@@ -1,0 +1,2 @@
+test_mejl_kund_542.py 7 fel ar miljoberoende (503 "Mejlutskick ar inte konfigurerat"). Forslag: en dagsession behover titta pa om testet bor satta `MEJL_TRANSPORT=mock` eller liknande i en fixture, eller om sviten numera kraver `.env` for att gronas. Berorde inte min andring.
+Kombinera APA-mekanismen med `scripts/server.sh`: en liknande PID-sparr pa serverstart kan forhindra portkrockar, men kraver specifik spec.

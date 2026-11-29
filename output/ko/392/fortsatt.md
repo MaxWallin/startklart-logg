@@ -1,0 +1,1 @@
+Fortsätt session 392 där den slutade: läs output/spec/392_deploy_data_contura37.md och output/korningar/392/ (claude.jsonl, k.log). Kör inte skrivkommandot igen om k.log visar att det redan körts. Avsluta aldrig turen medan något kör.

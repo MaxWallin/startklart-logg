@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.horby.se/bygga-bo-och-miljo/brandskydd-och-sotning/sotning/kaminer-och-eldstader/"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1266",
+  "metod": "okand",
+  "namn": "Hörby",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "horby",
+  "webb": "https://www.horby.se/",
+  "webb_titel": "Hörby.se | Hörby kommuns officiella webbplats med service och information för invånare, företagare och besökare."
+}

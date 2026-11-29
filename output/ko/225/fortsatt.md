@@ -1,0 +1,1 @@
+Fortsätt session 225 där du slutade. Läs om /Users/max/StartKlart/output/spec/225_rokror_jotul_24_in.md och logs/k.log, kör inget som redan är klart (skrivningen under LP görs bara en gång; kontrollera med SELECT om den redan är gjord), och rapportera under LN, LO, LP, LQ.

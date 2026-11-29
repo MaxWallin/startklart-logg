@@ -1,0 +1,3 @@
+Playwright-screenshotarna av fasadsteget hamnar på mellanläge (stegmätaren visar steg 1 men eldp4f-panelen är aktiv). Lägg till `document.querySelectorAll('.wiz-panel').forEach(p=>p.classList.remove('active'))` före `.active`-klassning i testhjälpare, så screenshotarna blir självförklarande.
+När `befintlig_skorsten_hojd_over_tak_m` är satt och `rokkanal_typ='befintlig'`, kan backend även returnera `marginal_m_befintlig` i meta (hur många cm över/under krav) för att JS kan visa det i gula varningen istället för bara min-krav.
+`scripts/bilder_424.py` har egen Playwright-setup som dubblerar `_oppna_steg4_befintlig` i test_befintlig_skorsten_424.py. En gemensam `tests/_playwright_hjalp.py` skulle minska drift mellan testbilder och tester.

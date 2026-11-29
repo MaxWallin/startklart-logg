@@ -1,0 +1,3 @@
+Spec saknade `output/natt/2026-11-04.md` i listan over tillatna filer (spec lag 6 filer; granskningen visade 5 + outputfilen). Framtida nattspec: lista aven `output/natt/<datum>.md` som vantat i KQ-diffen for att undvika AVVIKELSE-rubriken.
+`docs/status_arkiv.md` listades i KQ men auto-mergeades utan andring (bagge grenar hade flyttat samma session 396). Specifikationen kan noteras "ev. docs/status_arkiv.md" pa samma satt som CLAUDE.md redan har.
+`tests/test_svit_sh_400.py` korde pa 0.3 s och utgor ensamt en bra ror-pa-sig-kontroll for svit.sh. Lagg till `tests/test_docs_storlek.py` + `tests/test_svit_sh_400.py` i en gemensam fil `tests/test_dokument_och_svit.py` sa framtida snabb-pytest alltid traffar bada; marginalvinst — be om Max OK forst.

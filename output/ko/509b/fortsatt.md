@@ -1,0 +1,1 @@
+Fortsätt session 509b där den slutade: läs output/spec/509b_karttester_vendor.md och output/korningar/509b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash. Avsluta aldrig turen medan något kör.

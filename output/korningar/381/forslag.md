@@ -1,0 +1,3 @@
+`scripts/baslinje.py` saknar positionellt HEAD-argument i tidigare specer och accepterar bara `--head` — flera fallna kommandon i granskningen beror på detta. Antingen lägg till ett positionsargument (back-compat) eller uppdatera speclistan som fortfarande använder `python3 scripts/baslinje.py <sha>`.
+Chrome preflight (`scripts/chrome_preflight`) föll mot `https://example.com/` med TimeoutError på alla tre varianter — e2e-delen av HV blev därför AVVIKELSE. Kan `chrome_preflight` fallback till en annan URL (eller lokal statisk sida) så e2e-kontrollen inte blockeras av sporadiska nätverksproblem mot example.com?
+`logs/server.pid` är untracked och visas i `git status`; fundera på om filen ska ligga i `.gitignore` (logs/*.log finns redan där).

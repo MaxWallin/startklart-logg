@@ -1,0 +1,3 @@
+produkt_id,typ,varumarke,modell,en_standard,status,sha12,dop_nummer,dop_datum,utfall,orsak,kallrad
+6933380c-e10c-4f87-84c7-4710fedbab09,eldstad,Contura,810,EN 16510-2-1:2022,verifierad,575850716ad5,C810-CPR-251015,2025-10-15,AVVISAD,delat_nummer,Nr C810-CPR-251015 | DEKLARERAD PRESTANDA
+2d7d7e82-65c4-4f25-adaa-a3485bba0ef1,eldstad,Contura,810 Classic,EN 16510-2-1:2022,verifierad,7db1c37d0db4,C810-CPR-251015,2025-10-15,AVVISAD,delat_nummer,Nr C810-CPR-251015 | DEKLARERAD PRESTANDA

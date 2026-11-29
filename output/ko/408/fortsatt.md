@@ -1,0 +1,1 @@
+Fortsätt session 408 där den slutade: läs output/spec/408_fasad_nvi3000_steg.md och output/korningar/408/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,2 @@
+272 och 255 är nu robusta mot vendor-Leaflet. 362 kvarstår instabil även efter denna ändring (1/3 failed i AAX run 2) — samma flakiness som noterades i 509 AAV ("instabil aven fore 506"). Det kan vara värt en egen session att utreda `test_iphone_inzoomat_vast_visar_innervagg`:s intermittens isolerat.
+`tests/test_etiketter_overlapp_362.py` har ingen `window.L`-mock och berörs inte av Leaflet-bytet; dess instabilitet ligger någon annanstans (troligen etikett-/layoutrelaterad timing vid iPhone-viewport). Rotorsak bör sökas i etikettlogiken, inte i vendor-laddningen.

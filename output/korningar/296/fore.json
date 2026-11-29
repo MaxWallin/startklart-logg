@@ -1,0 +1,124 @@
+{
+  "ids": [
+    "b1c1c214-5a70-4783-921c-56a0c255bfc5",
+    "74aa8ddf-a511-40f6-82db-b3eeb6c0ca2f",
+    "ab255dd2-c278-46da-9526-b7d6a7c95724",
+    "78ca984a-aa1a-4d72-b90b-ad599b38984c",
+    "2955b3c9-48f3-4c0f-8415-c2a65771d06b",
+    "c6ab6691-b0ec-441f-9300-8994bdcb6f2f",
+    "48918c45-af7c-4cec-9839-e832d6ea789f",
+    "a5e7f3c9-7533-4c41-8889-d5cd330419b7",
+    "16095a64-f7a3-4028-ba25-56512db4142f",
+    "db2e01bc-3253-47f5-becc-f19278646020",
+    "660e1cab-b183-44e4-8382-aba9588e56af"
+  ],
+  "rows": [
+    {
+      "id": "b1c1c214-5a70-4783-921c-56a0c255bfc5",
+      "varumarke": "Jøtul",
+      "modell": "F 100 ECO 2 LL",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "74aa8ddf-a511-40f6-82db-b3eeb6c0ca2f",
+      "varumarke": "Jøtul",
+      "modell": "F 100 ECO 2 LL SE",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "ab255dd2-c278-46da-9526-b7d6a7c95724",
+      "varumarke": "Jøtul",
+      "modell": "F 100 ECO.2 LL",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "78ca984a-aa1a-4d72-b90b-ad599b38984c",
+      "varumarke": "Jøtul",
+      "modell": "F 100 ECO.2 LL SE",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "16095a64-f7a3-4028-ba25-56512db4142f",
+      "varumarke": "Jøtul",
+      "modell": "F 164",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "db2e01bc-3253-47f5-becc-f19278646020",
+      "varumarke": "Jøtul",
+      "modell": "F 166",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "2955b3c9-48f3-4c0f-8415-c2a65771d06b",
+      "varumarke": "Jøtul",
+      "modell": "F 200 V2",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "c6ab6691-b0ec-441f-9300-8994bdcb6f2f",
+      "varumarke": "Jøtul",
+      "modell": "F 200 V2",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "48918c45-af7c-4cec-9839-e832d6ea789f",
+      "varumarke": "Jøtul",
+      "modell": "F 205 V2",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "a5e7f3c9-7533-4c41-8889-d5cd330419b7",
+      "varumarke": "Jøtul",
+      "modell": "F 205 V2",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    },
+    {
+      "id": "660e1cab-b183-44e4-8382-aba9588e56af",
+      "varumarke": "Jøtul",
+      "modell": "I 320 FRL",
+      "rr": null,
+      "kf": "dop",
+      "stos": null
+    }
+  ],
+  "totalt": 123,
+  "per_varumarke": [
+    {
+      "varumarke": "Contura",
+      "n": 48
+    },
+    {
+      "varumarke": "Jøtul",
+      "n": 61
+    },
+    {
+      "varumarke": "Premodul",
+      "n": 3
+    },
+    {
+      "varumarke": "Schiedel",
+      "n": 11
+    }
+  ]
+}

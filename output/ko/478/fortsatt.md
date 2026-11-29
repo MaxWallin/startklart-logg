@@ -1,0 +1,1 @@
+Fortsätt session 478 där den slutade: läs output/spec/478_deploy_459_477.md och output/korningar/478/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Kör ALDRIG om deploykommandot om UX redan påbörjats — kontrollera serverns HEAD först. Avsluta aldrig turen medan något kör.

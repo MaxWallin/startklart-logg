@@ -1,0 +1,1 @@
+Fortsätt session 506 där den slutade: läs output/spec/506_leaflet_sjalvhostad.md och output/korningar/506/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsätt session 527 där den slutade: läs output/spec/527_skorsten_matt.md och output/korningar/527/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

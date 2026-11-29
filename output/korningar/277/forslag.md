@@ -1,0 +1,6 @@
+`_klicka_canvas` i `scripts/e2e_prod.py` landar inte inuti polygonen för 0115 Vallentuna och 0117 Österåker — mitten av canvas hamnar utanför fastighetens polygon i dessa två kommuners detaljplaner. Nästa session kunde: (a) läsa `eldLocalCoords` via `page.evaluate` och klicka på polygonens centroid i canvas-koordinater, eller (b) sätta `eldPlacement` direkt via evaluate när `window.eldLocalCoords` är satt. Spärr idag: en session krävs för att hela sviten/skarp körning i alla fem kommuner ska gå hela vägen.
+276 TS extra 2 misstog valrutan-flödet som orsak till den saknade situationsplanen — fram till session 277 har ingen regressionstest låst fast att empty block är den riktiga rotorsaken. Förslag: lägg till ett smoke-test som faktiskt POST:ar till `/api/generate/situationsplan_rivning` med alla fem kommuners CSV-fastigheter i `config/testfastigheter.csv`, så en liknande regression upptäcks lokalt direkt.
+`rivning_entries` i `startklart/zip_handlingar.py` upptäcker inte om något krävt dokument saknas i zip (den läser bara det som finns i proj_dir). För en kundgaranti skulle `/api/generate/rivning_zip` kunna returnera en lista `saknade_handlingar` baserad på `legal_type`, så fronten kan visa en varning istället för att skicka ett ofullständigt paket.
+HEAD lokalt: f3c7f2f
+origin/main: f3c7f2f
+VPS: ej kontrollerad

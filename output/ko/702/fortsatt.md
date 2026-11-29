@@ -1,0 +1,1 @@
+Fortsatt session 702: las output/spec/702_forsta_backup_logg.md och output/korningar/702/. Borja med git -C /Users/max/startklart-logg status och log -1. Gor inte om push som lyckats. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

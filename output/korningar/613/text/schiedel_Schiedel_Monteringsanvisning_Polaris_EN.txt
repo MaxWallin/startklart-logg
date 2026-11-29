@@ -1,0 +1,1078 @@
+  POLARIS
+
+POLARIS
+
+INSTALLATION INSTRUCTIONS
+
+EN
+
+EN
+
+POLARIS
+
+All local regulations, including those referring to national and European standards, must be observed when installing the
+product. Assembly and installation of your chosen product must be performed only by an authorized dealer of  SCHIEDEL
+company. This is necessary for the recognition of the warranty and the proper functioning of the product. This product is not
+suitable as a primary heat source.
+
+Instruction manual
+
+Operating chimney draft
+
+Authorized fuel
+
+Please read the information and
+instructions in the Instruction
+manual carefully.
+
+Operating draft is 12 Pa. Maximum
+operating chimney draft is 20 Pa.
+This should be measured during full
+operation of the product. It is
+recommended to install a draft
+regulator, especially when the
+appliance is equipped with unit for
+automatic combustion regulation.
+
+Dry, lump wood with residual
+moisture up to 20 %. The stated
+average fuel consumption must
+always be observed – 2,20 kg/h. The
+recommended fuel length is
+approximately 250-350 mm.
+Depends on the size of the
+combustion chamber. Always use at
+least 2 pieces of wood.
+
+Operation of the product
+
+1 Hardening of the paint
+
+If your model of stove has a closable grate, leave it in
+open position. The frst heating of the product should
+take place with a limited amount of smaller pieces of
+wood (ca ½ the average fuel). Leave the door ajar
+(approximately 2 cm gap), so that the door cord does
+not stick to the paint. Also open the air supply to the
+maximum (pos. C). Slow process of heating up will
+prevent paint damage and deformation of materials.
+
+3
+
+After burning the wood on glowing coals, you can
+proceed to hardening of the paint. Place the allowed
+fuel dose in the chamber, using smaller logs and
+pieces. Leave the door ajar (approximately 2 cm). The
+paint under the door must harden suffciently.  hen
+this dose burns out, carry out at least 2 to 3 additional
+periods with the allowed fuel dose, now with the door
+closed and the air supply open to the maximum
+(pos. C). Hardening of the paint is accompanied by an
+odor that persists throughout full hardening process,
+so described actions should only be carried out with
+suffcient room ventilation.
+
+Heating up
+Move the air supply lever to the open position (pos. C),
+if there is no automatic combustion regulation active.
+If the product includes a cast iron grate, open it. Use
+max. twice amount of the avarage fuel dose for
+ignition. First place larger logs on the bottom of the
+chamber, then layer fner logs of dry piece of wood
+
+4
+
+2
+
+on them (pos. 2) – igniting from above. Use a lighter
+that is specifcally designed for this purpose. If
+necessary (the fre still did not start after some time),
+leave the door open for a while (approx. 2 cm), for
+additional suffcient air supply. Then, during standard
+heating, always keep the door closed. Do not reload
+new dose of wood, until the previous batch has
+completely burned to glowing coals and there are
+only embers in the chamber, without visible fames.
+
+Heating and reloading
+To equalize the pressure in the room and the
+combustion chamber, slightly open the door to
+approx. 2 cm gap for 10 seconds before each
+reloading. This will prevent possible escape of ash and
+smoke into the room. Add the amount of wood that is
+suitable for your product, see average fuel
+consumption (pos. 4). After reloading the wood,
+always close the door properly.  e recommend
+setting the air supply lever to the optimum position
+at nominal output (pos. B, B1). Do not reload new
+dose until the wood burns to glowing coals.
+
+Termination of heating process
+Once the wood in the chamber burns out, move the
+air supply lever to closed position. This will prevent
+unwanted leakage of accumulated heat into the
+chimney / outside (pos. A).
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+2 | 16
+
+ 
+EN
+
+POLARIS
+
+1
+2
+3
+4
+
+preparation of fuel for heating
+placements of wood in the chamber
+igniting the wood from above
+stoking
+
+A
+B
+C
+
+A
+B1
+B2
+C
+
+closed
+open – heating at nominal output (optimal operation)
+open – starting a fre position (putting the product into operation)
+
+closed
+open – heating at nominal output (optimal operation)
+open – primary air closed
+open – starting a fre position (putting the product into operation)
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+3 | 16
+
+POLARIS
+
+✔
+
+EN 16510-1 ed.2:2023 | EN 16510-2-2:2022
+
+✔
+
+Ecodesign
+
+✔
+
+DIN+
+
+✔
+
+BImSchV2
+
+✔
+
+15a B-VG 2015
+
+Type BE
+
+Nominal heat output
+(nom)
+
+Part load heat output
+(part)
+
+EN
+
+Declared qualities stated
+
+Harmonised technical
+specifcation
+
+Classifcation of appliance
+
+Energy effciency
+
+Seasonal space heating energy 
+effciency at nominal heat output
+
+Energy Effciency Index
+
+Energy label
+
+Fuel
+
+Fuel length
+
+Average fuel consumption
+
+Allowed fuel dose
+
+Fuel supply interval
+
+Base layer of fuel
+
+Criterion for the end of the test cycle
+
+Amount of combustion air
+
+Nominal heat output
+
+Hot-water exchanger nominal heat output 
+
+Maximum water operating pressure
+
+Dry fue gas mass fow rate
+
+Flue gas outlet temperature
+
+Flue draught
+
+Chimney temperature class
+
+Connection to the common chimney
+
+Storage of fuel in the wood shed area
+Maximum warming of the wood in the wood shed
+
+Dust O2 = 13 %
+
+CO2
+
+Emissions of gases of combustion 
+(CO in the fue gases at O2 = 13 %)
+
+OGC O2 = 13 %
+
+NOx O2 = 13 %
+
+Automatic regulation unit of burning
+
+Electricity consumption in standby mode
+
+Electricity consumption
+
+Intermittent operation | Continuous operation
+
+Basic technical data
+
+Principal dimensions (Height |  idth | Length)
+
+Combustion chamber dimensions
+
+Fireplace door dimensions
+
+Axis height of the rear (side) outlet
+
+Volume of hot-water exchanger
+
+Flue diameter
+
+Diameter of fue throat
+
+Diameter of external air connection
+
+Maximum length (pipe) of external air intake
+
+ eight
+
+ɳ
+
+nom  |
+
+ɳ
+
+part
+
+ɳs
+
+nom  |
+
+ɳs
+
+part
+
+EEI
+
+Pnom | Ppart
+
+P nom | P part
+
+p 
+Φ
+
+f, g nom  |
+
+Φ
+
+f, g part
+
+Tsnom | Tspart
+
+pnom | ppart
+
+PMnom | PMpart
+
+COnom | COpart
+
+OGCnom | OGCpart
+
+NOxnom | NOxpart
+
+elSB
+
+elmax | elmin
+
+INT | CON
+
+H |   | L
+
+H |   | L
+
+H |   | L
+
+dout
+
+m
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+---
+
+---
+
+---
+
+---
+
+---
+
+82
+
+72
+
+2,20
+
+0,22
+
+4,0
+
+7,8
+
+---
+
+6,0
+
+268
+
+12
+
+38
+
+9,09
+
+0,0946
+1182
+
+42
+
+83
+
+---
+
+---
+
+109
+
+A+
+
+ ood logs
+
+250-350
+
+3,0
+
+1 hour
+
+27,9
+
+---
+
+T400
+
+No
+
+No
+---
+
+---
+
+INT
+
+1341 | 805 | 574
+
+--- | --- | ---
+
+--- | --- | ---
+
+---
+
+---
+
+150-200
+
+---
+
+205
+
+%
+
+%
+
+mm
+
+kg/h
+
+kg/h
+
+kg
+
+Vol.-%
+
+m3/h
+
+k 
+
+k 
+
+bar
+
+g/s
+
+°C
+
+Pa
+
+°C
+
+mg/Nm3
+
+%
+
+%
+mg/Nm3
+mg/Nm3
+
+mg/Nm3
+
+k 
+
+k 
+
+mm
+
+mm
+
+mm
+
+mm
+
+l
+
+mm
+
+mm
+
+mm
+
+mm
+
+kg
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+4 | 16
+
+ 
+EN
+
+Heat capacity
+minimum size of the room of appliance installation
+
+Insulation of the house – very good
+
+(20  /m3)
+
+e.g. new, insulated house / permanently inhabited
+
+Insulation of the house – good
+
+(22,5  /m3)
+
+Insulation of the house – middle
+
+(32  /m3)
+
+Insulation of the house – bad
+
+(45  /m3)
+
+Insulation of the house – very bad
+
+(50  /m3)
+
+e.g. old, uninsulated house / cottage / chalet
+
+Distances from fammaale materials
+
+Note
+
+Back 
+
+Front
+
+Front to the foor
+
+Side
+
+Side – niche
+
+Side – location 45°
+
+Side radiation
+
+From the foor
+
+From the ceiling
+
+From the back and side edge of the freplace
+insert to the inside of the insulation
+
+dR
+
+dP | dP1
+
+dF | dF1
+
+dS | dS1
+
+dS2
+
+dS3
+
+dL | dL1
+
+dB
+
+dC
+
+dS4
+
+POLARIS
+
+256
+
+228
+
+160
+
+114
+
+102
+
+0
+
+1200
+
+500
+
+800
+
+---
+
+---
+
+0
+
+50
+
+500
+
+120
+
+800
+
+460
+
+440
+
+0
+
+m3
+
+m3
+
+m3
+
+m3
+
+m3
+
+mm
+
+mm
+
+mm
+
+mm
+
+mm
+
+mm
+
+mm
+
+mm
+
+mm
+
+mm
+
+All local regulations, including regulations relating to national and European standards, must be observed during the installation and operation
+of the product.
+
+Legend
+
+Note
+
+Description
+
+Material
+
+Dimension
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+6A
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+Appliance
+
+Flue gas outlet
+
+Insulation of the fue gas connection  
+
+Mineral insulation
+
+Convection air space around the appliance
+
+Protective insulation of walls
+
+Protective ceiling insulation
+
+Protective wall
+
+Combustible wall
+
+Concrete slab
+
+Combustible foor
+
+Decorative / ornamental beam
+
+Beam with ventilation air gap
+
+Convection air inlet
+
+153V 0000 001
+
+metal
+
+DN150-200
+
+SILCA 250
+
+SILCA 250
+
+hollow burnt brick
+
+2x50 mm
+
+80 mm
+
+100 mm
+
+--- cm2
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+5 | 16
+
+ 
+ 
+ 
+EN
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+dC
+
+dC1
+
+dS4
+
+dS5
+
+dB
+
+Convection air outlet
+
+Lining
+
+Support frame
+
+Combustible ceiling
+
+POLARIS
+--- cm2
+
+SILCA 250
+
+40 mm
+
+Protective insulation board for combustible foors
+
+SILCA 250
+
+40 mm
+
+Combustion air regulation
+
+Sheet metal cover if mineral wool is used
+
+If necessary, a foor protection plate under the appliance
+
+From the top of the exhaust vent to the combustible ceiling
+
+– From the top of the freplace insert to the underside of the ceiling insulation
+– In the case of an installed heat exchanger from the top edge of the heat
+   exchanger to the underside of the ceiling insulation
+
+From the back and side edge of the freplace insert to the inside of the insulation
+
+From the front edge of the freplace insert to the inside of the insulation
+
+From the bottom of the freplace insert to the freproof foor
+
+500 mm
+
+300 mm 
+
+200 mm
+
+120 mm
+
+10 mm
+
+50 mm
+
+Caution: Fire protection / insulation boards SILCA® 250SB can be replaced by a suitable nonfammable material with a thermal
+
+(λ)
+conductivity      ≤ 1,1  ·m-1·K-1.
+
+Protective wall – hollow burnt brick (thickness 100 mm) can be replaced by a suitable nonfammable material with
+a thermal conductivity      ≤ 0,36  ·m-1·K-1.
+
+(λ)
+
+Notice
+
+If the products are installed in areas where air is suctioned by fans, hoods, heating or ventilation equipment, external air
+intake (EAI) must be ensured. Turn off all ventilation devices in the house before the planned stoking.
+
+Adequate access for cleaning and maintenance of your product, fue and chimney must be provided during installation,
+unless the product can be cleaned from another location such as the roof or a dedicated door.
+
+The product and its fue gas paths must be regularly and thoroughly rechecked and cleaned before and after the heating
+season.
+
+Read the general instructions carefully. 
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+6 | 16
+
+ 
+ 
+ 
+ 
+ 
+ 
+EN
+
+The product laael
+
+POLARIS
+
+1.
+2.
+3.
+
+4.
+
+5.
+6.
+7.
+8.
+9.
+
+The manufacturer's name or registered trade mark
+Company headquarters, website
+CE mark of conformity – The digits indicate the year of issue
+of the certifcate
+
+The type and/or the model number designation to enable
+the appliance to be identifed
+
+Product specifcations
+Recommended fuel
+Classifcation of appliance
+Applicable standards
+Table of values 
+nom – values at nominal heat output
+part – Values at part load heat output
+P – heat output
+PW – hot-water exchanger heat output
+ŋ – energy effciency
+CO – CO emissions at 13 % O2
+NOx – NOx at 13 % O2
+OGC – OGC at 13 % O2
+PM – dust at 13 % O2
+p – minimum fue draught
+pw – maximum operating pressure
+Distance from fammaale materials:
+dR – back
+dS – side
+
+dC – from the ceiling
+dP – front
+dF – front to the foor
+dL – side radiation
+dB – from the foor
+Distance from nonfammaale materials:
+dRnon – back
+dSnon  – side
+dS2non  – side (niche)
+Qualities stated:
+Wmax – maximum electric power input
+Ts – fue gas outlet temperature
+Vh – standing air loss
+dout – diameter of the fue throat
+H – height
+W – width
+L – depth (lenght)
+NPD (No Performance Determined) – an international
+abbreviation that can be used if no property or parameters
+are specifed. The label complies with EE Regulation No.
+305/2011.
+
+10. Document: DOP / CPR
+11.
+12.
+
+Instructions
+Barcode | The serial number
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+7 | 16
+
+EN
+
+Product sheet under Regulation EU 2015/1186
+
+Supplier's name or trademark
+
+Supplier's model identifer
+
+The energy effciency class of the model
+
+The direct heat output in (k )
+
+The indirect heat output in (k )
+
+The energy effciency index EEI
+
+The useful energy effciency at nominal heat output (%)
+
+The useful energy effciency at minimum load (%)
+
+Installation and maintenance instructions:
+
+POLARIS
+
+SCHIEDEL
+
+POLARIS
+
+A+
+
+7,8
+
+- 
+
+109
+
+82
+
+Pass
+
+Please read and follow the installation and operating instructions!
+Distances to comaustiale components and fre protection must ae oaserred!
+Suffcient comaustion air must ae aale to fow to the freplace!
+Heating derices with water technology may only ae put into operation if all safety derices are operational and functional!
+
+POLARIS
+
+A+
+
+7,8
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+8 | 16
+
+Disassemaly of wooden packaging 1
+
+POLARIS
+
+Disassemaly of wooden packaging 2
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+9 | 16
+
+Disassemaly of wooden packaging 3
+
+POLARIS
+
+Disassemaly of wooden packaging 4
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+10 | 16
+
+Locking of aalance weight 1
+
+POLARIS
+
+Fireplace door – Locking mechanism 1
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+11 | 16
+
+Burning chamaer 1
+
+POLARIS
+
+Burning chamaer 2
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+12 | 16
+
+Burning chamaer 3
+
+POLARIS
+
+Burning chamaer 4
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+13 | 16
+
+Glass cleaning 1
+
+POLARIS
+
+Glass cleaning 2
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+14 | 16
+
+Glass cleaning 3
+
+POLARIS
+
+S C H I E D E L    I n s t a l l a t i o n   i n s t r u c t i o n s
+
+15 | 16
+
+www.schiedel.com
+
+

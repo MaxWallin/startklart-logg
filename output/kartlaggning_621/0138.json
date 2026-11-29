@@ -1,0 +1,92 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Förbered din anmälan Ta fram kartunderlag till situationsplan $svjq(document).ready(function(){ var config = { containerSelector: '${portletId}', headerSelector: '#svid12_257f79ed180844afe3315aba .sol",
+      "rubrik": "Förbered din anmälan Ta fram kartunderlag till situationsplan $svjq(document).re",
+      "url": ""
+    },
+    {
+      "citat": "I ansökan ska du skicka med en situationsplan. En situationsplan är en ritning som visar fastigheten (tomten), byggnaderna och omgivningen ovanifrån. På den ska du rita ut alla planerade förändringar ",
+      "rubrik": "I ansökan ska du skicka med en situationsplan. En situationsplan är en ritning s",
+      "url": ""
+    },
+    {
+      "citat": "De här handlingarna ska skickas med i din anmälan Gör en situationsplan med hjälp av kartunderlaget $svjq(document).ready(function(){ var config = { containerSelector: '${portletId}', headerSelector: ",
+      "rubrik": "De här handlingarna ska skickas med i din anmälan Gör en situationsplan med hjäl",
+      "url": ""
+    },
+    {
+      "citat": "markera på vilken fastighet eldstaden ska installeras. Gör en fasadritning $svjq(document).ready(function(){ var config = { containerSelector: '${portletId}', headerSelector: '#svid12_257f79ed180844af",
+      "rubrik": "markera på vilken fastighet eldstaden ska installeras. Gör en fasadritning $svjq",
+      "url": ""
+    },
+    {
+      "citat": "En fasadritning ska visa byggnadens fasader rakt framifrån. Vanligtvis har en byggnad fyra fasader, exempelvis en fasad mot söder, norr, öster och väster. Förutom den utvändiga väggen ska ritningen vi",
+      "rubrik": "En fasadritning ska visa byggnadens fasader rakt framifrån. Vanligtvis har en by",
+      "url": ""
+    },
+    {
+      "citat": "I fasadritningen ska du redovisa:",
+      "rubrik": "I fasadritningen ska du redovisa:",
+      "url": ""
+    },
+    {
+      "citat": "om skorstenen placeras utanpå fasaden måste du skicka med en fasadritning. Skorstenen utgör då en fasadförändring som kräver bygglov. Gör en planritning $svjq(document).ready(function(){ var config = ",
+      "rubrik": "om skorstenen placeras utanpå fasaden måste du skicka med en fasadritning. Skors",
+      "url": ""
+    },
+    {
+      "citat": "En planritning ska visa byggnaden ovanifrån med rumsindelning, dörrar, fönster, skorsten, trappor, altaner, med mera. Planritningens syfte är att visa var eldstaden eller braskaminen samt rökkanalen p",
+      "rubrik": "En planritning ska visa byggnaden ovanifrån med rumsindelning, dörrar, fönster, ",
+      "url": ""
+    },
+    {
+      "citat": "I planritningen ska du redovisa:",
+      "rubrik": "I planritningen ska du redovisa:",
+      "url": ""
+    },
+    {
+      "citat": "samtliga våningsplan som påverkas av installationen. Gör en sektionsritning $svjq(document).ready(function(){ var config = { containerSelector: '${portletId}', headerSelector: '#svid12_257f79ed180844a",
+      "rubrik": "samtliga våningsplan som påverkas av installationen. Gör en sektionsritning $svj",
+      "url": ""
+    },
+    {
+      "citat": "En sektionsritning ska visa en genomskärning (ett vertikalt snitt) av byggnaden från sidan. Den ska visa golv, bjälklag, tak, skorsten, med mera.",
+      "rubrik": "En sektionsritning ska visa en genomskärning (ett vertikalt snitt) av byggnaden ",
+      "url": ""
+    },
+    {
+      "citat": "I sektionsritningen ska du redovisa:",
+      "rubrik": "I sektionsritningen ska du redovisa:",
+      "url": ""
+    },
+    {
+      "citat": "Bifoga en produktbeskrivning med prestandadeklaration över eldstaden/rökkanalen. Gör en kontrollplan $svjq(document).ready(function(){ var config = { containerSelector: '${portletId}', headerSelector:",
+      "rubrik": "Bifoga en produktbeskrivning med prestandadeklaration över eldstaden/rökkanalen.",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan är ett dokument som beskriver de kontroller som byggherren ska utföra i ett byggprojekt. Dokumentet är specifikt för varje bygglovsärende och kan se mycket olika ut. En kontrollplan sk",
+      "rubrik": "En kontrollplan är ett dokument som beskriver de kontroller som byggherren ska u",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplanen ska signeras när arbetet är klart och kontrollerna är gjorda.",
+      "rubrik": "Kontrollplanen ska signeras när arbetet är klart och kontrollerna är gjorda.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.tyreso.se/boende--miljo/bygga/bygglovswebben/eldstad-installera-eller-andra.html",
+  "inskicksvag": "e-tjanst",
+  "kod": "0138",
+  "metod": "sitemap",
+  "namn": "Tyresö",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "slug": "tyreso",
+  "webb": "https://www.tyreso.se/",
+  "webb_titel": "Tyresö kommun - Tyresö kommun"
+}

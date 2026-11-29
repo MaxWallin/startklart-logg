@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0483",
+  "metod": "okand",
+  "namn": "Katrineholm",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "katrineholm",
+  "webb": "https://www.katrineholm.se/",
+  "webb_titel": "Katrineholms kommun"
+}

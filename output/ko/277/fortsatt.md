@@ -1,0 +1,1 @@
+Fortsätt session 277 där den slutade: läs output/spec/277_rivning_situationsplan_e2e_falt.md och output/korningar/277/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Hela sviten med nohup + disown och sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

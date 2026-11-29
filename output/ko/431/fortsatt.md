@@ -1,0 +1,1 @@
+Fortsätt session 431 där den slutade: läs output/spec/431_kallhamtning_verifiering.md och output/korningar/431/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

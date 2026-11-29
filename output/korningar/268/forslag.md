@@ -1,0 +1,3 @@
+Injicera `kartbakgrund=KARTBAKGRUND` i mock-fastighet i de 5-6 Playwright-testerna som styrs av env, sa att samma test kan korra bade mode utan att andra asserts. Nytta: ren svit i bada lagena. Risk: andrar test-fixtures men inte asserts (hooks ok).
+Fastighet.search bor returnera `kartbakgrund` i JSON-svaret som i dag (det testas av 263-sviten), och map.js laser rvData.kartbakgrund — dokumentera i `docs/ref/frontend.md` sa att framtida mockar inte glmmer nyckeln. Nytta: enklare att skriva flygbild-tester. Risk: ingen.
+Alternativ: utka `conftest.py` med en autouse-fixture som injicerar `kartbakgrund` i alla Playwright-mockar via `page.route`-hjalpare. Nytta: en kalla for sanning. Risk: ger extra implicit beteende.

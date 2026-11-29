@@ -1,0 +1,1 @@
+Fortsatt session 616 dar den slutade: las output/spec/616_deploy_605_615c.md och output/korningar/616/ (claude.jsonl, k.log). Kontrollera forst vilka beteckningar som ar klara; kor ALDRIG om ett serverkommando som redan korts, och kor inte sviten igen. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

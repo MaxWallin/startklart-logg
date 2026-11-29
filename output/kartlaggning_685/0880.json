@@ -1,0 +1,84 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Enkel planritning /* global SolUtils */ window.svDocReady(function ready() { var config = { headerSelector: '#svid10_1d6cf6a219a0f6cc03915c3e .sol-js-collapsible-header', contentSelector: '#svid10_1d6",
+      "rubrik": "Enkel planritning /* global SolUtils */ window.svDocReady(function ready() { var",
+      "url": ""
+    },
+    {
+      "citat": "Planritningen är ett horisontellt snitt genom huset som visar planlösningen. På ritningen ska du rita in braskaminens placering. Om huset har flera våningar ska alla våningar finnas med på ritningen s",
+      "rubrik": "Här kan du se ett exempel på enkel planritning för eldstad",
+      "url": "https://www.kalmar.se/download/18.2012a1db16cd12d1c4618ffd/1567578144724/exempelritning-eldstad-planritning.pdf"
+    },
+    {
+      "citat": "Enkel fasadritning /* global SolUtils */ window.svDocReady(function ready() { var config = { headerSelector: '#svid10_1d6cf6a219a0f6cc03915c41 .sol-js-collapsible-header', contentSelector: '#svid10_1d",
+      "rubrik": "Enkel fasadritning /* global SolUtils */ window.svDocReady(function ready() { va",
+      "url": ""
+    },
+    {
+      "citat": "Om du ska installera en ny skorsten/rökkanal behövs en fasadritning. Om du gör en anmälan för att du exempelvis ska byta en öppen spis till en braskamin eller byta till en ny braskamin går det bra med",
+      "rubrik": "Här kan du se ett exempel på enkel fasadritning för eldstad",
+      "url": "https://www.kalmar.se/download/18.2012a1db16cd12d1c4618ffc/1567578144686/exempelritning-eldstad-fasadritning.pdf"
+    },
+    {
+      "citat": "Prestandadeklaration eldstad /* global SolUtils */ window.svDocReady(function ready() { var config = { headerSelector: '#svid10_1d6cf6a219a0f6cc03915c44 .sol-js-collapsible-header', contentSelector: '",
+      "rubrik": "Prestandadeklaration eldstad /* global SolUtils */ window.svDocReady(function re",
+      "url": ""
+    },
+    {
+      "citat": "Redovisning behöver göras för eldstadens kolmonoxidutsläpp, verkningsgrad samt att den är CE-märkt. Detta framgår i produktens prestandadeklarationen. Dokumentet tillhandahålls av produkttillverkaren.",
+      "rubrik": "Redovisning behöver göras för eldstadens kolmonoxidutsläpp, verkningsgrad samt a",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration rökkanal /* global SolUtils */ window.svDocReady(function ready() { var config = { headerSelector: '#svid10_32ccad819c987b071321ae5 .sol-js-collapsible-header', contentSelector: '",
+      "rubrik": "Prestandadeklaration rökkanal /* global SolUtils */ window.svDocReady(function r",
+      "url": ""
+    },
+    {
+      "citat": "Om du ska installera en ny rökkanal behöver denna vara CE-märkt. Detta framgår i produktens prestandadeklarationen. Dokumentet tillhandahålls av produkttillverkaren.",
+      "rubrik": "Om du ska installera en ny rökkanal behöver denna vara CE-märkt. Detta framgår i",
+      "url": ""
+    },
+    {
+      "citat": "Har du inga plan- eller fasadritningar? Skicka ett mejl till oss och fråga om det finns ritningar i vårt arkiv som du kan använda: sam.byggnadskontoret@kalmar.se",
+      "rubrik": "sam.byggnadskontoret@kalmar.se",
+      "url": "mailto:sam.byggnadskontoret@kalmar.se"
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": ""
+    },
+    {
+      "citat": "Att ändra något på fasad eller tak kräver ofta bygglov. Här får du hjälp med planeringen och hur du ansöker.",
+      "rubrik": "Att ändra något på fasad eller tak kräver ofta bygglov. Här får du hjälp med pla",
+      "url": "https://www.kalmar.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/fritidshus.html"
+    },
+    {
+      "citat": "Ändring av bärande konstruktion",
+      "rubrik": "Ändring av bärande konstruktion",
+      "url": ""
+    },
+    {
+      "citat": "Övriga länkar Digitalt kulturmiljöprogram Förorenade områden Grannehörande för bygglov Grannemedgivande från kommunen Häckar och buskage Kartor för bygglov Kontrollplan och riskbedömning Lägenhetsregi",
+      "rubrik": "Övriga länkar Digitalt kulturmiljöprogram Förorenade områden Grannehörande för b",
+      "url": "https://www.kalmar.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/digitalt-kulturmiljoprogram.html"
+    }
+  ],
+  "eldstad_url": "https://www.kalmar.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/eldstad.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0880",
+  "metod": "startsida",
+  "namn": "Kalmar",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "kalmar",
+  "webb": "https://www.kalmar.se/",
+  "webb_titel": "Kalmar - Kalmar"
+}

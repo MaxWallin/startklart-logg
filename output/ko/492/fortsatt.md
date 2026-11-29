@@ -1,0 +1,1 @@
+Fortsätt session 492 där den slutade: läs output/spec/492_klicktest_prod_491.md och output/korningar/492/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; generera aldrig en andra gång. Avsluta aldrig turen medan något kör.

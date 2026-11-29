@@ -1,0 +1,3 @@
+Säkerställ att specens testnamn alltid matchas mot faktisk filplats i framtida sessioner (grep på funktionsnamn innan listan skrivs) — hade sparat tid här.
+`_bygg_fasad_dict` / `rita_fasadritning` sätter `planskiss_bbox_mm` i mpl-koord men testets `_planskiss_rect_pt` tolkar det som pymupdf-koord (samma buggklass som `_titelruta_rect_pt`). Ingen aktuell fail eftersom planskissen inte korsar några textrutor x-mässigt, men samma felriktning kan dyka upp vid ny layout — värt att normalisera till en konvention (lämpligast: lagra pymupdf-pt i meta direkt).
+`test_rattning_411`-testets skalstock-rect använder också fel y-konvention; byt till en gemensam hjälpfunktion vid nästa fasad-ändring.

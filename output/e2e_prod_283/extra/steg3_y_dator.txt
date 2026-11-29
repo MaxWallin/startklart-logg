@@ -1,0 +1,18 @@
+{
+  "byggval": {
+    "t": 530.9881286621094,
+    "h": 141.84378051757812,
+    "label": "I VILKEN AV BYGGNADERNA P\u00c5 FASTIGHETEN SKA ELDSTADEN INSTALLERAS?"
+  },
+  "vaning": null,
+  "rum": {
+    "t": 716.9725341796875,
+    "h": 112,
+    "label": ""
+  },
+  "canvas": {
+    "t": 908.7069091796875,
+    "h": 400,
+    "label": "canvas"
+  }
+}

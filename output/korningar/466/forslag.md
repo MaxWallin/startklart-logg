@@ -1,0 +1,3 @@
+`scripts/baslinje_466.py` och `scripts/bilder_466.py` blev produktionsvarda hjalpscript. Overvag att ge dem en kort rad i `docs/ref/tester.md` / `docs/ref/frontend.md` sa att framtida sessioner hittar dem (just nu enbart via grep).
+9 pre-existerande fel i `tests/test_frontend_eldstad_behavior.py` (de atta `test_c3_0xxx_...`-testerna + `test_a7_0115_...`) har funnits sedan KUNDFLODE=1 blev default. De testar KUNDFLODE=0-beteende utan att mocka kundflode:false. En uppsnyggning (mocka kundflode via `page.route('**/api/mejl/status', ...)` i fixture per test) skulle fa suiten till 0 failed. Separat session.
+Forslag 2 (LM-forhandsfyllning av takform/vagghojd/antal_vaningar/fastighetstyp) och Forslag 6 (tilluftsintag grannhus) ur 464 ar nasta logiska steg efter paket A.

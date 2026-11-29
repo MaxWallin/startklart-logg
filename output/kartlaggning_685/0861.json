@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 15,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Enkel planritning",
+      "rubrik": "Enkel planritning",
+      "url": "#"
+    },
+    {
+      "citat": "Planritningen är ett horisontellt snitt genom huset. Den visar planlösningen och braskaminens placering. Om huset har flera våningar ska alla redovisas så att vi kan bedöma rökkanalens placering.",
+      "rubrik": "Planritningen är ett horisontellt snitt genom huset. Den visar planlösningen och",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": "#"
+    },
+    {
+      "citat": "Fasadritning behövs om du ska installera en ny skorsten/rökkanal.",
+      "rubrik": "Fasadritning behövs om du ska installera en ny skorsten/rökkanal.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration/produktblad",
+      "rubrik": "Prestandadeklaration/produktblad",
+      "url": "#"
+    },
+    {
+      "citat": "Tillverkaren ska redovisa en prestandadeklaration som redovisar utsläpp av koldioxid och verkningsgrad.",
+      "rubrik": "Tillverkaren ska redovisa en prestandadeklaration som redovisar utsläpp av koldi",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.monsteras.se/bo-bygga-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0861",
+  "metod": "sitemap",
+  "namn": "Mönsterås",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "monsteras",
+  "webb": "https://www.monsteras.se/",
+  "webb_titel": "Mönsterås kommun"
+}

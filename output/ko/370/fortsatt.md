@@ -1,0 +1,1 @@
+Fortsätt session 370 där den slutade: läs output/spec/370_pdf_rester.md och output/korningar/370/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

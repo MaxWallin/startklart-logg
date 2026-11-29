@@ -1,0 +1,1 @@
+Fortsatt session 624 dar den slutade: las output/spec/624_anvandning_lasbara.md och output/korningar/624/ (claude.jsonl, k.log). Bara las-bara kommandon ur prompten. Ingen kod andras. Doda aldrig processer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

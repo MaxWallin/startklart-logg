@@ -1,0 +1,1 @@
+Fortsätt session 255 där den slutade: läs output/spec/255_byggnader_tydligare_karta.md och output/korningar/255/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

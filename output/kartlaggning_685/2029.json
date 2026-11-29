@@ -1,0 +1,29 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.leksand.se/download/18.158dcd5b1a1f88dd27b22232/1795532740399/F%C3%B6rslag%20till%20kontrollplan%20installation%20av%20eldstad%20(Boverkets%20nya%20byggregler).pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://leksand.se/download/18.158dcd5b1a1f88dd27b22232/1795532740399/F%C3%B6rslag%20till%20kontrollplan%20installation%20av%20eldstad%20(Boverkets%20nya%20byggregler).pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2029",
+  "metod": "okand",
+  "namn": "Leksand",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "leksand",
+  "webb": "https://www.leksand.se/",
+  "webb_titel": "Leksands kommun - Leksands kommun"
+}

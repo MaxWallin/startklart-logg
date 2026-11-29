@@ -1,0 +1,34 @@
+{
+  "preview_cc": 3.66,
+  "pdf_cc": 3.66,
+  "diff_m": 0.0,
+  "preview_png_w": 2480,
+  "preview_png_h": 3506,
+  "generate_tid_s": 6.337126910002553,
+  "health_svar_antal": 12,
+  "health_min_s": 0.13095514300221112,
+  "health_max_s": 0.4557875620012055,
+  "zip_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "zip_g_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Prestandadeklaration_skorsten.pdf",
+    "6_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "planskiss_skala": 200,
+  "nvi3000_yttermatt_bredd_m": 0.224,
+  "dop_skorsten_sha256_zip": "106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6",
+  "cache_version": "20261115a",
+  "uppfyllt_1_0": true,
+  "uppfyllt_0_95": false
+}

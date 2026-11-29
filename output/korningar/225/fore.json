@@ -1,0 +1,413 @@
+{
+  "ids": [
+    "0eade7b5-7b06-479f-bbc3-a12adf71ea95",
+    "67ed37bd-7d54-483c-b6e8-b0ab028c792b",
+    "9dca884d-c8ef-474f-9f46-67ff568341a9",
+    "f0bac1dd-b973-497b-a9fa-fbf3fb7b145d",
+    "1752bf0b-a35b-4378-8e8d-ab3b3c57b339",
+    "370f6278-1455-41fe-87e8-8056025ca613",
+    "c1f1271e-09d7-4b33-9701-f4d90d475028",
+    "20cb7291-a669-4eb6-8991-27e538eab880",
+    "09a116ef-91c1-431e-bf34-e9205fb63d20",
+    "909af404-cfb5-46ee-b5ff-8f3ff790b61e",
+    "d3560a12-9ef9-4f29-8c1d-bdff6e8c4b21",
+    "a7515dff-2f2c-4257-b6d6-b72a6870946c",
+    "9e000459-a783-4248-b45b-1ea27485b141",
+    "4a055d07-1872-4db0-96fa-192e4a730467",
+    "f2ebd4eb-681c-459d-80ca-359ecd531a99",
+    "5797d6eb-dac6-4250-8700-69b925e25cca",
+    "784a0885-e6b3-4251-867b-fc5d5ccd067b",
+    "eefbd0d3-00ef-4929-8c1e-50b01e8c2b9e",
+    "b54dbc91-8ad4-4d24-b1eb-1fb8af361f0a",
+    "fc1e962e-a300-4cfc-adb1-c32ddb1aa67f",
+    "4e20c933-1593-48de-9854-40375ed4402c",
+    "e963d77b-0cb2-4bef-a7aa-b4efd8d53ecb",
+    "114c9228-14ef-4724-9879-1207e3c66741",
+    "03987067-ee6c-4226-9c4a-155f04b9ae7a"
+  ],
+  "per_id": {
+    "0eade7b5-7b06-479f-bbc3-a12adf71ea95": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "67ed37bd-7d54-483c-b6e8-b0ab028c792b": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "9dca884d-c8ef-474f-9f46-67ff568341a9": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "f0bac1dd-b973-497b-a9fa-fbf3fb7b145d": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "1752bf0b-a35b-4378-8e8d-ab3b3c57b339": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "370f6278-1455-41fe-87e8-8056025ca613": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "c1f1271e-09d7-4b33-9701-f4d90d475028": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "20cb7291-a669-4eb6-8991-27e538eab880": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "09a116ef-91c1-431e-bf34-e9205fb63d20": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "909af404-cfb5-46ee-b5ff-8f3ff790b61e": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "d3560a12-9ef9-4f29-8c1d-bdff6e8c4b21": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "a7515dff-2f2c-4257-b6d6-b72a6870946c": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "9e000459-a783-4248-b45b-1ea27485b141": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "4a055d07-1872-4db0-96fa-192e4a730467": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "f2ebd4eb-681c-459d-80ca-359ecd531a99": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "5797d6eb-dac6-4250-8700-69b925e25cca": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "784a0885-e6b3-4251-867b-fc5d5ccd067b": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "eefbd0d3-00ef-4929-8c1e-50b01e8c2b9e": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "b54dbc91-8ad4-4d24-b1eb-1fb8af361f0a": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "fc1e962e-a300-4cfc-adb1-c32ddb1aa67f": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "4e20c933-1593-48de-9854-40375ed4402c": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "e963d77b-0cb2-4bef-a7aa-b4efd8d53ecb": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "114c9228-14ef-4724-9879-1207e3c66741": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    },
+    "03987067-ee6c-4226-9c4a-155f04b9ae7a": {
+      "rokror_diameter_mm": null,
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "vikt_kg": "katalog",
+        "effekt_kw": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokgas_temp_c": "stos",
+        "verkningsgrad": "dop",
+        "rokror_diameter_mm": "dop"
+      },
+      "stos_ytterdiameter_mm": null
+    }
+  },
+  "totalt_rokror": 70
+}

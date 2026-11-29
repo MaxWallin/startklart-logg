@@ -1,0 +1,200 @@
+[
+  {
+    "namn": "ny_invandig_fall1_uppfyllt",
+    "in": {
+      "rokkanal_typ": "invandig",
+      "hojd": 1,
+      "fall": 1,
+      "topp": 5,
+      "nock": 4,
+      "uppfyllt": true
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,0 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,0 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,0 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,0 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": null
+    }
+  },
+  {
+    "namn": "ny_invandig_fall1_ejuppfyllt_undernock",
+    "in": {
+      "rokkanal_typ": "invandig",
+      "hojd": 1.4,
+      "fall": 1,
+      "topp": 3.5,
+      "nock": 4,
+      "uppfyllt": false
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,4 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,4 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,4 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,4 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": "Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar."
+    }
+  },
+  {
+    "namn": "ny_invandig_fall2_ejuppfyllt_undernock",
+    "in": {
+      "rokkanal_typ": "invandig",
+      "hojd": 1.8,
+      "fall": 2,
+      "topp": 3.2,
+      "nock": 4,
+      "uppfyllt": false
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,8 m över taktäckningen (fall 2 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,8 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,8 m över taktäckningen (fall 2 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,8 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": "Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar."
+    }
+  },
+  {
+    "namn": "ny_invandig_fall3_uppfyllt_overnock",
+    "in": {
+      "rokkanal_typ": "invandig",
+      "hojd": 2,
+      "fall": 3,
+      "topp": 6,
+      "nock": 4,
+      "uppfyllt": true
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 2,0 m över taktäckningen (fall 3 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 2,0 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 2,0 m över taktäckningen (fall 3 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 2,0 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": null
+    }
+  },
+  {
+    "namn": "ny_utanpaliggande_fall1_undernock",
+    "in": {
+      "rokkanal_typ": "utanpaliggande",
+      "hojd": 1.4,
+      "fall": 1,
+      "topp": 3.5,
+      "nock": 4,
+      "uppfyllt": false
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,4 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,4 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,4 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,4 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": "Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar."
+    }
+  },
+  {
+    "namn": "ny_utanpaliggande_fall2_overnock",
+    "in": {
+      "rokkanal_typ": "utanpaliggande",
+      "hojd": 1.8,
+      "fall": 2,
+      "topp": 5.2,
+      "nock": 4,
+      "uppfyllt": true
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,8 m över taktäckningen (fall 2 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,8 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,8 m över taktäckningen (fall 2 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,8 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": null
+    }
+  },
+  {
+    "namn": "befintlig_fall1_uppfyllt",
+    "in": {
+      "rokkanal_typ": "befintlig",
+      "hojd": 1,
+      "fall": 1,
+      "topp": 5,
+      "nock": 4,
+      "uppfyllt": true
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,0 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,0 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,0 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,0 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": null
+    }
+  },
+  {
+    "namn": "befintlig_fall1_ejuppfyllt",
+    "in": {
+      "rokkanal_typ": "befintlig",
+      "hojd": 1.4,
+      "fall": 1,
+      "topp": 3.5,
+      "nock": 4,
+      "uppfyllt": false
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,4 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,4 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,4 m över taktäckningen (fall 1 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,4 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": null
+    }
+  },
+  {
+    "namn": "befintlig_fall2_ejuppfyllt",
+    "in": {
+      "rokkanal_typ": "befintlig",
+      "hojd": 1.8,
+      "fall": 2,
+      "topp": 3.2,
+      "nock": 4,
+      "uppfyllt": false
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 1,8 m över taktäckningen (fall 2 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 1,8 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 1,8 m över taktäckningen (fall 2 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 1,8 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": null
+    }
+  },
+  {
+    "namn": "befintlig_fall3_uppfyllt_undernock_ignoreras",
+    "in": {
+      "rokkanal_typ": "befintlig",
+      "hojd": 2,
+      "fall": 3,
+      "topp": 3.5,
+      "nock": 4,
+      "uppfyllt": false
+    },
+    "texter": {
+      "bfs_skorsten_rad": "Skorstenens höjd över taket beräknas enligt BFS 2024:7 4 kap. 16 §: 2,0 m över taktäckningen (fall 3 enligt tillverkarnas anvisningar).",
+      "bfs_varning_ny": "Under kravet (BFS 2024:7 4 kap. 16 §): minst 2,0 m över taktäckningen enligt tillverkarnas anvisningar.",
+      "bfs_krav_befintlig": "Krav (BFS 2024:7 4 kap. 16 §): minst 2,0 m över taktäckningen (fall 3 enligt tillverkarnas anvisningar).",
+      "bfs_varning_befintlig": "Skorstenen uppfyller inte kravet (BFS 2024:7 4 kap. 16 §, minst 2,0 m över taktäckningen). Fråga kommunen om den godtar befintlig skorsten eller om den måste höjas.",
+      "mynning_rad": null
+    }
+  },
+  {
+    "namn": "utan_nvi_data",
+    "in": {
+      "rokkanal_typ": "invandig",
+      "hojd": null,
+      "fall": null,
+      "topp": null,
+      "nock": null,
+      "uppfyllt": null
+    },
+    "texter": {
+      "bfs_skorsten_rad": null,
+      "bfs_varning_ny": null,
+      "bfs_krav_befintlig": null,
+      "bfs_varning_befintlig": null,
+      "mynning_rad": null
+    }
+  }
+]

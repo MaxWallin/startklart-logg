@@ -1,0 +1,3 @@
+**Avtal om "ingen vagg inom 1 m" i textraden** (nytta: tydligare for handlaggaren; risk: liten) — nu star `vanster ingen vagg inom 1 m`; andra till `vanster ingen vagg inom 1 m — kunden bekraftar` for Nej-svar fran kunden sa handlaggaren ser skillnaden mot "ingen info".
+**PDF-byte-identisk tung-fall-regress** (nytta: fangar att pilborttagningen inte paverkar byte-storleken i produktion; risk: ingen) — ett nytt test som renderar en PDF for en kand kommun och jamfor sidrubriker via pdftotext.
+**E2E-skriptets snap vid klick nara horn** (nytta: redundant med JS-snap, undviker 400 fran servern; risk: liten) — e2e_319 anvander `eldSnapTillInre` direkt via JS; samma logik finns nu redan i produktionens click-handler och drag-handler.

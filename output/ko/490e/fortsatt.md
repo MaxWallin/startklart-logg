@@ -1,0 +1,1 @@
+Fortsätt session 490e där den slutade: läs output/spec/490e_deploy_data_nvi_diameter.md och output/korningar/490e/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kommandot under YC körs aldrig två gånger — kontrollera i k.log och med SELECT om det redan körts. Avsluta aldrig turen medan något kör.

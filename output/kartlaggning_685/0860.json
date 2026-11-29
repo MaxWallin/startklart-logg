@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 15,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning, skala 1:100 (markera eldstadens placering)",
+      "rubrik": "Planritning, skala 1:100 (markera eldstadens placering)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för vald eldstad eller rökkanal",
+      "rubrik": "Prestandadeklaration för vald eldstad eller rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan, skala 1:500 (markera aktuell byggnad)",
+      "rubrik": "Situationsplan, skala 1:500 (markera aktuell byggnad)",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning, skala 1:100, eller foto där du markerar rökkanalens placering eller höjd",
+      "rubrik": "Fasadritning, skala 1:100, eller foto där du markerar rökkanalens placering elle",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.hultsfred.se/artikel/eldstad-eller-rokkanal-installera-eller-vasentligt-andra/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0860",
+  "metod": "sitemap",
+  "namn": "Hultsfred",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "hultsfred",
+  "webb": "https://www.hultsfred.se/",
+  "webb_titel": "Hultsfreds kommun | Välkommen till Hultsfreds kommuns webbplats"
+}

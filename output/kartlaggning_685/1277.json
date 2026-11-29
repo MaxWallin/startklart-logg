@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://astorp.se/download/18.2a743e318b37f7a58873a02/1698141063585/F%C3%B6rslag%20till%20kontrollplan%20eldstad,%20r%C3%B6kkanal.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1277",
+  "metod": "okand",
+  "namn": "Åstorp",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "astorp",
+  "webb": "https://www.astorp.se/",
+  "webb_titel": "Åstorp - Åstorp"
+}

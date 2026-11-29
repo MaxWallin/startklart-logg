@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2062",
+  "metod": "okand",
+  "namn": "Mora",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "mora",
+  "webb": "https://www.mora.se/",
+  "webb_titel": "Upptäck Mora - Din portal till Mora"
+}

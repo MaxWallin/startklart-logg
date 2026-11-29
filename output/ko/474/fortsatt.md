@@ -1,0 +1,1 @@
+Fortsätt session 474 där den slutade: läs output/spec/474_deploy_459_473.md och output/korningar/474/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Kör ALDRIG om deploykommandot om UX redan påbörjats — kontrollera serverns HEAD först. Avsluta aldrig turen medan något kör.

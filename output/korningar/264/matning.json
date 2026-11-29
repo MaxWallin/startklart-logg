@@ -1,0 +1,86 @@
+{
+  "rad": {
+    "iphone_390": {
+      "antal_van": [
+        {
+          "v": "1",
+          "top": 412
+        },
+        {
+          "v": "1h",
+          "top": 412
+        },
+        {
+          "v": "2",
+          "top": 412
+        },
+        {
+          "v": "3",
+          "top": 412
+        }
+      ],
+      "mat_asbest": [
+        {
+          "v": "Ja",
+          "top": 153
+        },
+        {
+          "v": "Nej",
+          "top": 153
+        },
+        {
+          "v": "Vet ej",
+          "top": 153
+        }
+      ]
+    },
+    "dator_1280": {
+      "antal_van": [
+        {
+          "v": "1",
+          "top": 419
+        },
+        {
+          "v": "1h",
+          "top": 419
+        },
+        {
+          "v": "2",
+          "top": 419
+        },
+        {
+          "v": "3",
+          "top": 419
+        }
+      ],
+      "mat_asbest": [
+        {
+          "v": "Ja",
+          "top": 133
+        },
+        {
+          "v": "Nej",
+          "top": 133
+        },
+        {
+          "v": "Vet ej",
+          "top": 133
+        }
+      ]
+    }
+  },
+  "rokror": {
+    "ingen_mod": {
+      "wrap_display": "none",
+      "rokror_diameter_mm": "150"
+    },
+    "mod_med_rokror": {
+      "wrap_display": "none",
+      "rokror_diameter_mm": "150"
+    },
+    "mod_utan_rokror": {
+      "wrap_display": "",
+      "rokror_diameter_mm": "150"
+    }
+  }
+}

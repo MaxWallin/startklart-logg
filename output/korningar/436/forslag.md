@@ -1,0 +1,3 @@
+Uppdatera `static/js/rivning.js:renderBedomning` sa den laser `rv-area` och ger 'fri' nar utanfor detaljplan + area ≤ 50. Kraver andring i `tests/test_rivning_bedomning_227.py` (ny parametrering med area) — ligger utanfor denna session.
+Lagg till en "vet ej"-radio for `rv-plan` i rivnings-UI sa kunden kan uttrycka osakerhet om detaljplan, och lata bedomningen visa "kontakta kommunen"-texten (backend har redan grenen). Nytta: UI-text speglar den nya resolver-logiken fullt.
+Hookens `_id_av_regelfil` returnerar `None` for `_sparrar/*.json`, vilket betyder att `Write` dit blockeras utan explicit undantag — men `scripts/bygg_kanda_forekomster.py` kan skriva dit via Python `open()`. Overvag att formalisera undantaget i hookens kod sa hooken speglar den tatt knutna kontrakten.

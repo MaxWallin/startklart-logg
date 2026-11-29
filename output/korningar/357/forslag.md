@@ -1,0 +1,3 @@
+test_sok_lahall_12_9_hittar_fastighet och test_sok_menja_6_hittar_fastighet (test_nummerfalt_347.py) + test_max_handlingar_tom_localstorage och test_handlingar_med_prefilled_localstorage (test_frontend_klick.py) foll bade i sviten och vid omkorning per fil med lokal server. Fyra tester som verkar vanta pa #eldp2 (visibility) efter klick pa #eld-btn-sok. Mojligen regression i steg 1-flodet (session 354 byggval-kartan) eller flaky under Playwright-last. Utred fore nytt deploy.
+Overvag retry-logik i svit.sh for Playwright/Chrome-tester (max 2 forsok per fil) sa flaky-trafiken inte stoppar hela deploys.
+Lagg till en snabb Chrome-smoketest pa eldp1->eldp2-overgangen som kors forst sa fel i steg 1-flodet syns tidigt.

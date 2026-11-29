@@ -1,0 +1,1 @@
+Fortsätt session 517 där den slutade: läs output/spec/517_nvi_namn_kartlaggning.md och output/korningar/517/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

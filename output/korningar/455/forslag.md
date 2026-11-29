@@ -1,0 +1,2 @@
+Testet `test_kolumnbredd_455.py:_tabell_y_grans` identifierar tabellens y-intervall genom vertikallinjer som matchar inner-kolumngranserna. Om framtida ritning av metarad/syftesruta skulle anvanda line-primitiver i samma x-position kan filtret behoval langsta vertikallinjer (radrytmen) i stallet.
+Kolumnerna Kontrollant 87 pt / Kontrollmetod 82 pt / Kontroll mot 85 pt lamnar 6-7 pt luft runt de langsta orden. Nya langre ord i kontrollpunkterna kraver nya breddmatningar.

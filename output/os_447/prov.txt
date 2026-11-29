@@ -1,0 +1,32 @@
+# Prov session 447
+
+Prov 1 OK: 144 poster i stadning.json
+Prov 2 OK: alla id finns i import_backlog.json
+Prov 3 OK: alla KLAR/INAKTUELL har bevis pa existerande fil:rad eller commit i git log eller citerad fras i CLAUDE.md
+
+Antal per klass:
+  KVAR: 117
+  KLAR: 27
+
+Topp 10 viktigaste KVAR (prio 1), totalt 21 prio-1-punkter:
+  SK-B005 | Åkersberga Vedspisar: murade spisar får stå invid vägg, andra kaminer och rökrör 10 cm
+  SK-B010 | Testa effektivare utan att gå mot produktion: testmiljö (staging) med egen billig domän/subdomän
+  SK-B011 | Oberoende av Macen: kartlägg allt som bara finns/körs på Macen (kön/launchd, lokal_hemligt, .env, ospårade dat
+  SK-B012 | StartKlart OS (claude.ai-app, chatt per kategori): steg 1 kunskapsindex docs/os/ (kön) -> steg 2 app v1 -> ste
+  SK-B013 | Ny arbetsstruktur steg 3 (filstruktur output/STRATEGI.md, ARBETSSATT.md, spar/*/LAGE.md + inkorg.md, arkiv/) o
+  SK-B026 | Mått för sneddragning: fritt avstånd skorsten-nockbalk och skorsten-yttervägg, skorstenens ytterdiameter (rita
+  SK-B030 | Regelregister + bevakning av regelverk (källa, version, ikraft, senast kontrollerad; test stoppar deploy; måna
+  SK-B043 | Övriga Contura utan rökrörsdiameter: läs stosmåttet ur Contuas anvisningar; 150 -> 150 mm (Contura-svaret); an
+  SK-B075 | Halvera sviten för att hitta testfilen som slår ut webbläsarnas nät (felet måste vara borta före mätningen)
+  SK-B077 | Vanliga sessioner: bara berörda tester; hela sviten en gång i deployen. Samlad deploy en gång per dag (ca 17; 
+
+Dubletter: 9
+  SK-B031 -> SK-B029
+  SK-B044 -> SK-B040
+  SK-B052 -> SK-B051
+  SK-B094 -> SK-B091
+  SK-B098 -> SK-B073
+  SK-B111 -> SK-B110
+  SK-B118 -> SK-B036
+  SK-B127 -> SK-B120
+  SK-B136 -> SK-B036

@@ -1,0 +1,10 @@
+{
+  "eldp4f_active": true,
+  "eldp4_active": false,
+  "doc_items": 0,
+  "err_text": null,
+  "err_hidden": "hidden",
+  "current_step": [
+    "eldp4f"
+  ]
+}

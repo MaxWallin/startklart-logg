@@ -1,0 +1,1 @@
+Fortsätt session 444 där den slutade: läs output/spec/444_os_index_kvalitetspass.md och output/korningar/444/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

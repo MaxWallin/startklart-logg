@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "situationsplan/översiktskarta som visar vilken byggnad åtgärden avser",
+      "rubrik": "situationsplan/översiktskarta som visar vilken byggnad åtgärden avser",
+      "url": ""
+    },
+    {
+      "citat": "planritning",
+      "rubrik": "planritning",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning om det handlar om installation av ny skorsten (det ska framgå att skorstenen mynnar ut 1m över taktäckningsmaterialet enligt BFS 2024:7)",
+      "rubrik": "fasadritning om det handlar om installation av ny skorsten (det ska framgå att s",
+      "url": ""
+    },
+    {
+      "citat": "sektionsritning om rökrör/skorsten passerar flera plan",
+      "rubrik": "sektionsritning om rökrör/skorsten passerar flera plan",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration för eldstad och rökrör",
+      "rubrik": "prestandadeklaration för eldstad och rökrör",
+      "url": ""
+    },
+    {
+      "citat": "förslag på kontrollplan - behövs ej för en- och tvåbostadshus. Fortsatt krav för flerbostadshus samt verksamheter",
+      "rubrik": "förslag på kontrollplan - behövs ej för en- och tvåbostadshus. Fortsatt krav för",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://are.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/installation-eller-andring-av-eldstad-kamin",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2321",
+  "metod": "websearch",
+  "namn": "Åre",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "are",
+  "webb": "https://www.are.se/",
+  "webb_titel": "Åre kommun - Åre kommun"
+}

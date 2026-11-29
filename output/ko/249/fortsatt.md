@@ -1,0 +1,1 @@
+Fortsätt session 249 där den slutade: läs output/spec/249_deploy_244_246_248.md och output/korningar/249/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka PH-kommandon som redan körts. Avsluta aldrig turen medan något kör.

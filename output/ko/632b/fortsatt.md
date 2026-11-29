@@ -1,0 +1,1 @@
+Fortsatt session 632b dar den slutade: las output/spec/632b_tak_undantag_e2e.md och output/korningar/632b/ (claude.jsonl, k.log). Borja med git status, git branch --show-current och git log --oneline -5. Gor inte om commits som redan finns. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

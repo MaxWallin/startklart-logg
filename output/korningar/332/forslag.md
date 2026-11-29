@@ -1,0 +1,3 @@
+**Visa 0-fallets måttsiffra i steg 3 även för sidovägg (B/C)** (nytta: tydligare för kund när eldstaden står invid en sidovägg; risk: liten) — testet `test_iphone_horn_tva_vaggar_kanda` bekräftar att etiketten visas, men "Mätt på ritningen" kan kompletteras med vilken vägg som är gavel/långsida.
+**Rendera planritningens textrad även i 0-fallet med explicit text "invid vägg"** (nytta: lättare för handläggaren att läsa "bakom yttervägg 0 cm" som "invid"; risk: ingen) — ersätt "0 cm" med "invid vägg (uppmätt)".
+**E2E-skript som jämför JS- och Python-beslut vid snapningsgränser** (nytta: fångar fler avvikelser; risk: liten) — kör alla kombinationer av d ∈ {0, 0.1, 0.3, 0.5, 0.9, 1.0, 1.1} × riktningar och säkerställer binärt lika "ingen fråga/fråga".

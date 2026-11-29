@@ -1,0 +1,1 @@
+Fortsätt session 318 där den slutade: läs output/spec/318b_placering_vaggzoner.md och output/korningar/318/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

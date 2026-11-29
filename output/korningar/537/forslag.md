@@ -1,0 +1,1 @@
+Namnrutan (fasadens funktion aterbrukad) satter paperstorlek i Skala-faltet (t.ex. '1:100 (A3)'). Ta stallning till om 'A4|A3' i parentesen ska tas bort i fallet nar paperhandeln kan vaxla A4 → A3 beroende pa byggnadsstorlek (ex: planritning Lahall 10,6x13,7 landar nu pa A3 istallet for A4 — namnrutan hinner krocka med byggnaden pa A4).

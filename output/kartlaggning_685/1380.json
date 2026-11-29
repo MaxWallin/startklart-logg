@@ -1,0 +1,74 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.halmstad.se/byggaboochmiljo/brandskyddochsotning/eldarattidineldstad.n1061.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Om du vill ändra en bärande konstruktion i samband med installationen eller på annat sätt ändra byggnadens brandskydd eller tilluftsystem.",
+      "rubrik": "Om du vill ändra en bärande konstruktion i samband med installationen eller på a",
+      "url": ""
+    },
+    {
+      "citat": "Om du ska bygga en ny skorsten eller rökkanal som påverkar fasade, taket eller husets utseende.",
+      "rubrik": "Om du ska bygga en ny skorsten eller rökkanal som påverkar fasade, taket eller h",
+      "url": ""
+    },
+    {
+      "citat": "Planritning där eldstadens placering är markerad.",
+      "rubrik": "Planritning där eldstadens placering är markerad.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning om skorstenen är ny eller syns utåt.",
+      "rubrik": "Fasadritning om skorstenen är ny eller syns utåt.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration och produktblad på modulen från tillverkaren..",
+      "rubrik": "Prestandadeklaration och produktblad på modulen från tillverkaren..",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan pdf, 129.6 kB. .",
+      "rubrik": "Kontrollplan",
+      "url": "https://www.halmstad.se/download/18.25de83181a1c23271e232636/1794381530105/Kontrollplan%20f%C3%B6r%20eldstad%20Halmstad.pdf"
+    },
+    {
+      "citat": "I startbeskedet framgår vad som krävs för att du ska få ett slutbesked. Oftast räcker det med att du skickar in godkänt besiktningsprotokoll från din sotare efter att du installerat eldstaden tillsamm",
+      "rubrik": "I startbeskedet framgår vad som krävs för att du ska få ett slutbesked. Oftast r",
+      "url": ""
+    },
+    {
+      "citat": "När installationen är färdig ska du ansöka om slutbesked för att få börja använda eldstaden i bruk. Inför slutbesked skickar du in godkänt besiktningsprotokoll och signerad kontrollplan från sotare.",
+      "rubrik": "När installationen är färdig ska du ansöka om slutbesked för att få börja använd",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan eldstad Pdf, 129.6 kB.",
+      "rubrik": "Kontrollplan eldstad",
+      "url": "https://www.halmstad.se/download/18.25de83181a1c23271e232636/1794381530105/Kontrollplan%20f%C3%B6r%20eldstad%20Halmstad.pdf"
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": "https://www.halmstad.se/byggaboochmiljo/bygganyttandraellerriva/kontrollplan.15900.html"
+    }
+  ],
+  "eldstad_url": "https://www.halmstad.se/byggaboochmiljo/bygganyttandraellerriva/vadskadubyggaellerandra/eldstadellerbraskamin.n3038.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1380",
+  "metod": "startsida",
+  "namn": "Halmstad",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "halmstad",
+  "webb": "https://www.halmstad.se/",
+  "webb_titel": "Startsida - Halmstads kommun"
+}

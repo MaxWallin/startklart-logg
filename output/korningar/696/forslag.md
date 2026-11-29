@@ -1,0 +1,1 @@
+Justera specen 696 i efterhand: 11+7=18 datarader (inte 19). Alternativt uttryckligen 19 rader inkl. header. Specen sades bli last efter kontextsammanfattning, men namner samtidigt "befintliga 11" + "7 tillagda" vilket ar sjalvmotsagande mot "19 datarader". Ingen atgard tagen i denna session utover att notera det.

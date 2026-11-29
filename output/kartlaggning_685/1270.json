@@ -1,0 +1,33 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://tomelilla.se/download/18.5429d2d118bfb355f9167d7/1701341414349/exempelritning-eldstad-kammin.pdf"
+    },
+    {
+      "skal": "filtyp:docx",
+      "url": "https://tomelilla.se/download/18.4d5edcb119c985e220f961a/1772202828891/kontrollplan-%20exempel-eldstad-BFS.docx"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://tomelilla.se/download/18.4d5edcb119c985e220f9707/1772203854278/kontrollplan-exempel-eldstad-BFS.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1270",
+  "metod": "okand",
+  "namn": "Tomelilla",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "tomelilla",
+  "webb": "https://www.tomelilla.se/",
+  "webb_titel": "Tomelilla kommun"
+}

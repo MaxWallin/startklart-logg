@@ -1,0 +1,10 @@
+Archive:  /Users/max/StartKlart/output/e2e_prod_119/0115/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    50179  10-11-2026 14:54   kundguide.pdf
+    18428  10-11-2026 14:54   1_Planritning.pdf
+  1260587  10-11-2026 14:54   2_Situationsplan.pdf
+   537334  10-11-2026 14:54   3_Prestandadeklaration_eldstad.pdf
+     2781  10-11-2026 14:54   4_Kontrollplan.pdf
+---------                     -------
+  1869309                     5 files

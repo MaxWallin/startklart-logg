@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Om du ska installera en kamin, annan eldstad eller rökkanal, måste du först göra en anmälan. När installationen är klar ska du skicka in sotarens intyg. Du måste vänta tills du fått ett slutbesked inn",
+      "rubrik": "Om du ska installera en kamin, annan eldstad eller rökkanal, måste du först göra",
+      "url": ""
+    },
+    {
+      "citat": "Från och med 1 oktober 2022 skärps kraven på riskbedömning och kontrollplan. Den riskbedömning som ligger till grund för kontrollplanen ska skickas in tillsammans med kontrollplanen. Läs mer om riskbe",
+      "rubrik": "Läs mer om riskbedömning och kontrollplan",
+      "url": "https://eslov.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/riskbedomning-kontrollplan-och-kontrollansvarig/"
+    },
+    {
+      "citat": "Planritningen ska vara i skala 1:100",
+      "rubrik": "Planritningen ska vara i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsmarkeringar (A:et och pilen är en sektionsmarkering) ska vara markerade. Sektionsritning – vid ny skorsten",
+      "rubrik": "Sektionsmarkeringar (A:et och pilen är en sektionsmarkering) ska vara markerade.",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritningen ska vara i skala 1:100",
+      "rubrik": "Sektionsritningen ska vara i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "En sektionsritning visar en genomskärning (snitt) av byggnaden från sidan och ska visa:",
+      "rubrik": "En sektionsritning visar en genomskärning (snitt) av byggnaden från sidan och sk",
+      "url": ""
+    },
+    {
+      "citat": "Länk till ritningsbeställning Prestandadeklaration",
+      "rubrik": "Länk till ritningsbeställning",
+      "url": "https://sjalvservice.eslov.se/oversikt/overview/82"
+    },
+    {
+      "citat": "Prestandadeklaration ska bland annat redovisa rumsvärmarens utsläpp av kolmonoxid (CO) och verkningsgrad (%). Denna kan du skicka in senast i samband med begäran om slutbesked. Tänk på att se till att",
+      "rubrik": "Prestandadeklaration ska bland annat redovisa rumsvärmarens utsläpp av kolmonoxi",
+      "url": ""
+    },
+    {
+      "citat": "När installationen är klar skickar du in sotarens intyg efter besiktning av eldstaden till kart- och bygglovsavdelningen. En godkänd besiktning och en prestandadeklaration som visar att eldstaden elle",
+      "rubrik": "När installationen är klar skickar du in sotarens intyg efter besiktning av elds",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://eslov.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga-eller-andra/eldstad-och-skorsten/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1285",
+  "metod": "sitemap",
+  "namn": "Eslöv",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "eslov",
+  "webb": "https://www.eslov.se/",
+  "webb_titel": "Eslövs kommun – Service, e-tjänster och information"
+}

@@ -1,0 +1,26 @@
+{
+  "0117_desktop": {
+    "zoom_count": 1,
+    "zip_path": "output/e2e_prod_240/extra/rivning_0117_rivning.zip",
+    "zip_namn": "rivning_margretelund_13_4.zip",
+    "zip_members": [
+      "1_Situationsplan.png",
+      "2_Kontrollplan_rivning.pdf",
+      "3_Rivningsplan.pdf",
+      "4_Materialinventering.pdf"
+    ]
+  },
+  "0117_mobil": {
+    "zoom_count": 1
+  },
+  "0162": {
+    "zoom_count": 1,
+    "zip_path": "output/e2e_prod_240/extra/rivning_0162_rivning.zip",
+    "zip_namn": "rivning_menja_6.zip",
+    "zip_members": [
+      "1_Kontrollplan_rivning.pdf",
+      "2_Rivningsplan.pdf",
+      "3_Materialinventering.pdf"
+    ]
+  }
+}

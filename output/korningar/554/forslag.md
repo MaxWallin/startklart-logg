@@ -1,0 +1,5 @@
+**Dod kod Alt A** kvarstar fran 548 Forslag 1: `_SKORSTEN_FOTAVTRYCK_TAK_M = 0.50` i `startklart/generators/fasadritning.py:25` + default i `_takbelaggning_hojd`:317-318. Kraver att `tests/test_nvi3000_407.py::_exempel` far `skorsten_bredd_m` i anropet. Utok tillatna testandringar i nasta spec.
+**Pre-existing bug i `startklart/config/__init__.py:26`** kvarstar fran 548 Forslag 2: `OUTPUT_DIR` pekar pa `startklart/output/` i stallet for repo-rotens `output/`.
+**Volym for output** pa produktionen saknas fortfarande (kand sedan 536c AFX): `docker-compose.yml:7` har bara `volumes:`-rubriken utan bestandig mount for `output/kund_lankar/`. Reservlanken `/h/kund/<token>` forsvinner vid container-recreate.
+**(h) sha256-check mot registret** gar inte att verifiera i e2e-skriptet utan DB-tillgang. `/api/produkter/skorsten/modeller` kan utokas med `dop_sha256` sa framtida kontroll efter deploy kan bekrafta registret via API i stallet for SELECT.
+**(k) arende.json i zip** ingar inte i kundens zip (bara PDF+kundguide). Om det ska finnas dar: komplettera `startklart/mejl/upload.py`/`zip`-byggarna. Annars: strykning fran kommande spec-krav.

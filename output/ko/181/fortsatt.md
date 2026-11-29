@@ -1,0 +1,1 @@
+Fortsätt session 181 där du slutade. Läs om /Users/max/StartKlart/output/spec/181_deploy_178_180.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om EW redan är gjord), och rapportera under EV, EW, EX, EY, EZ, FA.

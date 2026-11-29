@@ -1,0 +1,25 @@
+# Session 512b — (ersatter 512 som aldrig startade) Skorstenslistan for ny skorsten ska vara ofiltrerad: alla verifierade skorstenar visas oavsett eldstad (Max 2026-11-12 19:50: 'Jag bad dig att ta bort den filtreringen. Det är montörens val, inte vårt.'), och DoP for vald NVI-skorsten ska med i handlingarna. Pa main. Ingen deploy (deploy 513 = Max). Playwright bara mot localhost.
+
+Max 2026-11-12 19:40: 'Säkerställ att energideklarationerna för alla nvi-skorstenar finns med i handlingarna.' (Claude tolkar: prestandadeklarationerna/DoP.) Neon: NVI 3000 T450 och NVI 3000 T450 Combi 'verifierad' med DoP-PDF i R2 (490b/490f); NVI 2000 T450, T450 Combi, T600 och Bastu 3000 'kandidat' utan DoP-PDF (507; ska enligt fast regel inte na kunden). Max 2026-11-12 19:45: 'Jag ser fortfarande inte NVI 3000 som ny skorsten' (i produktionen, eldstadsflodet). Produktionens e2e (508b) valde ingen skorstensprodukt, sa det ar okant om skorstens-DoP:en hamnar i zip:en.
+
+Las om den har filen efter varje kontextsammanfattning. Rapportera under ABL, ABM, exakt de och inga andra.
+
+## Regler
+- Standardreglerna i output/ARBETSSATT.md. ALDRIG 'cd' i Bash. Mot Neon bara SELECT, mot R2 bara lasning. Inget mot produktionen, inga mejl. data/regler och data/byggr rors inte. Kandidat-rader och rader med specs 'dold' visas fortfarande ALDRIG (fast regel: bara verifierade produkter) — bara filtreringen pa eldstad (diameter, varumarke, stos, kompatibilitet) tas bort.
+- Tillatna testandringar: befintliga tester som kraver att listan filtreras pa eldstadens diameter/varumarke far andras till ofiltrerad forvantan (Max-beslut ovan) — lista varje sadan rad; tests/test_skorstenar_ofiltrerade_500.py skarps; nya testfall i ny fil tests/test_skorstenslista_ofiltrerad_512.py.
+- Lokal server (scripts/server.sh) i bada lagena: KUNDFLODE=1 och standard (montor).
+
+## ABL — kartlaggning
+git switch main, git pull --ff-only, HEAD = origin/main (40 tecken).
+1. SELECT alla NVI-rader (id, modell, status, rokror_diameter_mm, dop_nummer, dokument-rad med storage_key/sha256). Tabell.
+2. VARFOR SYNS INTE NVI 3000 SOM NY SKORSTEN (forst): folj hela kedjan for listan over nya skorstenar i eldstadsflodet — route (startklart/routes/produkter.py m.fl., fil:rad), SQL-filter (status, specs ? 'dold', typ/kategori, varumarke, diameter mot eldstadens stos/rokror, 'ny' vs 'befintlig', kommun), och JS i static/js (eldstad.js: hur listan hamtas, filtreras och visas, t.ex. diameter- eller varumarkesfilter, dolda alternativ, 500:s 'ofiltrerade'). Prova lokalt med Playwright (bara localhost) i bada lagena med minst tre eldstader: en med stos 125 mm, en med 150 mm och Contura i8: syns NVI 3000 T450/Combi i listan? Visa skarmbild av listan. Ange exakt villkoret som doljer NVI 3000 (fil:rad) och vilket varde i NVI-raderna som utloser det. RATTA: ta bort varje filtrering pa eldstad i server och JS (behall status='verifierad' och NOT dold). Om villkoret ar ett saknat falt i NVI-raderna (data i Neon): andra INTE datan — redovisa och STOPP for den delen (datainkorning = Max). Nya test: (a) API-listan for ny skorsten ar identisk for tre olika eldstader (125, 150, Contura i8) och innehaller alla verifierade skorstenar inkl. NVI 3000 T450 och Combi; (b) Playwright localhost bada lagena: NVI 3000 T450 syns och gar att valja for alla tre; (c) inga kandidat/dolda rader i listan.
+3. Kod: hur valjs skorstensprodukt i eldstadsflodet (falt-id, route, payload), och var laggs skorstens-DoP i zip:en (routes/eldstad.py _plan_zip_entries, data/byggr/<kod>.json dop_skorsten.niva per pilotkommun, upload.py)? Citera rader (fil:rad).
+4. Prov lokalt: for NVI 3000 T450 och NVI 3000 T450 Combi, per pilotkommun (0160, 0188, 0162, 0117, 0115) i bada lagena: generera handlingarna (som e2e_prod_508b/kor.py men mot localhost, med skorstenen vald enligt punkt 3 (om den inte gar att valja i UI: via payloaden direkt, redovisa), rokkanal ny skorsten). Visa zip-medlemmarna; finns skorstens-DoP-PDF:en, ar sha256 lika med R2-dokumentet, och star den i kundguidens uppladdningstabell och resultatsidans lista? Tabell kommun x lage x modell -> med/inte med + filnamn.
+5. Kandidat-raderna: bekrafta att de inte kan valjas (lista/sok) i nagot lage.
+6. Om DoP saknas i nagot fall: orsak (fil:rad); ratta om det ar kod (zip-planen), aldrig data. Kor berorda testfiler + test_frontend_kontrakt + alla tester som klickar #eld-btn-sok + test_docs_storlek (+ kundflodesfiler med KUNDFLODE=1). 0 failed, inga nya skipped.
+Spara resultatet (fore/efter) i output/korningar/512b/resultat.md (hogst 60 rader + tabeller).
+Nyckelord: ofiltrerad.
+
+## ABM — avslut
+STATUS.md '## Session 512b (2026-11-12) — Skorstenslistan ofiltrerad, NVI-DoP i handlingarna' overst, 'Senast uppdaterad: 2026-11-12 (session 512b)', under 20000 byte; test_docs_storlek. Commit (output/docs undantaget enligt .gitignore) + push main. spegla_docs.py. Servern stoppad. granska.py --session 512b --bas <HEAD fran ABL, 40 tecken> sist; rapporten aven till output/korningar/512b/rapport.md. Skriv ordet granska.
+Nyckelord: granska.

@@ -1,0 +1,1 @@
+Fortsätt session 192 där du slutade. Läs om /Users/max/StartKlart/output/spec/192_status_beteckning.md och logs/k.log, kör inget som redan är klart, stanna på grenen natt/2026-10-19, och rapportera under GT, GU, GV.

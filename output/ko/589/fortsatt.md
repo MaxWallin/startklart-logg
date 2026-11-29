@@ -1,0 +1,1 @@
+Fortsatt session 589 dar den slutade: las output/spec/589_fasadvarning_varfor.md och output/korningar/589/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (main). Kor inte om det som redan ar klart enligt k.log. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

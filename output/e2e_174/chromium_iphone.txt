@@ -1,0 +1,15 @@
+VARIANT: chromium_iphone
+HANDLINGAR_NADD_INOM_120S: ja
+TID_TILL_HANDLINGAR_S: 4.4
+FELRUTA: 
+GEN_REQ_SIZE_BYTES: 4350
+
+EVENTS:
+  RESP POST /api/eldstad/fasad_forhandsvisning status=200 size=0 tid_ms=2175
+  RESP POST /api/eldstad/fasad_forhandsvisning status=200 size=0 tid_ms=1
+  RESP POST /api/generate/eldstad status=200 size=0 tid_ms=10180
+  GEN_REQ_SIZE_BYTES 4350
+  RESP POST /api/actions/resolve status=200 size=0 tid_ms=10180
+  RESP GET /api/mejl/status status=200 size=0 tid_ms=0
+
+CONSOLE:

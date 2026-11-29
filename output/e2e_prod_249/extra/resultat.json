@@ -1,0 +1,18 @@
+[
+  {
+    "kod": "0117",
+    "variant": "lov",
+    "zip": "https://startklart.ai/files/rivning_margretelund_13_4_f2xw1dtr/rivning_margretelund_13_4.zip",
+    "info": "5 filer • 3,2 MB",
+    "guide_item": "📖Guide_rivning.pdfKlar — ligger i zip-filen",
+    "lokal": "/Users/max/StartKlart/output/e2e_prod_249/extra/rivning_0117_lov.zip"
+  },
+  {
+    "kod": "0162",
+    "variant": "anmalan",
+    "zip": "https://startklart.ai/files/rivning_menja_6_fdlt6q6x/rivning_menja_6.zip",
+    "info": "4 filer • 0,0 MB",
+    "guide_item": "📖Guide_rivning.pdfKlar — ligger i zip-filen",
+    "lokal": "/Users/max/StartKlart/output/e2e_prod_249/extra/rivning_0162_anmalan.zip"
+  }
+]

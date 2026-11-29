@@ -1,0 +1,10 @@
+Archive:  /Users/max/StartKlart/scripts/../output/eldstad_osteraker_margretelund_13_4_7ba0b90a/osteraker_margretelund_13_4_eldstad.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    49791  10-07-2026 10:45   kundguide.pdf
+    19166  10-07-2026 10:45   1_Planritning.pdf
+   537334  10-07-2026 10:45   2_Prestandadeklaration_eldstad.pdf
+  1353088  10-07-2026 10:45   3_Situationsplan.pdf
+     2793  10-07-2026 10:45   4_Kontrollplan.pdf
+---------                     -------
+  1962172                     5 files

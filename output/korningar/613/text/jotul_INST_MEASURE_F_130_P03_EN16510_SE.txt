@@ -1,0 +1,128 @@
+Bild 1a
+
+Jøtul F 130 Serien
+
+Jøtul F 134 Sockel - utan sidorutor
+
+Jøtul F 136 Pelare - utan sidorutor
+
+Brännbar vägg
+
+Min. avstånd til brännbar vägg
+
+(1) - Center rökrör
+(2) - Center frisklufttillförsel
+
+Eldstadsplan
+
+n
+o
+z
+s
+g
+n
+n
+å
+r
+t
+
+l
+
+i
+
+Min. mått eldstadsplan,
+X / Y = enligt nationellt gällande lagar och regler
+
+S
+
+* Frisklufttillförsel
+** Min. avstånd till möbler / brännbara material
+*** Avstånd till brännbar vägg med halvisolerat / skärmat rökrör
+
+900189-P03
+
+Bild 1b
+
+Utanpåliggande
+
+Jøtul F 130 Serien
+Jøtul F 134 / F 136 (produkter utan sidorutor) - Min. avstånd till brännbar vägg skyddad av godkänd brandmur
+
+Brännbar vägg
+
+Brandmur
+
+(1) - Center rökrör
+(2) - Center frisklufttillförsel
+
+Innfällt
+
+* Frisklufttillförsel
+
+900189-P03
+
+Bild 1c
+
+Jøtul F 130 Serien
+
+Jøtul F 135 med sockel och sidorutor
+
+Jøtul F 137 (med pelare och sidorutor)
+
+Brännbar vägg
+
+Min. avstånd till brännbar vägg
+
+(1) - Center rökrör
+(2) - Center frisklufttillförsel
+
+Eldstadsplan
+
+n
+o
+z
+s
+g
+n
+n
+å
+r
+t
+
+i
+
+l
+
+S
+
+Min. mått eldstadsplan
+X / Y = enligt nationellt gällande lagar och regler
+
+* Frisklufttillförsel
+** Min. avstånd till möbler / brännbara material
+*** Avstånd till brännbar vägg med halvisolerat / skärmat rökrör
+
+900196-P03
+
+Bild 1d
+
+Utanpåliggande
+
+Jøtul F 135 / F 137 (produkter med sidorutor) - min. avstånd till brännbar vägg skyddad av godkänd brandmur
+
+Jøtul F 130 Serien
+
+Brännbar vägg
+
+Brandmursskiva
+
+(1) - Center rökrör
+(2) - Center frisklufttillförsel
+
+Innfällt
+
+* Frisklufttillförsel
+
+900196-P03
+
+

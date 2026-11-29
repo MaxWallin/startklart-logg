@@ -1,0 +1,1 @@
+Fortsätt session 146 där du slutade. Läs om /Users/max/StartKlart/output/spec/146_deploy_142_144.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om AL2 redan är gjord), och rapportera under AL1–AL6.

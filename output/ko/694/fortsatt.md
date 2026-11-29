@@ -1,0 +1,1 @@
+Fortsatt session 694: las output/spec/694_forberedelse_inloggad.md, output/korningar/694/ och output/kartlaggning_694/. Fortsatt dar du slutade, gor inte om Lantmateriet-anrop som redan finns i filerna. Inga commits. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

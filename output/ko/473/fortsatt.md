@@ -1,0 +1,1 @@
+Fortsätt session 473 där den slutade: läs output/spec/473_ren_skorsten.md och output/korningar/473/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

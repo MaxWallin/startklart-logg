@@ -1,0 +1,1 @@
+Fortsatt session 647 dar den slutade: las output/spec/647_vald_byggnad_bya.md och output/korningar/647/. Borja med git status och git log -3. Sviten kors inte om om den redan korts (las k.log). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

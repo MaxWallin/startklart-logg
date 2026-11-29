@@ -1,0 +1,1 @@
+Fortsätt session 528b där den slutade: läs output/spec/528b_innervagg_knappar.md och output/korningar/528b/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

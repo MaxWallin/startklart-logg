@@ -1,0 +1,1 @@
+Fortsätt session 449 där den slutade: läs output/spec/449_skorsten_fasad_bransch_rivning_ko.md och output/korningar/449/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

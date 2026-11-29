@@ -1,0 +1,1 @@
+Fortsätt session 388 där den slutade: läs output/spec/388_deploy_data_flagga.md och output/korningar/388/ (claude.jsonl, k.log). Kör inte skrivkommandot igen om k.log visar att det redan körts. Avsluta aldrig turen medan något kör.

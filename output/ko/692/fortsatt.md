@@ -1,0 +1,1 @@
+Fortsatt session 692: las output/spec/692_push_28aafad.md och output/korningar/692/. Har push redan forsokts: forsok INTE igen, skriv rapporten. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

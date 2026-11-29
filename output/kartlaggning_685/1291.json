@@ -1,0 +1,57 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.simrishamn.se/images/18.7f451bca1a0adbd296680a83/1790674631979/eldstad.png"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.simrishamn.se/download/18.55e3eceb18c433306678f2d/1702375864312/Kontrollplan%20eldstad%20och%20r%C3%B6kkanal%20v3.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.simrishamn.se/download/18.41c16b1618c629ae8d69c75/1702908478024/Kontrollplan%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.simrishamn.se/images/18.7f451bca1a0adbd296681730/1790679425007/eldstad%20kopiera.jpg"
+    },
+    {
+      "skal": "vag:kungorelser",
+      "url": "https://www.simrishamn.se/bo-och-bygga/bygglov/kungorelser-av-underrattelser-och-beslut/beslut/2026-08-31-bygglov-sasongslov-15e-september---15e-maj-for-bastuvagn-samt-installation-av-eldstad"
+    },
+    {
+      "skal": "vag:kungorelser",
+      "url": "https://www.simrishamn.se/bo-och-bygga/bygglov/kungorelser-av-underrattelser-och-beslut/beslut/2026-09-11-bygglov-andrad-anvandning-fran-svinstall-till-bostad-och-installation-av-eldstad."
+    },
+    {
+      "skal": "vag:kungorelser",
+      "url": "https://www.simrishamn.se/bo-och-bygga/bygglov/kungorelser-av-underrattelser-och-beslut/beslut/2026-09-25-bygglov-tillbyggnad-av-enbostadshus-samt-installation-av-eldstad"
+    },
+    {
+      "skal": "vag:kungorelser",
+      "url": "https://www.simrishamn.se/bo-och-bygga/bygglov/kungorelser-av-underrattelser-och-beslut/beslut/2026-11-25-bygglov-nybyggnad-av-komplementbyggnad-tillbyggnad-och-ombyggnad-av-fritidshus-samt-installation-av-eldstad"
+    },
+    {
+      "skal": "vag:kungorelser",
+      "url": "https://www.simrishamn.se/bo-och-bygga/bygglov/kungorelser-av-underrattelser-och-beslut/beslut/2026-11-27-bygglov-andrad-anvandning-fran-ekonomibyggnad-till-bostad-fasadandring-samt-installation-av-eldstad-i-huvudbyggnad"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1291",
+  "metod": "okand",
+  "namn": "Simrishamn",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "simrishamn",
+  "webb": "https://www.simrishamn.se/",
+  "webb_titel": "Simrishamns kommun - Simrishamns kommun"
+}

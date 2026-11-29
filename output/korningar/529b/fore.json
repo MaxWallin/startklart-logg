@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+    "varumarke": "NVI",
+    "modell": "NVI 3000",
+    "specs": {
+      "l_kod": "L50080",
+      "kondens": "D",
+      "benamning": "Flerväggig systemskorsten av metall, modell NVI3000",
+      "korrosion": "V2",
+      "dop_nummer": "DOPSE-T450-CPR-265403",
+      "kalla_falt": {
+        "rokror_diameter_mm": "RISEFR 120-0264 (2025-01-21) s.2 avsn. 3, Max 2026-11-11"
+      },
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6.pdf",
+      "notified_body": "0402",
+      "typbeteckning": "NVI 3000",
+      "signering_datum": "2022-11-07",
+      "tillverkare_dop": "Näldens Värmeindustri AB",
+      "g_avstand_mm_kod": "G50",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T450-N1-D-Vm-L50080-G50"
+      ],
+      "temperaturklasser": [
+        "T450"
+      ],
+      "rokror_diameter_mm": 125,
+      "max_skorstenslangd_m": "10",
+      "kalla_produktbeteckning": "nvi_dop_file_119.pdf s.1"
+    }
+  },
+  {
+    "id": "539c9621-f2f1-4fa0-87b1-55e6e6ac654c",
+    "varumarke": "NVI",
+    "modell": "NVI 2000 T450 Combi",
+    "specs": {
+      "l_kod": "L50100",
+      "dop_nummer": "DOPSE-T450-CPR-265403 (DELAD med NVI 2000 T450 - flaggas)",
+      "dop_r2_nyckel": "",
+      "signering_datum": "2018-03-01",
+      "g_avstand_mm_kod": "G50",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T450-N1-D/W-V2-L50100-G50"
+      ],
+      "max_skorstenslangd_m": "20",
+      "kalla_produktbeteckning": "nvi/visare/nvi2000_t450_combi_sida_1.png s.1 (indd.adobe.com/view/2715574a-d5ad-4ac2-8853-4d1fa3d4e89a)"
+    }
+  }
+]

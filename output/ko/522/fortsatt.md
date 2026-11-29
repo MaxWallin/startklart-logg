@@ -1,0 +1,1 @@
+Fortsätt session 522 där den slutade: läs output/spec/522_kh_kundflode.md och output/korningar/522/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

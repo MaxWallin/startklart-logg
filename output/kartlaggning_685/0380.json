@@ -1,0 +1,69 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Bygglov och andra intyg",
+      "rubrik": "Bygglov och andra intyg",
+      "url": "#bygglov-och-andra-intyg"
+    },
+    {
+      "citat": "F&ouml;rs&auml;kran om &ouml;verensst&auml;mmelse intygar att produkten uppfyller g&auml;llande EU-lagstiftning och kraven f&ouml;r Ekodesign.",
+      "rubrik": "F&ouml;rs&auml;kran om &ouml;verensst&auml;mmelse intygar att produkten uppfylle",
+      "url": ""
+    },
+    {
+      "citat": "situationsplan (karta) skala 1:400 med markering av den byggnad som eldstaden ska placeras i ( ta fram ett avgiftsfritt underlag till din situationsplan)",
+      "rubrik": "ta fram ett avgiftsfritt underlag till din situationsplan)",
+      "url": "https://www.uppsala.se/bygga-och-bo/samhallsbyggnad-och-planering/lantmateri-kartor-och-handlingar/bestall-ritningar-kartor-och-allmanna-handlingar/hitta-ritningar-detaljplaner-och-handlingar/bbk/"
+    },
+    {
+      "citat": "planritning (1:100) med markering av eldstadens placering",
+      "rubrik": "planritning (1:100) med markering av eldstadens placering",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning med ny skorsten (1:100, placering, h&ouml;jd, material, kul&ouml;r) eller foto p&aring; hela fasaden med befintlig skorsten",
+      "rubrik": "fasadritning med ny skorsten (1:100, placering, h&ouml;jd, material, kul&ouml;r)",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration eller EU-f&ouml;rs&auml;kran om &ouml;verensst&auml;mmelse f&ouml;r eldstaden",
+      "rubrik": "prestandadeklaration eller EU-f&ouml;rs&auml;kran om &ouml;verensst&auml;mmelse ",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration f&ouml;r skorsten.",
+      "rubrik": "prestandadeklaration f&ouml;r skorsten.",
+      "url": ""
+    },
+    {
+      "citat": "Skicka in godk&auml;nt besiktningsprotokoll fr&aring;n sotare. Vid installation av panna kr&auml;vs installationsintyg f&ouml;r expansionsk&auml;rl och s&auml;kerhetsanordningar.",
+      "rubrik": "Skicka in godk&auml;nt besiktningsprotokoll fr&aring;n sotare. Vid installation ",
+      "url": ""
+    },
+    {
+      "citat": "Bygglov och andra intyg",
+      "rubrik": "Bygglov och andra intyg",
+      "url": ""
+    },
+    {
+      "citat": "inneb&auml;r fasad&auml;ndring (till exempel utanp&aring;liggande r&ouml;kkanal eller n&auml;r skorstenen &auml;r stor, i&ouml;gonfallande eller placeras l&aring;ngt fr&aring;n nock).",
+      "rubrik": "inneb&auml;r fasad&auml;ndring (till exempel utanp&aring;liggande r&ouml;kkanal ",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.uppsala.se/bygga-och-bo/bygga-riva-och-installera/energi-el-och-varme/installera-eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0380",
+  "metod": "startsida",
+  "namn": "Uppsala",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "uppsala",
+  "webb": "https://www.uppsala.se/",
+  "webb_titel": "Uppsala kommun – Uppsala.se - Uppsala kommun"
+}

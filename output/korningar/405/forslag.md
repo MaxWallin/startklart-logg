@@ -1,0 +1,3 @@
+NVI 3000: Session A (ren regel i `startklart/rules/nvi3000.py` + `tests/test_nvi3000.py`) ger facit som regel innan generatorn ändras — risk: ingen; nytta: lathunden låses i test innan UI rör sig.
+Regelregister: lägg första JSON-filen `data/regler/kontrollplan_eldstad.v2.json` och hook som failar `tests/test_docs_storlek.py`-liknande om `senast_kontrollerad` > 183 dagar — nytta: en regelrotation per halvår utan manuell påminnelse; risk: DO-filen måste stämma med facit (behöver Maxs OK per rad).
+Kontrollplan-rader bevakas inte av test. En `tests/test_kontrollplan_eldstad_rader.py` som räknar rader + bevakar kolumnrubrikerna hindrar att ändringar sprids osynligt — nytta: regression upptäcks; risk: extra PDF-parsing ökar sviten.

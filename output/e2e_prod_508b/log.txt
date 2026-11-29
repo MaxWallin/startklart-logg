@@ -1,0 +1,47 @@
+login ok
+
+=== (a) preview ===
+preview avstand_cc_nock_m = 3.66
+preview PNG: w=2480 h=3506
+(a1) OK: preview PNG hojd > bredd
+
+=== varmup generate ===
+varmup: status=200 tid=4.22s
+
+=== generate + /health-polling ===
+generate: status=200 tid=4.51s
+8 /health-svar; min=0.131s max=0.773s
+(c) OK: alla /health < 1,5 s
+
+=== hamta zip + extrahera PDF ===
+zip-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf', 'kundguide.pdf']
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+sida 1: 420.00 x 297.00 mm
+sida 2: 420.00 x 297.00 mm
+(a2) OK: 2 sidor, bada A3 liggande
+(a3) OK: FASADRITNING
+(a4) OK: F-01 pa sida 1, F-02 pa sida 2
+(a5) OK: Lahall 12:9 och Taby kommun i namnrutan (bada bladen)
+PDF cc = 3.66; PREVIEW cc = 3.66
+diff = 0.0000 m
+(a6) OK: cc PDF == preview inom 0,01 m
+(a7) OK: Planskiss 1:200
+(a8) OK: Skorstenen under nock
+(a9) AVVIKELSE: "Not 1" utan kolon (ny tva-bladsformat sedan 509); 498 hade "Not 1:"
+renderat 2 sidor pa 120 dpi
+
+=== (b) kontrollplan ===
+(b) OK
+
+=== (d) Leaflet lokal ===
+(d1) OK: startsidan refererar lokal leaflet.js, inget unpkg
+images/layers-2x.png 1259 bytes sha256 ok
+images/layers.png 696 bytes sha256 ok
+images/marker-icon-2x.png 2464 bytes sha256 ok
+images/marker-icon.png 1466 bytes sha256 ok
+images/marker-shadow.png 618 bytes sha256 ok
+leaflet.css 14806 bytes sha256 ok
+leaflet.js 147552 bytes sha256 ok
+(d2) OK: alla filer 200 och sha256 matchar SHA256SUMS
+
+=== ALLT OK ===

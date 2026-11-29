@@ -1,0 +1,3 @@
+Lägg till en liten retry (max 2) i `scripts/e2e_prod.py` när `wait_for_function` för förhandsvisningen timeout:ar på 15 s — Norrtälje föll på första försöket men gick på andra.
+Tidsmätningen för förvärm i produktion missvisas av 30-minuters TTL i `cache_fastighet`. Lägg till en `?cache=skip`-parameter i `/api/generate/eldstad` (bara i produktion med en liten token) för att kunna mäta ren icke-cachead tid vid deploy-kontroll.
+`scripts/granska.py` listar `(inga)` under FALLNA KOMMANDON om listan är tom, men i dag räknas tidsstämplar inuti `sista`-raden (t.ex. docker compose warnings) som fall. Lägg en regex-filtrering så bara den första tidsstämpeln per fall-rad räknas.

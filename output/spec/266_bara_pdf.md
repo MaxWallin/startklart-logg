@@ -1,0 +1,18 @@
+# Session 266 — Genererade filer enbart som PDF (Max punkt 4, Godkänns 2026-10-24). Ingen deploy.
+
+Max 2026-10-24 ca 12:00 bad om nio justeringar; frågor besvarade 12:05 (detaljplan: eldstad bara vid fasad; bara PDF: Godkänns; antal våningar = eldstadsflödet; teständringar Godkänns; ordning 264-267). Max ser bilderna och beslutar om deploy efteråt.
+
+Läs om den här filen efter varje kontextsammanfattning. Rapportera under RZ, SA, SB, exakt de och inga andra.
+
+## Regler
+Läs CLAUDE.md, STATUS.md och docs/ref/ko.md först (specmallens regler gäller). All körning via bash scripts/k.sh. Servern bara med bash scripts/k.sh bash scripts/server.sh start|stop. Ren ASCII i JS/Python med unicode-escapes, enkla citattecken, inga kommentarer i try/except. Högst 60 rader per Write/Edit. Arbeta på main (git pull --ff-only först). Rör inte grenen gra/2026-10-24 och inte kartstegets bakgrund/byggnadsstil i static/js/map.js (session 263). Teständringar: Max Godkänns 2026-10-24 12:05 — befintliga testrader som kontrollerar JUST det gamla beteendet i den här specens punkter får ändras; visa hela diffen per testfil i rapporten med punktnummer. Alla andra tester orörda, inga skip. Montörsflödet (KUNDFLODE=0), kundguide_layout.py och data/byggr/*.json orörda. GRUNDPRINCIP: återanvänd samma komponent i eldstad och rivning. Använd aldrig ScheduleWakeup eller Monitor; avsluta ALDRIG turen medan något kör. Döda aldrig processer utanför Playwrights egen Chromium. Stäng aldrig av TLS-verifiering. Radera inget. Ingen deploy, inga mejl, inga kommandon mot servern, mot Neon bara SELECT. Status OK bara när det prövats, exakt 'Status: OK'. Delvis gjort = AVVIKELSE. Commit och push utan fråga på main. Avsluta utan frågor.
+Skärmbilder: Playwright channel='chrome' mot localhost, wait_until='domcontentloaded', dator 1280x900 och iPhone 390x844 (device_scale_factor 3, is_mobile True); läs varje bild med Read och beskriv.
+
+## RZ — baslinje
+Kräv output/ko/265/KLAR. git switch main, git pull --ff-only, HEAD = origin/main (visa). Baslinje enligt CLAUDE.md. Skärmbilder FÖRE av de berörda stegen till output/korningar/266/fore_*.png. Skriv BASLINJE.
+
+## SA — bara PDF
+Punkt 4: allt som kunden får (zip, nedladdningslänkar, sista sidans lista, mejlbilagor = zip-medlemmar; montörsflödets kod ändras inte, dess bilagor följer zip-filen) är PDF i eldstad och rivning. Lista först alla genererade filer per flöde och format (t.ex. 1_Situationsplan.png i rivningens zip) med källa (fil:rad). PNG används bara internt (förhandsvisning på sidan, temporära filer) och lämnas aldrig ut. Situationsplanens PDF ska vara skalenlig med samma innehåll som PNG:en. Filnamn efter innehåll, numrering oförändrad. Regeln 'Resultatsida, mejl och guide visar samma filer ur samma funktioner (saknade_handlingar, upload.py)' gäller. Kundguidernas texter som nämner .png ändras till .pdf via d['texter'] eller generatorn (kundguide_layout.py orörd). Bevis: zip-listor före/efter för eldstad 0160 och rivning 0117 (lov) och 0162. Nyckelord: PDF.
+
+## SB — avslut
+Hela sviten: starta 'nohup bash scripts/k.sh bash -c "python3 -m pytest tests/ -q > /tmp/svit_266.log 2>&1" > /dev/null 2>&1 & disown', vänta med upprepade förgrundskommandon 'bash scripts/k.sh python3 -c "import time; time.sleep(500)"' följt av tail tills slutraden finns. Mål 0 fel; ett fallet test redovisas med namn och isolerad omkörning (AVVIKELSE). Commit med STATUS.md i SAMMA commit ('## ⏳ Session 266 ...' överst, 'Senast uppdaterad: 2026-10-24 (session 266)'); STATUS.md under 20000 byte; test_docs_storlek passerar. Push main. spegla_docs.py. Servern stoppad. granska.py --session 266 --bas <HEAD från RZ> sist; rapporten även till output/korningar/266/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.

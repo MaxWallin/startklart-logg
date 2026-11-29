@@ -1,0 +1,13 @@
+{
+  "matt": "510 StyleNominell effekt5 kWVerkningsgrad80 %Rökgastemperatur359 °CRökrörsdiameter150 mm (tillverkarens uppgift)Vikt105 kg (tillverkarens uppgift)Provad enligtEN 16510-2-1:2022PrestandadeklarationC510-CPR-251015Uppgifterna kommer ur tillverkarens prestandadeklaration.",
+  "fakta": "",
+  "rokror_wrap_hidden": false,
+  "rokror_wrap_display": "none",
+  "varumarken": [
+    "Contura",
+    "Jøtul",
+    "Annan tillverkare"
+  ],
+  "modell": "510 Style",
+  "fastighet_sektion": false
+}

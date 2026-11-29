@@ -1,0 +1,1 @@
+E2E-provbild `output/e2e_prod_644/3_Fasadritning_au_befintlig_sida2.png` som Max refererade i spec visar den gamla motstridiga texten; nar 644b eller senare rullas kan den regenereras for att verifiera. Sker i nasta kundfloodes-deploy — ingen atgard denna session.

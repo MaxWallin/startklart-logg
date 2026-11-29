@@ -1,0 +1,1 @@
+Fortsätt session 462 där den slutade: läs output/spec/462_hook_sparrar_indrag.md och output/korningar/462/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

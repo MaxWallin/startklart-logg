@@ -1,0 +1,1 @@
+Fortsätt session 435 där den slutade: läs output/spec/435_rivning_mot_lagtext.md och output/korningar/435/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

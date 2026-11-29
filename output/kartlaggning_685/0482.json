@@ -1,0 +1,102 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://flen.se/download/18.61a1602c18afe90760a12/1696489371485/Exempel-Fasadritning-eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://flen.se/download/18.61a1602c18afe90760a14/1696489371561/Exempel-kontrollplan-Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://flen.se/download/18.61a1602c18afe90760a16/1696489371624/Exempel-Planritning-eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "rubrik": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på kontrollplan - Gå till exempel på kontrollplan",
+      "rubrik": "Förslag på kontrollplan - Gå till exempel på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan - Gå till exempel på situationsplan Markera i vilken byggnad eldstaden ska installeras",
+      "rubrik": "Gå till exempel på situationsplan",
+      "url": "https://flen.se/bygga-bo--miljo/bygga-och-planera/bygglov/ritningar-och-handlingar/situationsplan"
+    },
+    {
+      "citat": "Planritning - Gå till exempel på planritning Markera på ritningen var i huset eldstaden ska installeras",
+      "rubrik": "Gå till exempel på planritning",
+      "url": "https://flen.se/bygga-bo--miljo/bygga-och-planera/bygglov/ritningar-och-handlingar/planritning"
+    },
+    {
+      "citat": "Fasadritning - Gå till exempel på fasadritning Rita in skorstenen på byggnadens fasader",
+      "rubrik": "Gå till exempel på fasadritning",
+      "url": "https://flen.se/bygga-bo--miljo/bygga-och-planera/bygglov/ritningar-och-handlingar/fasadritning"
+    },
+    {
+      "citat": "Prestandadeklaration - Gå till ordlista Skicka med för både rökröret och för själva eldstaden",
+      "rubrik": "Gå till ordlista",
+      "url": "https://flen.se/bygga-bo--miljo/bygga-och-planera/bygglov/ritningar-och-handlingar/ordlista"
+    },
+    {
+      "citat": "Välj ut din eldstad och ta fram dokumentation för den. Du kommer behöva en prestandadeklaration för din anmälan så att vi kan se om den uppfyller de gällande miljökraven.",
+      "rubrik": "Välj ut din eldstad och ta fram dokumentation för den. Du kommer behöva en prest",
+      "url": ""
+    },
+    {
+      "citat": "2. Ta fram underlag till situationsplan.",
+      "rubrik": "2. Ta fram underlag till situationsplan.",
+      "url": ""
+    },
+    {
+      "citat": "Göra en situationsplan från tomtkartan där du ritar in i vilken byggnad eldstaden ska placeras.",
+      "rubrik": "Göra en situationsplan från tomtkartan där du ritar in i vilken byggnad eldstade",
+      "url": ""
+    },
+    {
+      "citat": "4. Förslag till kontrollplan",
+      "rubrik": "4. Förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan är checklistan du ska använda under byggnationens gång för att visa att du kontrollerat riskfyllda moment under bygget. Detta gäller oavsett om du tar hjälp av en entreprenör, snickare",
+      "rubrik": "En kontrollplan är checklistan du ska använda under byggnationens gång för att v",
+      "url": ""
+    },
+    {
+      "citat": "I detta skede ska du ta fram den kontrollplanen som kommer användas. Om du behöver en kontrollansvarig i ditt projekt kommer vi be om det och den hjälper dig att ta fram en kontrollplan.",
+      "rubrik": "I detta skede ska du ta fram den kontrollplanen som kommer användas. Om du behöv",
+      "url": ""
+    },
+    {
+      "citat": "Titta gärna på vår guide till hur du gör en kontrollplan - Gå till exempel på kontrollplan",
+      "rubrik": "Titta gärna på vår guide till hur du gör en kontrollplan - Gå till exempel på ko",
+      "url": ""
+    },
+    {
+      "citat": "Efter att sotaren har inspekterat anläggningen måste du skicka in sotarintyget OCH din signerade kontrollplan för att få ett slutbesked.",
+      "rubrik": "Efter att sotaren har inspekterat anläggningen måste du skicka in sotarintyget O",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://flen.se/bygga-bo--miljo/bygga-och-planera/bygglov/bygglovsguiden/a---g/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0482",
+  "metod": "sitemap",
+  "namn": "Flen",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "flen",
+  "webb": "https://www.flen.se/",
+  "webb_titel": "Flens kommun"
+}

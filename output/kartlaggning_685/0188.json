@@ -1,0 +1,44 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:egensotning",
+      "url": "http://www.norrtalje.se/sjalvservice/trygghet-sakerhet/egensotning-av-eldstad/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Situationsplan&nbsp;i skala 1:400, 1:500 eller 1:1000",
+      "rubrik": "Situationsplan&nbsp;i skala 1:400, 1:500 eller 1:1000",
+      "url": ""
+    },
+    {
+      "citat": "P&aring; situationsplanen ska det finnas uppgift om i vilken byggnad installationen ska ske.",
+      "rubrik": "P&aring; situationsplanen ska det finnas uppgift om i vilken byggnad installatio",
+      "url": ""
+    },
+    {
+      "citat": "Planritning i skala 1:100",
+      "rubrik": "Planritning i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar i skala 1:100",
+      "rubrik": "Fasadritningar i skala 1:100",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "http://www.norrtalje.se/sjalvservice/bygga-bo-miljo/eldstad-och-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0188",
+  "metod": "sitemap",
+  "namn": "Norrtälje",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "norrtalje",
+  "webb": "https://www.norrtalje.se/",
+  "webb_titel": "Norrtälje kommuns officiella webbplats"
+}

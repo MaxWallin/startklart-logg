@@ -1,0 +1,1 @@
+Fortsätt session 336 där den slutade: läs output/spec/336_flamma_i_planritning_pdf.md och output/korningar/336/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

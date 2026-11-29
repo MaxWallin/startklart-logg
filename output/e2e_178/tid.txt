@@ -1,0 +1,30 @@
+[ortofoto] rutor=1 tackning=1.00
+[situationsplan] vagar=0 ortofoto=ja mode=eldstad
+[situationsplan] ortofoto zorder=0
+[situationsplan] inga vagsegment att rita
+[situationsplan] vagar=0 ortofoto=ja mode=eldstad
+[situationsplan] ortofoto zorder=0
+[situationsplan] inga vagsegment att rita
+HTTP 200, totalt 5467.2 ms
+
+Del                        |    kor1 ms |    kor2 ms |    kor3 ms |      medel
+----------------------------------------------------------------------------
+bilagor_logik              |        0.1 |        0.1 |        0.1 |        0.1
+etjanst_underlag_pdf       |        9.3 |        8.3 |        8.2 |        8.6
+kontrollplan_pdf           |        3.5 |        3.3 |        3.1 |        3.3
+kundguide_pdf              |      177.5 |      172.1 |      172.3 |      174.0
+lm_byggnader_gpkg          |        0.1 |        0.1 |        0.1 |        0.1
+lm_byggnader_near          |      451.9 |      448.5 |      449.0 |      449.8
+lm_byggnader_within        |      444.0 |      444.7 |      491.5 |      460.1
+lm_fastighet_gpkg          |        0.1 |        0.1 |        0.2 |        0.1
+lm_fastighet_sok           |      284.1 |      236.8 |      238.7 |      253.2
+lm_granspunkter            |      728.3 |      652.3 |      694.4 |      691.7
+ortofoto                   |     3109.0 |     1097.3 |     1191.9 |     1799.4
+planritning_pdf            |       71.0 |       97.3 |       97.0 |       88.4
+planritning_png            |      315.1 |      259.7 |      259.2 |      278.0
+situationsplan_pdf         |      481.1 |      373.1 |      375.5 |      409.9
+situationsplan_png         |     1120.1 |     1037.0 |     1027.7 |     1061.6
+vagar_lm                   |       75.1 |       65.1 |       59.2 |       66.5
+zip_skriv                  |       38.7 |       38.0 |       37.7 |       38.1
+----------------------------------------------------------------------------
+TOTAL HTTP                 |     7877.4 |     5382.6 |     5467.2 |     6242.4

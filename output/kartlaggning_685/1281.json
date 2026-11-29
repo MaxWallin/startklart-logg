@@ -1,0 +1,96 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://lund.se/download/18.44e3ea617a09053813687d4/1632214921994/Exempelritning%20skorsten%20och%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://lund.se/images/18.524ceef019ed44a7dc31241d/1783598414325/skorstensho%CC%88jd.jpg"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://lund.se/images/18.36e83d9319a7bc560c021ea5/1764162004483/Eldstad%20fasad.webp"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://lund.se/images/18.36e83d9319a7bc560c021e99/1764161588982/Eldstadplan.webp"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://lund.se/images/18.36e83d9319a7bc560c021e9e/1764161657311/Eldstad%20situation.webp"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://lund.se/images/18.524ceef019ed44a7dc31245d/1783599527016/skorstensho%CC%88jd.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://lund.se/download/18.bde6f231900fcc52f217d17/1719306635762/Exempel%20p%C3%A5%20riskbed%C3%B6mning%20f%C3%B6r%20Installation%20av%20skorsten%20och%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://lund.se/download/18.3ac4e1131926b3bf4dc136/1748421727785/Exempel%20p%C3%A5%20kontrollplan%20f%C3%B6r%20installation%20av%20skorsten%20och%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://lund.se/download/18.58d91c241993711888525a13/1787140750440/Exempel%20p%C3%A5%20kontrollplan%20f%C3%B6r%20installation%20av%20skorsten%20och%20eldstad%20-%20nytt%20regelverk.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Inom detaljplanerat område krävs även bygglov för ny skorsten på fasad/tak som vetter mot allmän plats. Detta gäller inte en- och tvåbostadshus och dess komplementbyggnader.",
+      "rubrik": "Inom detaljplanerat område krävs även bygglov för ny skorsten på fasad/tak som v",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden ska visa att kraven i ekodesignförordningen uppfylls. Den ska redovisa utsläpp av",
+      "rubrik": "Prestandadeklaration för eldstaden ska visa att kraven i ekodesignförordningen u",
+      "url": ""
+    },
+    {
+      "citat": "Tillverkaren brukar ha en prestandadeklaration.",
+      "rubrik": "Tillverkaren brukar ha en prestandadeklaration.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning i skala 1:100",
+      "rubrik": "Planritning i skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar var eldstaden ska placeras och hur skorstenen ska dras/vilken skorsten som ska användas. En planritning för alla berörda våningsplan. Förstora bilden svDocReady(function() {envis",
+      "rubrik": "Planritning som visar var eldstaden ska placeras och hur skorstenen ska dras/vil",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan skala 1:400",
+      "rubrik": "Situationsplan skala 1:400",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning skala 1:100",
+      "rubrik": "Fasadritning skala 1:100",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://lund.se/bygga-och-bo/allt-om-bygglov/bygga-nytt-andra-eller-riva/kaminer-och-andra-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1281",
+  "metod": "sitemap",
+  "namn": "Lund",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "lund",
+  "webb": "https://www.lund.se/",
+  "webb_titel": "Lunds kommun"
+}

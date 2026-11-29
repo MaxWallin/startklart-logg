@@ -1,0 +1,2 @@
+Hooken `scripts/hooks/sparra_kommando.py:_id_av_regelfil` kan utokas sa att `_sparrar/<namn>` returnerar `_<namn>` (med prefix-understrack). Da skulle `Regeländring godkänd: _kanda_forekomster` fungera och spec-del (4) kunna genomforas utan STOPP. Alternativt kan en dedikerad `Sparrandring godkand:`-rad accepteras.
+Nar hooken ar rattad: ny mini-spec som bara flyttar rivningens underrubrik till `L.rita_header(..., 'Enligt PBL 10 kap. 6–8 §§')` och synkar _kanda_forekomster.json.

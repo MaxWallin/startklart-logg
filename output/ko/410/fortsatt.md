@@ -1,0 +1,1 @@
+Fortsätt session 410 där den slutade: läs output/spec/410c_sneddragning_nock_takfot.md och output/korningar/410/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

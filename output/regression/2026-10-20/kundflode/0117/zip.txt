@@ -1,0 +1,11 @@
+Archive:  /Users/max/StartKlart/output/regression_e2e/2026-10-20/kundflode/0117/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    51728  10-20-2026 09:53   kundguide.pdf
+    13694  10-20-2026 09:53   1_Planritning.pdf
+    15559  10-20-2026 09:53   2_Fasadritning.pdf
+   537334  10-20-2026 09:53   3_Prestandadeklaration_eldstad.pdf
+  1346358  10-20-2026 09:53   4_Situationsplan.pdf
+     2789  10-20-2026 09:53   5_Kontrollplan.pdf
+---------                     -------
+  1967462                     6 files

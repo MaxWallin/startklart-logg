@@ -1,0 +1,1 @@
+Fortsätt session 512b där den slutade: läs output/spec/512b_skorstenslista_ofiltrerad.md och output/korningar/512b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash. Avsluta aldrig turen medan något kör.

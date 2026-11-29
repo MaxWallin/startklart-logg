@@ -1,0 +1,1 @@
+Fortsätt session 358 där den slutade: läs output/spec/358_tester_steg1_karta.md och output/korningar/358/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

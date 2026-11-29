@@ -1,0 +1,21 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0582",
+  "metod": "okand",
+  "namn": "Söderköping",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "soderkoping",
+  "webb": "https://www.soderkoping.se/",
+  "webb_titel": "Startsida - S&#246;derk&#246;pings kommun"
+}

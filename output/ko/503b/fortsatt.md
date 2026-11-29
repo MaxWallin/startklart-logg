@@ -1,0 +1,1 @@
+Fortsätt session 503b där den slutade: läs output/spec/503b_deploy_499_501f.md och output/korningar/503b/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om ZC redan gjort det — kontrollera k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,3 @@
+vp375 nockhojd: 4,9 m, forhandsvisning: ok, sekunder: 2.3
+vp390 nockhojd: 4,9 m, forhandsvisning: ok, sekunder: 2.2
+vp375_2s nockhojd: - m, forhandsvisning: saknas, sekunder: 2.0

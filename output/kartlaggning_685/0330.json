@@ -1,0 +1,24 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Kontrollansvarig och kontrollplan",
+      "rubrik": "Kontrollansvarig och kontrollplan",
+      "url": "https://www.knivsta.se/bygga-bo-och-miljo/bygglov/kontrollansvarig-och-kontrollplan"
+    }
+  ],
+  "eldstad_url": "https://www.knivsta.se/bygga-bo-och-miljo/halsoskydd/eldning-i-vedpannor-braskaminer-och-oppna-spisar",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0330",
+  "metod": "startsida",
+  "namn": "Knivsta",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "knivsta",
+  "webb": "https://www.knivsta.se/",
+  "webb_titel": "Knivsta"
+}

@@ -1,0 +1,1 @@
+Fortsatt session 645 dar den slutade: las output/spec/645_not1_bara_ny_skorsten.md och output/korningar/645/. Borja med git status och git log -3. Sviten kors inte om om den redan korts (las k.log). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

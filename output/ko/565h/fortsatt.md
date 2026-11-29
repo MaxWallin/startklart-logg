@@ -1,0 +1,1 @@
+Fortsatt session 565h dar den slutade: las output/spec/565h_deploy_a_matt.md och output/korningar/565h/ (claude.jsonl, k.log, svitloggen). Ar deployen (AMQ git pull + docker compose up) redan kord enligt k.log: kor den INTE igen, fortsatt med AMR. Kor inte om det som redan ar klart. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

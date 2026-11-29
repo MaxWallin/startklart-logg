@@ -1,0 +1,66 @@
+login ok
+
+=== (a) preview ===
+preview avstand_cc_nock_m = 3.66
+preview PNG: w=2480 h=3506
+(a1) OK: preview PNG hojd > bredd
+
+=== varmup generate ===
+varmup: status=200 tid=4.46s
+
+=== generate (a) + /health-polling (c) ===
+generate: status=200 tid=4.09s
+9 /health-svar; min=0.135s max=0.407s
+(c) OK: alla /health < 1,5 s
+
+=== hamta zip + extrahera PDF ===
+zip-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf', 'kundguide.pdf']
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+sida 1: 420.00 x 297.00 mm
+sida 2: 420.00 x 297.00 mm
+(a2) OK: 2 sidor, bada A3 liggande
+(a3) OK: FASADRITNING
+(a4) OK: F-01 pa sida 1, F-02 pa sida 2
+(a5) OK: Lahall 12:9 och Taby kommun i namnrutan
+PDF cc = 3.66; PREVIEW cc = 3.66
+diff = 0.0000 m
+(a6) OK: cc PDF == preview inom 0,01 m
+(a7) OK: Planskiss 1:200
+(a8) OK: Skorstenen under nock
+(a9) OK: "Not 1" utan kolon (ratt format enligt 524-spec)
+renderat 2 sidor pa 120 dpi
+
+=== (b) kontrollplan ===
+(b) OK
+
+=== (e) sida 2: FASAD MOT, ANMARKNINGAR, taklutning sokanden ===
+FASAD MOT bbox = (340.7618713378906, 76.82940673828125, 464.31353759765625, 90.15040588378906) txt='FASAD MOT SÖDER (B)'
+(e1) OK: FASAD MOT overlappar inga andra textrader
+namnruta rect y0=677.48 x0=651.97 x1=1162.20
+ANMARKNINGAR lagst='taklutning angivna av sökanden.' y_bottom=661.86, namnruta_top=677.48 -> 5.51 mm
+(e2) OK: lagsta ANMARKNINGAR-rad min 3 mm ovanfor namnrutan (5.51 mm)
+(e3) OK: taklutning angivna av sokanden pa sida 2
+
+=== (f) skorstenslista NVI ===
+skorsten/varumarken: {'varumarken': ['NVI', 'Premodul', 'Schiedel']}
+(f1) OK: NVI finns i varumarken
+skorsten/modeller NVI: {"modeller": [{"produkt_id": "5d2268ef-2d06-467a-b86d-269decc8b6a1", "visningsnamn": "NVI 3000", "ce_modell": "NVI 3000", "ar_alias": false, "varumarke": "NVI", "tillverkare": "Näldens Värmeindustri AB", "modell": "NVI 3000", "en_standard": "EN 1856-1:2009", "rokror_diameter_mm": 125, "temperaturklasser": ["T450"], "max_temp_c": 450, "benamning": "Flerväggig systemskorsten av metall, modell NVI3000", "dop_nummer": "DOPSE-T450-CPR-265403", "has_dop": true, "id": "5d2268ef-2d06-467a-b86d-269decc8b
+modeller: ['NVI 3000', 'NVI 3000 Combi']
+(f2) OK: NVI 3000 och NVI 3000 Combi, inga andra modeller
+(f3) OK: has_dop true for alla NVI-modeller
+(f4) OK: inga kandidat-modeller
+
+=== (g) generate med sk_produkt_id = NVI 3000 ===
+generate (g): status=200 tid=4.71s
+zip_g-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Prestandadeklaration_skorsten.pdf', '6_Kontrollplan.pdf', 'kundguide.pdf']
+DoP skorsten i zip sha256 = 106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6
+(g1) OK: *_Prestandadeklaration_skorsten.pdf i zip
+(g2) OK: kundguiden namner Prestandadeklaration_skorsten.pdf
+(g3) kommer verifiera sha256 mot registret via SELECT i efterskedet
+
+=== (h) HTML ?v=20261113b och eldstad.js ===
+alla ?v=-varden i HTML: ['20261113b']
+(h1) OK: alla script/link ?v=20261113b
+(h2) OK: eldstad.js innehaller alla 522-markorer
+
+=== (a)-(h) ALLT OK ===

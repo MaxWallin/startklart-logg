@@ -1,0 +1,1 @@
+Fortsatt session 633d dar den slutade: las output/spec/633d_test_cacheversion_591.md och output/korningar/633d/. Borja med git status och git log --oneline -3. Gor inte om en commit som redan finns. Hela sviten kors inte. Doda aldrig processer (server.sh stop tillatet). Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

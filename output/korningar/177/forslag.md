@@ -1,0 +1,3 @@
+Komplettera `scripts/e2e_prod.py` så `--vagghojd/--taklutning/--skorsten-over-nock` fyller standardvärden utan att försöka klicka Justera (idag faller skriptet om de anges men fasadsteget inte öppnade Justera — syns i 14:22:16 ovan).
+Lägg till `scripts/e2e_prod_<NNN>.py --mobil` eller flagga så mobil-bevisen hamnar direkt under `output/e2e_prod_<NNN>/mobil/` utan manuell `cp` från `output/e2e_172/`.
+Mät retry/pool-kwargs i produktion över natten — rate på `psycopg.pool - discarding closed connection` + raden `startklart.db - DB-fel pa forsta forsok, provar en gang till` i loggen bevisar att keepalives/max_lifetime slår in.

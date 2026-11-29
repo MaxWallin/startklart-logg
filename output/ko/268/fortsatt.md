@@ -1,0 +1,1 @@
+Fortsätt session 268 där den slutade: läs output/spec/268_gra_bakgrund_ihopslagning.md och output/korningar/268/ (claude.jsonl, k.log). Kontrollera git status och vilken gren du står på först. Ingen ny commit av samma ändring. Hela sviten med nohup + disown och sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

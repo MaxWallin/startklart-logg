@@ -1,0 +1,85 @@
+=== URVAL (tar bort flaggan endast_ytterdiameter) (76 rader) ===
+  7b68fbff-982b-4d5d-b3d9-0a09dd26e917 | 310 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  e2545991-0a14-4f83-a5e9-2154fc668e98 | 310 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  07cf57c1-db62-489f-84bf-3a02ec5ecbda | 320A | FORE: flaggor=['endast_ytterdiameter', 'flera_varden'] kalla=Contura 2026-11-04 | EFTER: flaggor=['flera_varden'] kalla=Contura 2026-11-04
+  22b8f52d-c7bd-4ed4-b25b-e5c67a1f9753 | 320T | FORE: flaggor=['endast_ytterdiameter', 'flera_varden'] kalla=Contura 2026-11-04 | EFTER: flaggor=['flera_varden'] kalla=Contura 2026-11-04
+  8d4479bb-e134-46e8-a2a9-16811770db26 | 34T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  9ad68027-f4e7-4ced-8d69-fef923505190 | 35 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  e453288e-92f6-494b-94fe-ea82a5c64c36 | 35L | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  fae9d89c-40d5-484e-99de-f9bd2464c5d1 | 35T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  7f9af37f-8a93-4347-8609-9e472862e1b2 | 35TL | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  75ef4253-0874-4578-ad0e-cf89aed74f27 | 410T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  fa9fadf7-6a8b-46e1-8ca2-970079012899 | 420T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  f05b2551-2b55-48ef-9955-07aae070d9e2 | 510 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  7aa81fd9-fda8-45f1-9fea-0c77d4a39121 | 520 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  ba86d287-978b-4fcb-a950-e75d80d0a236 | 520T Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  897c1b80-170e-4983-bedf-b5f0f22d94c4 | 520T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  b3109339-fcee-4a3c-83a4-8664b802989f | 550 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  b96a6eb7-ab00-43de-8470-f5dc7a5b2f7e | 556 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  411af118-1efa-44a8-9b70-b4aaf26efdb0 | 556 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  906b952b-ecc2-4f32-87e1-9105f9b7d6fb | 556T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  42fb9505-670e-4bed-b4a9-5a7f22c07750 | 560K Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  69c59216-5808-4dad-b549-b1e59783d981 | 560T Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  42fd4339-53c2-4c95-83da-8eabfac9a9f0 | 585 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  ad1f1193-ef18-42a9-adaf-adc6a19ce118 | 586 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  63cc7159-51a6-4542-afcd-222b07975d82 | 590 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  77aa7e27-aa24-4f99-a6fa-c40af71aaf19 | 590T Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  4ed7bdc9-35a4-43d4-b22d-2ebff8a5172b | 596 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  65bd47cc-b1c0-46c2-adb3-180b91f8ed79 | 596T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  40fbbbfb-b63f-44f5-b295-9c2b770df8d7 | 610 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  bea1b3d8-cd0c-4e81-b6a7-021b24e32fa7 | 610AG Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  6a9f67e5-c836-4fd6-8cc9-040a63561be4 | 620 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  52462554-1914-4bb5-875b-e00c061a43c2 | 620T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  19e04623-7dfb-4483-ab64-72ce67b8968c | 630 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  b14d93cf-24a5-4e23-a702-0d3b0c6f7f81 | 630T Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  77d8c6f2-4823-4d07-a1a1-dcd589494a6f | 635 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  ff08cdc7-430e-4f2f-874e-7b455d8ac06e | 650 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  3ec7ca7f-86f6-4d6e-b058-aa34d85c7595 | 655 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  441e18bf-f3a8-4491-93f0-6a4ef2e56196 | 655A Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  8c4195da-0c9e-471b-b860-741e031a6b08 | 660K Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  18c49b14-6adb-4549-823d-9af90fe20f2a | 685 Classic | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  e1cbf690-0923-4a5b-9915-29466357e815 | 690AG Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  c908c734-8905-4849-9b25-8f9267f67827 | 690T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  fea47271-fcef-4248-8aaf-c58ff2bf1528 | 710 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  c4d616c0-d79a-44dd-bbfe-574d0808134f | 720T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  165c6f3b-c434-4386-80ca-b5aee49921c9 | 750 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  82b8fcff-5753-4126-881f-e110a78144da | 750A | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  02e4a881-1de7-4b97-80ae-085f3524aa24 | 780 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  60254f0c-54c3-470f-9523-97239d14bb06 | 790K | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  359c771a-8a9f-4c47-9d6c-f2ddb5180859 | 790T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  8748f519-60b0-4155-9999-81a5ffa16eff | 810 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  ee199ed5-7224-4f17-bf1b-c4c98052f4c1 | 810W Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  51eff279-aa79-4455-9802-f2de17d4edb0 | 820T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  9b1db65f-61e6-4ace-bbe2-c0f8bf1648ad | 820T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  9978ce9e-4196-4201-b01d-cec5e4dee594 | 850 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  2d3d47f6-159d-49fb-9984-6b6a15cfd00e | 850W | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  f0ba5179-2b15-4597-bace-135962f65ad0 | 856 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  da3a1c7c-9900-4e07-a1a4-1750c05def3b | 856T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  08538051-53d5-4f37-8b07-efe3d912c375 | 856W Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  a22aa386-767a-4658-97bd-b685cd2d23b3 | 860T | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  88413d81-1a61-4de8-989e-1f1dbf082da1 | 870 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  7b38fa9b-54b5-40d2-b35f-e48299070064 | 870 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  d524ac4b-7278-4f45-b782-24bc5e81d365 | 880 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  650cc1e0-3376-472d-99fa-9df48f12bf06 | 886 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  8c38ebb2-e8a0-4bf6-b5a1-5dec234602ef | 890 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  588ef588-6f15-447a-9a70-7522d3e05bcb | 890T Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  34c473ff-5df2-4882-a58d-a5bdeda8254f | 896 Style | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  870d5cb4-5e35-44c9-a6b5-c961524810d6 | i30 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  910fa59b-8645-4196-9dfe-434a32ad6765 | i31 | FORE: flaggor=['endast_ytterdiameter', 'flera_varden'] kalla=Contura 2026-11-04 | EFTER: flaggor=['flera_varden'] kalla=Contura 2026-11-04
+  5aaac438-9ace-4a69-80eb-710581db7496 | i40 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  21a01b92-6196-4566-89c9-08ebfd87616b | i41 | FORE: flaggor=['endast_ytterdiameter', 'flera_varden'] kalla=Contura 2026-11-04 | EFTER: flaggor=['flera_varden'] kalla=Contura 2026-11-04
+  9535ce6d-0627-4a45-baa9-1ab03845eb18 | i50 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  d457d924-7e29-4ecc-b6bc-389702f03203 | i60 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  fe5808e0-7547-40ec-891b-746c40d87df4 | i61 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  a555cab9-ec39-43df-855a-c00ff9cd96be | i7 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  7ed895a7-165e-4c39-8769-f062a63e4db7 | i8 | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  0dffa5d5-8210-4a9b-ab9a-d611d1222a99 | i8G | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+  bb3bb562-3abe-4c47-a17b-ec48ee3e8338 | i8G | FORE: flaggor=['endast_ytterdiameter'] kalla=Contura 2026-11-04 | EFTER: flaggor=[] kalla=Contura 2026-11-04
+SUMMA = 76
+dry-run klar. inga db-andringar. (anvand --apply --bekrafta 76)
+Exception ignored while calling deallocator <function ConnectionPool.__del__ at 0x106e7f7f0>:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.14/site-packages/psycopg_pool/pool.py", line 126, in __del__
+  File "/usr/local/lib/python3.14/site-packages/psycopg_pool/_acompat.py", line 152, in gather
+  File "/usr/local/Cellar/python@3.14/3.14.4/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 1133, in join
+PythonFinalizationError: cannot join thread at interpreter shutdown

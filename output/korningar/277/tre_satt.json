@@ -1,0 +1,278 @@
+{
+  "a_dator": {
+    "satt": "a",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "anrop": [
+      {
+        "url": "http://localhost:8000/api/generate/situationsplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_xmn5wc2n/situationsplan.pdf\",\"handlingspaket\":\"rivning_menja_6_xmn5wc2n/handlingspaket.pdf\",\"warnings\":[\"Fasadfoto saknas — bifoga foto eller ritning av byggnaden som ska rivas\"]}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/kontrollplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_xmn5wc2n/kontrollplan_rivning.pdf\",\"session_id\":\"xmn5wc2n\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivningsplan",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_xmn5wc2n/rivningsplan.pdf\",\"session_id\":\"xmn5wc2n\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivning_zip",
+        "status": 200,
+        "body_head": "{\"zip\":\"rivning_menja_6_xmn5wc2n/rivning_menja_6.zip\",\"zip_bytes\":58409,\"zip_count\":4,\"files\":[\"Guide_rivning.pdf\",\"1_Situationsplan.pdf\",\"2_Kontrollplan_rivning.pdf\",\"3_Rivningsplan.pdf\"]}"
+      }
+    ],
+    "zip": {
+      "path": "/Users/max/StartKlart/output/korningar/277/zip_a_1280.zip",
+      "members": [
+        "Guide_rivning.pdf",
+        "1_Situationsplan.pdf",
+        "2_Kontrollplan_rivning.pdf",
+        "3_Rivningsplan.pdf"
+      ],
+      "bytes": 58409
+    },
+    "selectedBldg_fore_gen": {
+      "lat": 59.41116302653032,
+      "lon": 18.048015841276623,
+      "andamal": "Bostad;Småhus friliggande",
+      "idx": 0
+    },
+    "rv_plan_checked": true
+  },
+  "a_iphone": {
+    "satt": "a",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "anrop": [
+      {
+        "url": "http://localhost:8000/api/generate/situationsplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_61gqrm9f/situationsplan.pdf\",\"handlingspaket\":\"rivning_menja_6_61gqrm9f/handlingspaket.pdf\",\"warnings\":[\"Fasadfoto saknas — bifoga foto eller ritning av byggnaden som ska rivas\"]}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivningsplan",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_61gqrm9f/rivningsplan.pdf\",\"session_id\":\"61gqrm9f\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/kontrollplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_61gqrm9f/kontrollplan_rivning.pdf\",\"session_id\":\"61gqrm9f\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivning_zip",
+        "status": 200,
+        "body_head": "{\"zip\":\"rivning_menja_6_61gqrm9f/rivning_menja_6.zip\",\"zip_bytes\":58409,\"zip_count\":4,\"files\":[\"Guide_rivning.pdf\",\"1_Situationsplan.pdf\",\"2_Kontrollplan_rivning.pdf\",\"3_Rivningsplan.pdf\"]}"
+      }
+    ],
+    "zip": {
+      "path": "/Users/max/StartKlart/output/korningar/277/zip_a_390.zip",
+      "members": [
+        "Guide_rivning.pdf",
+        "1_Situationsplan.pdf",
+        "2_Kontrollplan_rivning.pdf",
+        "3_Rivningsplan.pdf"
+      ],
+      "bytes": 58409
+    },
+    "selectedBldg_fore_gen": {
+      "lat": 59.41116302653032,
+      "lon": 18.048015841276623,
+      "andamal": "Bostad;Småhus friliggande",
+      "idx": 0
+    },
+    "rv_plan_checked": true
+  },
+  "b_dator": {
+    "satt": "b",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "anrop": [
+      {
+        "url": "http://localhost:8000/api/generate/situationsplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_b70jbmu7/situationsplan.pdf\",\"handlingspaket\":\"rivning_menja_6_b70jbmu7/handlingspaket.pdf\",\"warnings\":[\"Fasadfoto saknas — bifoga foto eller ritning av byggnaden som ska rivas\"]}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/kontrollplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_b70jbmu7/kontrollplan_rivning.pdf\",\"session_id\":\"b70jbmu7\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivningsplan",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_b70jbmu7/rivningsplan.pdf\",\"session_id\":\"b70jbmu7\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivning_zip",
+        "status": 200,
+        "body_head": "{\"zip\":\"rivning_menja_6_b70jbmu7/rivning_menja_6.zip\",\"zip_bytes\":58410,\"zip_count\":4,\"files\":[\"Guide_rivning.pdf\",\"1_Situationsplan.pdf\",\"2_Kontrollplan_rivning.pdf\",\"3_Rivningsplan.pdf\"]}"
+      }
+    ],
+    "zip": {
+      "path": "/Users/max/StartKlart/output/korningar/277/zip_b_1280.zip",
+      "members": [
+        "Guide_rivning.pdf",
+        "1_Situationsplan.pdf",
+        "2_Kontrollplan_rivning.pdf",
+        "3_Rivningsplan.pdf"
+      ],
+      "bytes": 58410
+    },
+    "selectedBldg_fore_gen": {
+      "lat": 59.41116302653032,
+      "lon": 18.048015841276623,
+      "andamal": "Bostad;Småhus friliggande",
+      "idx": 0
+    },
+    "rv_plan_checked": true
+  },
+  "b_iphone": {
+    "satt": "b",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "anrop": [
+      {
+        "url": "http://localhost:8000/api/generate/situationsplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_765ux93i/situationsplan.pdf\",\"handlingspaket\":\"rivning_menja_6_765ux93i/handlingspaket.pdf\",\"warnings\":[\"Fasadfoto saknas — bifoga foto eller ritning av byggnaden som ska rivas\"]}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/kontrollplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_765ux93i/kontrollplan_rivning.pdf\",\"session_id\":\"765ux93i\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivningsplan",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_765ux93i/rivningsplan.pdf\",\"session_id\":\"765ux93i\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivning_zip",
+        "status": 200,
+        "body_head": "{\"zip\":\"rivning_menja_6_765ux93i/rivning_menja_6.zip\",\"zip_bytes\":58411,\"zip_count\":4,\"files\":[\"Guide_rivning.pdf\",\"1_Situationsplan.pdf\",\"2_Kontrollplan_rivning.pdf\",\"3_Rivningsplan.pdf\"]}"
+      }
+    ],
+    "zip": {
+      "path": "/Users/max/StartKlart/output/korningar/277/zip_b_390.zip",
+      "members": [
+        "Guide_rivning.pdf",
+        "1_Situationsplan.pdf",
+        "2_Kontrollplan_rivning.pdf",
+        "3_Rivningsplan.pdf"
+      ],
+      "bytes": 58411
+    },
+    "selectedBldg_fore_gen": {
+      "lat": 59.41116302653032,
+      "lon": 18.048015841276623,
+      "andamal": "Bostad;Småhus friliggande",
+      "idx": 0
+    },
+    "rv_plan_checked": true
+  },
+  "c_dator": {
+    "satt": "c",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "anrop": [
+      {
+        "url": "http://localhost:8000/api/generate/situationsplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_ijqnvhea/situationsplan.pdf\",\"handlingspaket\":\"rivning_menja_6_ijqnvhea/handlingspaket.pdf\",\"warnings\":[\"Fasadfoto saknas — bifoga foto eller ritning av byggnaden som ska rivas\"]}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/kontrollplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_ijqnvhea/kontrollplan_rivning.pdf\",\"session_id\":\"ijqnvhea\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivningsplan",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_ijqnvhea/rivningsplan.pdf\",\"session_id\":\"ijqnvhea\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivning_zip",
+        "status": 200,
+        "body_head": "{\"zip\":\"rivning_menja_6_ijqnvhea/rivning_menja_6.zip\",\"zip_bytes\":58411,\"zip_count\":4,\"files\":[\"Guide_rivning.pdf\",\"1_Situationsplan.pdf\",\"2_Kontrollplan_rivning.pdf\",\"3_Rivningsplan.pdf\"]}"
+      }
+    ],
+    "zip": {
+      "path": "/Users/max/StartKlart/output/korningar/277/zip_c_1280.zip",
+      "members": [
+        "Guide_rivning.pdf",
+        "1_Situationsplan.pdf",
+        "2_Kontrollplan_rivning.pdf",
+        "3_Rivningsplan.pdf"
+      ],
+      "bytes": 58411
+    },
+    "selectedBldg_fore_gen": {
+      "lat": 59.41116302653032,
+      "lon": 18.048015841276623,
+      "andamal": "Bostad;Småhus friliggande",
+      "idx": 0
+    },
+    "rv_plan_checked": true
+  },
+  "c_iphone": {
+    "satt": "c",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "anrop": [
+      {
+        "url": "http://localhost:8000/api/generate/situationsplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_zl5xp8aw/situationsplan.pdf\",\"handlingspaket\":\"rivning_menja_6_zl5xp8aw/handlingspaket.pdf\",\"warnings\":[\"Fasadfoto saknas — bifoga foto eller ritning av byggnaden som ska rivas\"]}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/kontrollplan_rivning",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_zl5xp8aw/kontrollplan_rivning.pdf\",\"session_id\":\"zl5xp8aw\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivningsplan",
+        "status": 200,
+        "body_head": "{\"file\":\"rivning_menja_6_zl5xp8aw/rivningsplan.pdf\",\"session_id\":\"zl5xp8aw\"}"
+      },
+      {
+        "url": "http://localhost:8000/api/generate/rivning_zip",
+        "status": 200,
+        "body_head": "{\"zip\":\"rivning_menja_6_zl5xp8aw/rivning_menja_6.zip\",\"zip_bytes\":58410,\"zip_count\":4,\"files\":[\"Guide_rivning.pdf\",\"1_Situationsplan.pdf\",\"2_Kontrollplan_rivning.pdf\",\"3_Rivningsplan.pdf\"]}"
+      }
+    ],
+    "zip": {
+      "path": "/Users/max/StartKlart/output/korningar/277/zip_c_390.zip",
+      "members": [
+        "Guide_rivning.pdf",
+        "1_Situationsplan.pdf",
+        "2_Kontrollplan_rivning.pdf",
+        "3_Rivningsplan.pdf"
+      ],
+      "bytes": 58410
+    },
+    "selectedBldg_fore_gen": {
+      "lat": 59.41116302653032,
+      "lon": 18.048015841276623,
+      "andamal": "Bostad;Småhus friliggande",
+      "idx": 0
+    },
+    "rv_plan_checked": true
+  }
+}

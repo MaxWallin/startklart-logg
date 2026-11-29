@@ -1,0 +1,1 @@
+Fortsätt session 345 där den slutade: läs output/spec/345_byt_uven_mot_menja.md och output/korningar/345/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

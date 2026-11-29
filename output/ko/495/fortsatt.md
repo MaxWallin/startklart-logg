@@ -1,0 +1,1 @@
+Fortsätt session 495 där den slutade: läs output/spec/495_kartlagg_cc_avstand_ui_pdf.md och output/korningar/495/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

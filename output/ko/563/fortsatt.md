@@ -1,0 +1,1 @@
+Fortsatt session 563 dar den slutade: las output/spec/563_svit_mejltransport_forekomst.md och output/korningar/563/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (ska vara main). Kor inte om det som redan ar klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

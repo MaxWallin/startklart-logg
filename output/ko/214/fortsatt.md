@@ -1,0 +1,1 @@
+Fortsätt session 214 där du slutade. Läs om /Users/max/StartKlart/output/spec/214_rokror_jotul_f305_in.md och logs/k.log, kör inget som redan är klart (skrivningen under KF görs bara en gång; kontrollera med SELECT om den redan är gjord), och rapportera under KD, KE, KF, KG.

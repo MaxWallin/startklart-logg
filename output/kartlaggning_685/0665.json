@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.vaggeryd.se/bygga-bo-och-miljo/brandskydd-sotning/anvand-din-eldstad-pa-ett-tryggt-och-sakert-satt.html"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0665",
+  "metod": "okand",
+  "namn": "Vaggeryd",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "vaggeryd",
+  "webb": "https://www.vaggeryd.se/",
+  "webb_titel": "Vaggeryds kommun - Välkommen till Vaggeryds kommuns officiella webbplats! Här hittar du allt du behöver som invånare i Vaggeryds kommun – självservice, e‑tjänster, felanmälan, skola, omsorg och aktuel"
+}

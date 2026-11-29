@@ -1,0 +1,1 @@
+Fortsätt session 344 där den slutade: läs output/spec/344_kontroll_prod_lasande.md och output/korningar/344/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

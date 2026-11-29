@@ -1,0 +1,6 @@
+atgard=installation
+byggnadstyp_etjanst=enbostadshus
+antal_vaningar=2
+eldstad_vaning=bottenvaning
+rum=Vardagsrum
+rokror_diameter_mm=150

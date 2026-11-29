@@ -1,0 +1,11 @@
+Archive:  output/korningar/277/e2e_0162/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    51075  10-25-2026 14:18   kundguide.pdf
+    13660  10-25-2026 14:18   1_Planritning.pdf
+    15512  10-25-2026 14:18   2_Fasadritning.pdf
+     2775  10-25-2026 14:18   3_Kontrollplan.pdf
+   537334  10-25-2026 14:18   4_Prestandadeklaration_eldstad.pdf
+    14981  10-25-2026 14:18   5_Situationsplan.pdf
+---------                     -------
+   635337                     6 files

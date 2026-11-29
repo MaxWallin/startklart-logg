@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2182",
+  "metod": "okand",
+  "namn": "Söderhamn",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "soderhamn",
+  "webb": "https://www.soderhamn.se/",
+  "webb_titel": "Söderhamns kommun - Söderhamns kommun"
+}

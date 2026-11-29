@@ -1,0 +1,1 @@
+Fortsätt session 529 där den slutade: läs output/spec/529_skorsten_bredd.md och output/korningar/529/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

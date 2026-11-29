@@ -1,0 +1,22 @@
+{
+  "al": {
+    "fastighet_search": 401,
+    "ortofoto": 401
+  },
+  "am": {
+    "nycklar_0160": [
+      "fasad_rokkanal_typer",
+      "fasad_text",
+      "fasadritning_niva_per_rokkanal"
+    ],
+    "status_grund": 404
+  },
+  "ao": {
+    "traff_langd": 14,
+    "keywords_langd": 14,
+    "subject_langd": 14
+  },
+  "ap": {
+    "gen_429_count": 0
+  }
+}

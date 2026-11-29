@@ -1,0 +1,3 @@
+På modeller med **både** `rokror_diameter_mm` och `stos_ytterdiameter_mm` visas i produktion samtidigt både förifyllningsraden och stos-ledtexten (sett på Contura 510 Style). Session 211 flaggade detta som förslag; dölj ledtexten när förifyllning sker.
+Lägg till `--modell`-flagga i `scripts/e2e_prod.py` så att deploy-rapporterna kan göra extra-kontroller (510 Style/i20/Allmoge 520) utan engångsskript. Session 213 krävde `scripts/kontroll_rokror_213.py`.
+48 Contura-rader har kvar `endast_ytterdiameter`-flaggan trots att session 210 skrev in `rokror_diameter_mm=150`. Datalägesfix via engångsscript som rensar flaggan, `--apply --bekrafta 48` efter torrkörning.

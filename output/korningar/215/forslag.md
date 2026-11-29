@@ -1,0 +1,3 @@
+Nasta rokror-session kan koras med `--apply --bekrafta 32` for de 32 FORSLAG-raderna i `rokror_215.csv` (30 rader 150 mm + 2 rader F 602 ECO 125 mm; samma monster som session 210; kraver Max `Godkanns`).
+Komplettera manifestet med anvisningar for resterande 40 rader via Playwright-sok pa nobb.no — flera serier (F 100 ECO, F 105, F 164-F 167, F 170 Zensoric, F 200 V2, F 405, F 500 ECO, F 520, F 620, I 320 FRL) har egna NOBB-GUID:er men hittas inte via sokmotortraff; Playwright-sidbesok med verify-cookie behovs.
+Fore nasta rokror-session: bygg en liten pre-flight i `scripts/baslinje.py` som automatiskt kor `pytest tests/test_docs_storlek.py -q` och varnar nar STATUS.md narmar sig 20000-byte-gransen — stoppar session dar man annars inte markert att man passerat.

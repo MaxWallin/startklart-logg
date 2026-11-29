@@ -1,0 +1,29 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning i skala 1:100. Syftet med planritningen är att visa kaminen/eldstadens placering. Gör en markering där den är tänkt att placeras.",
+      "rubrik": "Planritning i skala 1:100. Syftet med planritningen är att visa kaminen/eldstade",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning i skala 1:100. Fasadritningen har till syfte att visa skorstenens placering om ny skorsten/rökkanal behövs. Rita in den nya skorstenen på ritningen.",
+      "rubrik": "Fasadritning i skala 1:100. Fasadritningen har till syfte att visa skorstenens p",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.odeshog.se/byggaboochmiljo/bygganyttandraellerriva/bygglovochbygganmalan/bygglovsguide/kaminerocheldstader.4.8e86c1219873540d98b591.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0509",
+  "metod": "startsida",
+  "namn": "Ödeshög",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "odeshog",
+  "webb": "https://www.odeshog.se/",
+  "webb_titel": "Startsida - Ödeshögs kommun"
+}

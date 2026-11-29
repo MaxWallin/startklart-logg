@@ -1,0 +1,1 @@
+Fortsätt session 539 där den slutade: läs output/spec/539_tester_efter_536.md och output/korningar/539/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

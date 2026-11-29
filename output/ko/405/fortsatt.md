@@ -1,0 +1,1 @@
+Fortsätt session 405 där den slutade: läs output/spec/405_kartlagg_regler_kontrollplan_skorsten.md och output/korningar/405/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

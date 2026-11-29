@@ -1,0 +1,3 @@
+Nar Max bestammer sig for C1: lagg `data/regler/tilluft_grannhus.json` med `kalla.{dokument,citat,utgivare}` (t.ex. BBR 6:741 nar den gar att hamta), `kontrollerad_av=Max`, `status=facit`. Tills kallan finns kan den ligga som `status=utkast` + post i `_sparrar/undantag.json`.
+For B1 (byggnadstyp): valj byggnaden med `huvudbyggnad='Ja'` (eller storst area om flera) som skar fastigheten. Mappa `andamal1`-vardena till kundflodets befintliga vardelista (`Bostad;Smahus friliggande` -> enbostadshus, `Komplementbyggnad` -> komplement, ovrig -> annan).
+BBR + BFS 2024:7/8 blockerade av Blazor SPA. Forslag: manuell nedladdning av PDF-versionerna fran Boverket och laggning i `docs/regler/kallor/` med metadata-raden kompletterad.

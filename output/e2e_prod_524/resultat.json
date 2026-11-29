@@ -1,0 +1,36 @@
+{
+  "preview_cc": 3.66,
+  "pdf_cc": 3.66,
+  "diff_m": 0.0,
+  "preview_png_w": 2480,
+  "preview_png_h": 3506,
+  "generate_tid_s": 4.093391885999154,
+  "health_svar_antal": 9,
+  "health_min_s": 0.13537645300129952,
+  "health_max_s": 0.40747516699957487,
+  "zip_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "zip_g_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Prestandadeklaration_skorsten.pdf",
+    "6_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "planskiss_skala": 200,
+  "nvi_modeller": [
+    "NVI 3000",
+    "NVI 3000 Combi"
+  ],
+  "dop_skorsten_sha256_zip": "106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6",
+  "cache_version": "20261113b",
+  "anm_marg_mm": 5.510128784179687
+}

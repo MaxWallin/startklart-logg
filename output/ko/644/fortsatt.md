@@ -1,0 +1,1 @@
+Fortsatt session 644 dar den slutade: las output/spec/644_deploy_642b_640.md och output/korningar/644/ (claude.jsonl, k.log). Kor aldrig om ett serverkommando som redan gjorts (las k.log); bygget och taggen gors aldrig tva ganger. Sviten kors inte om. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

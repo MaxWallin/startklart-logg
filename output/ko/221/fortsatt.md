@@ -1,0 +1,1 @@
+Fortsätt session 221 där du slutade. Läs om /Users/max/StartKlart/output/spec/221_rokror_jotul_24_in.md och logs/k.log, kör inget som redan är klart (skrivningen under KX görs bara en gång; kontrollera med SELECT om den redan är gjord), och rapportera under KV, KW, KX, KY.

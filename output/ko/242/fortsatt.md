@@ -1,0 +1,1 @@
+Fortsätt session 242 där den slutade: läs output/spec/242_deploy_241.md och output/korningar/242/ (claude.jsonl, k.log). Kör aldrig ett OI-kommando en andra gång; är deployen redan gjord, fortsätt med OJ. Efter 22:59 svensk tid startas ingen deploy. Vänta på sviten med sleep 500 + tail i förgrunden.

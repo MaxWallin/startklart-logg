@@ -1,0 +1,1 @@
+Fortsätt session 480 där den slutade: läs output/spec/480_innervagg_genom_yttervagg.md och output/korningar/480/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

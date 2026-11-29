@@ -1,0 +1,1 @@
+Fortsätt session 264 där den slutade: läs output/spec/264_ux_smafixar.md och output/korningar/264/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

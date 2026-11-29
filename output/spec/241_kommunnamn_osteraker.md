@@ -1,0 +1,18 @@
+# Session 241 — Rättning: kommunnamnet saknas för Österåker i rivningens handlingar (KOMMUNNAMN har 0163 i stället för 0117). Ingen deploy.
+
+Claudes granskning av deploy 240 (inom gränsen: rättning av fel): i produktion visar Materialinventering för 0117 MARGRETELUND 13:4 'Kommun: Ej angivet' och 'Fastighet: Margretelund 13:4' (utan kommunnamn). 240:s rapport: startklart/config.py:KOMMUNNAMN mappar '0163' → 'Österåker', men Österåkers kommunkod är 0117 (som i kommuner.js, data/byggr/0117.json och eldstadsflödet). Grundprincip (Max 2026-10-21): återanvänd — kommunnamnet ska komma från samma källa som eldstadsflödet använder; en källa, inte två. Ingen deploy, inga mejl, inga kommandon mot servern, mot Neon bara SELECT. Inget befintligt test ändras, tas bort eller skippas. Kommunernas krav (data/byggr/*.json) ändras inte.
+
+Läs om den här filen efter varje kontextsammanfattning. Rapportera under OE, OF, OG, exakt de och inga andra.
+
+## Regler
+Läs CLAUDE.md, STATUS.md och output/korningar/240/rapport.md först. All körning via bash scripts/k.sh. Servern bara med bash scripts/k.sh bash scripts/server.sh start|stop. Ren ASCII-Python/JS med unicode-escapes, enkla citattecken, inga kommentarer i try/except. Högst 60 rader per Write/Edit. VÄNTA PÅ SVITEN SÅ HÄR: starta 'bash scripts/k.sh bash -c "python3 -m pytest tests/ -q > /tmp/svit_241.log 2>&1"' med Bash-verktygets run_in_background, vänta sedan med upprepade förgrundskommandon 'bash scripts/k.sh python3 -c "import time; time.sleep(500)"' följt av tail på loggen tills slutraden finns. Använd aldrig ScheduleWakeup eller Monitor; avsluta ALDRIG turen medan något kör. Döda aldrig processer utanför Playwrights egen Chromium. Commit aldrig en annan sessions ändringar; smutsig arbetskatalog eller opushade commits som inte är sessionens egna: STOPP. Status OK bara när det prövats, exakt 'Status: OK'. Delvis gjort = AVVIKELSE. Commit och push utan fråga på main. Avsluta utan frågor.
+
+## OE — baslinje och kartläggning
+Kräv output/ko/240/KLAR. git switch main, git pull --ff-only, HEAD = origin/main (visa). Baslinje enligt CLAUDE.md. Visa alla ställen i koden som mappar kommunkod → kommunnamn (grep efter 'KOMMUNNAMN', 'Österåker' som unicode-escape och klartext, '0163', '0117') och vilken källa eldstadsflödet använder för kommunnamnet i sina handlingar. Visa om 0163 används någonstans annars (Österåker = 0117, Vallentuna = 0115, Täby = 0160, Danderyd = 0162, Norrtälje = 0188). Skriv BASLINJE.
+
+## OF — rättning
+Rivningens handlingar (Situationsplan, Kontrollplan, Rivningsplan, Materialinventering) och rivningsroutern hämtar kommunnamnet från samma källa som eldstadsflödet. Rätta 0163 → 0117 i KOMMUNNAMN om tabellen behålls, eller ta bort dubbletten och låt alla anropare använda eldstadens källa. Nytt test tests/test_kommunnamn_241.py: för var och en av de fem pilotkommunerna ger rivningens Materialinventering, Rivningsplan och Kontrollplan rätt kommunnamn (inte 'Ej angivet') och 'Fastighet: <Kommunnamn> <Trakt> <block>:<enhet>' som eldstaden; KOMMUNNAMN (om kvar) innehåller exakt de koder som kommuner.js har för pilotkommunerna. Generera Materialinventering lokalt för 0117 MARGRETELUND 13:4 och visa sida 1 som PNG i output/korningar/241/ (läs och beskriv).
+Nyckelord: Österåker.
+
+## OG — avslut
+Hela sviten enligt Regler; mål 0 fel. Commit med STATUS.md i SAMMA commit ('## ⏳ Session 241 ...' överst, 'Senast uppdaterad: 2026-10-21 (session 241)'); STATUS.md under 20000 byte; test_docs_storlek passerar. Push main. spegla_docs.py. Servern stoppad. granska.py --session 241 --bas <HEAD från OE> sist; rapporten även till output/korningar/241/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.

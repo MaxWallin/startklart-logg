@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Situationsplan* I vilken byggnad på fastigheten ska kaminen installeras? Ska skickas in även om det bara finns en byggnad. Markera på en karta vilken byggnad det gäller.",
+      "rubrik": "Situationsplan*",
+      "url": "https://www.ockelbo.se/bo-miljo--trafik/vgs/bygga-nytt-andra-eller-riva/ritningar-och-ansokan-i-byggarenden"
+    },
+    {
+      "citat": "Planritning* I vilket rum och var i rummet ska kaminen installeras?",
+      "rubrik": "Planritning*",
+      "url": "https://www.ockelbo.se/bo-miljo--trafik/vgs/bygga-nytt-andra-eller-riva/ritningar-och-ansokan-i-byggarenden"
+    },
+    {
+      "citat": "Fasadritning Behövs endast om om ny skorsten installeras i samband med installationen. Ska ny skorsten installeras så är det viktigt att den syns på ritningen och är måttsatt. Monteras den längs med f",
+      "rubrik": "Fasadritning",
+      "url": "https://www.ockelbo.se/bo-miljo--trafik/vgs/bygga-nytt-andra-eller-riva/ritningar-och-ansokan-i-byggarenden"
+    },
+    {
+      "citat": "Produktinformation/prestandadeklaration* Ska visa att kamin följer miljökraven och har en säkerhetsklassning likt CE märkning. Den informationen krävs även för rökkanalen om ny skorstensmodul installe",
+      "rubrik": "Produktinformation/prestandadeklaration* Ska visa att kamin följer miljökraven o",
+      "url": ""
+    },
+    {
+      "citat": "Ändra byggnadens utsida, fasad, tak eller fönster",
+      "rubrik": "Ändra byggnadens utsida, fasad, tak eller fönster",
+      "url": "https://www.ockelbo.se/bo-miljo--trafik/vgs/bygga-nytt-andra-eller-riva/behover-jag-bygglov/andra-byggnadens-utsida-fasad-tak-eller-fonster"
+    },
+    {
+      "citat": "Kontrollplan för byggprojekt",
+      "rubrik": "Kontrollplan för byggprojekt",
+      "url": "https://www.ockelbo.se/bo-miljo--trafik/vgs/bygga-nytt-andra-eller-riva/kontrollplan-for-byggprojekt"
+    },
+    {
+      "citat": "Parkeringstillstånd för rörelsehindrade AppRegistry.registerBootstrapData('12.356a004a19b2bf461eb9ed','12.356a004a19b2bf461eb9ed','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.356a004a19b",
+      "rubrik": "Parkeringstillstånd för rörelsehindrade",
+      "url": "https://www.ockelbo.se/bo-miljo--trafik/vgs/parkeringstillstand-for-rorelsehindrade"
+    }
+  ],
+  "eldstad_url": "https://www.ockelbo.se/bo-miljo--trafik/vgs/bygga-nytt-andra-eller-riva/behover-jag-bygglov/installera-eldstad-eller-kamin",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2101",
+  "metod": "startsida",
+  "namn": "Ockelbo",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ockelbo",
+  "webb": "https://www.ockelbo.se/",
+  "webb_titel": "Ockelbo kommun - Ockelbo kommun"
+}

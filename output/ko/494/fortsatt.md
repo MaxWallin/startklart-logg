@@ -1,0 +1,1 @@
+Fortsätt session 494 där den slutade: läs output/spec/494_klicktest_prod_omkorning.md och output/korningar/494/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; generera aldrig en andra gång. Avsluta aldrig turen medan något kör.

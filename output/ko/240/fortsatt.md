@@ -1,0 +1,1 @@
+Fortsätt session 240 där den slutade: läs output/spec/240_deploy_rivning_227_239.md och output/korningar/240/ (claude.jsonl, k.log). Kör aldrig ett NZ-kommando en andra gång; är deployen redan gjord, fortsätt med OA. Vänta på sviten med sleep 500 + tail i förgrunden.

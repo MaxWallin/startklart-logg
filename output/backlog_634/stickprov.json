@@ -1,0 +1,102 @@
+[
+  {
+    "id": 45,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 1,
+    "titel": "Jotul produktblad (documents.jotulgroup.com)",
+    "bevis": "main 73a722d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 70,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 3,
+    "titel": "Koen kor granska.py efter sessionen pa main och skriver over granskning/<NNN>...",
+    "bevis": "main 73a722d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 169,
+    "klass": "KLAR",
+    "byggsten": "Produktregister",
+    "prio": 3,
+    "titel": "Ordning: 488 (KOR) -> 489 DoP-skrivskript + dry-run (Premodul, Schiedel, NVI...",
+    "bevis": "prod 150a86c",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 212,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Sviten fas B: kör test_samtidighet_476 seriellt (gör test_skorsten_nock_475 i...",
+    "bevis": "main 47e5b2d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 17,
+    "klass": "KLAR",
+    "byggsten": "Affar/juridik",
+    "prio": 1,
+    "titel": "Steg 1 kopieringsskydd tekniskt (logik till servern, ingen klumpdata, pilotko...",
+    "bevis": "main ffc360d",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 155,
+    "klass": "KLAR",
+    "byggsten": "Ko/verktyg/tester",
+    "prio": 1,
+    "titel": "Hookarna i .claude/settings.json med absolut sökväg + hooken räknar roten själv",
+    "bevis": "main c51d8c9",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 119,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 1,
+    "titel": "Kundmejlet: BILAGOR-texten listar 3_Fasadritning_1.pdf + 4_Fasadritning_2.jso...",
+    "bevis": "main b6b1879; prod bd3da51",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 232,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Kontrollplanen (PDF) i modern design som kundguiden",
+    "bevis": "session 450",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 140,
+    "klass": "KLAR",
+    "byggsten": "Kundflode/mejl",
+    "prio": 1,
+    "titel": "Konstruktionshandling i kundflödet: ingen uppladdning efter eldstadsvalet; gu...",
+    "bevis": "prod a9bf157",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  },
+  {
+    "id": 134,
+    "klass": "KLAR",
+    "byggsten": "Ritmotor",
+    "prio": 3,
+    "titel": "Frågor om fasadritning till kommunerna",
+    "bevis": "KLAR-markering i raden",
+    "ersatt_av": "",
+    "vantar_max_vad": ""
+  }
+]

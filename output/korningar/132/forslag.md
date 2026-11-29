@@ -1,0 +1,3 @@
+Lagga `scripts/granska_kort.py --session <NNN>` som sista steg i promptens rutin innan rapport, sa att TESTANDRINGAR och FORSLAG blir synliga i rapporten. Nytta: snabbare lasning. Risk: lagerad lasning (behovs for forra sessionens kon-flode).
+Flytta `_bet_utan_kommun` fran `fasadritning.py`, `kundguide.py` och `situationsplan.py` till `startklart/utils/beteckning.py` for att eliminera tre snarlika kopior. Nytta: en kalla for sanning. Risk: brett berort — bor goras bara nar beredningen kraver det.
+Lagga Playwright-screenshot av `output/e2e_132/0160/fasadritning.png` i rapporten (visa att skorsten star i takytan) nasta session. Nytta: visuell bevisning utover meta. Risk: ingen, screenshoten tas pa en lokal PNG.

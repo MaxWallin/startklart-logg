@@ -1,0 +1,3 @@
+`_hitta_placering` iterar `fasad_forhandsvisning` upp till 49 ganger per takform. Direkt anrop till `skorsten_lage` fran skriptet skulle spara nagra sekunder per bild. Nytta: snabbare bevisgenerering. Risk: liten.
+Zoom-utsnittet antar A4-landskap och default-margin (15 mm). Fungerar for LAHALL 12:9 men bryter om framtida fastigheter kraver A3. Ritmotorn kunde exponera `x1_mm`, `x2_mm`, `y_bot_mm`, `axes_h_mm` i meta sa att berakningen inte spekulerar. Nytta: robustare bevis. Risk: liten.
+`scripts/e2e_165.py:99` har kvar hardkodad ASCII `utanpaliggande` fallback-text, som felaktigt loggades i session 165:s kh_fall.txt (webbsidan visade \u00e5). Overvag att hamta banner-text direkt fran DOM. Nytta: fardre falska granskningsavvikelser. Risk: liten.

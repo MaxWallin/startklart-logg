@@ -1,0 +1,390 @@
+{
+  "_meta": {
+    "datum": "2026-10-02",
+    "session": "83",
+    "kalla": "minut.osteraker.se/OST-BYGG-PBL (Playwright MCP, live BankID-session)",
+    "status": "verifierad — eldstad privatperson, fastighetssökning autocomplete",
+    "platform": "Sokigo ByggR",
+    "login_url": "https://minut.osteraker.se/OST-BYGG-PBL",
+    "service_id": "OST-BYGG-PBL",
+    "idp": "idp2.osteraker.se (Nexus)",
+    "field_id_format": "OST-BYGG-PBL_{fieldDefId}_field"
+  },
+  "bilagelagen": {
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.osteraker.se/OST-BYGG-PBL",
+        "citat": "Planritning"
+      }
+    },
+    "fasadritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.osteraker.se/OST-BYGG-PBL",
+        "citat": "Fasadritning — visar skorstenens placering och utseende"
+      }
+    },
+    "fasad_sektion": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "internt",
+        "url": "https://minut.osteraker.se/OST-BYGG-PBL",
+        "citat": "Fasad- och sektionsritning — StartKlart genererar ej sektionsritning för eldstad"
+      }
+    },
+    "prestandadeklaration": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.osteraker.se/OST-BYGG-PBL",
+        "citat": "Prestandadeklaration för både eldstad och rökkanal"
+      }
+    },
+    "ovriga": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://minut.osteraker.se/OST-BYGG-PBL",
+        "citat": "Övriga filtyper (situationsplan, kontrollplan, konstruktionshandling)"
+      }
+    }
+  },
+  "steg": {
+    "0_frivilligtlov": {
+      "page_id": "frivilligtLov",
+      "steg_nr": "2 av 38",
+      "rubrik": "Typ ansökan/anmälan",
+      "obs": "Samma PageId som Danderyd 0162"
+    },
+    "1_fastighet": {
+      "page_id": "Fastighet",
+      "steg_nr": "3 av 38",
+      "rubrik": "Välj fastighet för ditt ärende",
+      "obs": "Autocomplete fastighetsbeteckning fungerar — TableResult populeras korrekt. Ingen plain-text-variant behövs (jmf Danderyd)."
+    },
+    "2_fastighetsinfo": {
+      "page_id": "propertyinfo",
+      "steg_nr": "4 av 38",
+      "rubrik": "Information om fastigheten"
+    },
+    "3_atgardval": {
+      "page_id": "choosetypeofaction",
+      "steg_nr": "7 av 38",
+      "rubrik": "Vad ska du göra?",
+      "eldstad_text": "Eldstad",
+      "typ": "radio",
+      "obs": "Radio-knappar (ej SELECT som Danderyd). Liknar Täby/Vallentuna."
+    },
+    "4_eldstad": {
+      "page_id": "eldstad_typeOfBuilding",
+      "steg_nr": "15 av 38",
+      "rubrik": "Eldstad"
+    },
+    "5_bilagor": {
+      "page_id": "attachments_page",
+      "steg_nr": "22 av 38",
+      "rubrik": "Bilagor"
+    },
+    "6_sokanderoll": {
+      "page_id": "privatorforetag",
+      "steg_nr": "26 av 38",
+      "rubrik": "Ansöker du som privatperson eller företag?"
+    },
+    "7_sokande": {
+      "page_id": "DinaUppgifter",
+      "steg_nr": "28 av 38",
+      "rubrik": "Uppgifter om sökande",
+      "obs": "copyDinaUppgifter (ombud) hoppades för privatperson-flödet — ej kartlagd"
+    }
+  },
+  "etjanst_falt": {
+    "atgard": {
+      "falt_id": "OST-BYGG-PBL_409_field",
+      "etikett": "Vad vill du göra?",
+      "alternativ": {
+        "installation": "Installation av eldstad eller rökkanal",
+        "vasentlig_andring": "Väsentlig ändring av eldstad eller rökkanal"
+      }
+    },
+    "fasad_paverkas": {
+      "falt_id": "OST-BYGG-PBL_425_field",
+      "etikett": "Påverkas fasad?"
+    },
+    "marke_modell": {
+      "falt_id": "OST-BYGG-PBL_482_field",
+      "etikett": "Märke och modell"
+    },
+    "vikt": {
+      "falt_id": "OST-BYGG-PBL_483_field",
+      "etikett": "Vikt"
+    },
+    "konstruktion": {
+      "falt_id": "OST-BYGG-PBL_484_field",
+      "etikett": "Konstruktion eldstaden placeras på"
+    },
+    "installator": {
+      "falt_id": "OST-BYGG-PBL_485_field",
+      "etikett": "Vem/vilket företag som installerar"
+    },
+    "forbranningsluft": {
+      "falt_id": "OST-BYGG-PBL_486_field",
+      "etikett": "Hur förbränningsluft tillförs"
+    },
+    "tilluftsintag": {
+      "falt_id": "OST-BYGG-PBL_487_field",
+      "etikett": "Tilluftsintag på grannhus"
+    }
+  },
+  "eldstad": {
+    "atgard": {
+      "field_def_id": "OST-BYGG-PBL_409_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Installation av eldstad eller rökkanal"
+        },
+        {
+          "index": 1,
+          "text": "Väsentlig ändring av eldstad eller rökkanal"
+        }
+      ],
+      "startklart_val": 0
+    },
+    "fasad_paverkas": {
+      "field_def_id": "OST-BYGG-PBL_425_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        {
+          "index": 0,
+          "text": "Ja"
+        },
+        {
+          "index": 1,
+          "text": "Nej"
+        }
+      ],
+      "obs": "Ej rökkanal-typ-differentierat. Välj Ja vid utanpåliggande/invändig, Nej vid befintlig."
+    },
+    "fritext": {
+      "field_def_id": "OST-BYGG-PBL_410_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    },
+    "marke_modell": {
+      "field_def_id": "OST-BYGG-PBL_482_field",
+      "typ": "text",
+      "obligatorisk": false,
+      "hjalptext": "Exempelvis Camina, Contura, Handöl, Jötul och NVI 2000, Premodul, Schiedel Permeter."
+    },
+    "vikt": {
+      "field_def_id": "OST-BYGG-PBL_483_field",
+      "typ": "text",
+      "obligatorisk": false,
+      "hjalptext": "Vikten måste anges för att veta om det krävs förstärkning på underliggande konstruktion."
+    },
+    "konstruktion": {
+      "field_def_id": "OST-BYGG-PBL_484_field",
+      "typ": "text",
+      "obligatorisk": false,
+      "hjalptext": "Platta på mark, bjälklag, källarbjälklag eller liknande."
+    },
+    "installatör": {
+      "field_def_id": "OST-BYGG-PBL_485_field",
+      "typ": "text",
+      "obligatorisk": false,
+      "hjalptext": "Är det byggherren själv eller anlitas någon för att göra installationen?"
+    },
+    "forbranningsluft": {
+      "field_def_id": "OST-BYGG-PBL_486_field",
+      "typ": "textarea",
+      "obligatorisk": false,
+      "hjalptext": "Tilluftsventiler, via skorsten, via rör i grund eller liknande."
+    },
+    "tilluftsintag": {
+      "field_def_id": "OST-BYGG-PBL_487_field",
+      "typ": "textarea",
+      "obligatorisk": false,
+      "hjalptext": "Ange om det finns några närliggande grannar som har tilluftsintag i närheten av tänkt placering av rökrör."
+    },
+    "obs": "Byggnadstyp-fält (411/412) hittades EJ — kan saknas i Österåkers installation"
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "gif",
+      "jpeg",
+      "jpg",
+      "pdf",
+      "png",
+      "tif",
+      "tiff",
+      "doc",
+      "docx"
+    ],
+    "obs": "Alla fält valfria i e-tjänsten. Kommunen kräver: planritning, fasadritning, prestandadeklaration, kontrollplan. Situationsplan ej nämnt på kommunsidan.",
+    "falt": [
+      {
+        "field_def_id": "OST-BYGG-PBL_1157_field",
+        "label": "Planritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_1160_field",
+        "label": "Fasadritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_1161_field",
+        "label": "Fasad- och sektionsritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "fasad"
+        ],
+        "belagg_typ": "internt"
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_1180_field",
+        "label": "Prestandadeklaration",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten"
+        ]
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_1121_field",
+        "label": "Övriga filtyper",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "situationsplan",
+          "kontrollplan",
+          "konstruktionshandling"
+        ]
+      }
+    ],
+    "ovriga_upplysningar": {
+      "field_def_id": "OST-BYGG-PBL_1152_field",
+      "typ": "textarea",
+      "obligatorisk": false
+    }
+  },
+  "sokanderoll": {
+    "field_def_id": "OST-BYGG-PBL_118_field",
+    "typ": "radio",
+    "obligatorisk": true,
+    "alternativ": [
+      {
+        "index": 0,
+        "text": "Privatperson"
+      },
+      {
+        "index": 1,
+        "text": "Ombud för privatperson"
+      },
+      {
+        "index": 2,
+        "text": "Företag"
+      }
+    ],
+    "startklart_val": 1,
+    "fullmakt_obs": "Ingen separat fullmaktsuppladdning — ombud legitimeras via BankID-inloggning"
+  },
+  "sokande": {
+    "obs": "AVVIKELSE: fältnummer 1–9 istf 569–577 som i Vallentuna/Danderyd. Personnummer/Förnamn/Efternamn (1–3) är disabled och förifylls från BankID.",
+    "falt": [
+      {
+        "field_def_id": "OST-BYGG-PBL_1_field",
+        "label": "Personnummer",
+        "typ": "text",
+        "disabled": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_2_field",
+        "label": "Förnamn",
+        "typ": "text",
+        "disabled": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_3_field",
+        "label": "Efternamn",
+        "typ": "text",
+        "disabled": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_4_field",
+        "label": "Adress",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_5_field",
+        "label": "Postnummer",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_6_field",
+        "label": "Ort",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_7_field",
+        "label": "E-post",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_9_field",
+        "label": "Mobil",
+        "typ": "text",
+        "obligatorisk": true
+      },
+      {
+        "field_def_id": "OST-BYGG-PBL_1094_field",
+        "label": "Projektnr./Fakturamärkning/GLN-nummer/Peppol-ID",
+        "typ": "text",
+        "obligatorisk": false
+      }
+    ],
+    "fakturamottagare": {
+      "field_def_id": "OST-BYGG-PBL_54_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        "Samma person och adress som ovan",
+        "Annan fakturamottagare: privatperson",
+        "Annan fakturamottagare: företag"
+      ]
+    },
+    "medsokande": {
+      "field_def_id": "OST-BYGG-PBL_389_field",
+      "typ": "radio",
+      "obligatorisk": true,
+      "alternativ": [
+        "Ja, jag önskar registrera en medsökande",
+        "Nej"
+      ]
+    }
+  },
+  "ombud": {
+    "obs": "EJ KARTLAGD — copyDinaUppgifter hoppades i privatperson-flödet. Sannolikt OST-BYGG-PBL_556–589 (plattformsgemensamt). Kräver ny session med ombud-flöde.",
+    "pbl_id_anmarkning": "ombud-fält ej verifierade"
+  }
+}

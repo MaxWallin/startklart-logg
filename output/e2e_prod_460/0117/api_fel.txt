@@ -1,0 +1,2 @@
+401 GET https://startklart.ai/api/mejl/status
+400 POST https://startklart.ai/api/eldstad/fasad_forhandsvisning

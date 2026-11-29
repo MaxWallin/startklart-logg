@@ -1,0 +1,1 @@
+Fortsätt session 443 där den slutade: läs output/spec/443_rivning_bedomning_ui.md och output/korningar/443/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

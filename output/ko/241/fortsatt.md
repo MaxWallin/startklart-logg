@@ -1,0 +1,1 @@
+Fortsätt session 241 där den slutade: läs output/spec/241_kommunnamn_osteraker.md och output/korningar/241/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

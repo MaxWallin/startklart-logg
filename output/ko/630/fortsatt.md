@@ -1,0 +1,1 @@
+Fortsatt session 630 dar den slutade: las output/spec/630_kartlaggning_skydd_steg1.md och output/korningar/630/. Las-bara: inga andringar i kod. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

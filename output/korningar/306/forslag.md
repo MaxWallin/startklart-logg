@@ -1,0 +1,6 @@
+Lägg till `httpx`, `pdfplumber`, `pymupdf`, `playwright` i `requirements-dev.txt` så att framtida 3.12-provning kan köra sviten utan separat installation. Nytta: deploy-kontroller mot nya Python-versioner går snabbare och tydligare. Risk: liten — Docker-bilden byggs på `requirements.txt`, inte `requirements-dev.txt`.
+Deployspecen för 306 måste räkna med att bygget på servern tar längre tid (ny basbild + alla GDAL-paket cachas inte). Återställning till föregående HEAD (`3394de4`) bygger 3.9-bilden på nytt — ingen rollback-genväg finns utan tag/image-cache. Förslag: tagga nuvarande 3.9-image lokalt på servern innan bygget startar (`docker tag startklart_web:latest startklart_web:3.9-pre306`), så rollback blir en `docker tag`-operation istället för ett nytt bygge.
+`tests/test_k_sh_proj_data.py` antar att pytest-processen och `k.sh python3` använder samma Python. Testet går grönt i dagens standardmiljö (båda är systemets 3.14) men faller så fort någon kör sviten under annan Python. Förslag: komplettera testet med att läsa pyogrio-vägen från samma `python3` som `k.sh` använder (via subprocess), inte från pytest-processens egen import — rapporteras bara, rättas ej denna session.
+HEAD lokalt: `bd3e06328fc731f49ce093c5be402c9fe6740673`
+origin/main: `bd3e06328fc731f49ce093c5be402c9fe6740673`
+VPS: ej kontrollerad.

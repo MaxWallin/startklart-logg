@@ -1,0 +1,34 @@
+Hej Anna,
+
+Här kommer underlaget till din anmälan om eldstad tillsammans med en steg-för-steg-guide. Du lämnar in anmälan själv i Norrtälje kommuns e-tjänst med BankID. Det tar ungefär 10–15 minuter.
+
+Hör av dig om du undrar över något.
+Test Montör, Testfirma
+
+Öppna e-tjänsten: https://service.norrtalje.se/PBL
+
+SÅ HÄR GÖR DU
+1. Öppna e-tjänsten och logga in. Logga in med BankID.
+2. Typ av ansökan. Välj Lov- eller anmälningspliktig åtgärd. Klicka Nästa.
+3. Sök fastighet. Ange din fastighetsbeteckning (t.ex. MARUM 8:32) och klicka Nästa. Kryssa i fastighetens adress på nästa sida och klicka Nästa.
+4. Vad ska du göra?. Välj åtgärd i listan (t.ex. Eldstad). Klicka Nästa.
+5. Sökanderoll och dina uppgifter. Välj Privatperson. Klicka Nästa. Kontrollera e-post och telefon och klicka Nästa.
+6. Fyll i uppgifter. Värdena du ska fylla i står i kundguide.pdf.
+7. Ladda upp handlingar. Se listan nedan.
+8. Granska och skicka in. Kontrollera uppgifterna och klicka Skicka in. Du får en bekräftelse via e-post från kommunen.
+
+BILAGOR
+1_Situationsplan.pdf: laddas upp i fältet Situationsplan i skala 1:400, 1:500 eller 1:1000
+2_Planritning.pdf: laddas upp i fältet Planritning i skala 1:100
+Fasadritning i skala 1:100: saknas, kontakta din montör
+3_Prestandadeklaration_eldstad.pdf: laddas upp i fältet Övriga bilagor
+4_Kontrollplan.pdf: laddas upp i fältet Övriga bilagor
+kundguide.pdf: steg-för-steg-guiden, laddas inte upp
+
+FRÅGOR?
+Test Montör, Testfirma
+070-000 00 00
+info@startklart.ai
+
+Skickat av StartKlart på uppdrag av Testfirma.
+Så hanterar vi dina uppgifter: https://startklart.ai/integritet

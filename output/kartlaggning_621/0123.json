@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.jarfalla.se/download/18.1b8ffaa515082b823c958cef/1445436875679/Kontrollplan_installation_eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Tänk på att utsläpp från eldning kan leda till olägenhet för personer som bor i direkt närhet till hushåll där eldning sker. Det förekommer särskilt i tätbebyggda områden där utsläpp från skorstenar k",
+      "rubrik": "Tänk på att utsläpp från eldning kan leda till olägenhet för personer som bor i ",
+      "url": ""
+    },
+    {
+      "citat": "Läs mer på sidan om fasadändringar.",
+      "rubrik": "Läs mer på sidan om fasadändringar.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.jarfalla.se/byggaboochmiljo/byggaochbo/bygglov/behovslovelleranmalan/fasadandring.4.1966aa14175c8663c9323310.html"
+    },
+    {
+      "citat": "Planritning Du markerar var i byggnaden eldstaden ska installeras.",
+      "rubrik": "Planritning Du markerar var i byggnaden eldstaden ska installeras.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning På fasadritningen ska skorstenen vara inritad. Det är viktigt att skorstenens höjd är minst en meter över taktäckningsmaterialet.",
+      "rubrik": "Fasadritning På fasadritningen ska skorstenen vara inritad. Det är viktigt att s",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.jarfalla.se/byggaboochmiljo/byggaochbo/bygglov/behovslovelleranmalan/eldstadbraskaminochskorsten.4.1d987d9914feefd8851739b0.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0123",
+  "metod": "sitemap",
+  "namn": "Järfälla",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "jarfalla",
+  "webb": "https://www.jarfalla.se/",
+  "webb_titel": "Järfälla - Järfälla kommun"
+}

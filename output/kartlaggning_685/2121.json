@@ -1,0 +1,29 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://www.ovanaker.se/nyhetsarkiv/nyheter/vistarkeruppbygdegardarnamedelverkochkaminer.17049.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "När anläggningen är installerad ska ett godkänt sakkunnighetsintyg om brandskyddskontroll skickas in till kommunens plan- och byggenhet. Därefter ger miljö- och byggnämnden ett slutbesked som innebär ",
+      "rubrik": "När anläggningen är installerad ska ett godkänt sakkunnighetsintyg om brandskydd",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.ovanaker.se/boendeochmiljo/bygglovochbyggregler/anmalanavbyggnadsatgard/eldstadochrokkanal.16788.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2121",
+  "metod": "sitemap",
+  "namn": "Ovanåker",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "ovanaker",
+  "webb": "https://www.ovanaker.se/",
+  "webb_titel": "Ovanaker.se - Ovanåkers kommun"
+}

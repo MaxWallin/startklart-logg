@@ -1,0 +1,1 @@
+Fortsätt session 185 där du slutade. Läs om /Users/max/StartKlart/output/spec/185_heltal_utan_nocklinje_snurra.md och logs/k.log, kör inget som redan är klart, och rapportera under FM, FN, FO, FP, FQ.

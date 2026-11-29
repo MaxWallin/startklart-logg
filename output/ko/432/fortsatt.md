@@ -1,0 +1,1 @@
+Fortsätt session 432 där den slutade: läs output/spec/432b_lagrum_eldstad_rivning.md och output/korningar/432/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

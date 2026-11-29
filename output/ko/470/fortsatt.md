@@ -1,0 +1,1 @@
+Fortsätt session 470 där den slutade: läs output/spec/470_visa_hamtade_varden.md och output/korningar/470/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

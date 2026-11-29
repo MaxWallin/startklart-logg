@@ -1,0 +1,24 @@
+{
+  "koder": [
+    {
+      "id": "max",
+      "sha256": "24ec9a113f9e5c86d66d31feaec7d3ba4249c910a06cbaf2dcf957106261d704",
+      "aktiv": true
+    },
+    {
+      "id": "pilot_firma_1",
+      "sha256": "5eb3d199dcbb8aa830ad5cf9e273ece144c780b454324260cb8bb3755dd84439",
+      "aktiv": true
+    },
+    {
+      "id": "pilot_firma_2",
+      "sha256": "a2d2a06d7ca96ebef36d37879938af109dc758a0193e043bcc0b7091ed7d9008",
+      "aktiv": true
+    },
+    {
+      "id": "e2e",
+      "sha256": "de8590c4f1e397816737795dc0596e52e7de252ecb61b52aa178dccdc241949a",
+      "aktiv": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{'disabled': True, 'class': 'check-row check-row-soon', 'text': 'Ny utanpåliggande skorsten Skorstenen monteras på fasaden — kan kräva bygglov inom detaljplan Kommer snart'}

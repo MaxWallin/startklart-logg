@@ -1,0 +1,1 @@
+Fortsätt session 419 där den slutade: läs output/spec/419_kartlagg_befintlig_skorsten_nvi.md och output/korningar/419/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

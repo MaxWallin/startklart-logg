@@ -1,0 +1,10 @@
+Archive:  output/e2e_128/montor_0160/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    50147  10-12-2026 16:12   kundguide.pdf
+  1084437  10-12-2026 16:12   1_Situationsplan.pdf
+    20878  10-12-2026 16:12   2_Planritning.pdf
+   537334  10-12-2026 16:12   3_Prestandadeklaration_eldstad.pdf
+     2779  10-12-2026 16:12   4_Kontrollplan.pdf
+---------                     -------
+  1695575                     5 files

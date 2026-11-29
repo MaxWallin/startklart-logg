@@ -1,0 +1,94 @@
+{
+  "run_id": "eldstad_taby_lahall_12_9_5b5d83a5",
+  "files": [
+    "eldstad_taby_lahall_12_9_5b5d83a5/situationsplan.pdf",
+    "eldstad_taby_lahall_12_9_5b5d83a5/kontrollplan_eldstad.pdf",
+    "eldstad_taby_lahall_12_9_5b5d83a5/planritning_inomhus.pdf",
+    "eldstad_taby_lahall_12_9_5b5d83a5/fasadritning_1.pdf",
+    "eldstad_taby_lahall_12_9_5b5d83a5/prestandadeklaration_eldstad.pdf"
+  ],
+  "zip": "eldstad_taby_lahall_12_9_5b5d83a5/taby_lahall_12_9_eldstad.zip",
+  "zip_bytes": 601209,
+  "zip_count": 6,
+  "warnings": [
+    "Åtgärd (vad vill du göra) saknas — obligatoriskt i e-tjänsten",
+    "Byggnadstyp saknas — obligatoriskt i e-tjänsten"
+  ],
+  "saknade": [],
+  "etjanst": {
+    "falt": [
+      {
+        "etikett": "Märke och modell på eldstaden eller rökkanalen",
+        "varde": "Contura 510 Style",
+        "falt_id": "TAB-BYGG-PBL_482_field"
+      },
+      {
+        "etikett": "Vikt på eldstaden",
+        "varde": "150 kg",
+        "falt_id": "TAB-BYGG-PBL_483_field"
+      },
+      {
+        "etikett": "Vem eller vilket företag som utför installationen",
+        "varde": "AVX Test (Test)",
+        "falt_id": "TAB-BYGG-PBL_485_field"
+      },
+      {
+        "etikett": "Om det finns några tilluftsintag på grannhus som kan störas av röken",
+        "varde": "Nej – ingen bostadsbyggnad inom 10 m enligt Lantmäteriets byggnadsdata (beräknat avstånd 11,5 m)",
+        "falt_id": "TAB-BYGG-PBL_487_field"
+      },
+      {
+        "etikett": "Påverkas fasad av installationen eller ändringen?",
+        "varde": "Nej",
+        "falt_id": "TAB-BYGG-PBL_425_field"
+      }
+    ],
+    "bilagor": [
+      {
+        "alternativ": "separata",
+        "falt": [
+          {
+            "id": "splan",
+            "etikett": "Situationsplan",
+            "filer": [
+              "eldstad_taby_lahall_12_9_5b5d83a5/situationsplan.pdf"
+            ]
+          },
+          {
+            "id": "plan",
+            "etikett": "Planritning i skala 1:100",
+            "filer": [
+              "eldstad_taby_lahall_12_9_5b5d83a5/planritning_inomhus.pdf"
+            ]
+          },
+          {
+            "id": "fasad",
+            "etikett": "Fasadritning i skala 1:100",
+            "filer": [
+              "eldstad_taby_lahall_12_9_5b5d83a5/fasadritning_1.pdf"
+            ]
+          },
+          {
+            "id": "marksek",
+            "etikett": "Marksektionsritning",
+            "filer": []
+          },
+          {
+            "id": "ovriga",
+            "etikett": "Övriga bilagor",
+            "filer": [
+              "eldstad_taby_lahall_12_9_5b5d83a5/prestandadeklaration_eldstad.pdf",
+              "eldstad_taby_lahall_12_9_5b5d83a5/kontrollplan_eldstad.pdf"
+            ]
+          }
+        ]
+      }
+    ],
+    "varningar": [],
+    "notering": "Marksektionsritning (fält 4) genereras ej av StartKlart — ladda upp manuellt om tillänglig"
+  },
+  "etjanst_underlag": "eldstad_taby_lahall_12_9_5b5d83a5/etjanst_underlag.pdf",
+  "kundguide": "eldstad_taby_lahall_12_9_5b5d83a5/kundguide.pdf",
+  "kundguide_ej_verifierade": [],
+  "dop_meta": null
+}

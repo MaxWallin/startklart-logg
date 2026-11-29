@@ -1,0 +1,1 @@
+Fortsätt session 227 där du slutade. Läs om /Users/max/StartKlart/output/spec/227_rivning_paritet_eldstad.md och logs/k.log, kör inget som redan är klart. Använd aldrig ScheduleWakeup; sviten i en process med run_in_background och Monitor. Rapportera under LX, LY, LZ, MA, MB.

@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2422",
+  "metod": "okand",
+  "namn": "Sorsele",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "sorsele",
+  "webb": "https://www.sorsele.se/",
+  "webb_titel": "Portal.sorsele.se"
+}

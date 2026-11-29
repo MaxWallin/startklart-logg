@@ -1,0 +1,1 @@
+Fortsätt session 507 där den slutade: läs output/spec/507_deploy_data_nvi_kandidat4.md och output/korningar/507/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig --apply en gång till om k.log visar att AAH-kommandot redan körts. Aldrig cd i Bash. Avsluta aldrig turen medan något kör.

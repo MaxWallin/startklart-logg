@@ -1,0 +1,2 @@
+Lägg till `logs/server.pid` i `.gitignore`. Nytta: `scripts/baslinje.py` kan köras när som helst utan att se den som "arbetskatalog inte ren". Risk: ingen; filen är redan ignorerad under sessionen genom att inte committas.
+Gör `scripts/e2e_166.py` parameteriserbart via `--out`-flagga istället för att behöva skapa en wrapper per session. Nytta: färre engångsfiler i `scripts/`. Risk: ändrar signaturen på ett befintligt skript — bör göras tillsammans med motsvarande cleanup.

@@ -1,0 +1,1 @@
+Fortsätt session 440 där den slutade: läs output/spec/440c_claude_md_skills_inforande.md och output/korningar/440/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

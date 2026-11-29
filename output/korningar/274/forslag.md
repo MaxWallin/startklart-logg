@@ -1,0 +1,2 @@
+Lagga till en `scripts/server.sh verify-fri` som returnerar exit 0 nar port 8000 ar fri — da slipper vi `lsof -i :8000` som faller med exit 1 och forsmutsar granskningens 'FALLNA KOMMANDON'.
+Bygga om 273:s TD-bevisbild-kontroll till ett Playwright-test som laddar fastigheter med minst tva byggnader via mock och validerar att komplementbyggnadens SVG har 24x24 medan smahusets har 34x34 — da fangas framtida regressioner i ikonstorleken.

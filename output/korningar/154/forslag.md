@@ -1,0 +1,6 @@
+**Avgör om `test_aq_sidantal_0162_tva_sidor` ska uppdateras** till `<= 2` (eller `== 1`) eftersom 0162 numera inte behöver 2 sidor med kartläggningens filtrerade tabell. Alternativ: lägg till en skip-markör med motivering (kartläggning 2026-10-15). Nytta: hela sviten blir grön. Risk: om framtida tillägg gör guiden 2 sidor igen förlorar vi warning-signal.
+**Dokumentera `_MINSTA_SKALA_EFTER = 0.72` i CLAUDE.md eller docs/ref/frontend.md** så framtida ändringar vet att skalan sänkts för session 154-tilläggen. Nytta: färre överraskningar nästa gång guiden växer. Risk: kommentar i koden räcker och är synlig där det används.
+**Kartlägg sidan Sökanderoll (DinaUppgifter) i 0188, 0117, 0162** på nästa Max-BankID-session (de kommer in på steg 73%/steg 28/71%). Alternativens namn på `Fakturamottagare` och `Medsökande` är nu kartlagda, men själva fältnamnen på personuppgifterna (Projektnummer/Fakturamärkning/Peppol-ID etc.) varierar mellan kommunerna och är inte lagda i `startklart/data/byggr/<kod>.json:etjanst_falt`. Nytta: ännu säkrare guide. Risk: kräver BankID-session + ingen känslig data får sparas.
+HEAD lokalt: `11fc51f` docs: uppdatera CLAUDE.md och STATUS.md
+origin/main: `11fc51f`
+VPS: `806185e` (session 148, oförändrad — ingen deploy i session 154 enligt spec)

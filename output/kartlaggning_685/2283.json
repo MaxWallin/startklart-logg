@@ -1,0 +1,50 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.solleftea.se/bygga-bo--miljo/brandskydd-och-sotning/kaminer-och-eldstader"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.solleftea.se/images/18.499760a71853e28aa2a16d85/1580820088287/SK%20Kaminer%20och%20eldst%C3%A4der.jpg"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://www.solleftea.se/bygga-bo--miljo/bygga-bo--miljo-nyheter/bygga-bo--miljo/2022-10-21-information-till-dig-som-planerar-att-installera-kamin"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.solleftea.se/download/18.1d3952518a45d1823325c/1693990240156/exempel%20kontrollpunkter%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.solleftea.se/download/18.1d3952518a45d1823325b/1693991045653/exempel%20kontrollpunkter%20eldstad%20+%20skorsten.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Exempel kontrollpunkter fasadändring (pdf, 146.5 kB)",
+      "rubrik": "Exempel kontrollpunkter fasadändring (pdf, 146.5 kB)",
+      "url": "https://www.solleftea.se/download/18.3c940e9b1a12f4b79c63c4/1792401010692/exempel%20kontrollpunkter%20fasad%C3%A4ndring.pdf"
+    },
+    {
+      "citat": "Mall Kontrollplan PBL (docx, 30.2 kB)",
+      "rubrik": "Mall Kontrollplan PBL (docx, 30.2 kB)",
+      "url": "https://www.solleftea.se/download/18.3c940e9b1a12f4b79c63cc/1792401010973/Mall%20Kontrollplan%20PBL.docx"
+    }
+  ],
+  "eldstad_url": "https://www.solleftea.se/e-tjanster--blanketter/bygga-bo--miljo/bygglov--planer/eldstad-rokkanal---anmala-om",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2283",
+  "metod": "sitemap",
+  "namn": "Sollefteå",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "solleftea",
+  "webb": "https://www.solleftea.se/",
+  "webb_titel": "Sollefteå kommun - Sollefteå kommun"
+}

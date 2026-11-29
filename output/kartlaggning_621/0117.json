@@ -1,0 +1,86 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning - som visar eldstadens tänkta placering inne i huset.",
+      "rubrik": "Planritning - som visar eldstadens tänkta placering inne i huset.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning - som visar skorstenens placering och utseende.",
+      "rubrik": "Fasadritning - som visar skorstenens placering och utseende.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration - av eldstaden och skorsten/rökkanal/rökrör.",
+      "rubrik": "Prestandadeklaration - av eldstaden och skorsten/rökkanal/rökrör.",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på kontrollplan.",
+      "rubrik": "Förslag på kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "Förslag kontrollplan",
+      "rubrik": "Förslag kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Plan- och fasadritning gällande installation av eldstad , 219.2 kB, öppnas i nytt fönster.",
+      "rubrik": "Plan- och fasadritning gällande installation av eldstad",
+      "url": "https://www.osteraker.se/download/18.40523b741958b6adf741b895/1759915501885/Exempelritning%20eldstad.pdf"
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": ""
+    },
+    {
+      "citat": "Intyg att arbetet är klart och följer startbeskedet",
+      "rubrik": "Intyg att arbetet är klart och följer startbeskedet",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplanen som du har signerat",
+      "rubrik": "Kontrollplanen som du har signerat",
+      "url": ""
+    },
+    {
+      "citat": "Blankett Intyg - Begäran om slutbesked",
+      "rubrik": "Blankett Intyg - Begäran om slutbesked",
+      "url": ""
+    },
+    {
+      "citat": "Mall: Intyg - Begäran om slutbesked , 135.7 kB, öppnas i nytt fönster. Skicka in handlingar inför slutbesked via e-tjänst AppRegistry.registerApp({applicationId:'se.soleilit.actionLink|2.1.6',htmlElem",
+      "rubrik": "Intyg - Begäran om slutbesked",
+      "url": "https://www.osteraker.se/download/18.21374a1619a9c24e54e4b79/1764668557437/Beg%C3%A4ran%20om%20slutbesked%20-%20Eldstad%20-%20blankett.pdf"
+    },
+    {
+      "citat": "Boverkets nya byggregler - började gälla 1 juli 2025 , 150.5 kB, öppnas i nytt fönster. MALL - Kontrollplan - ELDSTAD - Boverkets NYA byggregler - blankett.pdf",
+      "kalla": "pdf",
+      "rubrik": "Boverkets nya byggregler - började gälla 1 juli 2025 , 150.5 kB, öppnas i nytt f",
+      "url": "https://www.osteraker.se/download/18.40523b741958b6adf741dd33/1761815049688/MALL%20-%20Kontrollplan%20-%20ELDSTAD%20-%20Boverkets%20NYA%20byggregler%20-%20blankett.pdf"
+    },
+    {
+      "citat": "Boverkets gamla byggregler (BBR och EKS) , 167.2 kB, öppnas i nytt fönster. MALL - Kontrollplan - ELDSTAD - BBR och EKS - blankett.pdf",
+      "kalla": "pdf",
+      "rubrik": "Boverkets gamla byggregler (BBR och EKS) , 167.2 kB, öppnas i nytt fönster.",
+      "url": "https://www.osteraker.se/download/18.40523b741958b6adf741dd34/1761815100390/MALL%20-%20Kontrollplan%20-%20ELDSTAD%20-%20BBR%20och%20EKS%20-%20blankett.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.osteraker.se/byggabomiljo/bygganyttandraellerriva/bygglovsguiden/kaminerocheldstader.4.367d658917909e8fc2bb1e.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0117",
+  "metod": "websearch+hopp",
+  "namn": "Österåker",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "osteraker",
+  "webb": "https://www.osteraker.se/",
+  "webb_titel": "Österåkers kommun - Österåkers kommun"
+}

@@ -1,0 +1,1 @@
+Fortsatt session 604 dar den slutade: las output/spec/604_deploy_595_603.md och output/korningar/604/ (claude.jsonl, k.log). Kor inte om det som redan ar klart enligt k.log; sviten och deployen kors aldrig tva ganger. Mot servern bara promptens kommandon. Aldrig cd i Bash, aldrig git stash. Doda aldrig processer. Avsluta aldrig turen medan nagot kors.

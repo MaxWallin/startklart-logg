@@ -1,0 +1,3 @@
+`_las_dokument` i `routes/mejl.py:701` matchar `'fasadritning' in fname.lower()` som fangar `fasadritning_meta.json` (eller alla filer som bara har 'fasadritning' i namnet). Spar att strama till till PDF/PNG/JPG — fallet i prod skulle da aldrig ha natt mejlet oavsett fixen i byggare.
+Kunden kan vilja veta hur stor zip-filen ar (3,9 MB) i mejlet, sa att val mellan 'bifogat' och 'lank' blir begripligt om lanken behovs senare. Ingen akut, men latt att lagga pa en rad under BILAGOR.
+Kontrollplanen/DoP ligger alla under 'Ovriga filtyper'. Overvag att fortydliga for kunden att det ar e-tjanstens falt, inte en gemensam katalog — t.ex. 'laddas upp i e-tjanstens falt Ovriga filtyper'. Behover specas, inte en session.

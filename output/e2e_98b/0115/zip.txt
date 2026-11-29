@@ -1,0 +1,10 @@
+Archive:  /Users/max/StartKlart/scripts/../output/eldstad_vallentuna_hacksta_1_14_c56ba4eb/vallentuna_hacksta_1_14_eldstad.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    49626  10-07-2026 12:07   kundguide.pdf
+    19565  10-07-2026 12:07   1_Planritning.pdf
+  1260555  10-07-2026 12:07   2_Situationsplan.pdf
+   537334  10-07-2026 12:07   3_Prestandadeklaration_eldstad.pdf
+     2781  10-07-2026 12:07   4_Kontrollplan.pdf
+---------                     -------
+  1869861                     5 files

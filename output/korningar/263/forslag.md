@@ -1,0 +1,3 @@
+Lägg till `KARTBAKGRUND=flygbild` som env-override i `.env.example` så dokumentationen visar hur man slår tillbaka. Nytta: enkel återgång. Risk: en ny env att hålla reda på.
+Flytta ut hårdkodade grå/gula färger ur `RV_STIL`/`RV_STIL_GRA` i `map.js` till CSS-variabler i `main.css`. Nytta: en plats för alla färger. Risk: Leaflets `setStyle` behöver JS-objekt — behöver en läsare.
+När grenen slås ihop till main: packa de 9 flygbild-beroende testerna bakom en `pytest.importorskip` eller en `@pytest.mark.flygbild`-mark + conftest-gating via `KARTBAKGRUND`-env, så sviten är ren i båda lägena utan testerändring. Nytta: ren svit. Risk: tester hoppas tyst över om markeringen glöms.

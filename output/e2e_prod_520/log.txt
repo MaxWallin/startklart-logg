@@ -1,0 +1,67 @@
+login ok
+
+=== (a) preview ===
+preview avstand_cc_nock_m = 3.66
+preview PNG: w=2480 h=3506
+(a1) OK: preview PNG hojd > bredd
+
+=== varmup generate ===
+varmup: status=200 tid=3.93s
+
+=== generate (a) + /health-polling ===
+generate: status=200 tid=3.89s
+7 /health-svar; min=0.135s max=0.391s
+(c) OK: alla /health < 1,5 s
+
+=== hamta zip + extrahera PDF ===
+zip-medlemmar: ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Prestandadeklaration_skorsten.pdf', '6_Kontrollplan.pdf', 'kundguide.pdf']
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+sida 1: 420.00 x 297.00 mm
+sida 2: 420.00 x 297.00 mm
+(a2) OK: 2 sidor, bada A3 liggande
+(a3) OK: FASADRITNING
+(a4) OK: F-01 pa sida 1, F-02 pa sida 2
+(a5) OK: Lahall 12:9 och Taby kommun i namnrutan (bada bladen)
+PDF cc = 3.66; PREVIEW cc = 3.66
+diff = 0.0000 m
+(a6) OK: cc PDF == preview inom 0,01 m
+(a7) OK: Planskiss 1:200
+(a8) OK: Skorstenen under nock
+(a9) OK: "Not 1" utan kolon (ratt format enligt 520)
+renderat 2 sidor pa 120 dpi
+
+=== (b) kontrollplan ===
+(b) OK
+
+=== (d) Leaflet lokal ===
+(d1) OK: startsidan refererar lokal leaflet.js, inget unpkg
+(d2) OK: alla filer 200 och sha256 matchar SHA256SUMS
+
+=== (e) sida 2 bbox-kontroller ===
+FASAD MOT: "FASAD MOT SÖDER (B)" bbox=(340.7618713378906, 76.82940673828125, 464.31353759765625, 90.15040588378906)
+bbox-konflikter mot FASAD MOT: 0
+(e1) OK: FASAD MOT overlappar inga andra textrader
+anmark_lagsta_y1=661.86 pt, namnrute_y0=727.10 pt, marginal=23.02 mm
+(e2) OK: ANMARKNINGAR-marginal 23.02 mm (>= 3 mm)
+(e3) OK: "taklutning angivna av sokanden" pa sida 2
+
+=== (f) skorstenslistan ===
+varumarken: ['NVI', 'Premodul', 'Schiedel']
+modeller: ['NVI 3000', 'NVI 3000 Combi']
+(f) OK: exakt NVI 3000 + NVI 3000 Combi, has_dop true, inga kandidater
+NVI 3000 produkt_id = 5d2268ef-2d06-467a-b86d-269decc8b6a1 (forvantat 5d2268ef-2d06-467a-b86d-269decc8b6a1)
+
+=== (g) generate med sk_produkt_id ===
+Neon: storage_key=dop/106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6.pdf sha256=106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6
+generate (g): status=200 tid=4.91s
+zip-medlemmar (g): ['1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Prestandadeklaration_skorsten.pdf', '6_Kontrollplan.pdf', 'kundguide.pdf']
+zip DoP skorsten: namn=5_Prestandadeklaration_skorsten.pdf sha256=106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6
+(g1) OK: sha256 == Neon-dokumentet
+(g2) OK: kundguide namner skorsten-DoP (filnamn/ord "skorsten" i texten)
+
+=== (h) cache-version ===
+alla ?v=: ['20261113a', '20261113a', '20261113a', '20261113a', '20261113a', '20261113a', '20261113a', '20261113a', '20261113a', '20261113a', '20261113a', '20261113a']
+(h1) OK: alla ?v= ar 20261113a
+(h2) OK: _skToggleDop(!mod.has_dop) i eldstad.js?v=20261113a
+
+=== ALLT OK ===

@@ -1,0 +1,243 @@
+JØTUL F 620 LB
+
+6
+3
+
+(cid:22)
+
+2
+2
+1
+
+Minsta avstånd (cid:415) ll tak
+
+0
+5
+7
+
+0
+0
+2
+2
+
+Hål i vägg för frisklu(cid:332) sanslutning 
+Ø 80 / Ø 100
+
+6
+3
+1
+
+6
+4
+04
+7
+2
+
+Hål i golv för frisklu(cid:332) sanslutning 
+Ø 80 / Ø 100
+
+Minsta avstånd (cid:415) ll 
+möbler/brännbara 
+material
+
+Min. mått på ICKE-brännbar underdel
+
+0
+Y
+
+Minsta må(cid:425)  för eldstadsplan 
+X/Y = enlig na(cid:415) onella lagar och 
+bestämmelser
+
+M
+n
+
+i
+
+.
+
+M
+n
+
+i
+
+.
+
+2
+5
+0
+
+4
+1
+4
+
+Minsta må(cid:425)  på underdel 
+med förlängd sida
+
+Minsta må(cid:425)  på 
+underdel
+
+900364-P03
+
+ 
+ 
+F 620: Minsta avstånd   ll brännbar vägg
+
+Halvisolerad skorsten/skärmat rökrör helt ned mot produkten
+
+Brännbar vägg
+
+F 620 B / F 620 P / F 620 LB / F 620 B HT
+– Med e  ermonterad gjutjärnssida
+
+F 620 B / F 620 P / F 620 LB / F 620 B HT
+– Med e  ermonterad gjutjärnssida och konvek  onsset på sidan
+– Med e  ermonterat konvek  onsset bak  ll
+
+1
+2
+
+FR
+Konvek  onsset på sidan
+
+FL
+Konvek  onsset på sidan
+
+Konvek  onsset bak  ll
+
+6
+4
+7
+
+6
+7
+4
+
+0
+0
+3
+
+6
+4
+6 7
+7
+0 4
+0
+3
+
+7
+6
+5
+
+0
+0
+1
+
+7
+9
+2
+
+900364-P03
+
+F 620: Minsta avstånd (cid:415) ll brännbar vägg med godkänd brandmur
+
+Brännbar vägg
+Brandmur (se kapitel 3 i bruksanvisningen)
+
+Utanpåliggande brandmur
+
+Infälld brandmur
+
+F 620 B / F 620 P / F 620 LB / F 620 HT
+– Med e(cid:332) ermonterad gjutjärnssida och konvek(cid:415) onsset på sidan
+
+0
+2
+9
+
+0
+0
+0
+1
+
+0
+0
+0
+1
+
+0
+0
+1
+
+6
+7
+2
+
+0
+0
+1
+
+6
+7
+2
+
+0
+0
+1
+
+6
+7
+2
+
+0
+0
+1
+
+6
+7
+2
+
+Utanpåliggande brandmur
+
+Infälld brandmur
+
+0
+5
+0
+1
+
+0
+0
+1
+
+6
+7
+2
+
+6
+7
+2
+
+0
+0
+1
+
+0
+0
+1
+
+6
+7
+2
+
+0
+0
+1
+
+6
+7
+2
+
+900364-P03
+
+

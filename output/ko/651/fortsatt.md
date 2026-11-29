@@ -1,0 +1,1 @@
+Fortsatt session 651 dar den slutade: las output/spec/651_skydd_c2a_konstruktionshandling.md och output/korningar/651/. Borja med git status och git log -3. Sviten kors inte om om den redan korts (las k.log). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

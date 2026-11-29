@@ -1,0 +1,1 @@
+Fortsätt session 317 där den slutade: läs output/spec/317_deploy_316_planritning.md och output/korningar/317/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka som redan körts. Avsluta aldrig turen medan något kör.

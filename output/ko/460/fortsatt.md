@@ -1,0 +1,1 @@
+Fortsätt session 460 där den slutade: läs output/spec/460_kontroll_prod_lasande.md och output/korningar/460/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

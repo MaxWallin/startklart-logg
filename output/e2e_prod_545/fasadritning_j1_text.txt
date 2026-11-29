@@ -1,0 +1,121 @@
+Takfot 2,70 m
+Nock 4,92 m
+Skorstenens topp 5,65 m
+Skorsten över nock 0,73 m
+10,0 m
+Skorsten 0,25 m
+Skorsten
+±0,00
++2,70
++4,92
+FASAD MOT SÖDER (A)
+Långsida · Skala 1:50
+0
+1
+2
+3
+4
+5
+Skala 1:50 (0-5 m)
+ANMÄRKNINGAR
+Skorsten
+Befintlig skorsten: 1,0 m över
+taktäckningen (uppmätt)
+Krav enligt NVI 3000 (fall 1):
+minst 1,0 m över taktäckningen,
+minst 0,4 m över nock
+Avstånd cc skorsten–nock 0,77 m
+Allmänt
+Mått och höjder i meter. Höjder
+från färdig mark (±0,00).
+Byggnadens mått ur Lantmäteriets
+byggnadsdata; vägghöjd och
+taklutning angivna av sökanden.
+N
+A
+Nyckelplan – vyriktning A
+StartKlart
+Ritad utifrån
+Lantmäteriets
+byggnadsdata och
+angivna mått.
+FASADRITNING
+Anmälan – installation av eldstad
+Fastighet
+Test 1:1
+Kommun
+Täby kommun
+Innehåll
+Fasad A (långsida), nyckelplan
+Skala
+1:50 (A3)
+Datum
+2026-11-15
+Ritad av
+StartKlart
+Ritningsnummer
+F-01
+Blad
+1 / 2
+Status
+För anmälan
+
+Takfot 2,70 m
+Nock 4,92 m
+Skorstenens topp 5,65 m
+Skorsten över nock 0,73 m
+Skorsten över takbeläggning 1,06 m
+8,7 m
+Avstånd cc skorsten–nock 0,77 m
+Skorsten 0,25 m
+Skorsten
+27°
+FASAD MOT ÖSTER (B)
+Gavel · Skala 1:50
+0
+1
+2
+3
+4
+5
+Skala 1:50 (0-5 m)
+ANMÄRKNINGAR
+Skorsten
+Befintlig skorsten: 1,0 m över taktäckningen (uppmätt)
+Krav enligt NVI 3000 (fall 1): minst 1,0 m över taktäckningen,
+minst 0,4 m över nock
+Avstånd cc skorsten–nock 0,77 m
+Allmänt
+Mått och höjder i meter. Höjder från färdig mark (±0,00).
+Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och
+taklutning angivna av sökanden.
+Eldstad / skorsten
+N
+Planskiss 1:200
+A
+B
+StartKlart
+Ritad utifrån
+Lantmäteriets
+byggnadsdata och
+angivna mått.
+FASADRITNING
+Anmälan – installation av eldstad
+Fastighet
+Test 1:1
+Kommun
+Täby kommun
+Innehåll
+Fasad B (gavel), planskiss
+Skala
+1:50 (A3)
+Datum
+2026-11-15
+Ritad av
+StartKlart
+Ritningsnummer
+F-02
+Blad
+2 / 2
+Status
+För anmälan

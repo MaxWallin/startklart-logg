@@ -1,0 +1,1 @@
+Fortsatt session 643 dar den slutade: las output/spec/643_ihopslagning_natt_2026-11-26.md och output/korningar/643/. Borja med git status, git branch --show-current och git log -3 --oneline; pagar en rebase: git rebase --abort och STOPP. Aldrig cd i Bash, aldrig git stash, aldrig force-push. Avsluta aldrig turen medan nagot kors.

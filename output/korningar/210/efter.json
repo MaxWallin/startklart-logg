@@ -1,0 +1,341 @@
+{
+  "rows": [
+    {
+      "id": "1ff2b407-1a13-4ad4-b8c2-6982baacc786",
+      "modell": "410",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "aca4c098-6bfe-4da9-9b4b-5d74191429cf",
+      "modell": "420",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "af71c0eb-03d7-477a-ac54-0213a4a6d95e",
+      "modell": "510 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "419aaa14-a13f-483a-9ae1-34d922d64019",
+      "modell": "520 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "08f6db30-8ea9-41aa-8fae-b0398b27c832",
+      "modell": "520H Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "d583f4f5-a0b2-4f4e-9904-7cdf77a4b6c1",
+      "modell": "520T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "247132aa-7946-4374-8c76-9cfec01f6e23",
+      "modell": "556 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "406567e6-1353-4857-a369-033cce0c353d",
+      "modell": "556T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "9c558158-6967-41b8-8e8e-c67dbe4b743f",
+      "modell": "586 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "e14a86b5-fc1a-4710-a6ca-37891e225b8c",
+      "modell": "590 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "8d2102d0-c8d7-444c-8a18-c8cb5cfa9fb9",
+      "modell": "590T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "8f0be9ab-8ec8-40ea-82ae-6926b60ed3d0",
+      "modell": "596 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "9211393d-77fd-4b22-a8c4-5c32a2909aab",
+      "modell": "596T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "bf698e5f-d41d-4a0c-a648-b0e6fa84fbe8",
+      "modell": "610AG Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "954ebdab-6832-4627-b109-60e573d95215",
+      "modell": "620 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "f98cee91-d36a-4363-bbee-e463693231cd",
+      "modell": "620T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "d9fb9003-5dfa-4f04-b493-0e423b023fc0",
+      "modell": "690AG Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "ee7a2a6e-9038-4ec1-816a-639b544e9709",
+      "modell": "690T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "6933380c-e10c-4f87-84c7-4710fedbab09",
+      "modell": "810",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "743dca71-4b08-41d0-ac14-2278ddec5a98",
+      "modell": "810W Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "96a5732f-6c83-4905-b2d5-18502758d1ae",
+      "modell": "820T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "2b95906f-198a-4a78-beed-dca4c125ba2e",
+      "modell": "856 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "4faaa1b7-f2ef-4256-835c-e22212667dcb",
+      "modell": "856T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "bc438228-1bcc-46fb-84ff-a55771c44a18",
+      "modell": "856W Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "f1ab225a-dd8b-48ba-99c5-2d3c055b0a39",
+      "modell": "870 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "3d4b5711-1b5e-4e57-b25a-61f3003152ca",
+      "modell": "886 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "e24913d4-c0ff-4416-be95-34be36cbe474",
+      "modell": "890 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "5332a4d0-1d3d-461b-b54b-273cf9011edc",
+      "modell": "890T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "9c8eb6fd-6ebb-4da3-9eb0-f5da0bb9e625",
+      "modell": "896 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "072f975f-827b-48a4-925a-148b5cb9782f",
+      "modell": "910 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "69b986eb-5214-4d57-89f2-436eeed4d6aa",
+      "modell": "920T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "358e34bf-0175-4473-85b8-596904954b17",
+      "modell": "956 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "ad30b77f-d972-45a7-8320-3aaa66b4ce66",
+      "modell": "956T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "0b298784-8028-4db9-b9d0-a1f46bed90b4",
+      "modell": "990 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "52f99352-4acc-4c4a-9ab1-7e701fad390b",
+      "modell": "990T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "ad7a82e4-449e-46b3-99c8-fb417653433e",
+      "modell": "996 Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "0f584978-c2b4-47e7-809f-f3a7ef898c78",
+      "modell": "996T Style",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "43fec80a-f675-4aab-89da-6fb1c77d9b3e",
+      "modell": "Connect 510",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "0f41db22-eca4-41b9-84cf-7d3e448059b4",
+      "modell": "Connect 556",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "3d504b29-568b-43d5-bdab-95c5c6f1401b",
+      "modell": "Connect 596",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "c2344241-d565-489d-9f8b-6fdf6bea402a",
+      "modell": "i40",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "e12f6455-8159-4649-96d3-c01e40b62f70",
+      "modell": "i400",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "ad9de602-83ff-4dd7-b210-ac144944828b",
+      "modell": "i41",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "ba752086-7460-48c9-b409-325111f416e2",
+      "modell": "i50",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "88ef7d8c-f33e-45e2-8ebd-de487007fa6a",
+      "modell": "i60",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "43043bc0-07d8-4965-924d-6a9e9779d09d",
+      "modell": "i61",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "6afef7aa-bfc7-4378-8833-5bcdb59f7588",
+      "modell": "i7",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    },
+    {
+      "id": "54a0db16-be2f-4c88-b88f-0d122c5ded0d",
+      "modell": "i8",
+      "rr": "150",
+      "kf": "anvisning",
+      "stos": "150"
+    }
+  ],
+  "totalt": 62
+}

@@ -1,0 +1,1 @@
+Fortsätt session 148 där du slutade. Läs om /Users/max/StartKlart/output/spec/148_deploy_ux_145_147.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om AN2 redan är gjord), och rapportera under AN1–AN6.

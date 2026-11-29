@@ -1,0 +1,14 @@
+# prov.txt — session 438
+
+Nya CLAUDE.md: 99 rader, 8496 byte
+Grans: under 200 rader, under 12000 byte
+Status: under granserna
+
+Avvikelser (rader i dagens CLAUDE.md som saknas ordagrant i nya CLAUDE.md eller SKILL.md):
+  (inga)
+Status: 0 avvikelser
+
+Maskinellt lasta avsnitt i nya CLAUDE.md:
+  OK: ## Referensfiler
+  OK: ## Avslutsrapport
+Status: alla kritiska rubriker finns ordagrant

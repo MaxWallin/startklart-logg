@@ -1,0 +1,1 @@
+Fortsätt session 158 där du slutade. Läs om /Users/max/StartKlart/output/spec/158_deploy_149_157.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om AY redan är gjord), och rapportera under AX, AY, AZ, BA, BB, BC.

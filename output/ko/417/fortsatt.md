@@ -1,0 +1,1 @@
+Fortsätt session 417 där den slutade: läs output/spec/417_test_416_utan_internet.md och output/korningar/417/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

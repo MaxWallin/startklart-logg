@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Fasadritningar, ska redovisas i skala 1:100. Fasadritningen ska visa skorstenens placering på hustaket. Hela fasaden ska redovisas och skorstenen ska mynna över nock och vara minst en meter över taktä",
+      "rubrik": "Fasadritningar, ska redovisas i skala 1:100. Fasadritningen ska visa skorstenens",
+      "url": ""
+    },
+    {
+      "citat": "Planritning, ska redovisas i skala 1:100. Redovisa eldstadens placering i huset.",
+      "rubrik": "Planritning, ska redovisas i skala 1:100. Redovisa eldstadens placering i huset.",
+      "url": ""
+    },
+    {
+      "citat": "Specifikation/produktblad, En specifikation på eldstaden som bevis på att den uppfyller kraven i Boverkets byggregler. Vid nybyggnad av skorsten ska en specifikation även lämnas på denna. Mer informat",
+      "rubrik": "Mer information finns på Boverkets hemsida.",
+      "url": "https://www.boverket.se/sv/PBL-kunskapsbanken/regler-om-byggande/hygien-halsa-och-miljo/utslapp/forbranning/"
+    },
+    {
+      "citat": "Förslag till kontrollplan. En kontrollplan är ett dokument som ska anger vilka kontroller som ska utföras som egenkontroll och vilka intyg och övriga handlingar. Exempel på hur de kan se ut hittar du ",
+      "rubrik": "Förslag till kontrollplan. En kontrollplan är ett dokument som ska anger vilka k",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan. Om eldstaden placeras i en komplementbyggnad kan man visa i vilken byggnad på fastigheten i en situationsplan.",
+      "rubrik": "Situationsplan. Om eldstaden placeras i en komplementbyggnad kan man visa i vilk",
+      "url": ""
+    },
+    {
+      "citat": "Innan arbetet får påbörjas måste du ha fått ett beslut om startbesked från byggnadsnämnden. Av startbeskedet framgår även vad som ska göras och vilka handlingar som ska skickas in för att få ett slutb",
+      "rubrik": "Innan arbetet får påbörjas måste du ha fått ett beslut om startbesked från byggn",
+      "url": ""
+    },
+    {
+      "citat": "Exempel på kontrollplan (158.6 kB) Relaterade kontakter",
+      "rubrik": "Exempel på kontrollplan (158.6 kB) Relaterade kontakter",
+      "url": "https://www.solvesborg.se/download/18.51671efc16d6785488f8ea33/1572528659183/Kontrollplan+-+Eldstad,+r%C3%B6kkanal%20S%C3%96LVESBORG.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.solvesborg.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva-/kaminer-och-eldstader.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1083",
+  "metod": "startsida",
+  "namn": "Sölvesborg",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "solvesborg",
+  "webb": "https://www.solvesborg.se/",
+  "webb_titel": "Sölvesborg - Sölvesborgs kommun"
+}

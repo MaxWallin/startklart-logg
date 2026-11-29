@@ -1,0 +1,53 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.vansbro.se/download/18.34d9e96416970a52c2a59dd/1552502898287/Exempelritning_installation%20av%20eldstad-V.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.vansbro.se/download/18.58adfc16e44ee944175270/1705316352535/Anm%C3%A4lan%20om%20eldstad_r%C3%B6kkanal.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "lägga en rökkanal utanpå fasaden",
+      "rubrik": "lägga en rökkanal utanpå fasaden",
+      "url": ""
+    },
+    {
+      "citat": "förslag på kontrollplan",
+      "rubrik": "förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "situationsplan",
+      "rubrik": "situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration",
+      "rubrik": "prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "produktblad",
+      "rubrik": "produktblad",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.vansbro.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglov-och-bygganmalan/bygglovsguiden/eldstad-och-rokkanal.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2021",
+  "metod": "sitemap",
+  "namn": "Vansbro",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "vansbro",
+  "webb": "https://www.vansbro.se/",
+  "webb_titel": "Vansbro kommun - Vansbro kommun"
+}

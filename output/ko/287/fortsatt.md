@@ -1,0 +1,1 @@
+Fortsätt session 287 där den slutade: läs output/spec/287b_deploy_pilotkod.md och output/korningar/287/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka VM-kommandon och pilotkod.py-kommandon som redan körts. Avsluta aldrig turen medan något kör.

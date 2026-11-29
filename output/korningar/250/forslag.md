@@ -1,0 +1,3 @@
+Lyft `_bet_utan_kommun` ur `startklart/generators/kundguide.py` till `startklart/utils/beteckning.py` så båda guiderna slipper korsimport mellan generators-moduler. Nytta: tydligare beroende. Risk: enkel refaktor, test täcker.
+`formatZipStorlek` saknar enhetstest för kB-tröskeln (99999 vs 100000 byte). Ett parametriserat test skulle låsa gränsen. Nytta: dokumenterad gräns. Risk: ingen.
+Mejlflödets `bytes_total`-formatering i `static/js/eldstad.js:1751` använder fortfarande `(x/1048576).toFixed(1)` utan kB-fallback. Nästa gång mejlet står för en liten bilaga visas också `0,0 MB`. Nytta: konsistens. Risk: liten; mejlflödet är KUNDFLODE=0 och sällan använt i piloten.

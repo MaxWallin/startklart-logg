@@ -1,0 +1,1 @@
+Fortsätt session 533 där den slutade: läs output/spec/533_trakt_exempel.md och output/korningar/533/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,726 @@
+{
+  "A": [],
+  "B": [
+    {
+      "varumarke": "Contura",
+      "modell": "320",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "320A",
+      "en_standard": "EN 13240:2001",
+      "orsak": "anvisning har flera_varden kandidater=[190.0, 175.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "320T",
+      "en_standard": "EN 13240:2001",
+      "orsak": "anvisning har flera_varden kandidater=[190.0, 175.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "410",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[135.0, 180.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "410T",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[135.0, 180.0, 35.0, 400.0, 150.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "420",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[305.0, 400.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "420T",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[305.0, 400.0, 35.0, 150.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "450",
+      "en_standard": "EN 13240:2001",
+      "orsak": "anvisning har flera_varden kandidater=[164.0, 182.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "450T",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "460",
+      "en_standard": "EN 13240:2001",
+      "orsak": "anvisning har flera_varden kandidater=[370.0, 340.0, 20.0, 26.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "470T",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "480",
+      "en_standard": "EN 13240:2001",
+      "orsak": "anvisning har flera_varden kandidater=[290.0, 400.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "51",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "510",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "52",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "52T",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "53",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "54",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "54T",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "580 Classic",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "610 Style",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "620S",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "620T",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "660T",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "690 Style",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "690 Style",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "990 Style",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[56.0, 130.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "990T Style",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[56.0, 240.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "996 Style",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[56.0, 132.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "996T Style",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[56.0, 225.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Allmoge 520",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Allmoge 521",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Allmoge 523",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Allmoge 524",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Carina 522",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Duo 103",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Herrgård Classic 201",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Rustik 101",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Safir Classic 205",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "Sonya 503",
+      "en_standard": "EN 15250:2007",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i1",
+      "en_standard": "EN 13229:2001",
+      "orsak": "anvisning har flera_varden kandidater=[68.0, 100.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i1",
+      "en_standard": "EN 16510-2-2:2022",
+      "orsak": "anvisning har flera_varden kandidater=[68.0, 100.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i10",
+      "en_standard": "EN 13229:2001",
+      "orsak": "anvisning har flera_varden kandidater=[215.0, 240.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i11",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i2",
+      "en_standard": "EN 13229:2001",
+      "orsak": "anvisning har flera_varden kandidater=[80.0, 100.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i2",
+      "en_standard": "EN 16510-2-2:2022",
+      "orsak": "anvisning har flera_varden kandidater=[80.0, 100.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i20",
+      "en_standard": "EN 13229:2001",
+      "orsak": "anvisning har flera_varden kandidater=[215.0, 240.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i21",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i31",
+      "en_standard": "EN 13240:2001",
+      "orsak": "anvisning har flera_varden kandidater=[350.0, 425.0, 385.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i4",
+      "en_standard": "EN 13229:2001",
+      "orsak": "anvisning har flera_varden kandidater=[77.0, 71.0, 72.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i4",
+      "en_standard": "EN 16510-2-2:2022",
+      "orsak": "anvisning har flera_varden kandidater=[77.0, 71.0, 72.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i41",
+      "en_standard": "EN 13240:2001",
+      "orsak": "anvisning har flera_varden kandidater=[355.0, 425.0, 390.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i41",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "anvisning har flera_varden kandidater=[355.0, 425.0, 390.0]",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": true
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i51",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i51",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i8 Cosi",
+      "en_standard": "EN 13229:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i8 Cosi Low",
+      "en_standard": "EN 13229:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i8 FS",
+      "en_standard": "EN 16510-2-2:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i8 FS L",
+      "en_standard": "EN 16510-2-2:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Contura",
+      "modell": "i8 FS R",
+      "en_standard": "EN 16510-2-2:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 105 SL",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 163 C",
+      "en_standard": "EN 13240:2003",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 164",
+      "en_standard": "EN 13240:2003",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 166",
+      "en_standard": "EN 13240:2003",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 167",
+      "en_standard": "EN 13240:2003",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 167 C",
+      "en_standard": "EN 13240:2003",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 176",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 230",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 305 SL",
+      "en_standard": "EN 16510-2-1:2022",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 370 Advance",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "F 520 HT",
+      "en_standard": "EN 13240:2001",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    },
+    {
+      "varumarke": "Jøtul",
+      "modell": "I 320 FRL",
+      "en_standard": "EN 13229",
+      "orsak": "bara DoP (ingen anvisning sparad); DoP innehaller sallan vikt",
+      "doktyper": [
+        "dop"
+      ],
+      "har_jsonl": false
+    }
+  ],
+  "C": []
+}

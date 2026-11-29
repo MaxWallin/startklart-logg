@@ -1,0 +1,1 @@
+Fortsätt session 288 där den slutade: läs output/spec/288_migration_pilotkod_prod.md och output/korningar/288/ (claude.jsonl, k.log). Kör inget databaskommando två gånger: kontrollera i k.log vilka som redan körts. Avsluta aldrig turen medan något kör.

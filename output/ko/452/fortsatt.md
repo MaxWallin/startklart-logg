@@ -1,0 +1,1 @@
+Fortsätt session 452 där den slutade: läs output/spec/452_deploy_444_451.md och output/korningar/452/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Kör aldrig om SE-kommandon som redan körts. Avsluta aldrig turen medan något kör.

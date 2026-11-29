@@ -1,0 +1,1 @@
+Inget särskilt. Regeln är generell via obstacles-lista; om framtida fall (t.ex. utanpåliggande vid långsida eller annan ritad kontur i höger-zonen) triggar samma krock applicerar koden samma 3 mm-luft utan ytterligare specialfall. Deploy väntar enligt Max 'Samla ihop grejer till en deploy'.

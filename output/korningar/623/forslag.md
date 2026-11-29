@@ -1,0 +1,3 @@
+Rivning/materialinventering anvander fortfarande inmatad trakt i `full_beteckning` (`startklart/routes/rivning.py:117` + `:273`, `generators/rivningsplan.py`, `generators/materialinventering.py`). Samma rattning som AWM bor goras dar om rivning-flodet utokas till en kommun med å/ä/ö i trakten.
+`generate_fullmakt` (`startklart/routes/eldstad.py:1272`) far fortfarande inmatad `trakt`. Pilotens OMBUDSMODELL='ingen' -> ej aktuell; byt till `_trakt_lm` nar ombudsflodet gar igen.
+`test_kommunprofil_571.py` ar en sparrtest mot fixturen `tests/fixtures/kommunprofil_baslinje_571.json`. Varje gang en kommunprofil andras maste fixturen uppdateras manuellt. Overvag ett hjalpskript `scripts/uppdatera_baslinje_571.py` sa att folk inte ravagar runt sparren.

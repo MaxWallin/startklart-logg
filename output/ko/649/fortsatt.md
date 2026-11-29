@@ -1,0 +1,1 @@
+Fortsatt session 649 dar den slutade: las output/spec/649_kartlaggning_skydd_c2.md, output/korningar/649/ och output/kartlaggning_649/. Ingen kod andras, ingen commit. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

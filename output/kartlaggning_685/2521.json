@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Fasadritning där skorstenen finns redovisad",
+      "rubrik": "Fasadritning där skorstenen finns redovisad",
+      "url": ""
+    },
+    {
+      "citat": "Planritning där du markerar var i huset du tänkt placera eldstaden.",
+      "rubrik": "Planritning där du markerar var i huset du tänkt placera eldstaden.",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan.",
+      "rubrik": "Förslag till kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "Innan anläggningen tas i bruk ska den godkännas skorstensfejarmästaren. Kopia av intyget och signerad kontrollplan ska lämnas till Bygg- och miljönämnden. Installationen får ej tas i bruk innan du erh",
+      "rubrik": "Innan anläggningen tas i bruk ska den godkännas skorstensfejarmästaren. Kopia av",
+      "url": ""
+    },
+    {
+      "citat": "Handlingar, ritningar och kontrollplaner",
+      "rubrik": "Handlingar, ritningar och kontrollplaner",
+      "url": "https://www.pajala.se/leva-bo-och-miljo/bygglov-bygga-nytt-andra-eller-riva/handlingar-ritningar-och-kontrollplaner/"
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": "https://www.pajala.se/leva-bo-och-miljo/bygga/bygglov/kontrollplan/"
+    }
+  ],
+  "eldstad_url": "https://www.pajala.se/leva-bo-och-miljo/bygga/installation-av-eldstad-och-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2521",
+  "metod": "startsida",
+  "namn": "Pajala",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "pajala",
+  "webb": "https://www.pajala.se/",
+  "webb_titel": "V&#xE4;lkommen till - Pajala Kommun"
+}

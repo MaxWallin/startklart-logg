@@ -1,0 +1,2 @@
+Klienten (`static/js/eldstad.js` ELD_AMATT_MAX_M och radnummer 1897-1909) tar UX-ansvaret fortfarande; serverkontrollen ar nu belt och hangslen mot manipulerade klienter. Overvag en liten regression-test som skickar en formad request utan klient-klampning direkt mot `/api/generate/eldstad` (ej med i spec; kan vanta).
+Felmeddelandet ar generiskt. Om fler platsregler for genomforing tillkommer kan en gemensam prefix ('A-m\u00e5ttet: ...') underlatta logg-filtrering.

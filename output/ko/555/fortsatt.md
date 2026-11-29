@@ -1,0 +1,1 @@
+Fortsatt session 555 dar den slutade: las output/spec/555_mejl_vakt_testadress.md och output/korningar/555/ (claude.jsonl, k.log). Borja med git status. Kor inte om det som redan ar klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

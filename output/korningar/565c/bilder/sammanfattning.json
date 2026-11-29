@@ -1,0 +1,38 @@
+[
+  {
+    "fall": "utan_genomforing",
+    "nvi_fall": 1,
+    "nockhojd_m": 4.92,
+    "skorsten_topp_m": 5.36,
+    "skorsten_over_nock_m": 0.44,
+    "skorsten_over_takbelaggning_m": 1.3,
+    "a_matt_m": null,
+    "genomforing_y_m": 2.5,
+    "taklutning_grader": 26.5,
+    "vinkel_placering": "takfot_hoger"
+  },
+  {
+    "fall": "med_amatt_1_5_mot_nock",
+    "nvi_fall": 1,
+    "nockhojd_m": 4.92,
+    "skorsten_topp_m": 5.81,
+    "skorsten_over_nock_m": 0.89,
+    "skorsten_over_takbelaggning_m": 1.0,
+    "a_matt_m": 1.5,
+    "genomforing_y_m": 4.0,
+    "taklutning_grader": 26.5,
+    "vinkel_placering": "takfot_hoger"
+  },
+  {
+    "fall": "med_amatt_1_5_bort_fran_nock",
+    "nvi_fall": 2,
+    "nockhojd_m": 4.92,
+    "skorsten_topp_m": 4.51,
+    "skorsten_over_nock_m": -0.41,
+    "skorsten_over_takbelaggning_m": 1.2,
+    "a_matt_m": 1.5,
+    "genomforing_y_m": 1.0,
+    "taklutning_grader": 26.5,
+    "vinkel_placering": "takfot_hoger"
+  }
+]

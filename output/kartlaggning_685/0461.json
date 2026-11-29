@@ -1,0 +1,72 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.gnesta.se/download/18.3833c2e817715662b02d334e/1612179564969/F%C3%B6rslag%20till%20kontrollplan%20-%20Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.gnesta.se/download/18.6302a6dd1872c3f49b1203d8/1680256110730/F%C3%B6rslag%20till%20kontrollplan%20-%20Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.gnesta.se/images/18.5578b4fd18a173bb4b7ff31/1692703082861/eldstad.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Byta fasad- eller takmaterial",
+      "rubrik": "Byta fasad- eller takmaterial",
+      "url": "https://www.gnesta.se/bostadmiljo/bygganyttandraellerriva/bygglovochandraatgarder/bytafasadellertakmaterial.4.32f19e231864acbdfb4dc3cb.html"
+    },
+    {
+      "citat": "Fasadändring flerbostadshus",
+      "rubrik": "Fasadändring flerbostadshus",
+      "url": "https://www.gnesta.se/bostadmiljo/bygganyttandraellerriva/bygglovochandraatgarder/fasadandringflerbostadshus.4.6f72132f186fdbf8391642c.html"
+    },
+    {
+      "citat": "Ändring av bärande konstruktion AppRegistry.registerBootstrapData('12.5028eecd194c8e9c4ab98284','bc7f53cb-1c4c-99a8-cb50-1a89e238880b','MenuItems',[],{\"items\":[{\"name\":\"Altan\",\"linkText\":\"Altan\",\"aria",
+      "rubrik": "Ändring av bärande konstruktion",
+      "url": "https://www.gnesta.se/bostadmiljo/bygganyttandraellerriva/bygglovochandraatgarder/andringavbarandekonstruktion.4.66af95c21872311d29a1bd28.html"
+    },
+    {
+      "citat": "Fackverkstorn i Gnesta AppRegistry.registerBootstrapData('12.5028eecd194c8e9c4ab98284','bab03d28-2300-ea66-9c88-09daed7473d2','MenuItems',[\"bc7f53cb-1c4c-99a8-cb50-1a89e238880b\"],{\"items\":[{\"name\":\"By",
+      "rubrik": "Fackverkstorn i Gnesta",
+      "url": "https://www.gnesta.se/bostadmiljo/bygganyttandraellerriva/fackverkstornignesta.4.77a9d82c18692146d9f90d67.html"
+    },
+    {
+      "citat": "Vatten och avlopp AppRegistry.registerBootstrapData('12.5028eecd194c8e9c4ab98284','f96fb75f-c904-94bc-52be-e52360e4ce2c','MenuItems',[\"bab03d28-2300-ea66-9c88-09daed7473d2\"],{\"items\":[{\"name\":\"Aktuell",
+      "rubrik": "Vatten och avlopp",
+      "url": "https://www.gnesta.se/bostadmiljo/vattenochavlopp.4.25a3708a1597b777bba8cfcd.html"
+    },
+    {
+      "citat": "Näringsliv &amp; arbete AppRegistry.registerBootstrapData('12.5028eecd194c8e9c4ab98284','7fb1729b-31b7-f8bb-0e12-672423dc957e','MenuItems',[\"f96fb75f-c904-94bc-52be-e52360e4ce2c\"],{\"items\":[{\"name\":\"P",
+      "rubrik": "Näringsliv &amp; arbete",
+      "url": "https://www.gnesta.se/naringslivarbete.4.4cd81f7711324177cec80002044.html"
+    },
+    {
+      "citat": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "rubrik": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.gnesta.se/bostadmiljo/bygganyttandraellerriva/bygglovochandraatgarder/eldstadellerrokkanal.4.5578b4fd18a173bb4b7fbb8.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0461",
+  "metod": "sitemap",
+  "namn": "Gnesta",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "gnesta",
+  "webb": "https://www.gnesta.se/",
+  "webb_titel": "Gnesta kommun - Björnlunda, Stjärnhov, Laxne och Gnesta"
+}

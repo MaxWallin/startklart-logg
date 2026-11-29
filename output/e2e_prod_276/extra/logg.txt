@@ -1,0 +1,28 @@
+--- 4. Startsidan: flamma Eldstad, Installationer orord ---
+skrev startsida_dator.png, startsida_iphone.png + cat_grid HTML
+--- 5. Montorsflode stangt: GET / + POST /api/mejl/forhandsvisa ---
+GET / status=200
+byte_count=104958
+pilot_info text:
+Pilot
+
+Under piloten skickar kunden själv in anmälan till kommunen, med det underlag som StartKlart tar fram. I nästa fas blir StartKlart ombud och sköter hela ärendet åt kunden.
+kontroll_montor_404 FEL: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+--- 1. Eldstad 0160: steg 2 empty + marke + rokror dolt + detaljplan + inget tilluft ---
+efter eldGoToPlacering utan ifylla fält: p3_active=False klick_fel=
+invalid-markerade element i #eldp2: []
+varumarke-knapp syns: True
+rokror-wrap syns innan modellval: False
+tilluft-element finns i DOM: False
+kontroll_eldstad_0160_steg2 FEL: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://startklart.ai/", waiting until "domcontentloaded"
+
+--- 2. Rivning 0162 MENJA 6: byggnadsval rutor, karta iPhone, zip bara PDF ---
+kontroll_rivning_0162 FEL: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://startklart.ai/", waiting until "domcontentloaded"
+
+--- 3. Eldstad 0160 zip: inga .png bland arcnames ---
+0162 arcnames: ['kundguide.pdf', '1_Planritning.pdf', '2_Fasadritning.pdf', '3_Kontrollplan.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Situationsplan.pdf']
+0162 .png: []

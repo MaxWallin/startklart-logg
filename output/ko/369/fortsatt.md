@@ -1,0 +1,1 @@
+Fortsätt session 369 där den slutade: läs output/spec/369_pil_till_innervagg.md och output/korningar/369/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

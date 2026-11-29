@@ -1,0 +1,1 @@
+Fortsätt session 385 där den slutade: läs output/spec/385_rokror_contura_dryrun.md och output/korningar/385/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

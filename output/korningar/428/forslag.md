@@ -1,0 +1,3 @@
+Komplettera `scripts/e2e_prod.py` med en `--retry N`-flagga och bättre startsida-timeout eller fallback (chrome restart) för sporadiska `Page.goto` timeouts mot startsidan — Danderyd föll konsekvent utan produktionsfel. Nytta: färre AVVIKELSEr. Risk: liten, fler körningar.
+UI-upptäckt: CLI `--takform sadeltak` renderas med 'Valmat tak' aktiv i steg4-bilden. Kolla varför `--takform` inte sätter aktiv knapp i UI. Nytta: korrekt förhandsvisning vid e2e; risk: rent testflöde, inte produktion.
+Testskriptets `b kontrollplan har hojdraden: False` beror på att PDF-utdraget har radbrytning i strängen. Byt till substring per ord (`'Skorstenens h\u00f6jd \u00f6ver tak kontrollerad p\u00e5 plats' in t`) i framtida e2e. Nytta: färre falska AVVIKELSEr; risk: liten.

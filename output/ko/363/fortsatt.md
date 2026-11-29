@@ -1,0 +1,1 @@
+Fortsätt session 363 där den slutade: läs output/spec/363_pilar_fran_kant.md och output/korningar/363/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

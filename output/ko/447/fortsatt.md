@@ -1,0 +1,1 @@
+Fortsätt session 447 där den slutade: läs output/spec/447_backlog_stadning.md och output/korningar/447/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsatt session 633e dar den slutade: las output/spec/633e_deploy_skydd.md och output/korningar/633e/ (claude.jsonl, k.log). Kor aldrig om ett serverkommando som redan gjorts (las k.log); bygget och taggen gors aldrig tva ganger. Sviten kors inte om. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

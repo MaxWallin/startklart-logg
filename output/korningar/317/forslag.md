@@ -1,0 +1,3 @@
+Rata rotorsaken till `0115+0117` forhandsvisning: saknas (kant sedan session 301). Just nu redovisas det bara som AVVIKELSE varje deploy. Nytta: faktisk kontrolltackning i de tva kommunerna. Risk: tar tid att rotorsaksanalysera.
+Automatisera `preflight`-retry inom en session (ex. `scripts/preflight_vanta.py --max-min 40 --intervall-s 300`) som avslutar 0 nar preflighten kommer igang, 2 annars. Nytta: tar bort manuell sleep/paste. Risk: later Claude gora saker som idag styrs manuellt.
+Hoj kontrollen i `kontrollera_integritet.py` sa pre-existerande FEL med 48 rader `rokror_diameter_mm` endast_ytterdiameter antingen stangs (listas som varning i stallet) eller atgardas i registret. Nytta: ren ZT. Risk: dolja riktiga problem.

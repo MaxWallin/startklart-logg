@@ -1,0 +1,2 @@
+Innan 500 kickas igang bor Max svara pa de 6 besluten i `output/kartlaggning_499/resultat.md` under 'Beslut som kravs av Max' (typsnitt + stora byggnader + forhandsvisningens form ar de viktigaste; de ovriga tre ar laga).
+Namnrutans ritningsnummer F-01/F-02 och status 'For anmalan' ar konstanter i generatorn; om Max vill ha en projektbunden numrering (t.ex. 2026-499-01) behover `_bygg_fasad_dict` ett nytt falt. Rekommendation: konstant i forsta versionen.

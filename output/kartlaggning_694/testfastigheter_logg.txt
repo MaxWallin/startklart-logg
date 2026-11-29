@@ -1,0 +1,36 @@
+== 0191 ==
+  fi fastighetsomrade=9302, smahus friliggande=6193
+  provade=4, valda=2
+    MÄRSTA 1:46 | Bostad | BYA 88.0 m^2
+    SJUDARGÅRDEN 1:102 | Bostad | BYA 185.8 m^2
+== 0139 ==
+  fi fastighetsomrade=7169, smahus friliggande=4511
+  provade=2, valda=2
+    BRO PRÄSTGÅRD 5:6 | Bostad | BYA 135.7 m^2
+    FINNSTA 1:232 | Bostad | BYA 128.5 m^2
+== 0184 ==
+  fi fastighetsomrade=2489, smahus friliggande=869
+  provade=2, valda=2
+    HAGA 3:1 | Bostad | BYA 125.2 m^2
+    PRÄSTKRAGEN 2 | Bostad | BYA 64.5 m^2
+== 0183 ==
+  fi fastighetsomrade=2305, smahus friliggande=1080
+  provade=2, valda=2
+    LÖVSÅNGAREN 6 | Bostad | BYA 111.6 m^2
+    KLARBÄRET 5 | Bostad | BYA 115.6 m^2
+== 0114 ==
+  fi fastighetsomrade=7201, smahus friliggande=3275
+  provade=2, valda=2
+    GRIMSTA 5:754 | Bostad | BYA 69.6 m^2
+    GRIMSTA 26:6 | Bostad | BYA 159.6 m^2
+== 0187 ==
+  fi fastighetsomrade=5267, smahus friliggande=4043
+  provade=2, valda=2
+    SKARPÖ 1:86 | Bostad | BYA 133.9 m^2
+    RINDÖ 3:102 | Bostad | BYA 78.1 m^2
+== 0380 ==
+  fi fastighetsomrade=46329, smahus friliggande=32336
+  provade=2, valda=2
+    EDSHAMMAR 7:1 | Bostad | BYA 185.3 m^2
+    STORVRETA 56:2 | Bostad | BYA 125.1 m^2
+LM-anrop (nya nedladdningar): 0

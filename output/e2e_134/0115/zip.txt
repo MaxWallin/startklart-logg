@@ -1,0 +1,6 @@
+   50440  kundguide.pdf
+   15675  1_Fasadritning.pdf
+   13530  2_Planritning.pdf
+ 1254438  3_Situationsplan.pdf
+  537334  4_Prestandadeklaration_eldstad.pdf
+    2779  5_Kontrollplan.pdf

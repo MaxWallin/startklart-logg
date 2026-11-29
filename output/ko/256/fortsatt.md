@@ -1,0 +1,1 @@
+Fortsätt session 256 där den slutade: läs output/spec/256_deploy_255.md och output/korningar/256/ (claude.jsonl, k.log). Kör inget serverkommando två gånger: kontrollera i k.log vilka QI-kommandon som redan körts. Avsluta aldrig turen medan något kör.

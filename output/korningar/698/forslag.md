@@ -1,0 +1,1 @@
+Push-kommandot tog > 120s och auto-bakgrundades av Bash-tool-timeouten. Det orsakade min felaktiga STOPP-tolkning fore task-notifieringen. Framtida kor-sessioner med push: lang timeout (t.ex. 600000 ms) pa Bash-kallet sa att OK/fel syns direkt i forsta rapporten.

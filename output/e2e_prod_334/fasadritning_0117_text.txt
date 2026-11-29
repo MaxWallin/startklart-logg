@@ -1,0 +1,33 @@
+Skorsten
+Fasad mot sydost (långsida) (A)
+Vägg 2,70 m
+Nock 5,09 m
+Skorstenens topp 6,09 m
+Skorsten över nock 1,00 m
+14,2 m
+Skorsten
+Fasad mot nordost (gavel) (B)
+Vägg 2,70 m
+Nock 5,09 m
+Skorstenens topp 6,09 m
+Skorsten över nock 1,00 m
+Skorsten över takbeläggning 2,91 m
+9,4 m
+0
+1
+2
+3
+4
+5
+Skala 1:100 (0-5 m)
+N
+Planskiss 1:200
+A
+B
+Fasadritning
+Österåkers kommun
+Margretelund 13:4
+Skala 1:100 (A4)
+2026-10-30
+Ritad av StartKlart utifrån Lantmäteriets
+byggnadsdata och angivna mått.

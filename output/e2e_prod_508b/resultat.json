@@ -1,0 +1,20 @@
+{
+  "preview_cc": 3.66,
+  "pdf_cc": 3.66,
+  "diff_m": 0.0,
+  "preview_png_w": 2480,
+  "preview_png_h": 3506,
+  "generate_tid_s": 4.5072363010003755,
+  "health_svar_antal": 8,
+  "health_min_s": 0.131227095000213,
+  "health_max_s": 0.7728418869992311,
+  "zip_namn": [
+    "1_Situationsplan.pdf",
+    "2_Planritning.pdf",
+    "3_Fasadritning.pdf",
+    "4_Prestandadeklaration_eldstad.pdf",
+    "5_Kontrollplan.pdf",
+    "kundguide.pdf"
+  ],
+  "planskiss_skala": 200
+}

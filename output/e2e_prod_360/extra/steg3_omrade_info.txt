@@ -1,0 +1,2 @@
+ruta=AFinns det en innervägg inom område A?Inom 1 m från eldstaden.JaNej
+kand=✓Yttervägg inom 1 m: bakom 66 cmMätt på ritningen

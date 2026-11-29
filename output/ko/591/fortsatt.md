@@ -1,0 +1,1 @@
+Fortsatt session 591 dar den slutade: las output/spec/591_entreprenor_bara_namn.md och output/korningar/591/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (main). Kor inte om det som redan ar klart enligt k.log. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

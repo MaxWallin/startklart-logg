@@ -1,0 +1,1 @@
+Fortsatt session 284 dar den slutade: las output/spec/284_ledtext_och_ordning_steg3.md och output/korningar/284/ (claude.jsonl, k.log). Ingen ny commit av samma andring. Hela sviten med nohup + disown och sleep 500 + tail i forgrunden, avsluta aldrig turen medan nagot kor.

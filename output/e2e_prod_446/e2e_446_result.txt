@@ -1,0 +1,56 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+(a) POST status: 200
+(a) zip: eldstad_taby_lahall_12_9_a2eaaa0b/taby_lahall_12_9_eldstad.zip
+(a) zip members: ['kundguide.pdf', '1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf']
+--- (a) INSPEKTION ---
+a fasad har Krav enligt NVI 3000: True
+a fasad topp bredder (mm): [134.0, 124.0, 124.0, 97.0, 87.0, 76.8]
+a fasad har langsida ~124 mm (+-1%): True
+a fasad saknar "A-punkt": True
+a kontrollplan har BFS 2024:7: True
+a kontrollplan antal av 7 facit-rader: 7
+(b) POST status: 200
+(b) zip: eldstad_taby_lahall_12_9_30b7b391/taby_lahall_12_9_eldstad.zip
+(b) zip members: ['kundguide.pdf', '1_Situationsplan.pdf', '2_Planritning.pdf', '3_Fasadritning.pdf', '4_Prestandadeklaration_eldstad.pdf', '5_Kontrollplan.pdf']
+--- (b) INSPEKTION ---
+b fasad har "Uppfyller inte kravet i NVI 3000.": True
+--- (c) ELDSTAD LAGRUM ---
+c eldstad invandig status: 200
+c eldstad invandig legal_type: anmalan
+c eldstad invandig har "plan- och byggforordningen": True
+c eldstad invandig har "6 kap. 1": True
+c eldstad invandig saknar "PBL 6 kap 5": True
+c eldstad befintlig status: 200
+c eldstad befintlig legal_type: anmalan
+c eldstad befintlig har "plan- och byggforordningen": True
+c eldstad befintlig har "6 kap. 1": True
+c eldstad befintlig saknar "PBL 6 kap 5": True
+--- (d) RIVNING LAGRUM ---
+d rivning utanfor 40 kvm status: 200
+d rivning utanfor 40 kvm legal_type: lovfri
+d rivning utanfor 40 kvm reason: Byggnaden har en byggnadsarea på högst 50,0 kvm utanför detaljplan – varken rivningslov eller rivningsanmälan krävs enligt plan- och byggförordningen 6 kap. 1 §.
+d rivning utanfor 40 kvm varken lov eller anmalan: True
+d rivning utanfor 40 kvm saknar "allman vag": True
+d rivning utanfor 40 kvm saknar "4,5 meter": True
+d rivning utanfor 40 kvm saknar "4 veckor": True
+d rivning utanfor 60 kvm status: 200
+d rivning utanfor 60 kvm legal_type: anmalan
+d rivning utanfor 60 kvm reason: Rivningsanmälan krävs enligt plan- och byggförordningen 6 kap. 1 § eftersom byggnadens area är större än 50,0 kvm utanför detaljplan. Handlingar: kontrollplan för rivning, materialinventering.
+d rivning utanfor 60 kvm anmalan + PBF 6 kap 1: True
+d rivning utanfor 60 kvm saknar "allman vag": True
+d rivning utanfor 60 kvm saknar "4,5 meter": True
+d rivning utanfor 60 kvm saknar "4 veckor": True
+d rivning inom detaljplan 120 kvm status: 200
+d rivning inom detaljplan 120 kvm legal_type: bygglov
+d rivning inom detaljplan 120 kvm reason: Rivningslov krävs inom detaljplan enligt PBL 9 kap. 43 §. Handlingar: situationsplan, foto, kontrollplan för rivning, materialinventering.
+d rivning inom detaljplan 120 kvm bygglov + PBL 9 kap 43: True
+d rivning inom detaljplan 120 kvm saknar "allman vag": True
+d rivning inom detaljplan 120 kvm saknar "4,5 meter": True
+d rivning inom detaljplan 120 kvm saknar "4 veckor": True
+d rivning inom + far_uppforas_utan_bygglov status: 200
+d rivning inom + far_uppforas_utan_bygglov legal_type: lovfri
+d rivning inom + far_uppforas_utan_bygglov reason: Byggnaden får uppföras utan bygglov i dag och är inte särskilt värdefull – varken rivningslov eller rivningsanmälan krävs enligt 9 kap. 45 §.
+d rivning inom + far_uppforas_utan_bygglov inget lov + 9 kap 45: True
+d rivning inom + far_uppforas_utan_bygglov saknar "allman vag": True
+d rivning inom + far_uppforas_utan_bygglov saknar "4,5 meter": True
+d rivning inom + far_uppforas_utan_bygglov saknar "4 veckor": True

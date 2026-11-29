@@ -1,0 +1,30 @@
+From: StartKlart <handlingar@startklart.ai>
+To: kund@example.com
+Reply-To: info@startklart.ai
+Subject: Handlingar för anmälan — LAHALL 12:9
+Bilagor: 3 st
+  - kundguide.pdf (86 bytes)
+  - 1_Situationsplan.pdf (86 bytes)
+  - 2_Planritning.pdf (86 bytes)
+
+--- Text (plain) ---
+Hej, här kommer handlingarna.
+
+Öppna kundguide.pdf först och följ stegen där.
+
+Öppna e-tjänsten: https://service.taby.se/TAB-BYGG-PBL
+
+BILAGOR
+1_Situationsplan.pdf: laddas upp i fältet Situationsplan
+2_Planritning.pdf: laddas upp i fältet Planritning
+Fasadritning: saknas — kontakta den som skickade handlingarna
+Övriga filtyper: saknas — kontakta den som skickade handlingarna
+kundguide.pdf: steg-för-steg-guiden, laddas inte upp
+
+FRÅGOR?
+StartKlart
+info@startklart.ai
+
+Skickat via StartKlart.
+Så hanterar vi dina uppgifter: https://startklart.ai/integritet
+

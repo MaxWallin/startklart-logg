@@ -1,0 +1,3 @@
+**Lagg Vallentunas rattstavade URL i en liten `kommun_lanka`-ordlista** (S, Claude): sitemapen har `marklov-och-rivingslov` men ratt URL ar `marklov-och-rivningslov` — 404 nu, kan ratta vid naste publicering. Nytta: minskar risken att folja felstavad lank. Risk: ingen.
+**ByggR-dump av `ovriga_typeOfBuilding` + `attachments_page` for 0115, 0117, 0162** (M, Max BankID): kompletterar jamforelsen med fieldDefId och alternativtexter. Nytta: forberedelse for ombudsmodell. Risk: kraver Max BankID + inloggning i tre e-tjanster.
+**Lagg "Materialinventering"-handling i rivningsflodet** (M, Max): Osteraker och Danderyd kraver det publikt, Norrtalje namner "miljoinventering". Nytta: tacker publika krav i 3 av 5 pilotkommuner. Risk: kraver kontrollavlasning med Max om innehall.

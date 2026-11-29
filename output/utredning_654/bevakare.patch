@@ -1,0 +1,12 @@
+diff --git a/scripts/ko/vakt.py b/scripts/ko/vakt.py
+--- a/scripts/ko/vakt.py
++++ b/scripts/ko/vakt.py
+@@ -139,7 +139,7 @@
+         return ut
+     for n in sorted(os.listdir(KO)):
+         mapp = os.path.join(KO, n)
+-        if not os.path.isdir(mapp) or not re.fullmatch(r'\d+', n):
++        if not os.path.isdir(mapp) or not re.fullmatch(r'\d+[b-z]?', n):
+             continue
+         pagar = os.path.join(mapp, 'PAGAR')
+         if not os.path.exists(pagar):

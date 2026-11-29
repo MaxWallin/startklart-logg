@@ -1,0 +1,1 @@
+Fortsätt session 490 där den slutade: läs output/spec/490_deploy_data_dop.md och output/korningar/490/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kommandot under XL körs aldrig två gånger — kontrollera i k.log och med SELECT om det redan körts. Avsluta aldrig turen medan något kör.

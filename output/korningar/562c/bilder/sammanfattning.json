@@ -1,0 +1,50 @@
+[
+  {
+    "fall": "utan_genomforing",
+    "nvi_fall": 1,
+    "nockhojd_m": 4.92,
+    "skorsten_topp_m": 5.36,
+    "skorsten_over_nock_m": 0.44,
+    "skorsten_over_takbelaggning_m": 1.3,
+    "nvi_min_over_taktackning_m": 1.3,
+    "a_matt_m": null,
+    "genomforing_y_m": 2.5,
+    "taklutning_grader": 26.5,
+    "not_1_text": [
+      "Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och taklutning angivna av sökanden",
+      "Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och taklutning angivna av sökanden"
+    ]
+  },
+  {
+    "fall": "med_amatt_1_5_mot_nock",
+    "nvi_fall": 1,
+    "nockhojd_m": 4.92,
+    "skorsten_topp_m": 5.81,
+    "skorsten_over_nock_m": 0.89,
+    "skorsten_over_takbelaggning_m": 1.0,
+    "nvi_min_over_taktackning_m": 1.0,
+    "a_matt_m": 1.5,
+    "genomforing_y_m": 4.0,
+    "taklutning_grader": 26.5,
+    "not_1_text": [
+      "Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och taklutning angivna av sökanden",
+      "Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och taklutning angivna av sökanden"
+    ]
+  },
+  {
+    "fall": "med_amatt_1_5_bort_fran_nock",
+    "nvi_fall": 2,
+    "nockhojd_m": 4.92,
+    "skorsten_topp_m": 4.51,
+    "skorsten_over_nock_m": -0.41,
+    "skorsten_over_takbelaggning_m": 1.2,
+    "nvi_min_over_taktackning_m": 1.2,
+    "a_matt_m": 1.5,
+    "genomforing_y_m": 1.0,
+    "taklutning_grader": 26.5,
+    "not_1_text": [
+      "Tillåtet enligt branschstandard (NVI 3000, fall 2): avstånd skorsten–nock 3,35 m (minst 2,3 m) och taklutning 26,5° (över 25°) ger krav minst 1,2 m över taktäckningen",
+      "Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och taklutning angivna av sökanden"
+    ]
+  }
+]

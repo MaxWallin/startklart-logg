@@ -1,0 +1,34 @@
+Hej Anna,
+
+Här kommer underlaget till din anmälan om eldstad tillsammans med en steg-för-steg-guide. Du lämnar in anmälan själv i Täby kommuns e-tjänst med BankID. Det tar ungefär 10–15 minuter.
+
+Hör av dig om du undrar över något.
+Test Montorsson, Testfirma
+
+== Sa har lamnar du in ==
+
+Steg 1 — Logga in
+Ga till: https://service.taby.se/TAB-BYGG-PBL
+Logga in med BankID.
+
+Steg 2 — Ladda upp bilagor
+Bifogade filer listas nedan. Ladda upp varje fil i angiven rubrik i e-tjansten.
+
+Steg 3 — Skicka in
+Granska och skicka in din anmälan.
+
+== Bilagor ==
+  handlingspaket.pdf  --  Samlat handlingspaket (samlad fil)
+  kundguide.pdf  --  instruktion, laddas inte upp i e-tjansten
+  1_Situationsplan.pdf  --  ladda upp i: Situationsplan
+  2_Planritning_i_skala_1_100.pdf  --  ladda upp i: Planritning i skala 1:100
+  3_Fasadritning_i_skala_1_100.pdf  --  ladda upp i: Fasadritning i skala 1:100
+  Marksektionsritning.pdf  --  ladda upp i: Marksektionsritning
+  4_Ovriga_bilagor.pdf  --  ladda upp i: Övriga bilagor
+
+Har du fragor? Kontakta Testfirma.
+E-post: info@startklart.ai
+
+—
+Skickat av StartKlart pa uppdrag av Testfirma.
+Integritetspolicy: https://startklart.ai/integritet

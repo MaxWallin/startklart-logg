@@ -1,0 +1,1 @@
+Fortsätt session 438 där den slutade: läs output/spec/438_claude_md_skills_utkast.md och output/korningar/438/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

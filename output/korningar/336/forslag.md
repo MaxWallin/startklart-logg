@@ -1,0 +1,1 @@
+`scripts/granska.py` matchar `patch(` oberoende av föregående tecken och triggar false positives för funktionsnamn som slutar på `...pathpatch(`. En snäv regex (`\b(mock\.)?patch\(`) skulle minska bruset utan att släppa igenom verkliga mockningar.

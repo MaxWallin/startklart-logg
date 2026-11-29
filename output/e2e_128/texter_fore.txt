@@ -1,0 +1,24 @@
+# texter_fore.txt
+# Kundfacing texter med KUNDFLODE=1, fore V6-andringen.
+# Format: <fil>:<rad>  <text>
+
+# Pilotrutan (startsidan, synlig i KUNDFLODE=1 och KUNDFLODE=0)
+static/index.html:24  Under piloten skickar kunden sj\u00e4lv in anm\u00e4lan till kommunen, med det underlag som StartKlart tar fram. I n\u00e4sta fas blir StartKlart ombud och sk\u00f6ter hela \u00e4rendet \u00e5t kunden.
+
+# Eldstad-wizard underrubrik (steg 1-4)
+static/index.html:360  Handlingar till kundens anm\u00e4lan om installation av eldstad eller r\u00f6kkanal.
+
+# DOC_LIST pa sista sidan (resultatsida_text.txt)
+static/js/eldstad.js:828  Kundguide / Steg f\u00f6r steg f\u00f6r kunden
+
+# Guide-rubriker (Fas endast i kundguide.pdf, kundguide_layout.py)
+startklart/generators/kundguide_layout.py:42  Det h\u00e4r har du f\u00e5tt i mejlet
+startklart/generators/kundguide_layout.py:43  Fr\u00e5gor? Kontakta din mont\u00f6r
+
+# Steg 1-4 i wizard: alla rubriker och labels anvander redan 'du'/'din'
+# ('Valj vad du behover hjalp med', 'Din fastighet visas automatiskt...')
+# Mejl-sektion pa sista sidan (eld-mejl-sec) ar dold vid KUNDFLODE=1
+# (eldMejlInit hider mejlSec nar aktiv=false).
+
+# Sidor /villkor och /integritet - information riktad till kunden
+# (fastighetsagaren) - inga aktiva texter som andras i V6.

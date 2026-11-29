@@ -1,0 +1,1 @@
+Fortsätt session 342 där den slutade: läs output/spec/342_svit_skipped_utredning.md och output/korningar/342/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

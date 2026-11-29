@@ -1,0 +1,12 @@
+{
+  "lov": {
+    "zip": "http://127.0.0.1:8000/files/rivning_lahall_12_9_lb5lce65/rivning_lahall_12_9.zip",
+    "info": "3 filer • 0,8 MB",
+    "lokal": "/Users/max/StartKlart/output/e2e_229/rivning_lov.zip"
+  },
+  "anm": {
+    "zip": "http://127.0.0.1:8000/files/rivning_lahall_12_9_2gh4pgqi/rivning_lahall_12_9.zip",
+    "info": "2 filer • 0,0 MB",
+    "lokal": "/Users/max/StartKlart/output/e2e_229/rivning_anm.zip"
+  }
+}

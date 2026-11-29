@@ -1,0 +1,132 @@
+{
+  "_meta": {
+    "datum": "2026-11-19",
+    "session": "596",
+    "kalla": "sjalvservice.lulea.se/eldstad (Max BankID, kartlaggning 2026-11-19 \u2014 inga falt-id:n verifierade)",
+    "status": "kartlagd \u2014 eldstad privatperson",
+    "platform": "Open ePlatform",
+    "login_url": "https://sjalvservice.lulea.se/eldstad",
+    "oversikt_url": "https://sjalvservice.lulea.se/oversikt/overview/2625",
+    "flow_url": "https://sjalvservice.lulea.se/oversikt/flow/11076",
+    "service_id": "eldstad",
+    "idp": "login.grandid.com",
+    "idp_namn": "Norrbottens e-n\u00e4mnd",
+    "notering": "Egen eldstadstj\u00e4nst (ej Bygg-tj\u00e4nsten). Eldstad vid bygglov anm\u00e4ls i bygglovsans\u00f6kan i st\u00e4llet."
+  },
+  "bilagelagen": {
+    "planritning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://sjalvservice.lulea.se/eldstad",
+        "citat": "Planritning * (OBLIGATORISK, skala 1:100)"
+      }
+    },
+    "fasadritning": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://sjalvservice.lulea.se/eldstad",
+        "citat": "Fasadritning (skala 1:100)"
+      }
+    },
+    "produktbeskrivning": {
+      "lage": "kravs",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://sjalvservice.lulea.se/eldstad",
+        "citat": "Teknisk beskrivning och prestandadeklaration"
+      }
+    },
+    "ovriga": {
+      "lage": "valfri",
+      "lage_kalla": {
+        "belagg_typ": "citat",
+        "url": "https://sjalvservice.lulea.se/eldstad",
+        "citat": "\u00d6vriga bilagor"
+      }
+    }
+  },
+  "steg": {
+    "1_kontaktuppgifter": {
+      "page_id": "kontaktuppgifter",
+      "rubrik": "Kontaktuppgifter",
+      "obs": "G\u00f6r du anm\u00e4lan f\u00f6r privatperson eller f\u00f6retag? Dina kontaktuppgifter (12-siffrigt personnummer, f\u00f6rnamn, efternamn, adress, postnummer, ort f\u00f6rifyllda), e-postadress + bekr\u00e4fta, mobiltelefon + bekr\u00e4fta. M\u00e4rkning av faktura \u2013 Referens * (obligatorisk)."
+    },
+    "2_anmalan": {
+      "page_id": "anmalan",
+      "rubrik": "Anm\u00e4lan",
+      "obs": "Vad vill du anm\u00e4la (Eldstad och/eller R\u00f6kkanal, minst 1). Beh\u00f6ver du bygglov f\u00f6r skorstenen? (Nej / Ja \u2014 jag kommer s\u00f6ka bygglov / Ja \u2014 jag har s\u00f6kt bygglov)."
+    },
+    "3_fastighet": {
+      "page_id": "fastighet",
+      "rubrik": "Fastighet",
+      "obs": "Fastighetsbeteckning * FRITEXT (ingen autocomplete, exempel 'HAMNEN 1:23'). Fastighetens adress fritext. Byggnadstyper: En- eller tv\u00e5bostadshus / Fritidshus / Komplementbyggnad / Industri- och lagerbyggnad / Flerbostadshus / Annat."
+    },
+    "4_eldstad": {
+      "page_id": "eldstad",
+      "rubrik": "Eldstad",
+      "obs": "Vilken typ av eldstad: Byta befintlig eldstad / Braskamin / Eldstad / Bastuaggregat / V\u00e4rmepanna / Annat. P\u00e5 vilken v\u00e5ning: \u00d6vervaning / Entr\u00e9v\u00e5ning / K\u00e4llarv\u00e5ning + rum (fritext)."
+    },
+    "5_rokkanal": {
+      "page_id": "rokkanal",
+      "rubrik": "R\u00f6kkanal",
+      "obs": "Vilken typ av skorsten: Befintlig skorsten / Ny skorsten."
+    },
+    "6_bilagor": {
+      "page_id": "bilagor",
+      "rubrik": "Bilagor"
+    },
+    "7_forhandsgranska": {
+      "page_id": "forhandsgranska",
+      "rubrik": "F\u00f6rhandsgranska"
+    },
+    "8_signera": {
+      "page_id": "signera",
+      "rubrik": "Signera och skicka in"
+    }
+  },
+  "bilagor": {
+    "accepterade_filtyper": [
+      "pdf"
+    ],
+    "obs": "PDF, max 100 MB per fil, filnamn max 255 tecken. D\u00f6p filerna beskrivande. Field_def_id:n ej kartlagda.",
+    "falt": [
+      {
+        "label": "Planritning",
+        "obligatorisk": true,
+        "multipel": true,
+        "logiska_nycklar": [
+          "planritning"
+        ]
+      },
+      {
+        "label": "Fasadritning",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "fasad"
+        ]
+      },
+      {
+        "label": "Teknisk beskrivning och prestandadeklaration",
+        "obligatorisk": false,
+        "multipel": true,
+        "logiska_nycklar": [
+          "dop_eldstad",
+          "dop_skorsten"
+        ]
+      },
+      {
+        "label": "\u00d6vriga bilagor",
+        "obligatorisk": false,
+        "multipel": true,
+        "lage": "valfri",
+        "logiska_nycklar": [
+          "konstruktionshandling"
+        ]
+      }
+    ]
+  }
+}

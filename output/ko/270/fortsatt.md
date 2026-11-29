@@ -1,0 +1,1 @@
+Fortsätt session 270 där den slutade: läs output/spec/270_rattning_265.md och output/korningar/270/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Hela sviten med nohup + disown och sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

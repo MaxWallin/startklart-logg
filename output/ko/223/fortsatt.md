@@ -1,0 +1,1 @@
+Fortsätt session 223 där du slutade. Läs om /Users/max/StartKlart/output/spec/223_rivning_pilot_default_stavning.md och logs/k.log, kör inget som redan är klart. Använd aldrig ScheduleWakeup, Monitor eller bakgrundskommandon. Rapportera under LF, LG, LH, LI, LJ.

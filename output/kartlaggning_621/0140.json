@@ -1,0 +1,23 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://nykvarn.se/download/18.7471c7918f998b19843d4dc/1716972643209/Exempel%20kontrollplan%20eldstad.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "inskicksvag": "okand",
+  "kod": "0140",
+  "metod": "okand",
+  "namn": "Nykvarn",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "slug": "nykvarn",
+  "webb": "https://www.nykvarn.se/",
+  "webb_titel": "Nykvarns kommun"
+}

@@ -1,0 +1,9 @@
+vikt<400: har_kh=False
+  banner: (dold)
+  docs: situationsplan,planritning,kontrollplan,prestandadeklaration
+ingen vikt: har_kh=False
+  banner: (dold)
+  docs: situationsplan,planritning,kontrollplan,prestandadeklaration
+utanpaliggande: har_kh=True
+  banner: Konstruktionshandling tillkommer — utanpaliggande skorsten.
+  docs: situationsplan,planritning,kontrollplan,prestandadeklaration,fasadritning,konstruktionshandling

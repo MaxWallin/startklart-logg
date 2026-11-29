@@ -1,0 +1,1 @@
+Fortsatt session 635b dar den slutade: las output/spec/635b_skillnadsprofiler_falt.md och output/korningar/635b/. Borja med git status och git log --oneline -5. Fixturen (fore.json) andras aldrig i innehall. Gor inte om commits som redan finns. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

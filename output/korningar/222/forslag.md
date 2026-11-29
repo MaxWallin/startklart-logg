@@ -1,0 +1,3 @@
+Push `df6e321` till `origin/main` i nästa chattförsök (session 220:s merge-commit). Rapporten från 220 säger den var pushad men origin visar `e9f6061` — detta är rotorsaken till STOPP i KZ.
+Lägg till i `scripts/baslinje.py` ett STOPP när `git rev-parse HEAD != git rev-parse origin/main`. Idag krävs bara ren arbetskatalog + rätt HEAD-sha; divergens mot origin fångas sent (först i deploy-spec:ens KZ-text, inte i verktyget).
+`scripts/ko/bevakare.py` kan vägra plocka en prompt vars första rad innehåller `Deploy` när lokal `main` är framför `origin/main` — så att en nattchatt inte lägger en hel session på en opushad commit.

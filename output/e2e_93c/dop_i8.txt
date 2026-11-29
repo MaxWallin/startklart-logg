@@ -1,0 +1,72 @@
+PRODUKT
+Benämning  Contura i8 / i8G
+Typ  Braskamin
+Täthetsklass  Typ: BE
+Bränsle  Vedbränsle
+Avsedd användning Uppvärmning av rum i byggnader
+VERIFIERING
+Enligt AVCP  System 3
+Europeisk standard EN 16510-2-2:2022
+Testinstitut  Rein-Ruhr Feuerstätten Prüfstelle, NB 1625
+PRESTANDADEKLARATION ENLIGT 
+FÖRORDNING (EU) NR 305/2011
+MINSTA AVSTÅND TILL BRANDFARLIGA MATERIAL
+Bakåt (dR) 100* mm
+I sidled (dS) 500 mm
+Till innertaket (dC) 550 / 700 mm
+I sidled i strålningsriktning (dL) 0 mm
+Framåt i strålningsriktning (dp) 1/uni00A0400 mm
+Till golvet (dB) 300 mm
+Till golvet framför (dF) 0 mm
+*Skyddande isolerande material 40 mm Kalciumsilikat
+NOMINELL VÄRMEEFFEKT
+Värmeeffekt i rum 7,0 kW
+Värmeeffekt för vatten NPD
+Verkningsgrad 77/uni00A0%
+VÄRMEEFFEKT VID DELLAST
+Värmeeffekt i rum NPD
+Värmeeffekt för vatten NPD
+Verkningsgrad NPD
+UTSLÄPP VID NOMINELL VÄRMEEFFEKT PÅ 13 % O2
+Kolmonoxid (CO) 1/uni00A0500 mg/m³
+Kväveoxider (NOx) 200 mg/m³
+Organiskt gasformigt kol (OGC) 120 mg/m³
+Partiklar (PM) 40 mg/m³
+UTSLÄPP VID VÄRMEEFFEKT MED DELLAST 13 % O 2
+Kolmonoxid (CO) NPD
+Kväveoxider (NOx) NPD
+Organiskt gasformigt kol (OGC) NPD
+Partiklar (PM) NPD
+SÄKERHETSKRAV FÖR SKORSTEN 
+Lägsta säkerhetsklass T400
+BERÄKNINGSDATA FÖR SKORSTEN VID NOMINELL EFFEKT
+Rökgastemperatur 389/uni00A0°C
+Minsta rökgasdrag 12/uni00A0Pa
+Massflöde för rökgas 6,3 g/s
+BERÄKNINGSDATA FÖR SKORSTEN VID DELLASTEFFEKT
+Rökgastemperatur NPD
+Minsta rökgasdrag NPD
+Massflöde för rökgas NPD
+VERKNINGSGRAD VID UPPVÄRMNING AV UTRYMMEN
+Säsongsrelaterad verkningsgrad vid uppvärmning 
+av utrymmen och nominell värmeeffekt
+67/uni00A0%
+Energieffektivitetsindex (EEI) 102
+Energiklass A
+Elförbrukning vid nominell värmeeffekt NPD
+Elförbrukning vid värmeeffekt vid dellast NPD
+Strömförbrukning vid standby NPD
+HÅLLBAR ANVÄNDNING AV NATURRESURSER
+Miljömässig hållbarhet NPD
+Denna prestandadeklaration utfärdas i enlighet 
+med förordning (EU) nr 305/2011. Undertecknad 
+ansvarar för tillverkning och överensstämmelse 
+med deklarerad prestanda.
+Nicholas Németh, VD Contura AB 
+Markaryd den 15 oktober 2025
+Nr Ci8-CPR-251015
+TILLVERKARE
+Namn Contura AB
+Adress Box 134, Skulptörvägen 10
+ 285 23 Markaryd, Sverige
+DEKLARERAD PRESTANDA

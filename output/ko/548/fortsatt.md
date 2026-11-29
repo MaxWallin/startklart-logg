@@ -1,0 +1,1 @@
+Fortsatt session 548 dar den slutade: las output/spec/548_matpunkt_amne.md och output/korningar/548/ (claude.jsonl, k.log). Borja med git status. Kor inte om det som redan ar klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

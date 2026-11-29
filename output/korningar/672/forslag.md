@@ -1,0 +1,4 @@
+**Migration 006 fortfarande okord sedan session 600** - `006_doktyp_produktblad.sql` har vantat i 11 deploys. Innan den kors behover den granskas (effekt, aterstallbarhet) och koras separat med `--apply --bekrafta`. Max maste godkanna specifikt.
+**ERROR/Traceback 10m-rutans konstanta 1 efter deploy** har atervant varje deploy sedan 600. Kan undersokas (vilken fil loggar den) nar tid finns; har inte orsakats av 672.
+(ac)/(h)/(k)/(l)-AVVIKELSEN aterkommer varje deploy sedan flera sessioner. Overvag att stryka kontrollerna ur e2e-mallen eller realisera dem.
+Fixturen `tests/fixtures/fasad_text_666.json` saknar rad for (invandig, hojd=1.2, fall=2, under nock) - kombinationen produceras av server-geometrin pa 0160 LAHALL 12:9 vid placement 3.0/3.0. Overvag att komplettera fixturen om fler geometriska scenarier ska tackas i e2e. (Kvarhall fran 669.)

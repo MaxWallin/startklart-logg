@@ -1,0 +1,1 @@
+Fortsatt session 597 dar den slutade: las output/spec/597_kontraktstest_montorfalt.md och output/korningar/597/ (claude.jsonl, k.log). Borja med git status och git branch --show-current (main). Kor inte om det som redan ar klart enligt k.log. Hela sviten kors inte. Stang en server du sjalv startat. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

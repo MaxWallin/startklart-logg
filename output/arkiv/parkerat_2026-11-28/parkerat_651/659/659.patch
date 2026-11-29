@@ -1,0 +1,320 @@
+diff --git a/startklart/routes/eldstad.py b/startklart/routes/eldstad.py
+index 6b1685b..622dfd3 100644
+--- a/startklart/routes/eldstad.py
++++ b/startklart/routes/eldstad.py
+@@ -6,6 +6,7 @@ import traceback
+ from pathlib import Path
+ from typing import Optional, List
+ from fastapi import APIRouter, HTTPException, Form, UploadFile, File, Request
++from pydantic import BaseModel
+ from ..deps import lm, OUTPUT_DIR, fetch_ortofoto, fetch_vagar
+ from ..paths import proj_slug, run_dir
+ from ..api.lantmateriet import _to_poly
+@@ -1626,6 +1627,18 @@ def _forvarm_bakgrund(kommun_kod, trakt, block, enhet):
+     _threading.Thread(target=_kor, daemon=True).start()
+ 
+ 
++class KonstruktionshandlingRequest(BaseModel):
++    vikt_kg: Optional[float] = None
++    rokkanal_typ: Optional[str] = None
++    tung_eldstad: Optional[bool] = None
++
++
++@router.post('/eldstad/konstruktionshandling')
++def api_eldstad_konstruktionshandling(req: KonstruktionshandlingRequest):
++    from ..rules.konstruktionshandling import berakna
++    return berakna(req.vikt_kg, req.rokkanal_typ, req.tung_eldstad)
++
++
+ @router.post('/eldstad/forvarm', status_code=202)
+ async def api_eldstad_forvarm(
+     kommun_kod: str = Form(...),
+diff --git a/static/index.html b/static/index.html
+index 4d49a94..1ca580f 100644
+--- a/static/index.html
++++ b/static/index.html
+@@ -6,7 +6,7 @@
+ <title>StartKlart</title>
+ <link rel='stylesheet' href='/static/vendor/leaflet/1.9.4/leaflet.css'/>
+ <script src='/static/vendor/leaflet/1.9.4/leaflet.js'></script>
+-<link rel='stylesheet' href='css/main.css?v=20261125b'>
++<link rel='stylesheet' href='css/main.css?v=20261127c'>
+ </head>
+ <body>
+ 
+@@ -1408,16 +1408,16 @@
+   </div>
+ </div>
+ 
+-<script src='js/pilot.js?v=20261125b'></script>
+-<script src='js/ui.js?v=20261125b'></script>
+-<script src='js/api.js?v=20261125b'></script>
+-<script src='js/map.js?v=20261125b'></script>
+-<script src='js/kommuner.js?v=20261125b'></script>
+-<script src='js/wizard.js?v=20261125b'></script>
+-<script src='js/attefall.js?v=20261125b'></script>
+-<script src='js/eldstad.js?v=20261125b'></script>
+-<script src='js/byggval.js?v=20261125b'></script>
+-<script src='js/rivning.js?v=20261125b'></script>
+-<script src='js/solceller.js?v=20261125b'></script>
++<script src='js/pilot.js?v=20261127c'></script>
++<script src='js/ui.js?v=20261127c'></script>
++<script src='js/api.js?v=20261127c'></script>
++<script src='js/map.js?v=20261127c'></script>
++<script src='js/kommuner.js?v=20261127c'></script>
++<script src='js/wizard.js?v=20261127c'></script>
++<script src='js/attefall.js?v=20261127c'></script>
++<script src='js/eldstad.js?v=20261127c'></script>
++<script src='js/byggval.js?v=20261127c'></script>
++<script src='js/rivning.js?v=20261127c'></script>
++<script src='js/solceller.js?v=20261127c'></script>
+ </body>
+ </html>
+diff --git a/static/js/eldstad.js b/static/js/eldstad.js
+index fc950b2..6be78ae 100644
+--- a/static/js/eldstad.js
++++ b/static/js/eldstad.js
+@@ -4,10 +4,18 @@
+ 
+ var eldData = null;
+ var ELD_KOMMUNKRAV = null;
+-var ELD_TUNG_ELDSTAD_KG = 400;
+ var _viktBlurrad = false;
++var _eldKhTimer = null;
++var _eldKhBannerTextOkand = null;
+ 
+ function eldKundflodeSidtexter() {
++  fetch(API + '/api/eldstad/konstruktionshandling', {
++    method: 'POST', headers: { 'Content-Type': 'application/json' },
++    body: JSON.stringify({})
++  }).then(function(r) { return r.ok ? r.json() : null; })
++    .then(function(d) {
++      if (d && d.banner_text_okand_vikt) _eldKhBannerTextOkand = d.banner_text_okand_vikt;
++    }).catch(function() {});
+   fetch(API + '/api/mejl/status')
+     .then(function(r) { return r.ok ? r.json() : {}; })
+     .then(function(d) {
+@@ -464,24 +472,36 @@ function eldUpdateKonstruktionshandling() {
+   var sec = document.getElementById('eld-konstruktionshandling-sec');
+   if (!sec) return;
+   if (_KUNDFLODE === true) { sec.style.display = 'none'; return; }
++  if (_eldKhTimer) clearTimeout(_eldKhTimer);
++  _eldKhTimer = setTimeout(_eldKhHamta, 200);
++}
++
++function _eldKhHamta() {
++  var sec = document.getElementById('eld-konstruktionshandling-sec');
++  if (!sec) return;
+   var rokkanalEl = document.querySelector('input[name="rokkanal"]:checked');
+-  var rokkanal = rokkanalEl ? rokkanalEl.value : 'befintlig';
+-  var utan = rokkanal === 'utanpaliggande';
+-  var tung = false;
++  var body = { rokkanal_typ: rokkanalEl ? rokkanalEl.value : 'befintlig' };
+   var pid = document.getElementById('eld-produkt-id').value;
+   if (pid) {
+     var idx = document.getElementById('eld-mod-sel').value;
+     var mod = (idx !== '') ? ELD_MODELLER[parseInt(idx, 10)] : null;
+-    tung = mod ? mod.tung_eldstad : false;
++    body.tung_eldstad = mod ? !!mod.tung_eldstad : false;
+   } else {
+     var viktel = document.getElementById('eld-vikt');
+     if (viktel) {
+       var vikt = parseFloat(viktel.value);
+-      if (isNaN(vikt)) { tung = false; }
+-      else { tung = vikt > (ELD_TUNG_ELDSTAD_KG || 400); }
++      if (!isNaN(vikt)) body.vikt_kg = vikt;
+     }
+   }
+-  sec.style.display = (utan || tung) ? '' : 'none';
++  fetch(API + '/api/eldstad/konstruktionshandling', {
++    method: 'POST', headers: { 'Content-Type': 'application/json' },
++    body: JSON.stringify(body)
++  }).then(function(r) { return r.ok ? r.json() : null; })
++    .then(function(d) {
++      if (!d) { sec.style.display = 'none'; return; }
++      sec.style.display = d.visa ? '' : 'none';
++      if (d.banner_text_okand_vikt) _eldKhBannerTextOkand = d.banner_text_okand_vikt;
++    }).catch(function() { sec.style.display = 'none'; });
+ }
+ 
+ function eldViktBlur() {
+@@ -2655,9 +2675,8 @@ function eldGenerate() {
+       } else if (_KUNDFLODE === true
+                  && resolveBody.vikt_kg == null
+                  && (resolveBody.rokkanal_typ || '') !== 'utanpaliggande') {
+-        var _trosk = parseInt(ELD_TUNG_ELDSTAD_KG || 400, 10);
+-        konstrEl.textContent = 'Om eldstaden v\u00e4ger mer \u00e4n ' + _trosk
+-          + ' kg m\u00e5ste du bifoga en konstruktionshandling till din ans\u00f6kan till kommunen.';
++        konstrEl.textContent = _eldKhBannerTextOkand
++          || 'Om eldstaden v\u00e4ger mer \u00e4n 400 kg m\u00e5ste du bifoga en konstruktionshandling till din ans\u00f6kan till kommunen.';
+         show('eld-banner-konstruktion');
+       } else {
+         hide('eld-banner-konstruktion');
+@@ -4016,11 +4035,6 @@ function eldLaddaVarumarken() {
+     })
+     .then(function(data) {
+       ELD_VARUMARKEN = data.varumarken || [];
+-      if (data.tung_eldstad_kg) {
+-        ELD_TUNG_ELDSTAD_KG = data.tung_eldstad_kg;
+-        var khHint = document.getElementById('eld-kh-hint');
+-        if (khHint) khHint.textContent = 'Kr\u00e4vs vid utanp\u00e5liggande skorsten, n\u00e4r eldstaden v\u00e4ger mer \u00e4n ' + data.tung_eldstad_kg + '\u00a0kg eller n\u00e4r en kakelugn eller annan v\u00e4rmelagrande eldstad saknar viktuppgift';
+-      }
+       var grid = document.getElementById('eld-brand-grid');
+       if (!grid) return;
+       grid.innerHTML = '';
+diff --git a/tests/test_frontend_eldstad_behavior.py b/tests/test_frontend_eldstad_behavior.py
+index dda1d62..df85035 100644
+--- a/tests/test_frontend_eldstad_behavior.py
++++ b/tests/test_frontend_eldstad_behavior.py
+@@ -58,6 +58,20 @@ def _kh_synlig(page):
+     )
+ 
+ 
++def _vanta_kh(page, synlig):
++    try:
++        page.wait_for_function(
++            "(expected) => {\n"
++            "  var el = document.getElementById('eld-konstruktionshandling-sec');\n"
++            "  if (!el) return false;\n"
++            "  return (el.style.display !== 'none') === expected;\n"
++            "}",
++            arg=synlig, timeout=3000)
++        return True
++    except Exception:
++        return False
++
++
+ def _setup_register(page, tung):
+     page.evaluate('''(isTung) => {
+         ELD_MODELLER = [{
+@@ -272,14 +286,14 @@ def test_kh_c6_latt_invandig_dold(page):
+ def test_kh_c6_latt_utanpaliggande_synlig(page):
+     _click_rokkanal(page, 'utanpaliggande')
+     _setup_register(page, False)
+-    assert _kh_synlig(page), 'KH ska synas: lätt + utanpåliggande'
++    assert _vanta_kh(page, True), 'KH ska synas: lätt + utanpåliggande'
+ 
+ 
+ @_SKIP
+ def test_kh_c6_byte_tillbaka_invandig_dold(page):
+     _click_rokkanal(page, 'invandig')
+     _setup_register(page, False)
+-    assert not _kh_synlig(page), 'KH ska vara dold: byte tillbaka till invändig'
++    assert _vanta_kh(page, False), 'KH ska vara dold: byte tillbaka till invändig'
+ 
+ 
+ @_SKIP
+@@ -293,9 +307,9 @@ def test_kh_c6_tung_invandig_synlig(page):
+ def test_kh_c6_byte_tung_till_latt_dold(page):
+     _click_rokkanal(page, 'invandig')
+     _setup_register(page, True)
+-    assert _kh_synlig(page)
++    assert _vanta_kh(page, True)
+     _setup_register(page, False)
+-    assert not _kh_synlig(page), 'KH ska vara dold: byte från tung till lätt modell'
++    assert _vanta_kh(page, False), 'KH ska vara dold: byte från tung till lätt modell'
+ 
+ 
+ @_SKIP
+@@ -304,7 +318,7 @@ def test_kh_c6_manuellt_skriver_dold(page):
+     page.evaluate("() => { eldWizStep(2); _viktBlurrad = false; eldManualMode(); }")
+     _click_rokkanal(page, 'invandig')
+     page.locator('#eld-vikt').fill('45')
+-    assert not _kh_synlig(page), 'KH ska vara dold under inmatning (ingen blur)'
++    assert _vanta_kh(page, False), 'KH ska vara dold under inmatning (ingen blur)'
+ 
+ 
+ @_SKIP
+@@ -314,9 +328,7 @@ def test_kh_c6_manuellt_tomt_blur_synlig(page):
+     _click_rokkanal(page, 'invandig')
+     page.locator('#eld-vikt').fill('')
+     page.locator('#eld-vikt').dispatch_event('blur')
+-    page.wait_for_timeout(100)
+-    # Gammal:    assert _kh_synlig(page), 'KH ska synas: tom vikt + blur'
+-    assert not _kh_synlig(page), 'KH ska vara dold: tom vikt + blur (okand vikt)'
++    assert _vanta_kh(page, False), 'KH ska vara dold: tom vikt + blur (okand vikt)'
+ 
+ 
+ @_SKIP
+@@ -325,8 +337,7 @@ def test_kh_c6_manuellt_100kg_dold(page):
+     _click_rokkanal(page, 'invandig')
+     page.locator('#eld-vikt').fill('100')
+     page.locator('#eld-vikt').dispatch_event('blur')
+-    page.wait_for_timeout(100)
+-    assert not _kh_synlig(page), 'KH ska vara dold: 100 kg'
++    assert _vanta_kh(page, False), 'KH ska vara dold: 100 kg'
+ 
+ 
+ @_SKIP
+@@ -343,9 +354,9 @@ def test_kh_c6_manuellt_450kg_synlig(page):
+ def test_kh_c6_reset_dold(page):
+     _click_rokkanal(page, 'invandig')
+     _setup_register(page, True)
+-    assert _kh_synlig(page)
++    assert _vanta_kh(page, True)
+     page.evaluate("() => { eldReset(); }")
+-    assert not _kh_synlig(page), 'KH ska vara dold efter eldReset'
++    assert _vanta_kh(page, False), 'KH ska vara dold efter eldReset'
+ 
+ 
+ # ─── C3: Fasad-ledtext per kommun ─────────────────────────────────────────────
+diff --git a/tests/test_frontend_sektioner.py b/tests/test_frontend_sektioner.py
+index 9e32d10..9ba1bc8 100644
+--- a/tests/test_frontend_sektioner.py
++++ b/tests/test_frontend_sektioner.py
+@@ -89,8 +89,12 @@ def test_konstruktionshandling_dold_vid_latt_eldstad():
+ 
+ def test_konstruktionshandling_visas_vid_tung():
+     js = _js()
+-    assert 'ELD_TUNG_ELDSTAD_KG' in js, 'Tröskel ska använda ELD_TUNG_ELDSTAD_KG, inte literal'
+-    assert 'vikt >' in js, 'Viktjämförelse saknas i eldUpdateKonstruktionshandling'
++    assert "fetch(API + '/api/eldstad/konstruktionshandling'" in js, \
++        'eldstad.js ska anropa /api/eldstad/konstruktionshandling for regelbeslutet'
++    from startklart.rules.konstruktionshandling import berakna
++    svar = berakna(500.0, 'invandig', None)
++    assert svar['visa'] is True
++    assert '400' in svar['text']
+ 
+ 
+ def test_konstruktionshandling_visas_vid_okand_vikt():
+@@ -100,8 +104,12 @@ def test_konstruktionshandling_visas_vid_okand_vikt():
+ 
+ def test_konstruktionshandling_visas_vid_utanpaliggande():
+     js = _js()
+-    assert "rokkanal === 'utanpaliggande'" in js, \
+-        'utanpaliggande-villkor saknas i eldUpdateKonstruktionshandling'
++    assert "fetch(API + '/api/eldstad/konstruktionshandling'" in js, \
++        'eldstad.js ska anropa /api/eldstad/konstruktionshandling for regelbeslutet'
++    from startklart.rules.konstruktionshandling import berakna
++    svar = berakna(None, 'utanpaliggande', None)
++    assert svar['visa'] is True
++    assert 'utanp' in svar['text']
+ 
+ 
+ def test_eldModChange_anropar_konstruktionshandling():
+diff --git a/tests/test_kh_kundflode_522.py b/tests/test_kh_kundflode_522.py
+index 6747388..d413bf5 100644
+--- a/tests/test_kh_kundflode_522.py
++++ b/tests/test_kh_kundflode_522.py
+@@ -90,15 +90,19 @@ def test_b_montor_tung_utanpaliggande_sec_synlig():
+         br, p = _oppna(pw, 1440, 900, False)
+         try:
+             _init(p, False)
+-            disp = p.evaluate(
++            p.evaluate(
+                 '() => {\n'
+                 '  document.getElementById("eld-produkt-id").value = "";\n'
+                 '  document.getElementById("eld-vikt").value = "450";\n'
+                 '  var r = document.querySelector("input[name=rokkanal][value=utanpaliggande]");\n'
+                 '  if (r) r.checked = true;\n'
+                 '  eldUpdateKonstruktionshandling();\n'
+-                '  return document.getElementById("eld-konstruktionshandling-sec").style.display;\n'
+                 '}')
++            p.wait_for_function(
++                '() => document.getElementById("eld-konstruktionshandling-sec").style.display === ""',
++                timeout=3000)
++            disp = p.evaluate(
++                '() => document.getElementById("eld-konstruktionshandling-sec").style.display')
+             assert disp == '', 'forvantat synlig i KUNDFLODE=0, fick ' + repr(disp)
+         finally:
+             br.close()

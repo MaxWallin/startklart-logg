@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning som visar var eldstaden ska placeras Se ritningsexempel (pdf). pdf, 268 kB, öppnas i nytt fönster.",
+      "rubrik": "Se ritningsexempel (pdf).",
+      "url": "https://www.kil.se/download/18.4fc11b9818df2a1be153a21c/1710921281321/Planritning_exempel_sektion_fasad.pdf"
+    },
+    {
+      "citat": "Prestandadeklaration eller liknande så att vi kan se att eldstaden/rökkanalen är miljögodkänd.",
+      "rubrik": "Prestandadeklaration eller liknande så att vi kan se att eldstaden/rökkanalen är",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan. En kontrollplan ska hjälpa dig att kontrollera att din installation uppfyller gällande lagkrav. Här kan du ladda ner en ifyllningsbar mall. pdf, 139 kB, öppnas i nytt fönste",
+      "rubrik": "Här kan du ladda ner en ifyllningsbar mall.",
+      "url": "https://www.kil.se/download/18.4fc11b9818df2a1be1539b4f/1710855777270/kontrollplan.pdf"
+    },
+    {
+      "citat": "Anlita en skorstensfejarmästare för att besikta eldstaden eller rökkanalen. Besiktningsprotokollet intygar att din eldstad eller rökkanal har installerats korrekt och att den har rätt brandskydd och t",
+      "rubrik": "Anlita en skorstensfejarmästare för att besikta eldstaden eller rökkanalen. Besi",
+      "url": ""
+    },
+    {
+      "citat": "Se till att din kontrollplan är uppfylld och skriv under den.",
+      "rubrik": "Se till att din kontrollplan är uppfylld och skriv under den.",
+      "url": ""
+    },
+    {
+      "citat": "Skicka in kontrollplanen och godkänt besiktningsprotokoll från skorstensfejarmästaren via vår e-tjänst. Länk till annan webbplats, öppnas i nytt fönster.",
+      "rubrik": "Skicka in kontrollplanen och godkänt besiktningsprotokoll från skorstensfejarmäs",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.kil.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1715",
+  "metod": "startsida",
+  "namn": "Kil",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "kil",
+  "webb": "https://www.kil.se/",
+  "webb_titel": "Kils kommun"
+}

@@ -1,0 +1,30 @@
+# korning 2026-10-24T09:09:38Z
+variant	url	status_eller_fel	ms
+a	https://example.com/	200	165
+a	https://www.google.com/	200	826
+b	https://example.com/	200	199
+b	https://www.google.com/	200	715
+c	https://example.com/	200	168
+c	https://www.google.com/	200	779
+d	https://example.com/	200	148
+d	https://www.google.com/	200	680
+e	https://example.com/	LAUNCH RuntimeError('saknas')	0
+e	https://www.google.com/	LAUNCH RuntimeError('saknas')	0
+f	https://example.com/	200	167
+f	https://www.google.com/	200	779
+
+# korning 2026-10-24T09:12:41Z
+variant	url	status_eller_fel	ms
+a	https://example.com/	200	179
+a	https://www.google.com/	200	630
+b	https://example.com/	200	149
+b	https://www.google.com/	200	646
+c	https://example.com/	200	210
+c	https://www.google.com/	200	830
+d	https://example.com/	200	371
+d	https://www.google.com/	200	713
+e	https://example.com/	LAUNCH RuntimeError('saknas')	0
+e	https://www.google.com/	LAUNCH RuntimeError('saknas')	0
+f	https://example.com/	200	209
+f	https://www.google.com/	200	656
+

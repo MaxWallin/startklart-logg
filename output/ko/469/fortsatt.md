@@ -1,0 +1,1 @@
+Fortsätt session 469 där den slutade: läs output/spec/469_fastighetstyp_lm_tilluft.md och output/korningar/469/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

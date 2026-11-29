@@ -1,0 +1,1 @@
+Fortsätt session 162 där du slutade. Läs om /Users/max/StartKlart/output/spec/162_deploy_161.md och logs/k.log, kör inget som redan är klart (ingen ny deploy om BQ redan är gjord), och rapportera under BP, BQ, BR, BS, BT, BU.

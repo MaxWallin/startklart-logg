@@ -1,0 +1,146 @@
+Takfot 2,70 m
+Nock 4,92 m
+Skorstenens topp 4,31 m
+Skorstenen under nock 0,61 m (se not 1)
+12,4 m
+Skorsten 0,22 m
+Skorsten
+±0,00
++2,70
++4,92
+Eldstad
+Rökkanal (invändig, schematisk)
+FASAD MOT ÖSTER
+Långsida · Skala 1:50
+0
+1
+2
+3
+4
+5
+Skala 1:50 (0-5 m)
+ANMÄRKNINGAR
+Skorsten
+Krav enligt NVI 3000 (fall 2):
+minst 1,2 m över taktäckningen
+Avstånd cc skorsten–nock
+3,66 m
+Streckad linje = invändig
+rökkanal, schematiskt ritad.
+Verklig dragning bestäms av
+installatören enligt
+tillverkarens
+monteringsanvisning.
+Not 1
+Skorstenen under nock 0,61 m.
+Tillåtet enligt
+branschstandard (NVI 3000,
+fall 2): avstånd skorsten–nock
+3,66 m (minst 2,3 m) och
+taklutning 27° (över 25°) ger
+krav minst 1,2 m över
+taktäckningen.
+Allmänt
+Mått och höjder i meter.
+Höjder från färdig mark
+(±0,00).
+Byggnadens mått ur
+Lantmäteriets byggnadsdata;
+vägghöjd och taklutning
+angivna av sökanden.
+N
+Ö
+Nyckelplan
+StartKlart
+Ritad utifrån
+Lantmäteriets
+byggnadsdata och
+angivna mått.
+FASADRITNING
+Anmälan – installation av eldstad
+Fastighet
+Lahäll 12:9
+Kommun
+Täby kommun
+Innehåll
+Långsida mot öster, nyckelplan
+Skala
+1:50 (A3)
+Datum
+2026-11-20
+Ritad av
+StartKlart
+Ritningsnummer
+F-01
+Blad
+1 / 2
+Status
+För anmälan
+
+Takfot 2,70 m
+Nock 4,92 m
+Skorstenens topp 4,31 m
+Skorstenen under nock 0,61 m (se not 1)
+Skorsten över takbeläggning 1,20 m
+8,7 m
+Avstånd cc skorsten–nock 3,66 m
+Skorsten 0,22 m
+Skorsten
+27°
+Eldstad
+Rökkanal (invändig, schematisk)
+FASAD MOT SÖDER
+Gavel · Skala 1:50
+0
+1
+2
+3
+4
+5
+Skala 1:50 (0-5 m)
+ANMÄRKNINGAR
+Skorsten
+Krav enligt NVI 3000 (fall 2): minst 1,2 m över taktäckningen
+Avstånd cc skorsten–nock 3,66 m
+Streckad linje = invändig rökkanal, schematiskt ritad. Verklig
+dragning bestäms av installatören enligt tillverkarens
+monteringsanvisning.
+Not 1
+Skorstenen under nock 0,61 m. Tillåtet enligt branschstandard
+(NVI 3000, fall 2): avstånd skorsten–nock 3,66 m (minst 2,3 m)
+och taklutning 27° (över 25°) ger krav minst 1,2 m över
+taktäckningen.
+Allmänt
+Mått och höjder i meter. Höjder från färdig mark (±0,00).
+Byggnadens mått ur Lantmäteriets byggnadsdata; vägghöjd och
+taklutning angivna av sökanden.
+Eldstad / skorsten
+N
+Planskiss 1:200
+Ö
+S
+StartKlart
+Ritad utifrån
+Lantmäteriets
+byggnadsdata och
+angivna mått.
+FASADRITNING
+Anmälan – installation av eldstad
+Fastighet
+Lahäll 12:9
+Kommun
+Täby kommun
+Innehåll
+Gavel mot söder, planskiss
+Skala
+1:50 (A3)
+Datum
+2026-11-20
+Ritad av
+StartKlart
+Ritningsnummer
+F-02
+Blad
+2 / 2
+Status
+För anmälan

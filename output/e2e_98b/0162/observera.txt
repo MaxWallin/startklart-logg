@@ -1,0 +1,2 @@
+Fasadritning saknas — fasadritning som visar alla fasader som påverkas av skorstenens placering
+Valfritt: Prestandadeklaration skorsten saknas

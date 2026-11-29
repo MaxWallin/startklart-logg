@@ -1,0 +1,11 @@
+Archive:  /Users/max/StartKlart/output/eldstad_taby_lahall_12_9_492b90f1/taby_lahall_12_9_eldstad.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    49513  10-07-2026 12:31   kundguide.pdf
+  1084437  10-07-2026 12:31   1_Situationsplan.pdf
+    20878  10-07-2026 12:31   2_Planritning.pdf
+    95874  10-07-2026 12:31   3_Fasadritning.pdf
+   537334  10-07-2026 12:31   4_Prestandadeklaration_eldstad.pdf
+     2780  10-07-2026 12:31   5_Kontrollplan.pdf
+---------                     -------
+  1790816                     6 files

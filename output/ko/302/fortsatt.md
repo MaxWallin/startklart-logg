@@ -1,0 +1,1 @@
+Fortsätt session 302 där den slutade: läs output/spec/302_adminkod_hash.md och output/korningar/302/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

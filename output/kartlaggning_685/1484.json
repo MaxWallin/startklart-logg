@@ -1,0 +1,85 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:png",
+      "url": "https://lysekil.se/images/18.b8376b719bd8548cb336fc6/1769683375579/kamin.png"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://lysekil.se/sidor/nyheter/2023/2023-10-09-planerar-du-att-installera-en-kamin"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://lysekil.se/sidor/nyheter/2024/2024-01-15-elda-ratt-i-din-eldstad---minska-miljopaverkan"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://lysekil.se/images/18.d2882701845994adaf983c6/1670837542267/kamin.png"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://lysekil.se/images/18.5a46f2f4199cfd0402d8f81f/1762272234712/bygglov-eldstad-kamin.webp"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://lysekil.se/bygga-bo-och-miljo/brandskydd-sotning/sotning-och-brandskyddskontroll/kaminer-och-eldstader"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://lysekil.se/download/18.4ca0bf741a0119d5ec331b0a/1787736592215/KP%20-%20Eldstad.pdf"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://lysekil.se/sidor/nyheter/2024/2024-10-08-planerar-du-att-installera-en-kamin"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://lysekil.se/images/18.5f7820591805fb6a474b53b7/1651672329136/kamin.png"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://lysekil.se/sidor/nyheter/2025/2025-12-02-elda-ratt-i-din-kamin-kakelugn-eller-spis"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Planritning, var i huset eldstaden ska placeras",
+      "rubrik": "Planritning, var i huset eldstaden ska placeras",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som visar befintlig och/eller ny skorsten alternativt foto på fastigheten, format jpg, png",
+      "rubrik": "Fasadritning som visar befintlig och/eller ny skorsten alternativt foto på fasti",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Innan du får börja elda i din spis ska du ha ett slutbesked. När installationen är klar och besiktigad, skickar du in protokollet från sotaren tillsammans med ifylld och signerad kontrollplan. Är inst",
+      "rubrik": "Innan du får börja elda i din spis ska du ha ett slutbesked. När installationen ",
+      "url": ""
+    },
+    {
+      "citat": "När kontrollplanen är ifylld och signerad och godkänt besiktningsprotokoll inlämnat, skickas ett slutbesked för åtgärden till dig. Nu kan du börja elda!",
+      "rubrik": "När kontrollplanen är ifylld och signerad och godkänt besiktningsprotokoll inläm",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://lysekil.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1484",
+  "metod": "sitemap",
+  "namn": "Lysekil",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "lysekil",
+  "webb": "https://www.lysekil.se/",
+  "webb_titel": "Lysekils kommun - Startsida"
+}

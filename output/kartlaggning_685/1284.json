@@ -1,0 +1,27 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.hoganas.se/download/18.21a2aa941784b0229b7f68b/1617881141224/exempelritning-eldstad-fasadritning.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.hoganas.se/images/18.21a2aa941784b0229b79e65/1617283185790/Illustration%20eldstad-nyrokkanal.jpg"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "https://www.hoganas.se/boende-trafik--miljo/bygga-nytt-andra-eller-riva/bygglov/eldstad-och-kamin.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1284",
+  "metod": "sitemap",
+  "namn": "Höganäs",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "hoganas",
+  "webb": "https://www.hoganas.se/",
+  "webb_titel": "Höganäs kommun – Höganäs kommun"
+}

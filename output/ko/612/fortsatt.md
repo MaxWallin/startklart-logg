@@ -1,0 +1,1 @@
+Fortsatt session 612 dar den slutade: las output/spec/612_vaderstreck_lahall.md och output/korningar/612/ (claude.jsonl, k.log, bilder). Inga kodandringar. Kor bash scripts/server.sh status forst. Doda aldrig processer utom via server.sh stop. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

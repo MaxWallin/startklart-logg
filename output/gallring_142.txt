@@ -1,0 +1,376 @@
+# gallring_142 skapad 2026-10-14T05:45:34Z
+# format: storlek  mtime  mapp
+4.9M	2026-10-12T15:16:40Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0364092b
+4.9M	2026-10-13T09:43:10Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_036d9bd0
+4.9M	2026-10-13T17:42:17Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_04c5aae1
+200K	2026-10-13T10:56:48Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_048c28e2
+200K	2026-10-12T14:00:16Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_0c1a6679
+200K	2026-10-12T12:07:20Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_0d777625
+200K	2026-10-13T09:00:07Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_22ab539a
+200K	2026-10-13T09:50:32Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_4ae04302
+200K	2026-10-12T16:19:00Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_76534b16
+200K	2026-10-13T06:19:39Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_858db669
+200K	2026-10-13T07:04:13Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_86441ae4
+200K	2026-10-14T05:24:30Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_8e2eee1f
+192K	2026-10-12T07:32:24Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_9a4554a1
+200K	2026-10-13T07:54:32Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_a248495c
+200K	2026-10-12T13:23:18Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_a89cf56a
+200K	2026-10-12T14:31:53Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_b714e294
+200K	2026-10-13T19:11:21Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_b87f55bf
+200K	2026-10-13T17:15:52Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_c0b39f20
+200K	2026-10-12T17:18:34Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_cfda5dc2
+192K	2026-10-12T10:30:04Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_d218bffc
+192K	2026-10-12T08:40:42Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0_fc73abf1
+5.9M	2026-10-13T10:39:35Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_0c03379f
+5.0M	2026-10-12T10:15:02Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_14424b38
+4.9M	2026-10-12T15:04:30Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_1a6a7d06
+4.9M	2026-10-13T06:12:44Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_22f2fefa
+4.9M	2026-10-13T06:57:01Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_24f1b3f9
+4.9M	2026-10-13T17:08:14Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_2627071e
+4.9M	2026-10-13T18:09:46Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_275e093d
+4.9M	2026-10-12T16:03:16Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_30faa01d
+6.0M	2026-10-12T15:37:05Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_342ed020
+4.9M	2026-10-12T15:19:46Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_394741b2
+4.9M	2026-10-12T15:06:40Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_3ec51eef
+4.9M	2026-10-12T14:21:48Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_43162306
+4.9M	2026-10-13T07:47:29Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_4346d569
+6.0M	2026-10-12T14:11:18Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_43c5c1d0
+4.9M	2026-10-12T16:12:03Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_503edeb3
+3.9M	2026-10-12T08:34:06Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_57c74779
+4.9M	2026-10-12T15:53:12Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_582c3e43
+5.9M	2026-10-13T10:44:11Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_58e77a38
+4.9M	2026-10-12T12:54:41Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_5e7b78cd
+4.9M	2026-10-13T17:55:09Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_5fa99dba
+4.9M	2026-10-12T15:18:08Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_6503249d
+4.9M	2026-10-13T18:37:08Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_68b32210
+5.9M	2026-10-13T08:39:58Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_694f6803
+5.9M	2026-10-13T08:51:17Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_6faf18c8
+4.9M	2026-10-12T11:56:56Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_7a20319c
+6.0M	2026-10-12T13:15:02Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_815b90f9
+6.0M	2026-10-12T15:39:08Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_847acb62
+4.9M	2026-10-13T08:52:53Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_8a94e333
+3.9M	2026-10-12T10:23:24Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_8c3fbb3e
+4.9M	2026-10-12T14:14:21Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_90c02d72
+5.9M	2026-10-13T08:38:31Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_9282f688
+5.0M	2026-10-12T08:25:48Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_94c6d89e
+6.0M	2026-10-12T12:06:46Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_9c72cee5
+4.9M	2026-10-12T11:25:56Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_9d677579
+4.9M	2026-10-12T15:18:57Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_a3227b0c
+4.9M	2026-10-12T17:10:53Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_af1d27d6
+4.9M	2026-10-13T08:41:31Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_b6b2f163
+4.9M	2026-10-12T13:17:09Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_bfe36f0a
+4.9M	2026-10-13T19:03:28Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_c6f3dcbb
+3.9M	2026-10-12T07:26:42Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_d346d82a
+4.9M	2026-10-13T10:48:48Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_d6aa58ad
+4.9M	2026-10-12T14:24:28Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_dafe018b
+6.0M	2026-10-12T11:22:19Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_db1fd465
+4.9M	2026-10-12T15:02:19Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_db2a317c
+4.9M	2026-10-14T04:53:47Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_ec84d209
+4.9M	2026-10-12T15:43:37Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_f14d389c
+4.9M	2026-10-12T11:43:43Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_f9f49f11
+5.9M	2026-10-13T09:40:30Z	/Users/max/StartKlart/output/eldstad_danderyd_menja_6_ffa2e5c3
+200K	2026-10-13T10:56:49Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_10a0b04a
+200K	2026-10-12T14:31:54Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_19b7d6b2
+200K	2026-10-13T09:50:34Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_22a3591d
+200K	2026-10-13T17:15:53Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_307f0f3f
+200K	2026-10-12T14:00:17Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_369bcf3f
+200K	2026-10-12T17:18:35Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_3fdb8cac
+200K	2026-10-12T12:07:21Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_4eacfda8
+200K	2026-10-13T06:19:40Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_590eebb0
+200K	2026-10-13T19:11:23Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_67c08b19
+200K	2026-10-12T10:30:05Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_6b27339e
+200K	2026-10-13T07:54:33Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_7c537804
+200K	2026-10-14T05:24:31Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_b15bea5d
+200K	2026-10-12T16:19:01Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_b54a9a45
+200K	2026-10-12T08:40:43Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_c30064ac
+200K	2026-10-13T09:00:08Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_e149c5ed
+200K	2026-10-12T13:23:19Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_e49430a6
+200K	2026-10-13T07:04:14Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_e8602265
+200K	2026-10-12T07:32:26Z	/Users/max/StartKlart/output/eldstad_hacksta_1_14_eada78ef
+200K	2026-10-12T07:32:25Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_0aac923f
+200K	2026-10-13T19:11:22Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_0d1120ab
+200K	2026-10-12T16:19:00Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_1335692a
+200K	2026-10-12T17:18:35Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_16a05b8c
+200K	2026-10-12T12:07:21Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_189dbbe8
+200K	2026-10-13T10:56:49Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_3e24b906
+200K	2026-10-12T08:40:42Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_40ca49fd
+200K	2026-10-13T06:19:39Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_652e2293
+200K	2026-10-12T13:23:19Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_665819d8
+200K	2026-10-12T14:00:16Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_77eb2a4a
+200K	2026-10-13T17:15:53Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_8be35dd8
+200K	2026-10-12T14:31:53Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_8e99bea4
+200K	2026-10-13T09:50:33Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_94a67eca
+200K	2026-10-14T05:24:30Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_a3669fd5
+200K	2026-10-13T07:04:14Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_c19bb9f4
+200K	2026-10-13T09:00:08Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_e21ea22b
+200K	2026-10-13T07:54:32Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_e3639920
+200K	2026-10-12T10:30:05Z	/Users/max/StartKlart/output/eldstad_margretelund_13_4_e5e73d7d
+204K	2026-10-13T07:04:13Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_0af35a62
+204K	2026-10-13T07:54:31Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_11b45aaa
+204K	2026-10-12T14:00:15Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_1fe09b9e
+6.9M	2026-10-12T08:23:56Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_2a9cc47e
+204K	2026-10-13T09:00:07Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_2dd576ef
+6.9M	2026-10-12T11:24:30Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_38f6cff0
+204K	2026-10-12T16:18:59Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_39561b28
+6.9M	2026-10-12T12:04:58Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_40bbd3b4
+204K	2026-10-12T07:32:24Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_44ea2208
+204K	2026-10-12T12:07:19Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_4d2c368e
+204K	2026-10-12T10:30:03Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_5854934b
+6.9M	2026-10-12T10:09:34Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_5f8558c7
+204K	2026-10-12T08:40:41Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_6b5e4fb5
+204K	2026-10-14T05:24:29Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_7d67f95d
+204K	2026-10-12T14:31:52Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_7e0d4625
+6.9M	2026-10-12T14:09:09Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_826630cf
+204K	2026-10-13T19:11:21Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_8303e79c
+6.9M	2026-10-13T08:51:02Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_83690336
+204K	2026-10-13T06:19:38Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_908b918c
+204K	2026-10-13T17:15:51Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_91ac1b42
+6.9M	2026-10-12T15:35:13Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_9e78b80f
+204K	2026-10-13T09:50:32Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_9f4829b7
+204K	2026-10-12T17:18:34Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_a1e28814
+204K	2026-10-12T13:23:18Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_c11be8b6
+6.9M	2026-10-13T08:38:16Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_c42639d1
+204K	2026-10-13T10:56:47Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_d07c63b8
+6.9M	2026-10-12T13:15:51Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_f19b14cb
+6.9M	2026-10-13T08:39:42Z	/Users/max/StartKlart/output/eldstad_norrtalje_marum_8_32_f3071b15
+7.6M	2026-10-12T13:13:50Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_1237c283
+7.7M	2026-10-12T08:27:59Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_14694adf
+7.6M	2026-10-12T08:29:08Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_294aa0d4
+7.6M	2026-10-12T14:10:41Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_424c9548
+7.6M	2026-10-12T12:06:15Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_493319b7
+7.7M	2026-10-12T08:32:50Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_610776bb
+7.6M	2026-10-12T08:32:22Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_6366b7a5
+7.7M	2026-10-12T08:29:20Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_7e10d323
+7.6M	2026-10-12T11:21:06Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_a0b8ecbd
+7.6M	2026-10-12T15:36:32Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_a53cef40
+7.6M	2026-10-12T10:10:49Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_bec2c942
+7.6M	2026-10-13T08:38:41Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_cdab57c9
+7.6M	2026-10-12T08:27:45Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_e09a321a
+7.6M	2026-10-12T08:25:14Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_e2ba5d1f
+7.6M	2026-10-13T08:40:09Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_ea29db35
+7.6M	2026-10-13T08:51:28Z	/Users/max/StartKlart/output/eldstad_osteraker_margretelund_13_4_ecf5b1d6
+4.2M	2026-10-13T08:39:26Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_133786ca
+4.0K	2026-10-13T10:39:56Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_13c4250e
+4.2M	2026-10-13T16:58:52Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_15b60b2b
+4.2M	2026-10-13T17:04:58Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_16ed2845
+4.1M	2026-10-12T14:08:21Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_1912882d
+4.1M	2026-10-12T08:22:57Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_1ac24c7a
+4.2M	2026-10-13T08:37:58Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_1b6dc377
+4.2M	2026-10-13T17:00:46Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_1c17a6a5
+200K	2026-10-12T07:32:23Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_1f32e9b6
+200K	2026-10-13T06:19:38Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_1f3595d3
+200K	2026-10-12T14:31:51Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_2547b662
+4.1M	2026-10-12T13:14:26Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_27a3a827
+4.1M	2026-10-12T15:34:28Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_2ac0205d
+200K	2026-10-12T08:40:40Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_2f7b1650
+200K	2026-10-12T14:00:15Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_38eb4917
+4.2M	2026-10-13T17:02:19Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_423a9ca7
+200K	2026-10-12T16:18:59Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_42eea207
+200K	2026-10-13T10:56:47Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_43066993
+4.2M	2026-10-13T10:45:01Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_4686e2cd
+200K	2026-10-12T12:07:19Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_57a2a4db
+4.2M	2026-10-13T10:44:36Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_590bc50c
+4.2M	2026-10-13T16:57:43Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_5aa663f7
+4.2M	2026-10-13T10:43:45Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_67f29aee
+4.1M	2026-10-13T08:38:48Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_6969bbf5
+200K	2026-10-13T17:15:51Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_6a9785b1
+4.1M	2026-10-13T08:40:15Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_6d018e80
+4.2M	2026-10-13T16:57:19Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_70c5f3f2
+200K	2026-10-12T17:18:33Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_7242eca3
+4.2M	2026-10-13T10:39:12Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_7e32f085
+4.1M	2026-10-12T08:21:19Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_826af532
+4.2M	2026-10-13T17:01:54Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_8a90da47
+4.2M	2026-10-13T17:01:09Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_94962636
+200K	2026-10-14T05:24:29Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_a193ed31
+4.2M	2026-10-13T16:59:15Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_a2f3c665
+4.1M	2026-10-12T12:04:11Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_a5485ce0
+4.2M	2026-10-13T17:01:32Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_a73726d0
+4.2M	2026-10-13T16:58:05Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_a7452272
+4.1M	2026-10-12T14:12:47Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_a75d9bb0
+4.2M	2026-10-13T18:58:24Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_b2515f3f
+200K	2026-10-12T13:23:17Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_b36f27fc
+4.1M	2026-10-13T08:51:35Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_b888dbd7
+4.2M	2026-10-13T16:58:28Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_bc8791c1
+200K	2026-10-13T19:11:20Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_c9c5925c
+4.1M	2026-10-12T11:42:30Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_c9e13d11
+4.1M	2026-10-12T11:20:18Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_cee3446a
+200K	2026-10-13T07:54:31Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_d1124e6e
+4.2M	2026-10-13T08:50:43Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_d5d9ee35
+200K	2026-10-13T09:00:06Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_e06181e7
+4.2M	2026-10-13T09:40:05Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_e30d65df
+200K	2026-10-13T09:50:31Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_e360b765
+200K	2026-10-13T07:04:12Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_f1e18c99
+4.1M	2026-10-12T10:08:47Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_fa656d3a
+200K	2026-10-12T10:30:03Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_fb5d93a2
+4.2M	2026-10-13T17:02:42Z	/Users/max/StartKlart/output/eldstad_taby_lahall_12_9_fe6779a4
+7.1M	2026-10-12T16:03:36Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_026db1bb
+7.1M	2026-10-12T07:27:03Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_0310c013
+7.1M	2026-10-13T06:13:06Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_05337a9d
+7.1M	2026-10-12T16:12:24Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_09daa8f5
+7.1M	2026-10-12T15:02:40Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_0c7a5d7e
+7.1M	2026-10-12T12:55:02Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_145805c3
+7.1M	2026-10-12T13:17:30Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_1be68229
+7.1M	2026-10-12T15:17:00Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_1c9ce4d0
+7.1M	2026-10-13T18:37:27Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_2c4633ca
+7.1M	2026-10-12T11:21:42Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_2fe5ef8c
+7.1M	2026-10-12T15:43:57Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_3b490319
+7.1M	2026-10-12T10:10:10Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_3e3ea774
+7.1M	2026-10-13T17:08:38Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_49c94136
+7.1M	2026-10-12T15:53:32Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_4cd3eb95
+7.1M	2026-10-13T08:39:52Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_522d7fe3
+7.1M	2026-10-13T07:47:50Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_65194f4f
+7.1M	2026-10-12T15:04:00Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_66574cd0
+7.1M	2026-10-12T08:34:32Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_6a116091
+7.1M	2026-10-13T17:55:30Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_6b5f0e24
+7.1M	2026-10-12T12:05:37Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_6c160207
+7.1M	2026-10-12T13:13:08Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_6fb0cf5b
+7.1M	2026-10-12T15:04:53Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_72357464
+7.1M	2026-10-14T04:54:07Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_72770fc6
+7.1M	2026-10-13T08:41:51Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_80d7e872
+7.1M	2026-10-13T10:49:10Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_80ef1c88
+7.1M	2026-10-12T15:18:29Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_86107ac3
+7.1M	2026-10-12T17:11:14Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_8b65f3b2
+7.1M	2026-10-13T06:57:21Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_8c85cb7a
+7.1M	2026-10-12T11:26:16Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_8e7a0706
+7.1M	2026-10-13T18:10:06Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_98271ed9
+7.1M	2026-10-12T14:22:20Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_9a6a4126
+7.1M	2026-10-12T08:24:35Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_9c6570a6
+7.1M	2026-10-13T19:03:48Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_9d33bab4
+7.1M	2026-10-13T08:51:11Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_b3636a33
+7.1M	2026-10-12T15:07:01Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_b4e8fc66
+7.1M	2026-10-12T15:35:51Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_b86ae043
+7.1M	2026-10-12T15:19:19Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_bc8af8db
+7.1M	2026-10-12T11:44:04Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_be957fc3
+7.1M	2026-10-12T14:24:58Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_c944e21f
+7.1M	2026-10-12T14:23:17Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_caa5d0ac
+7.1M	2026-10-12T11:57:20Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_cb544eb3
+7.1M	2026-10-12T10:23:44Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_d0fe83a1
+7.1M	2026-10-13T17:42:39Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_e4c9e27f
+7.1M	2026-10-12T15:20:07Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_e72a3c95
+7.1M	2026-10-12T14:10:00Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_f399a5d6
+7.1M	2026-10-13T09:43:31Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_f7a61c93
+7.1M	2026-10-13T08:38:25Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_fdaa6fa0
+7.1M	2026-10-12T14:14:52Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_fea8f416
+7.1M	2026-10-13T08:53:14Z	/Users/max/StartKlart/output/eldstad_vallentuna_hacksta_1_14_ff16767c
+
+# behall (114)
+- eldstad_danderyd_menja_6_036d9bd0  (< 24h)
+- eldstad_danderyd_menja_6_04c5aae1  (< 24h)
+- eldstad_danderyd_menja_6_0_048c28e2  (< 24h)
+- eldstad_danderyd_menja_6_0_22ab539a  (< 24h)
+- eldstad_danderyd_menja_6_0_4ae04302  (< 24h)
+- eldstad_danderyd_menja_6_0_858db669  (< 24h)
+- eldstad_danderyd_menja_6_0_86441ae4  (< 24h)
+- eldstad_danderyd_menja_6_0_8e2eee1f  (< 24h)
+- eldstad_danderyd_menja_6_0_a248495c  (< 24h)
+- eldstad_danderyd_menja_6_0_b87f55bf  (< 24h)
+- eldstad_danderyd_menja_6_0_c0b39f20  (< 24h)
+- eldstad_danderyd_menja_6_0c03379f  (< 24h)
+- eldstad_danderyd_menja_6_22f2fefa  (< 24h)
+- eldstad_danderyd_menja_6_24f1b3f9  (< 24h)
+- eldstad_danderyd_menja_6_2627071e  (< 24h)
+- eldstad_danderyd_menja_6_275e093d  (< 24h)
+- eldstad_danderyd_menja_6_4346d569  (< 24h)
+- eldstad_danderyd_menja_6_58e77a38  (< 24h)
+- eldstad_danderyd_menja_6_5fa99dba  (< 24h)
+- eldstad_danderyd_menja_6_68b32210  (< 24h)
+- eldstad_danderyd_menja_6_694f6803  (< 24h)
+- eldstad_danderyd_menja_6_6faf18c8  (< 24h)
+- eldstad_danderyd_menja_6_8a94e333  (< 24h)
+- eldstad_danderyd_menja_6_9282f688  (< 24h)
+- eldstad_danderyd_menja_6_b6b2f163  (< 24h)
+- eldstad_danderyd_menja_6_c6f3dcbb  (< 24h)
+- eldstad_danderyd_menja_6_d6aa58ad  (< 24h)
+- eldstad_danderyd_menja_6_ec84d209  (< 24h)
+- eldstad_danderyd_menja_6_ffa2e5c3  (docs)
+- eldstad_hacksta_1_14_10a0b04a  (< 24h)
+- eldstad_hacksta_1_14_22a3591d  (< 24h)
+- eldstad_hacksta_1_14_307f0f3f  (< 24h)
+- eldstad_hacksta_1_14_590eebb0  (< 24h)
+- eldstad_hacksta_1_14_67c08b19  (< 24h)
+- eldstad_hacksta_1_14_7c537804  (< 24h)
+- eldstad_hacksta_1_14_b15bea5d  (< 24h)
+- eldstad_hacksta_1_14_e149c5ed  (< 24h)
+- eldstad_hacksta_1_14_e8602265  (< 24h)
+- eldstad_margretelund_13_4_0d1120ab  (< 24h)
+- eldstad_margretelund_13_4_3e24b906  (< 24h)
+- eldstad_margretelund_13_4_652e2293  (< 24h)
+- eldstad_margretelund_13_4_8be35dd8  (< 24h)
+- eldstad_margretelund_13_4_94a67eca  (< 24h)
+- eldstad_margretelund_13_4_a3669fd5  (< 24h)
+- eldstad_margretelund_13_4_c19bb9f4  (< 24h)
+- eldstad_margretelund_13_4_e21ea22b  (< 24h)
+- eldstad_margretelund_13_4_e3639920  (< 24h)
+- eldstad_norrtalje_marum_8_32_0af35a62  (< 24h)
+- eldstad_norrtalje_marum_8_32_11b45aaa  (< 24h)
+- eldstad_norrtalje_marum_8_32_2dd576ef  (< 24h)
+- eldstad_norrtalje_marum_8_32_7d67f95d  (< 24h)
+- eldstad_norrtalje_marum_8_32_8303e79c  (< 24h)
+- eldstad_norrtalje_marum_8_32_83690336  (< 24h)
+- eldstad_norrtalje_marum_8_32_908b918c  (< 24h)
+- eldstad_norrtalje_marum_8_32_91ac1b42  (< 24h)
+- eldstad_norrtalje_marum_8_32_9f4829b7  (< 24h)
+- eldstad_norrtalje_marum_8_32_c42639d1  (< 24h)
+- eldstad_norrtalje_marum_8_32_d07c63b8  (< 24h)
+- eldstad_norrtalje_marum_8_32_f3071b15  (< 24h)
+- eldstad_osteraker_margretelund_13_4_cdab57c9  (< 24h)
+- eldstad_osteraker_margretelund_13_4_ea29db35  (< 24h)
+- eldstad_osteraker_margretelund_13_4_ecf5b1d6  (< 24h)
+- eldstad_taby_lahall_12_9_133786ca  (< 24h)
+- eldstad_taby_lahall_12_9_13c4250e  (< 24h)
+- eldstad_taby_lahall_12_9_15b60b2b  (< 24h)
+- eldstad_taby_lahall_12_9_16ed2845  (< 24h)
+- eldstad_taby_lahall_12_9_1b6dc377  (< 24h)
+- eldstad_taby_lahall_12_9_1c17a6a5  (< 24h)
+- eldstad_taby_lahall_12_9_1f3595d3  (< 24h)
+- eldstad_taby_lahall_12_9_423a9ca7  (< 24h)
+- eldstad_taby_lahall_12_9_43066993  (< 24h)
+- eldstad_taby_lahall_12_9_4686e2cd  (< 24h)
+- eldstad_taby_lahall_12_9_590bc50c  (< 24h)
+- eldstad_taby_lahall_12_9_5aa663f7  (< 24h)
+- eldstad_taby_lahall_12_9_67f29aee  (< 24h)
+- eldstad_taby_lahall_12_9_6969bbf5  (< 24h)
+- eldstad_taby_lahall_12_9_6a9785b1  (< 24h)
+- eldstad_taby_lahall_12_9_6d018e80  (< 24h)
+- eldstad_taby_lahall_12_9_70c5f3f2  (< 24h)
+- eldstad_taby_lahall_12_9_7e32f085  (< 24h)
+- eldstad_taby_lahall_12_9_8a90da47  (< 24h)
+- eldstad_taby_lahall_12_9_94962636  (< 24h)
+- eldstad_taby_lahall_12_9_a193ed31  (< 24h)
+- eldstad_taby_lahall_12_9_a2f3c665  (< 24h)
+- eldstad_taby_lahall_12_9_a73726d0  (< 24h)
+- eldstad_taby_lahall_12_9_a7452272  (< 24h)
+- eldstad_taby_lahall_12_9_b2515f3f  (< 24h)
+- eldstad_taby_lahall_12_9_b888dbd7  (< 24h)
+- eldstad_taby_lahall_12_9_bc8791c1  (< 24h)
+- eldstad_taby_lahall_12_9_c9c5925c  (< 24h)
+- eldstad_taby_lahall_12_9_d1124e6e  (< 24h)
+- eldstad_taby_lahall_12_9_d5d9ee35  (< 24h)
+- eldstad_taby_lahall_12_9_e06181e7  (< 24h)
+- eldstad_taby_lahall_12_9_e30d65df  (docs)
+- eldstad_taby_lahall_12_9_e360b765  (< 24h)
+- eldstad_taby_lahall_12_9_f1e18c99  (< 24h)
+- eldstad_taby_lahall_12_9_fe6779a4  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_05337a9d  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_2c4633ca  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_49c94136  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_522d7fe3  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_65194f4f  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_6b5f0e24  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_72770fc6  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_80d7e872  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_80ef1c88  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_8c85cb7a  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_98271ed9  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_9d33bab4  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_b3636a33  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_e4c9e27f  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_f7a61c93  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_fdaa6fa0  (< 24h)
+- eldstad_vallentuna_hacksta_1_14_ff16767c  (< 24h)
+
+# antal: 252, behall: 114, flytta: 138
+# totalt flyttade: 582M
+# totalt behallna: 382M
+# totalt alla eldstad_* fore gallring: 964M
+# malmapp: ~/.Trash/startklart_gallring_142/

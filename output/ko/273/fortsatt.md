@@ -1,0 +1,1 @@
+Fortsätt session 273 där den slutade: läs output/spec/273_max_fyra_justeringar.md och output/korningar/273/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Hela sviten med nohup + disown och sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsätt session 262 där den slutade: läs output/spec/262_chrome_internet_utredning.md och output/korningar/262/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Avsluta aldrig turen medan något kör.

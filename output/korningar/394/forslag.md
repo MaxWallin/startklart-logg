@@ -1,0 +1,3 @@
+Patch av `wait_until` i `scripts/e2e_prod.py` själv (eller via ett opt-in `--wait-until domcontentloaded`-argument). Nu måste varje omslag (`output/e2e_prod_*/kor.py`) upprepa monkey-patchen för att undvika 30 s `load`-timeout mot startklart.ai (startsidan triggar polling som aldrig blir `load`-klar snabbt).
+`_dra_till_horn` kan vänta med `wait_for_function` på `window.eldPlacement != null` innan den återlämnar kontroll; så slipper nästa `_eldZoomVid`-anrop den observerade race-conditionen vid iPhone-viewporten.
+Specen för kontrollsessioner bör uttryckligen nämna att i51 nu har `rokror_diameter_mm=150` efter session 392 — annars kommer fram­tida sessioner att rapportera samma AVVIKELSE av spec-text som är föråldrad.

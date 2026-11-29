@@ -1,0 +1,18 @@
+# Session 425 — Rattning efter 424: kontrollplanens nya rad gar ut i nasta kolumn + riktiga bilder av fasadsteget for befintlig. Dagtid pa main. Ingen deploy.
+
+Bakgrund (Claudes granskning av output/e2e_424/): (1) kontrollplan_befintlig_150dpi.png: i nya raden 'Skorstenens höjd över tak kontrollerad på plats mot NVI 3000' skrivs kontrollanten 'Skorstensfejartekniker/sotare' over kolumngransen in i Kontrollmetod ('...sotaBesiktning och'). (2) fasadsteget_*_befintlig_*.png visar stegmataren pa steg 1 med Fastighet-formularet och forhandsvisningen under — faltet 'Skorstenens höjd över taket vid skorstenen (m)', hjalptexten, NVI-kravraden och den gula varningen syns inte; bilderna ar tagna genom att tvinga eldp4f aktiv, inte via riktigt flode. Fasadritningarna (0,5 och 1,5) och kundguiden ser ratt ut.
+
+Las om den har filen efter varje kontextsammanfattning. Rapportera under OD, OE, OF, exakt de och inga andra.
+
+## Regler
+Som session 406 ## Regler (las output/spec/406_regelregister_kontrollplan.md). HELA SVITEN KORS INTE. Inga befintliga tester andras, tas bort eller skippas (tests/test_befintlig_skorsten_424.py ar befintlig: nya tester i tests/test_rattning_425.py). Nya texter med a/a/o. Sakerhetsspärren fran 413 ar aktiv. Hanger eller misslyckas git push: STOPP och rapportera; las aldrig inloggningsuppgifter, dod inga processer.
+
+## OD — baslinje och kontrollplanen
+Krav output/ko/424/KLAR. git switch main, git pull --ff-only, HEAD = origin/main (alla 40 tecken). Baslinje. Kontrollanten i nya raden blir 'Skorstensfejartekniker' (samma ord som raden ovanfor; 'sotare' stryks) i kontrollplan_eldstad.py och data/regler/kontrollplan_eldstad.json. Kontrollera dessutom generellt att text i varje cell bryts inom sin kolumn (samma radbrytning som ovriga celler). tests/test_rattning_425.py: for befintlig och invandig — ingen textrads bbox i tabellen korsar en kolumngrans (PyMuPDF get_text('dict') mot kolumnernas x-granser ur get_drawings), och nya raden har kontrollanten 'Skorstensfejartekniker'. Skriv BASLINJE.
+
+## OE — riktiga bilder av fasadsteget
+Skript output/e2e_425/bild_befintlig.py som gar igenom steg 1-4 pa riktigt (utga fran output/e2e_412/bild_fasadsteg.py som fungerade: Lahall 12:9, byggnad via _bkSelect, steg 2 med rokkanal befintlig, steg 3 placering mitt, steg 4 via Nasta-knapparna — tvinga aldrig .active pa en panel), lokal server KUNDFLODE=1, mockade unpkg/OSM som tests/test_rattning_416.py. Bilder dator 1440x900 och iPhone 390x844: utan varde (Handlingar-knappen spärrad), 0,5 (gul varning), 1,5 (ingen varning) -> output/e2e_425/. Stegmataren ska visa steg 4 aktivt. Visar flodet nagot annat an specen 424 kraver (falt, hjalptext 'Mät lodrätt från takytan intill skorstenen till mynningen.', 'Krav enligt NVI 3000: minst X,X m över taktäckningen (fall N).', gul varning, ingen A-punkt-rad): ratta i static/ och testa i tests/test_rattning_425.py (Playwright, riktigt flode). Nyckelord: steg 4.
+
+## OF — tester, bilder och avslut
+Kor tests/test_rattning_425.py + tests/test_befintlig_skorsten_424.py + tests/test_kontrollplan_facit_406.py + test_frontend_kontrakt + test_regelregister* + test_dockerbild_422 + test_docs_storlek med lokal server: 0 failed, 0 skipped. Bild av kontrollplanen befintlig 150 dpi -> output/e2e_425/. Oppna ALLA bilder med Read och beskriv allt, aven det som ser fel ut. Commit med STATUS.md i SAMMA commit ('## Session 425 (2026-11-06) — Rättning efter 424: kontrollplan och fasadsteg' overst, 'Senast uppdaterad: 2026-11-06 (session 425)', under 20000 byte). Push main. spegla_docs.py. Servern stoppad. granska.py --session 425 --bas <HEAD fran OD, alla 40 tecken> sist; rapporten aven till output/korningar/425/rapport.md. VPS: ej kontrollerad. Skriv ordet granska.
+Nyckelord: granska.

@@ -1,0 +1,1 @@
+Fortsätt session 416 där den slutade: läs output/spec/416_rattning_414_nockhojd.md och output/korningar/416/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

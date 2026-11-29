@@ -1,0 +1,3 @@
+Hookens `_tillatna_tester` kunde strippa `::test_name` + parentes-kommentar sa prompter som skriver `Tillatna testandringar: tests/x.py::test_y (motivering)` matchar `tests/x.py`. I dag gar workarounden via att undvika ordet 'assert' i old_string, vilket inte skyddar lika starkt. Nytta: entydigare prompt-format. Risk: liten; test ska tacka format-varianterna.
+`test_eldstad_js_fyller_och_visar_rv_pilot_info` har en hardkodad 400-teckens-grans som smalt bort nar texten i JS vaxte. En egen stabilare assertion (t.ex. att hitta `rv-pilot-info`-blocket och sedan `classList.remove('hidden')` inom samma if-block) skulle vara mindre sprod. Nytta: lagre risk for falskt rott pa stilorienterade JS-andringar.
+HEAD lokalt `0b02698` = `origin/main` (VPS ej kontrollerad).

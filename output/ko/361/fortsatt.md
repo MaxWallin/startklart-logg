@@ -1,0 +1,1 @@
+Fortsätt session 361 där den slutade: läs output/spec/361_rattning_innervagg_etiketter.md och output/korningar/361/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

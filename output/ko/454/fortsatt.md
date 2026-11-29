@@ -1,0 +1,1 @@
+Fortsätt session 454 där den slutade: läs output/spec/454_deploy_444_455.md och output/korningar/454/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Kör aldrig om SM-kommandon som redan körts. Avsluta aldrig turen medan något kör.

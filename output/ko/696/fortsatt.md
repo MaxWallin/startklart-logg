@@ -1,0 +1,1 @@
+Fortsatt session 696: las output/spec/696_testfastigheter_7.md och output/korningar/696/. Borja med git status, git diff config/testfastigheter.csv och git log --oneline -3. Lagg aldrig till raderna tva ganger. Ingen push. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

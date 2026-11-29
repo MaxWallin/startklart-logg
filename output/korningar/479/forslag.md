@@ -1,0 +1,3 @@
+Kortsiktigt (fore pilot): lagg till `robots.txt`, straeck CORS, rate-limit per cookie pa `/api/generate/*`, rate-limit per IP pa `/api/fastighet/search`, strukturerad access-logg. Totalt ca 6,5 h. Max tar beslut om granserna.
+Langsiktigt (efter pilot): minifiering/forsvagning av `static/js/eldstad.js` via `esbuild`-byggsteg i Dockerfile, SMTP-larm vid onormal trafik, rotera pilotkoder efter N anvandningar. `esbuild`-flytten kraver att `tests/test_frontend_kontrakt.py` laser osan kalla, inte minifierad.
+Inget att gora kring kallkodslackage (GitHub privat, ingen hemlighet i historiken). Fortsatt att inte commita `.env`/`lokal_hemligt/`.

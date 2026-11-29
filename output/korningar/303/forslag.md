@@ -1,0 +1,4 @@
+Kor sviten med `--dist=loadgroup` + markern `xdist_group` for tester som delar den lokala servern pa port 8000. Just nu kor 52 testfiler parallellt mot samma server; en nyare pytest-xdist-version eller en server-per-worker-fixtur kunde isolera dem — nytta: ytterligare snabbhet, risk: krav pa att varje worker startar egen uvicorn vilket drar RAM.
+Lagg till `-n auto` i en env-variabel i CI eller ett alias i scripts/svit.sh — nytta: anpassar sig till antal karnor i olika miljoer, risk: `auto` kan kora fler worker an RAM racker till (16 Playwright-processer blir tungt).
+Byt till `.venv/bin/python3` som default i `scripts/k.sh` (projekt-isolerad Python) — nytta: inga `--break-system-packages` igen; risk: krav pa att alla sessioner aktiverar venvet forst (byt till en wrapper som gor det automatiskt).
+HEAD lokalt 3ad79b240739da5786deeed4ffe82dc65f371d9d / origin 3ad79b240739da5786deeed4ffe82dc65f371d9d / VPS ej kontrollerad.

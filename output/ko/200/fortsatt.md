@@ -1,0 +1,1 @@
+Fortsätt session 200 där du slutade. Läs om /Users/max/StartKlart/output/spec/200_vikt_saknas_utredning.md och logs/k.log, kör inget som redan är klart, stanna på grenen natt/2026-10-19c, och rapportera under HX, HY, HZ.

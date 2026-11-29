@@ -1,0 +1,6 @@
+Preflight i Playwright/Chrome mot `example.com` har fallit i session 301, 304 och nu 307 (40 min var gang). Byt preflightens probe-URL till `https://startklart.ai/health` eller lagg `example.com` i allowed_origins, sa att e2e fem kommuner inte blockeras av en kand miljoegenhet. Nytta: punkt 3 i YH-mallen gar att kora. Risk: ingen — probe-byten ar lokal till `scripts/pw_prod.py`.
+`kontrollera_integritet.py` ger `RESULTAT: 1 FEL` idag. Granska feldetaljen (loggen inget uppenbart) och antingen rotorsaka eller flagga i STATUS.md "Kanda rester", sa att manga sessioner inte normaliserar skript-fel. Nytta: holl `pilotklart/sok_personnummer/kontrollera_integritet` som sann status. Risk: ingen om det ar kand datainkonsistens.
+`scripts/k.sh` kapade logg-poster vid 1 MB i session 125; den sista bygglog i YG tangerade 137 kB men k.sh-raden i granska.py-matchen tappade `brew list --versions python@3.12` som "sista: ... packages.ventura.jws.json". Overvag att normalisera `sista:` till *efter* lossade `✔` sa att det inte matchas som kommandots sista rad. Nytta: lasbarare FALLNA-sektion. Risk: ingen — rent kosmetiskt.
+HEAD lokalt: 1d18368
+origin/main: 1d18368
+VPS: 1d18368 (git pull: Updating bd3e063..1d18368, Fast-forward)

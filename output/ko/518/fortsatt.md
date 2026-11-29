@@ -1,0 +1,1 @@
+Fortsätt session 518 där den slutade: läs output/spec/518_deploy_data_nvi_namn.md och output/korningar/518/ (claude.jsonl, k.log). Börja med git status. Kör aldrig --apply en gång till om k.log visar att det körts — kontrollera med SELECT. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

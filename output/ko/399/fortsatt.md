@@ -1,0 +1,1 @@
+Fortsätt session 399 där den slutade: läs output/spec/399_deploy_395_398.md och output/korningar/399/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log (deploy görs aldrig två gånger). Avsluta aldrig turen medan något kör.

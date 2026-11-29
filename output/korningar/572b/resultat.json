@@ -1,0 +1,47 @@
+{
+  "0163": {
+    "status": 200,
+    "tid": 2.38,
+    "zip_url": "eldstad_sollentuna_eremiten_20_b8d3d4d3/sollentuna_eremiten_20_eldstad.zip",
+    "zip_filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Kontrollplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Situationsplan.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ],
+    "storlek": 176698
+  },
+  "0123": {
+    "status": 200,
+    "tid": 2.48,
+    "zip_url": "eldstad_jarfalla_viksjo_5_43_9c4ef168/jarfalla_viksjo_5_43_eldstad.zip",
+    "zip_filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ],
+    "storlek": 178151
+  },
+  "0186": {
+    "status": 200,
+    "tid": 2.34,
+    "zip_url": "eldstad_lidingo_jarven_3_3b4fe936/lidingo_jarven_3_eldstad.zip",
+    "zip_filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.png",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ],
+    "storlek": 297051
+  }
+}

@@ -1,0 +1,1 @@
+Fortsätt session 243 där den slutade: läs output/spec/243_playwright_nat_utredning.md och output/korningar/243/ (claude.jsonl, k.log). Ingen ny commit av samma ändring. Vänta på sviten med sleep 500 + tail i förgrunden, avsluta aldrig turen medan något kör.

@@ -1,0 +1,1 @@
+Fortsätt session 229 där du slutade. Läs om /Users/max/StartKlart/output/spec/rivning_zip_nedladdning_229.md och logs/k.log, kör inget som redan är klart. Använd aldrig ScheduleWakeup; sviten i en process med run_in_background och Monitor. Rapportera under MG, MH, MI, MJ.

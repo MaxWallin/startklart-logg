@@ -1,0 +1,10 @@
+Archive:  output/e2e_prod_113/0160_skarp/paket.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    49439  10-09-2026 04:46   kundguide.pdf
+  1084524  10-09-2026 04:46   1_Situationsplan.pdf
+    19737  10-09-2026 04:46   2_Planritning.pdf
+   537334  10-09-2026 04:46   3_Prestandadeklaration_eldstad.pdf
+     2780  10-09-2026 04:46   4_Kontrollplan.pdf
+---------                     -------
+  1693814                     5 files

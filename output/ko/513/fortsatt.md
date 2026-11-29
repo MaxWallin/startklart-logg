@@ -1,0 +1,1 @@
+Fortsätt session 513 där den slutade: läs output/spec/513_deploy_510_512c.md och output/korningar/513/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log; kör aldrig git pull/docker compose på servern en gång till om ABV redan gjort det — kontrollera k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

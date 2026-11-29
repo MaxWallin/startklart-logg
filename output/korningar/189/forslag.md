@@ -1,0 +1,3 @@
+Lägg till en SELECT-driven test (`tests/test_matt_ruta_apifalt.py`) som verifierar att `_bygg_eldstad_post` returnerar `rokgas_temp_c_kalla` för alla varumärken utan browser — snabbare feedback om nyckeln tappas i framtida refactor.
+`scripts/e2e_prod.py --bas http://localhost:8000` kräver att servern är startad med `KUNDFLODE=1` för att fasadsteget ska aktiveras; en kort rad i `--help` eller en förcheck i början av scriptet (`GET /api/mejl/status` → verifiera `kundflode:true`) skulle spara en förspilld körning.
+Lägg till en kort rad i `docs/ref/frontend.md` om `matt-ruta`-klasserna så att nästa UI-ändring återanvänder samma mönster istället för att hitta på nya.

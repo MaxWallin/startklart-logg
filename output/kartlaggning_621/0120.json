@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://www.varmdo.se/arkiv/nyheter/nublirdetenklareattanmaladineldstad.5.7518571419a6cbad96b12c.html"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.varmdo.se/download/18.1a4e4f4413f7b9c9870ec3/1776852481217/08.%20Kontrollplan%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.varmdo.se/download/18.706f2c0d170806968f9c3b63/1583314003082/Exempelritning%20p%C3%A5%20ny%20installation%20av%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.varmdo.se/download/18.1375aaa1184b91c204fece5/1697016420902/1.%20Checklista_Eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Kontrollplaner",
+      "rubrik": "Kontrollplaner",
+      "url": "https://www.varmdo.se/byggabomiljo/bygganyttandraellerriva/bygglov/kontrollplanvidbyggnationochrivning.4.776a52c716e94d3e3b3955fa.html"
+    },
+    {
+      "citat": "Situationsplan – markera tydligt på kartan vilken byggnad åtgärden utförs i. Du kan använda en tomtkarta som underlag, kartan hämtas kostnadsfritt via kommunens webbkarta",
+      "rubrik": "Situationsplan – markera tydligt på kartan vilken byggnad åtgärden utförs i. Du ",
+      "url": ""
+    },
+    {
+      "citat": "Planritning – redovisa var eldstaden och/eller rökkanalen placeras",
+      "rubrik": "Planritning – redovisa var eldstaden och/eller rökkanalen placeras",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning – redovisa skorstenen. Du behöver bara en fasadritning om du ska göra en åtgärd som påverkar byggnadens utseende. Om du ska installera en ny skorsten behöver du även måttsätta hur hög sko",
+      "rubrik": "Fasadritning – redovisa skorstenen. Du behöver bara en fasadritning om du ska gö",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstad och/eller rökkanal",
+      "rubrik": "Prestandadeklaration för eldstad och/eller rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan.",
+      "rubrik": "Förslag till kontrollplan.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.varmdo.se/byggabomiljo/bygganyttandraellerriva/anmalan/eldstaderochrokkanaler.4.776a52c716e94d3e3b39550d.html",
+  "inskicksvag": "e-tjanst",
+  "kod": "0120",
+  "metod": "sitemap",
+  "namn": "Värmdö",
+  "osakert": [],
+  "plattform": "okand",
+  "slug": "varmdo",
+  "webb": "https://www.varmdo.se/",
+  "webb_titel": "Värmdö kommun - Värmdö kommun"
+}

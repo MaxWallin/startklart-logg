@@ -1,0 +1,1 @@
+Fortsätt session 433 där den slutade: läs output/spec/433_regelexpert_kallbibliotek.md och output/korningar/433/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

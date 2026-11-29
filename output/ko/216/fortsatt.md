@@ -1,0 +1,1 @@
+Fortsätt session 216 där du slutade. Läs om /Users/max/StartKlart/output/spec/216_natt_regression_dagtid.md och logs/k.log, kör inget som redan är klart, arbeta bara på grenen natt/2026-10-20, och rapportera under JZ, KA, KB, KC.

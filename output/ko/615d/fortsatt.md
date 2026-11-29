@@ -1,0 +1,1 @@
+Fortsatt session 615d dar den slutade: las output/spec/615d_lahall_namn.md och output/korningar/615d/. Inga kodandringar. Doda aldrig processer utom via server.sh stop. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

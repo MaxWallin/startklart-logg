@@ -1,0 +1,29 @@
+# gallring_126 skapad 2026-10-12T11:19:07Z
+# format: storlek  mapp
+7.6M	/Users/max/StartKlart/output/e2e_100
+400K	/Users/max/StartKlart/output/e2e_101
+8.4M	/Users/max/StartKlart/output/e2e_102
+12M	/Users/max/StartKlart/output/e2e_104
+72K	/Users/max/StartKlart/output/e2e_105
+12K	/Users/max/StartKlart/output/e2e_106
+12M	/Users/max/StartKlart/output/e2e_107
+8.8M	/Users/max/StartKlart/output/e2e_108
+2.3M	/Users/max/StartKlart/output/e2e_109
+8.0K	/Users/max/StartKlart/output/e2e_110
+3.3M	/Users/max/StartKlart/output/e2e_111
+2.0M	/Users/max/StartKlart/output/e2e_112
+164K	/Users/max/StartKlart/output/e2e_113
+9.9M	/Users/max/StartKlart/output/e2e_117
+7.6M	/Users/max/StartKlart/output/e2e_118
+44K	/Users/max/StartKlart/output/e2e_92
+80K	/Users/max/StartKlart/output/e2e_93
+2.9M	/Users/max/StartKlart/output/e2e_95
+820K	/Users/max/StartKlart/output/e2e_97
+872K	/Users/max/StartKlart/output/e2e_98
+2.4M	/Users/max/StartKlart/output/eldstad_lahall_12_9
+1.7M	/Users/max/StartKlart/output/eldstad_lahäll_12_9
+8.2M	/Users/max/StartKlart/output/eldstad_uddeboo_3_1
+2.5M	/Users/max/StartKlart/output/lahall_12_9
+2.0M	/Users/max/StartKlart/output/rivning_lahall_12_9
+872K	/Users/max/StartKlart/output/rivning_lahäll_12_9
+936K	/Users/max/StartKlart/output/solceller_lahäll_12_9

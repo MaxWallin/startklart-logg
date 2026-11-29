@@ -1,0 +1,2 @@
+Flakigheten i `test_a7_0115_hacksta_wizard_http200_och_nedladdninglankar` ger falsk FAIL i full svit. Oka vantetiden eller lagg en explicit `page.wait_for_function` pa `#eldp4.active` innan assertionen -- bytet skulle vara en rad i testet men ligger utanfor spec.
+`tests/fixtures/dop_pdfs/` ar gitignorerad men filerna maste finnas pa disk for pytest. Lagg till en `conftest.py`-hook som auto-kor `scripts/hamta_test_dop.py` nar mappen ar tom -- da slipper nya utvecklare manuell halvt-dold forberedelse.

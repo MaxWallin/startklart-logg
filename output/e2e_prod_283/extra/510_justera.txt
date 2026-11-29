@@ -1,0 +1,1 @@
+diam={'aktiv': '150', 'inp_value': '', 'forifylld_dold': True, 'redigering_synlig': True}

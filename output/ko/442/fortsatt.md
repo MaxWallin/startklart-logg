@@ -1,0 +1,1 @@
+Fortsätt session 442 där den slutade: läs output/spec/442_os_kunskapsindex.md och output/korningar/442/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

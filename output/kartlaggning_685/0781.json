@@ -1,0 +1,35 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ljungby.se/download/18.3408a3f719b6a9b024517cbe/1767880661802/Exempel%20p%C3%A5%20kontrollplan%20-%20Eldstad%20med%20skorsten.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ljungby.se/download/18.3408a3f719b6a9b024517cbf/1767880661871/Exempel%20p%C3%A5%20kontrollplan%20-%20Eldstad%20med%20skorsten_Boverkets%20nya%20byggregler.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ljungby.se/download/18.3408a3f719b6a9b024517cc2/1767880662120/Exempel%20p%C3%A5%20kontrollplan%20-%20Kassett%20i%20befintlig%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ljungby.se/download/18.3408a3f719b6a9b024517cc3/1767880662186/Exempel%20p%C3%A5%20kontrollplan%20-%20Kassett%20i%20befintlig%20eldstad_Boverkets%20nya%20byggregler.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "https://www.ljungby.se/bygga-bo-och-miljo/energi-och-uppvarmning/eldstad-och-braskamin",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0781",
+  "metod": "sitemap",
+  "namn": "Ljungby",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ljungby",
+  "webb": "https://www.ljungby.se/",
+  "webb_titel": "Ljungby kommun"
+}

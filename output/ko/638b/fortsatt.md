@@ -1,0 +1,1 @@
+Fortsatt session 638b dar den slutade: las output/spec/638b_tester_rivning_server.md och output/korningar/638b/. Borja med git status och git log --oneline -3. Gor inte om en commit som redan finns. Hela sviten kors inte. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

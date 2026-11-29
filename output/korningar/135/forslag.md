@@ -1,0 +1,3 @@
+Lägg till `fieldDefId`-mappning för takform i `data/byggr/<kod>.json` när ByggR-fältet är kartlagt, så att serversidans e-tjänstlistning kan använda samma svar som fasadritningens generator.
+Mät andelen kunder som väljer "Jag har en egen fasadritning"-länken (ingen loggning i dag) om vi senare behöver bedöma om genereringen räcker.
+Granska `startklart/routes/eldstad.py:617-624`-kedjan: fasadritning är nu obligatorisk även vid befintlig rökkanal men JS wrappar fortfarande `fd.append('fasadritning', ...)` i det villkoret för upload-sec; min nya logik baseras på visibility istället, men upload-sec visas numera även vid befintlig så ingen fil förloras — värt att gå igenom helhetsvägen efter piloten.

@@ -1,0 +1,6 @@
+.env
+lokal_hemligt/
+*.log
+*.jsonl
+karantan/
+.DS_Store

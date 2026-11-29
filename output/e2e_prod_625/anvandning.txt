@@ -1,0 +1,108 @@
+AWT las-bara serverkontroll — session 625 (fore bygget) 2026-11-24
+=====================================================================
+
+1. HEAD pa servern:
+bc46fb8  (= VPS-HEAD V = bc46fb8)
+
+2. docker compose ps + StartedAt:
+NAME               IMAGE            COMMAND                  SERVICE   CREATED        STATUS        PORTS
+startklart-web-1   startklart-web   "python3 -m uvicorn ..."  web       22 hours ago   Up 22 hours   127.0.0.1:10000->10000/tcp
+StartedAt: 2026-11-23T21:18:51.772405817Z
+
+3. Loggens forsta och sista tidsstampel:
+Forsta: 2026-11-23T21:18:54.675957446Z
+Sista : 2026-11-24T18:58:15.333420302Z
+
+4. Anrop per vag (topp 40):
+     79 "POST /api/generate/eldstad
+     76 "GET /
+     66 "GET /files/<id>/<id>.zip
+     32 "GET /health
+     30 "POST /api/eldstad/<id>
+     26 "POST /
+     18 "POST /login
+     18 "POST /api
+     18 "POST /_next
+     13 "GET /favicon.ico
+     11 "GET /robots.txt
+      9 "GET /.git/config
+      7 "GET /.env
+      6 "POST /api/mejl/kund/skicka
+      6 "GET /js/kommuner.js
+      6 "GET /js/eldstad.js
+      6 "GET /api/produkter/skorsten/modeller
+      5 "GET /<id>.json
+      4 "HEAD /
+      4 "GET /userfiles
+      4 "GET /telescope/requests
+      4 "GET /phpinfo.php
+      4 "GET /js/ui.js
+      4 "GET /js/pilot.js
+      4 "GET /js/map.js
+      4 "GET /info.php
+      4 "GET /api/.env
+      4 "GET /admin/.env
+      4 "GET /.git/HEAD
+      3 "POST /api/pilot/kod
+      3 "GET /wp-config.php.swp
+      3 "GET /wp-config.php.old
+      3 "GET /wp-config.php.bak
+      3 "GET /web/.env
+      3 "GET /vercel.json
+      3 "GET /v2/.env
+      3 "GET /v1/.env
+      3 "GET /terraform.tfvars
+      3 "GET /terraform.tfstate.backup
+      3 "GET /terraform.tfstate
+
+5. 404 topp 20:
+     13 "GET /favicon.ico
+      9 "GET /.git/config
+      7 "GET /.env
+      5 "GET /<id>.json
+      4 "GET /userfiles
+      4 "GET /telescope/requests
+      4 "GET /phpinfo.php
+      4 "GET /info.php
+      4 "GET /admin/.env
+      4 "GET /.git/HEAD
+      3 "GET /wp-config.php.swp
+      3 "GET /wp-config.php.old
+      3 "GET /wp-config.php.bak
+      3 "GET /web/.env
+      3 "GET /vercel.json
+      3 "GET /v2/.env
+      3 "GET /v1/.env
+      3 "GET /terraform.tfvars
+      3 "GET /terraform.tfstate.backup
+      3 "GET /terraform.tfstate
+(404-trafiken ar nastan uteslutande scanner-forsok.)
+
+6. Genereringar per dag (POST /api/generate/):
+     79 2026-11-23
+
+7. Genereringar per klient (hashad IP + privat/publik) topp 20:
+79 privat 245c0ffc0f
+(Accessloggen ser bara en inre IP: alla 79 anrop kommer fran nginx-reverse-proxyn; accessloggen kan inte skilja klienter.)
+
+8. Antal kommuner per klient (kommunkrav):
+(ingen rad; se not 9.)
+
+9. Kommunkrav per kod:
+(ingen rad; den uppringda vagen /api/actions/kommunkrav/<kod> finns inte i loggen for denna period.)
+
+10. js-hamtningar per klient (statiska js i /static/):
+5 js 245c0ffc0f
+(Accessloggen ser bara den inre IP:n; samma anmarkning som punkt 7.)
+
+Extras (over 10 las-bara-ramen):
+- discarding closed connection: 0
+- DB-fel pa forsta forsok: 0
+- /api/generate/eldstad 503: 0
+- df -h /: /dev/sda1 38G used=29G avail=7.2G 80%
+- MEJLKONTROLL fore bygget: KUNDFLODE=1 MEJL_TRANSPORT=rest CF_EMAIL_TOKEN=finns
+- docker-compose volymer: docker-compose.yml rad 7 "volumes:"; output-katalog ej namnd; inget output-volume (data gar i containerns FS).
+
+Anmarkningar:
+- IP 245c0ffc0f i privat-klassen ar interna adresser bakom reverse-proxy. Loggen skiljer inte riktiga klienter.
+- Kommandona kordes ordagrant ur prompten utom "docker compose logs web | grep -c ..." raderna som ar tre separata shell-kommandon i prompten; varje ssh-kommando kordes for sig.

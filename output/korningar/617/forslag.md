@@ -1,0 +1,4 @@
+`_bygg_steg_blankett` ligger i kundguide.py tillsammans med e-tjanst-vagen. Om fler kommuner far blankett-vag kan detta brytas ut till en egen modul.
+Mejltextens meddelandemall (MEDDELANDE_MALL i byggare.py) namner 'e-tjänst' och 'BankID'. For 2321 anvands den inte som default (tests kor meddelande=None ger prod 0160), men nar/om mejl till 2321 skickas i kundflode-utan-meddelande bor mallen ocksa branches for blankett.
+Regelexpert flaggade att `byggenheten@are.se` ar markerad 'EJ VERIFIERAD' i kartlaggningen (PDF-texten trasig). Innan skarp produktion for 2321 bor adressen bekraftas fran en lasbar kalla och `startklart/data/byggr/2321.json` `_meta.status` uppdateras.
+Prestandadeklaration finns inte som ett eget kryss pa blanketten. Guidens formulering 'kryssa de handlingar du bifogar' loser det neutralt, men nar fler eldstadsarenden kors kan det blir tydligare att instruera om att prestandadeklarationen bifogas utan eget kryss.

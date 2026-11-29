@@ -1,0 +1,1 @@
+Fortsätt session 404 där den slutade: läs output/spec/404d_deploy_403.md och output/korningar/404/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

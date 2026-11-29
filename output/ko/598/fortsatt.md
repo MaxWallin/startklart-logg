@@ -1,0 +1,1 @@
+Fortsatt session 598 dar den slutade: las output/spec/598_deploy_589_597.md och output/korningar/598/ (claude.jsonl, k.log). Kor inte om det som redan ar klart enligt k.log; sviten och deployen kors aldrig tva ganger. Mot servern bara promptens kommandon. Aldrig cd i Bash, aldrig git stash. Doda aldrig processer. Avsluta aldrig turen medan nagot kors.

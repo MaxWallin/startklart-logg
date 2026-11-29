@@ -1,0 +1,18 @@
+git log --oneline -15
+34a65e8 docs: uppdatera CLAUDE.md och STATUS.md
+b7752e0 Ko 696: testfastigheter for 7 kommuner (norra Stockholm + Uppsala)
+a3e3439 Ko 695: pilotkontrollen MATRIS for alla 11
+28aafad Ko 689: A-matt mats fran oklampad placering
+f75f165 Ko 687: A-matt hogst 6,0 m valideras pa servern
+aab4184 Skordare 685: niva 1 for 290 + 0117-regel
+da6f0af docs: uppdatera CLAUDE.md och STATUS.md
+a743ab7 Ko 683: larm vid onormal anvandning per pilotkod
+fd177e3 docs: uppdatera CLAUDE.md och STATUS.md
+353c876 Ko 681: minifiering av static/js i Docker-bygget
+de20950 docs: uppdatera CLAUDE.md och STATUS.md
+08e81a3 Ko 678: Skydd C2f kommunkrav-routen skickar ingen fasaddata
+4f4bf8c Skordare 673: PDF-filnamn som bilageindikation
+80f71c6 docs: uppdatera CLAUDE.md och STATUS.md
+bec139b Ko 671: C2b reservvag bort ur eldstad.js
+
+git status --short

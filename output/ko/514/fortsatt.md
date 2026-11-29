@@ -1,0 +1,1 @@
+Fortsätt session 514 där den slutade: läs output/spec/514_tester_efter_512c.md och output/korningar/514/ (claude.jsonl, k.log). Börja med git status. Kör inte om det som redan är klart enligt k.log. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan något kör.

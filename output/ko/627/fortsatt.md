@@ -1,0 +1,1 @@
+Fortsatt session 627 dar den slutade: las output/spec/627_skordare_3b.md och output/korningar/627/ samt output/kartlaggning_621/. Borja med git status och git branch --show-current; arbetet sker pa natt/2026-11-25, aldrig commit pa main. Klockan 03:45 UTC: avsluta med det som finns. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

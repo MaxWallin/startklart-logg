@@ -1,0 +1,1360 @@
+[
+  {
+    "id": "08888f65-9106-45ce-a9be-7da03f2c4a77",
+    "varumarke": "NVI",
+    "modell": "Bastu 3000",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50080",
+      "flagga": "saljs som Bastu 3000 pa nvi.se; DoP-rubrik anger NVI 3000",
+      "dop_nummer": "(saknas i DoP:en - bara Rapportnummer 0402-CPR-265403)",
+      "dop_r2_nyckel": "",
+      "signering_datum": "2026-03-30",
+      "g_avstand_mm_kod": "G75",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T600-N1-D-Vm-L50080-G75"
+      ],
+      "max_skorstenslangd_m": "10",
+      "kalla_produktbeteckning": "nvi/visare/bastu3000_sida_1.png s.1 (indd.adobe.com/view/e11b7e9e-15dc-4576-97e2-268e3d950d4f)"
+    }
+  },
+  {
+    "id": "5ee195b4-ff8e-4253-8856-a5e3e6ecac60",
+    "varumarke": "NVI",
+    "modell": "NVI 2000 T450",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50100",
+      "dop_nummer": "DOPSE-T450-CPR-265403",
+      "dop_r2_nyckel": "",
+      "signering_datum": "2021-05-25",
+      "g_avstand_mm_kod": "G50",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T450-N1-D-Vm-L50100-G50"
+      ],
+      "max_skorstenslangd_m": "20",
+      "kalla_produktbeteckning": "nvi/visare/nvi2000_t450_sida_1.png s.1 (indd.adobe.com/view/f7b1bd17-447d-4ea5-a31b-86428c0e6bc4)"
+    }
+  },
+  {
+    "id": "539c9621-f2f1-4fa0-87b1-55e6e6ac654c",
+    "varumarke": "NVI",
+    "modell": "NVI 2000 T450 Combi",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50100",
+      "dop_nummer": "DOPSE-T450-CPR-265403 (DELAD med NVI 2000 T450 - flaggas)",
+      "dop_r2_nyckel": "",
+      "signering_datum": "2018-03-01",
+      "g_avstand_mm_kod": "G50",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T450-N1-D/W-V2-L50100-G50"
+      ],
+      "max_skorstenslangd_m": "20",
+      "kalla_produktbeteckning": "nvi/visare/nvi2000_t450_combi_sida_1.png s.1 (indd.adobe.com/view/2715574a-d5ad-4ac2-8853-4d1fa3d4e89a)"
+    }
+  },
+  {
+    "id": "43cf4789-c9f2-4315-a86d-3eb4c77916a4",
+    "varumarke": "NVI",
+    "modell": "NVI 2000 T600",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50100",
+      "dop_nummer": "(saknas i DoP:en - bara Rapportnummer 0402-CPR-265403)",
+      "dop_r2_nyckel": "",
+      "signering_datum": "2018-03-01",
+      "g_avstand_mm_kod": "G50",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T600-N1-D-Vm-L50100-G50"
+      ],
+      "max_skorstenslangd_m": "20",
+      "kalla_produktbeteckning": "nvi/visare/nvi2000_t600_sida_1.png s.1 (indd.adobe.com/view/dc72d79d-f4a0-41f1-8a2a-848749b50ee9)"
+    }
+  },
+  {
+    "id": "5d2268ef-2d06-467a-b86d-269decc8b6a1",
+    "varumarke": "NVI",
+    "modell": "NVI 3000 T450",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L50080",
+      "kondens": "D",
+      "benamning": "Flerväggig systemskorsten av metall, modell NVI3000",
+      "korrosion": "V2",
+      "dop_nummer": "DOPSE-T450-CPR-265403",
+      "kalla_falt": {
+        "rokror_diameter_mm": "RISEFR 120-0264 (2025-01-21) s.2 avsn. 3, Max 2026-11-11"
+      },
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/106d66392c643429812942303a657ddc44d2d9d958f2fd7071a9e60695de43a6.pdf",
+      "notified_body": "0402",
+      "typbeteckning": "NVI 3000",
+      "signering_datum": "2022-11-07",
+      "tillverkare_dop": "Näldens Värmeindustri AB",
+      "g_avstand_mm_kod": "G50",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T450-N1-D-Vm-L50080-G50"
+      ],
+      "temperaturklasser": [
+        "T450"
+      ],
+      "rokror_diameter_mm": 125,
+      "max_skorstenslangd_m": "10",
+      "kalla_produktbeteckning": "nvi_dop_file_119.pdf s.1"
+    }
+  },
+  {
+    "id": "d9236cd2-7653-43ee-a8f5-d73ff740532b",
+    "varumarke": "NVI",
+    "modell": "NVI 3000 T450 Combi",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L50080",
+      "flaggor": [
+        "samma_dop_nr_som_nvi3000_t450"
+      ],
+      "kondens": "D",
+      "benamning": "Flerväggig systemskorsten av metall, modell NVI3000",
+      "korrosion": "V2",
+      "dop_nummer": "DOPSE-T450-CPR-265403",
+      "kalla_falt": {
+        "rokror_diameter_mm": "RISEFR 120-0264 (2025-01-21) s.2 avsn. 3, Max 2026-11-11"
+      },
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/aebf97b99546661e89f8d51e2224396d63acc9ee9711638b78edde3d92aae0d6.pdf",
+      "notified_body": "0402",
+      "typbeteckning": "NVI 3000",
+      "signering_datum": "2022-11-07",
+      "tillverkare_dop": "Näldens Värmeindustri AB",
+      "g_avstand_mm_kod": "G50",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T450-N1-D-Vm-L50080-G50"
+      ],
+      "temperaturklasser": [
+        "T450"
+      ],
+      "rokror_diameter_mm": 125,
+      "max_skorstenslangd_m": "10",
+      "kalla_produktbeteckning": "nvi_dop_file_117.pdf s.1"
+    }
+  },
+  {
+    "id": "6761d733-a535-442f-90ab-742b690211da",
+    "varumarke": "Premodul",
+    "modell": "130",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L50080",
+      "soknamn": [
+        "130 AIR"
+      ],
+      "benamning": "Flerväggig systemskorsten av metall",
+      "varumarke": "Contura",
+      "dop_nummer": "130-CPR-230201",
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokror_diameter_mm": "katalog"
+      },
+      "dop_r2_nyckel": "dop/ef98d813e2276789c05c09e100d8f5044b8a564626ea1cf26d5bd39c0b2c5a3a.pdf",
+      "en_standarder": [
+        "EN 13216-1:2019",
+        "EN 13384-1",
+        "EN 1856-1:2009"
+      ],
+      "g_avstand_mm_kod": "T450:G50/75/100; T600:G75/100 (ordagrant; tolkning som mm saknar kalla)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "T450-N1-D-Vm-L50080-G50/75/100",
+        "T600-N1-D-Vm-L50080-G75/100"
+      ],
+      "temperaturklasser": [
+        "T450",
+        "T600"
+      ],
+      "en_standarder_stod": [
+        "EN 13216-1:2019",
+        "EN 13384-1"
+      ],
+      "rokror_diameter_mm": 130.0,
+      "max_skorstenslangd_m": "15",
+      "rokror_diameter_kalla": {
+        "url": "https://www.premodul.com/download/18.1b464f8619a76198ddb290/1763108919680/iav_Premodul_%C3%98130_%C3%98130%20AIR_SE.pdf",
+        "sida": 4,
+        "sha256": "139e28e22c5a9bc1b293a44309c16284a0b9d10447d8d83a3b36a21d9a8d8ca2"
+      },
+      "kalla_produktbeteckning": "premodul_Prestandadeklaration_T450_T600_130_130_AIR.pdf s.1"
+    }
+  },
+  {
+    "id": "538a3cb8-d24f-425a-bf8c-c24bdaae58fc",
+    "varumarke": "Premodul",
+    "modell": "150",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L50080",
+      "soknamn": [
+        "150 TL"
+      ],
+      "benamning": "Flerväggig systemskorsten av metall",
+      "varumarke": "Contura",
+      "dop_nummer": "150-CPR-130626",
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokror_diameter_mm": "katalog"
+      },
+      "dop_r2_nyckel": "dop/1b512cf824f50b06628453c4693ac501829fe79cf2d5106072e9fab14a25743e.pdf",
+      "en_standarder": [
+        "EN 13384-1",
+        "EN 1856-1:2009"
+      ],
+      "g_avstand_mm_kod": "Premodul 150 T450:G50/100; Premodul 150 T600:G100; Premodul 150 TL T450:G50/100 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "Premodul 150: T450-N1-D-Vm-L50080-G50/100",
+        "Premodul 150: T600-N1-D-Vm-L50080-G100",
+        "Premodul 150 TL: T450-N1-D-Vm-L50080-G50/100"
+      ],
+      "temperaturklasser": [
+        "T450",
+        "T600"
+      ],
+      "en_standarder_stod": [
+        "EN 13384-1"
+      ],
+      "rokror_diameter_mm": 150.0,
+      "max_skorstenslangd_m": "15",
+      "rokror_diameter_kalla": {
+        "url": "https://www.premodul.com/download/18.1b464f8619a76198ddb29a/1763108922028/iav_Premodul_skorstenssystem_se.pdf",
+        "sida": 5,
+        "sha256": "a1221bfb003248e2c3d0444cb8d9c89d6988fc4c067e1a7d6833f29ba8e54c35"
+      },
+      "kalla_produktbeteckning": "premodul_Prestandadeklaration_T450_T600_150_150_TL.pdf s.1"
+    }
+  },
+  {
+    "id": "3039dbad-8e01-4769-9630-a923e06c78ee",
+    "varumarke": "Premodul",
+    "modell": "200",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L50080",
+      "soknamn": [
+        "200 AIR"
+      ],
+      "benamning": "Flerväggig systemskorsten av metall",
+      "varumarke": "Contura",
+      "dop_nummer": "200-CPR-251001",
+      "kalla_falt": {
+        "typ": "dop",
+        "modell": "dop",
+        "varumarke": "katalog",
+        "en_standard": "dop",
+        "tillverkare": "dop",
+        "rokror_diameter_mm": "katalog"
+      },
+      "dop_r2_nyckel": "dop/afa81386ee3173b3fcc27bcb4d17747ab81531f9708a8ccd5479704e1d1011be.pdf",
+      "en_standarder": [
+        "EN 13216-1:2019",
+        "EN 13384-1",
+        "EN 1856-1:2009"
+      ],
+      "g_avstand_mm_kod": "Premodul 200 T450:G50/100; Premodul 200 T600:G100; Premodul 200 AIR T450:G50/100 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "Premodul 200: T450-N1-D-Vm-L50080-G50/100",
+        "Premodul 200: T600-N1-D-Vm-L50080-G100",
+        "Premodul 200 AIR: T450-N1-D-Vm-L50080-G50/100"
+      ],
+      "temperaturklasser": [
+        "T450",
+        "T600"
+      ],
+      "en_standarder_stod": [
+        "EN 13216-1:2019",
+        "EN 13384-1"
+      ],
+      "rokror_diameter_mm": 200.0,
+      "max_skorstenslangd_m": "15",
+      "rokror_diameter_kalla": {
+        "url": "https://www.premodul.com/download/18.1b464f8619a76198ddb2ac/1763108927146/iav_Premodul_%C3%98200_SE.pdf",
+        "sida": 4,
+        "sha256": "27847b78ba9e63d1187fdb9d7cbdfa6f3fc4c9415e271b9372a6217afceffee4"
+      },
+      "kalla_produktbeteckning": "premodul_Prestandadeklaration_T450_T600_200_200_AIR.pdf s.1"
+    }
+  },
+  {
+    "id": "d6102616-8ccc-4617-aa2e-ccd139592f8a",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER 25 DN (80-300) Bet.1",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50050",
+      "kondens": "W",
+      "benamning": "Flerväggig metallskorsten PERMETER 25",
+      "korrosion": "V2",
+      "dop_nummer": "009-DOP-2018-06-04",
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/29c053683f3f41a43baf6968eae0a186750e2ca8ff05c19a999ad9b5e0cfa3f0.pdf",
+      "notified_body": "0036",
+      "typbeteckning": "PERMETER 25",
+      "inner_material": "316L",
+      "signering_datum": "31.01.2020",
+      "tillverkare_dop": "Schiedel s.r.o.",
+      "auktoriserad_rep": "Schiedel Skorstenssystem AB",
+      "g_avstand_mm_kod": "DN 80-300:G60; 350-450:G90; 500-600:G120; 650-700:G240 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla (DoP anger inre 316L i rubrik; L-kodens mm-tolkning saknar kalla)",
+      "produktbeteckning": [
+        "Bet.1: T450-N1-W-V2-L50050-G60 (DN 80-300); G90 (DN 350-450); G120 (DN 500-600); G240 (DN 650-700)"
+      ],
+      "temperaturklasser": [
+        "T450"
+      ],
+      "max_skorstenslangd_m": "DN 80-130:22m; DN 150-180:18m; DN 200-300:18m; DN 350-450:12m; DN 500-550:12m; DN 600-700:10m (vertikal: DN80=48m, DN200=21m, DN300=15m, DN700=6m)",
+      "kalla_produktbeteckning": "schiedel_Prestandadeklaration_PERMETER25-316LPDF_332_23_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)"
+    }
+  },
+  {
+    "id": "a927dba3-7e7c-4287-93ce-590ece1f3657",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER 25 DN (80-300) Bet.2",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50050",
+      "kondens": "D",
+      "benamning": "Flerväggig metallskorsten PERMETER 25",
+      "korrosion": "V3",
+      "dop_nummer": "009-DOP-2018-06-04",
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/29c053683f3f41a43baf6968eae0a186750e2ca8ff05c19a999ad9b5e0cfa3f0.pdf",
+      "notified_body": "0036",
+      "typbeteckning": "PERMETER 25",
+      "inner_material": "316L",
+      "signering_datum": "31.01.2020",
+      "tillverkare_dop": "Schiedel s.r.o.",
+      "auktoriserad_rep": "Schiedel Skorstenssystem AB",
+      "g_avstand_mm_kod": "DN 80-300:G60; 350-450:G90; 500-600:G120; 650-700:G240 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla (DoP anger inre 316L i rubrik; L-kodens mm-tolkning saknar kalla)",
+      "produktbeteckning": [
+        "Bet.2: T450-N1-D-V3-L50050-G60 (DN 80-300); G90 (350-450); G120 (500-600); G240 (650-700)"
+      ],
+      "temperaturklasser": [
+        "T450"
+      ],
+      "max_skorstenslangd_m": "DN 80-130:22m; DN 150-180:18m; DN 200-300:18m; DN 350-450:12m; DN 500-550:12m; DN 600-700:10m (vertikal: DN80=48m, DN200=21m, DN300=15m, DN700=6m)",
+      "kalla_produktbeteckning": "schiedel_Prestandadeklaration_PERMETER25-316LPDF_332_23_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)"
+    }
+  },
+  {
+    "id": "f273907a-2b4e-4232-b8b0-6e7af90d0450",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER 25 DN (80-300) Bet.3",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50050",
+      "kondens": "W",
+      "benamning": "Flerväggig metallskorsten PERMETER 25",
+      "korrosion": "V2",
+      "dop_nummer": "009-DOP-2018-06-04",
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/29c053683f3f41a43baf6968eae0a186750e2ca8ff05c19a999ad9b5e0cfa3f0.pdf",
+      "notified_body": "0036",
+      "typbeteckning": "PERMETER 25",
+      "inner_material": "316L",
+      "signering_datum": "31.01.2020",
+      "tillverkare_dop": "Schiedel s.r.o.",
+      "auktoriserad_rep": "Schiedel Skorstenssystem AB",
+      "g_avstand_mm_kod": "DN 80-300:G50; 350-450:G75; 500-600:G100; 650-700:G200 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla (DoP anger inre 316L i rubrik; L-kodens mm-tolkning saknar kalla)",
+      "produktbeteckning": [
+        "Bet.3: T450-N1-W-V2-L50050-G50 (DN 80-300); G75 (350-450); G100 (500-600); G200 (650-700)"
+      ],
+      "temperaturklasser": [
+        "T450"
+      ],
+      "max_skorstenslangd_m": "DN 80-130:22m; DN 150-180:18m; DN 200-300:18m; DN 350-450:12m; DN 500-550:12m; DN 600-700:10m (vertikal: DN80=48m, DN200=21m, DN300=15m, DN700=6m)",
+      "kalla_produktbeteckning": "schiedel_Prestandadeklaration_PERMETER25-316LPDF_332_23_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)"
+    }
+  },
+  {
+    "id": "08e4b37e-1249-415e-83d1-43aa1e7985ae",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER 25 DN (80-300) Bet.4",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50050",
+      "kondens": "D",
+      "benamning": "Flerväggig metallskorsten PERMETER 25",
+      "korrosion": "V3",
+      "dop_nummer": "009-DOP-2018-06-04",
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/29c053683f3f41a43baf6968eae0a186750e2ca8ff05c19a999ad9b5e0cfa3f0.pdf",
+      "notified_body": "0036",
+      "typbeteckning": "PERMETER 25",
+      "inner_material": "316L",
+      "signering_datum": "31.01.2020",
+      "tillverkare_dop": "Schiedel s.r.o.",
+      "auktoriserad_rep": "Schiedel Skorstenssystem AB",
+      "g_avstand_mm_kod": "DN 80-300:G50; 350-450:G75; 500-600:G100; 650-700:G200 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla (DoP anger inre 316L i rubrik; L-kodens mm-tolkning saknar kalla)",
+      "produktbeteckning": [
+        "Bet.4: T450-N1-D-V3-L50050-G50 (DN 80-300); G75 (350-450); G100 (500-600); G200 (650-700)"
+      ],
+      "temperaturklasser": [
+        "T450"
+      ],
+      "max_skorstenslangd_m": "DN 80-130:22m; DN 150-180:18m; DN 200-300:18m; DN 350-450:12m; DN 500-550:12m; DN 600-700:10m (vertikal: DN80=48m, DN200=21m, DN300=15m, DN700=6m)",
+      "kalla_produktbeteckning": "schiedel_Prestandadeklaration_PERMETER25-316LPDF_332_23_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)"
+    }
+  },
+  {
+    "id": "cb5e2481-d924-469f-ab2f-bf2991077e6e",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER 25 DN (80-300) Bet.6",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50050",
+      "kondens": "W",
+      "benamning": "Flerväggig metallskorsten PERMETER 25",
+      "korrosion": "V2",
+      "dop_nummer": "009-DOP-2018-06-04",
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/29c053683f3f41a43baf6968eae0a186750e2ca8ff05c19a999ad9b5e0cfa3f0.pdf",
+      "notified_body": "0036",
+      "typbeteckning": "PERMETER 25",
+      "inner_material": "316L",
+      "signering_datum": "31.01.2020",
+      "tillverkare_dop": "Schiedel s.r.o.",
+      "auktoriserad_rep": "Schiedel Skorstenssystem AB",
+      "g_avstand_mm_kod": "DN 80-300:G75 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla (DoP anger inre 316L i rubrik; L-kodens mm-tolkning saknar kalla)",
+      "produktbeteckning": [
+        "Bet.6: T600-N1-W-V2-L50050-G75 (DN 80-300)"
+      ],
+      "temperaturklasser": [
+        "T600"
+      ],
+      "max_skorstenslangd_m": "DN 80-130:22m; DN 150-180:18m; DN 200-300:18m; DN 350-450:12m; DN 500-550:12m; DN 600-700:10m (vertikal: DN80=48m, DN200=21m, DN300=15m, DN700=6m)",
+      "kalla_produktbeteckning": "schiedel_Prestandadeklaration_PERMETER25-316LPDF_332_23_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)"
+    }
+  },
+  {
+    "id": "51c4da87-5d67-4499-80c8-4cb6038cc578",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER 25 DN (80-300) Bet.7",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50050",
+      "kondens": "D",
+      "benamning": "Flerväggig metallskorsten PERMETER 25",
+      "korrosion": "V3",
+      "dop_nummer": "009-DOP-2018-06-04",
+      "tryckklass": "N1",
+      "dop_r2_nyckel": "dop/29c053683f3f41a43baf6968eae0a186750e2ca8ff05c19a999ad9b5e0cfa3f0.pdf",
+      "notified_body": "0036",
+      "typbeteckning": "PERMETER 25",
+      "inner_material": "316L",
+      "signering_datum": "31.01.2020",
+      "tillverkare_dop": "Schiedel s.r.o.",
+      "auktoriserad_rep": "Schiedel Skorstenssystem AB",
+      "g_avstand_mm_kod": "DN 80-300:G75 (ordagrant)",
+      "material_tolkning": "tolkning saknar kalla (DoP anger inre 316L i rubrik; L-kodens mm-tolkning saknar kalla)",
+      "produktbeteckning": [
+        "Bet.7: T600-N1-D-V3-L50050-G75 (DN 80-300)"
+      ],
+      "temperaturklasser": [
+        "T600"
+      ],
+      "max_skorstenslangd_m": "DN 80-130:22m; DN 150-180:18m; DN 200-300:18m; DN 350-450:12m; DN 500-550:12m; DN 600-700:10m (vertikal: DN80=48m, DN200=21m, DN300=15m, DN700=6m)",
+      "kalla_produktbeteckning": "schiedel_Prestandadeklaration_PERMETER25-316LPDF_332_23_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)"
+    }
+  },
+  {
+    "id": "b4e10017-d0df-4257-a124-b59bea1876d0",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER 25 DN (80-700) Bet.5",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "l_kod": "L50050",
+      "kondens": "W",
+      "benamning": "Flerväggig metallskorsten PERMETER 25",
+      "korrosion": "V2",
+      "dop_nummer": "009-DOP-2018-06-04",
+      "tryckklass": "P1",
+      "dop_r2_nyckel": "dop/29c053683f3f41a43baf6968eae0a186750e2ca8ff05c19a999ad9b5e0cfa3f0.pdf",
+      "notified_body": "0036",
+      "typbeteckning": "PERMETER 25",
+      "inner_material": "316L",
+      "signering_datum": "31.01.2020",
+      "tillverkare_dop": "Schiedel s.r.o.",
+      "auktoriserad_rep": "Schiedel Skorstenssystem AB",
+      "g_avstand_mm_kod": "O00 (sotbrandsmotstand ej uppfylls -> ingen G-klass deklarerad; ordagrant)",
+      "material_tolkning": "tolkning saknar kalla (DoP anger inre 316L i rubrik; L-kodens mm-tolkning saknar kalla)",
+      "produktbeteckning": [
+        "Bet.5: T200-P1-W-V2-L50050-O00 (DN 80-700)"
+      ],
+      "temperaturklasser": [
+        "T200"
+      ],
+      "max_skorstenslangd_m": "DN 80-130:22m; DN 150-180:18m; DN 200-300:18m; DN 350-450:12m; DN 500-550:12m; DN 600-700:10m (vertikal: DN80=48m, DN200=21m, DN300=15m, DN700=6m)",
+      "kalla_produktbeteckning": "schiedel_Prestandadeklaration_PERMETER25-316LPDF_332_23_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)"
+    }
+  },
+  {
+    "id": "522212be-8090-4091-a8f0-016a92eaa05c",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH 130",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L99050",
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH",
+      "dop_nummer": "030/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "dop_r2_nyckel": "dop/3411b2dec9d7709a4997e1658ef46f40e2bd08272670f638b7a45ed488d726ee.pdf",
+      "g_avstand_mm_kod": "Bet1:75; Bet2:60; Bet3:50; Bet4:25; Bet5:75 (ordagrant G-koder; tolkning som mm saknar kalla)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "Bet 1: T600-N1-D-V2-L99050-G75",
+        "Bet 2: T450-N1-D-V2-L99050-G60",
+        "Bet 3: T450-N1-D-V2-L99050-G50",
+        "Bet 4: T600-N1-D-V2-L99050-G25",
+        "Bet 5: T600-N1-D-V2-L99050-G75; Bet 1,2,3 med 25 mm isolering; Bet 4,5 med 50 mm isolering"
+      ],
+      "temperaturklasser": [
+        "T600",
+        "T450"
+      ],
+      "rokror_diameter_mm": 130,
+      "tryckhallfasthet_m": 22,
+      "max_skorstenslangd_m": "22",
+      "kalla_produktbeteckning": "schiedel_DoP_PERMETER_SMOOTH_2026_08_01PDF_524_94_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)",
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T600",
+          "installation": "Fullt luftat utrymme",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G60",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av brännbart schakt, ventilerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 3,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av icke-brännbart schakt, isolerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G25",
+          "beteckning": 4,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, ventilerat golv",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 5,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, isolerat golv",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac11372b-2c9a-45af-9509-4a487f8df07c",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH 150",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L99050",
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH",
+      "dop_nummer": "030/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "dop_r2_nyckel": "dop/3411b2dec9d7709a4997e1658ef46f40e2bd08272670f638b7a45ed488d726ee.pdf",
+      "g_avstand_mm_kod": "Bet1:75; Bet2:60; Bet3:50; Bet4:25; Bet5:75 (ordagrant G-koder; tolkning som mm saknar kalla)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "Bet 1: T600-N1-D-V2-L99050-G75",
+        "Bet 2: T450-N1-D-V2-L99050-G60",
+        "Bet 3: T450-N1-D-V2-L99050-G50",
+        "Bet 4: T600-N1-D-V2-L99050-G25",
+        "Bet 5: T600-N1-D-V2-L99050-G75; Bet 1,2,3 med 25 mm isolering; Bet 4,5 med 50 mm isolering"
+      ],
+      "temperaturklasser": [
+        "T600",
+        "T450"
+      ],
+      "rokror_diameter_mm": 150,
+      "tryckhallfasthet_m": 18,
+      "max_skorstenslangd_m": "18",
+      "kalla_produktbeteckning": "schiedel_DoP_PERMETER_SMOOTH_2026_08_01PDF_524_94_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)",
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T600",
+          "installation": "Fullt luftat utrymme",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G60",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av brännbart schakt, ventilerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 3,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av icke-brännbart schakt, isolerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G25",
+          "beteckning": 4,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, ventilerat golv",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 5,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, isolerat golv",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "2777d30c-e1d2-4afa-bf63-9650408bb1d7",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH 160",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L99050",
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH",
+      "dop_nummer": "030/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "dop_r2_nyckel": "dop/3411b2dec9d7709a4997e1658ef46f40e2bd08272670f638b7a45ed488d726ee.pdf",
+      "g_avstand_mm_kod": "Bet1:75; Bet2:60; Bet3:50; Bet4:25; Bet5:75 (ordagrant G-koder; tolkning som mm saknar kalla)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "Bet 1: T600-N1-D-V2-L99050-G75",
+        "Bet 2: T450-N1-D-V2-L99050-G60",
+        "Bet 3: T450-N1-D-V2-L99050-G50",
+        "Bet 4: T600-N1-D-V2-L99050-G25",
+        "Bet 5: T600-N1-D-V2-L99050-G75; Bet 1,2,3 med 25 mm isolering; Bet 4,5 med 50 mm isolering"
+      ],
+      "temperaturklasser": [
+        "T600",
+        "T450"
+      ],
+      "rokror_diameter_mm": 160,
+      "tryckhallfasthet_m": 18,
+      "max_skorstenslangd_m": "18",
+      "kalla_produktbeteckning": "schiedel_DoP_PERMETER_SMOOTH_2026_08_01PDF_524_94_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)",
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T600",
+          "installation": "Fullt luftat utrymme",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G60",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av brännbart schakt, ventilerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 3,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av icke-brännbart schakt, isolerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G25",
+          "beteckning": 4,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, ventilerat golv",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 5,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, isolerat golv",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "7bd24f10-8c64-4460-a92d-fd6ab9d96f3b",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH 180",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L99050",
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH",
+      "dop_nummer": "030/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "dop_r2_nyckel": "dop/3411b2dec9d7709a4997e1658ef46f40e2bd08272670f638b7a45ed488d726ee.pdf",
+      "g_avstand_mm_kod": "Bet1:75; Bet2:60; Bet3:50; Bet4:25; Bet5:75 (ordagrant G-koder; tolkning som mm saknar kalla)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "Bet 1: T600-N1-D-V2-L99050-G75",
+        "Bet 2: T450-N1-D-V2-L99050-G60",
+        "Bet 3: T450-N1-D-V2-L99050-G50",
+        "Bet 4: T600-N1-D-V2-L99050-G25",
+        "Bet 5: T600-N1-D-V2-L99050-G75; Bet 1,2,3 med 25 mm isolering; Bet 4,5 med 50 mm isolering"
+      ],
+      "temperaturklasser": [
+        "T600",
+        "T450"
+      ],
+      "rokror_diameter_mm": 180,
+      "tryckhallfasthet_m": 18,
+      "max_skorstenslangd_m": "18",
+      "kalla_produktbeteckning": "schiedel_DoP_PERMETER_SMOOTH_2026_08_01PDF_524_94_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)",
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T600",
+          "installation": "Fullt luftat utrymme",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G60",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av brännbart schakt, ventilerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 3,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av icke-brännbart schakt, isolerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G25",
+          "beteckning": 4,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, ventilerat golv",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 5,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, isolerat golv",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "211829d2-8710-4ab4-a0e3-a2946b63b60a",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH 200",
+    "typ": "skorsten",
+    "status": "verifierad",
+    "specs": {
+      "l_kod": "L99050",
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH",
+      "dop_nummer": "030/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "dop_r2_nyckel": "dop/3411b2dec9d7709a4997e1658ef46f40e2bd08272670f638b7a45ed488d726ee.pdf",
+      "g_avstand_mm_kod": "Bet1:75; Bet2:60; Bet3:50; Bet4:25; Bet5:75 (ordagrant G-koder; tolkning som mm saknar kalla)",
+      "material_tolkning": "tolkning saknar kalla",
+      "produktbeteckning": [
+        "Bet 1: T600-N1-D-V2-L99050-G75",
+        "Bet 2: T450-N1-D-V2-L99050-G60",
+        "Bet 3: T450-N1-D-V2-L99050-G50",
+        "Bet 4: T600-N1-D-V2-L99050-G25",
+        "Bet 5: T600-N1-D-V2-L99050-G75; Bet 1,2,3 med 25 mm isolering; Bet 4,5 med 50 mm isolering"
+      ],
+      "temperaturklasser": [
+        "T600",
+        "T450"
+      ],
+      "rokror_diameter_mm": 200,
+      "tryckhallfasthet_m": 18,
+      "max_skorstenslangd_m": "18",
+      "kalla_produktbeteckning": "schiedel_DoP_PERMETER_SMOOTH_2026_08_01PDF_524_94_KB.pdf s.1 (produktbet.), s.2 (tryckhallfasthet)",
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T600",
+          "installation": "Fullt luftat utrymme",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G60",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av brännbart schakt, ventilerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 3,
+          "temperatur": "T450",
+          "installation": "Helt omsluten av icke-brännbart schakt, isolerat golv",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G25",
+          "beteckning": 4,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, ventilerat golv",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 5,
+          "temperatur": "T600",
+          "installation": "Luftat utrymme, isolerat golv",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "fb1a87d7-ed93-4752-8f5c-1fa58717b88e",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH AIR 120",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH AIR",
+      "dop_nummer": "034/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "temperaturklasser": [
+        "T600",
+        "T450",
+        "T400"
+      ],
+      "rokror_diameter_mm": 120,
+      "tryckhallfasthet_m": 22,
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 3,
+          "temperatur": "T600",
+          "installation": "Fullt ventilerat",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 4,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 5,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 6,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 7,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, isolerat golv (DN 150)",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "569f5a57-94f6-49a5-b68b-0a588fb15fc0",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH AIR 130",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH AIR",
+      "dop_nummer": "034/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "temperaturklasser": [
+        "T600",
+        "T450",
+        "T400"
+      ],
+      "rokror_diameter_mm": 130,
+      "tryckhallfasthet_m": 18,
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 3,
+          "temperatur": "T600",
+          "installation": "Fullt ventilerat",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 4,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 5,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 6,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 7,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, isolerat golv (DN 150)",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "7d5f961b-3e99-4be5-be4b-fca498738681",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH AIR 150",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH AIR",
+      "dop_nummer": "034/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "temperaturklasser": [
+        "T600",
+        "T450",
+        "T400"
+      ],
+      "rokror_diameter_mm": 150,
+      "tryckhallfasthet_m": 18,
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 3,
+          "temperatur": "T600",
+          "installation": "Fullt ventilerat",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 4,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 5,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 6,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 7,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, isolerat golv (DN 150)",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "7cc9d2ab-0c1f-4946-a118-6ffea0adf817",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH AIR 160",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH AIR",
+      "dop_nummer": "034/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "temperaturklasser": [
+        "T600",
+        "T450",
+        "T400"
+      ],
+      "rokror_diameter_mm": 160,
+      "tryckhallfasthet_m": 18,
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 3,
+          "temperatur": "T600",
+          "installation": "Fullt ventilerat",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 4,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 5,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 6,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 7,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, isolerat golv (DN 150)",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "a15768be-f682-4876-b539-de8a3b603759",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH AIR 180",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH AIR",
+      "dop_nummer": "034/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "temperaturklasser": [
+        "T600",
+        "T450",
+        "T400"
+      ],
+      "rokror_diameter_mm": 180,
+      "tryckhallfasthet_m": 18,
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 3,
+          "temperatur": "T600",
+          "installation": "Fullt ventilerat",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 4,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 5,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 6,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 7,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, isolerat golv (DN 150)",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "3bf00397-9b40-4078-ac57-fbc76e9b2506",
+    "varumarke": "Schiedel",
+    "modell": "PERMETER SMOOTH AIR 200",
+    "typ": "skorsten",
+    "status": "kandidat",
+    "specs": {
+      "benamning": "Flärväggig metallskorsten PERMETER SMOOTH AIR",
+      "dop_nummer": "034/b-DOP-2024-03-25",
+      "kalla_falt": {
+        "varumarke": "katalog",
+        "temperaturklasser": "dop",
+        "rokror_diameter_mm": "katalog",
+        "tryckhallfasthet_m": "dop",
+        "installationsbeteckningar": "dop"
+      },
+      "temperaturklasser": [
+        "T600",
+        "T450",
+        "T400"
+      ],
+      "rokror_diameter_mm": 200,
+      "tryckhallfasthet_m": 18,
+      "installationsbeteckningar": [
+        {
+          "g_klass": "G75",
+          "beteckning": 1,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 2,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 3,
+          "temperatur": "T600",
+          "installation": "Fullt ventilerat",
+          "isolering_mm": 25
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 4,
+          "temperatur": "T400",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 5,
+          "temperatur": "T450",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G50",
+          "beteckning": 6,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, stängd och isolerad golvgenomföring",
+          "isolering_mm": 50
+        },
+        {
+          "g_klass": "G75",
+          "beteckning": 7,
+          "temperatur": "T600",
+          "installation": "Ventilerat utrymme, isolerat golv (DN 150)",
+          "isolering_mm": 50
+        }
+      ]
+    }
+  }
+]

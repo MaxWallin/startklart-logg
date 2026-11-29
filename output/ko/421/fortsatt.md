@@ -1,0 +1,1 @@
+Fortsätt session 421 där den slutade: läs output/spec/421_deploy_403_420.md och output/korningar/421/ (claude.jsonl, k.log). Kör inte om det som redan är klart enligt k.log. Avsluta aldrig turen medan något kör.

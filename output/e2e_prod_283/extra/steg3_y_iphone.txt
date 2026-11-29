@@ -1,0 +1,10 @@
+{
+  "byggval": null,
+  "vaning": null,
+  "rum": null,
+  "canvas": {
+    "t": 780,
+    "h": 0,
+    "label": "canvas"
+  }
+}
