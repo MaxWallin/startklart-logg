@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1452",
+  "metod": "okand",
+  "namn": "Tranemo",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "tranemo",
+  "webb": "https://www.tranemo.se/",
+  "webb_titel": "Tranemo"
+}

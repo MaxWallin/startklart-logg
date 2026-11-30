@@ -1,0 +1,29 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Innan du för första gången kan elda i din eldstad måste du ha fått ett slutbesked från kommunen. För att få ett slutbesked krävs att installationen är besiktigad och godkänd av en behörig sotare, samt",
+      "rubrik": "Innan du för första gången kan elda i din eldstad måste du ha fått ett slutbeske",
+      "url": ""
+    },
+    {
+      "citat": "Skicka in besiktningsprotokoll och den signerade kontrollplanen till:",
+      "rubrik": "Skicka in besiktningsprotokoll och den signerade kontrollplanen till:",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.ornskoldsvik.se/bo-miljo-och-trafik/aga-bostad-och-fastighet/installera-eldstad-och-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2284",
+  "metod": "startsida",
+  "namn": "Örnsköldsvik",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ornskoldsvik",
+  "webb": "https://www.ornskoldsvik.se/",
+  "webb_titel": "Välkommen till Örnsköldsviks kommun"
+}

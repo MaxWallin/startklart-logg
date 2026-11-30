@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Prestandadeklaration av eldstaden/kaminen.",
+      "rubrik": "Prestandadeklaration av eldstaden/kaminen.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning i skala 1:100 med markering av placering.",
+      "rubrik": "Planritning i skala 1:100 med markering av placering.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar i skala 1:100.",
+      "rubrik": "Fasadritningar i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Planritningar i skala 1:100 med markering av placering.",
+      "rubrik": "Planritningar i skala 1:100 med markering av placering.",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritning i skala 1:100.",
+      "rubrik": "Sektionsritning i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration av skorsten/rökkanal",
+      "rubrik": "Prestandadeklaration av skorsten/rökkanal",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.uppvidinge.se/bo-bygga-och-miljo/bygga/kaminer-och-eldstader.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0760",
+  "metod": "startsida",
+  "namn": "Uppvidinge",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "uppvidinge",
+  "webb": "https://www.uppvidinge.se/",
+  "webb_titel": "Uppvidinge kommun - Uppvidinge kommun"
+}

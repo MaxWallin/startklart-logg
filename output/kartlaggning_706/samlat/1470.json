@@ -1,0 +1,74 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://vara.se/images/18.3aed3b6f18b1d3c7574572a/1697526709438/braskamin%20webb.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Prestandadeklaration/Redovisning CE-märkning",
+      "rubrik": "Prestandadeklaration/Redovisning CE-märkning",
+      "url": ""
+    },
+    {
+      "citat": "Planritning med kaminen markerad",
+      "rubrik": "Planritning med kaminen markerad",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning med skorstenen inritad och måttsatt",
+      "rubrik": "Fasadritning med skorstenen inritad och måttsatt",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan samt riskbedömning",
+      "rubrik": "Förslag till kontrollplan samt riskbedömning",
+      "url": ""
+    },
+    {
+      "citat": "Riskbedömning, kontrollplan och kontrollansvarig",
+      "rubrik": "Riskbedömning, kontrollplan och kontrollansvarig",
+      "url": "https://vara.se/byggamiljoochinfrastruktur/bygganyttandraellerriva/bygglovsguiden/riskbedomningkontrollplanochkontrollansvarig.4163.html"
+    },
+    {
+      "citat": "Ändra fasad på andra byggnader",
+      "rubrik": "Ändra fasad på andra byggnader",
+      "url": "https://vara.se/byggamiljoochinfrastruktur/bygganyttandraellerriva/bygglovsguiden/andrafasadpaandrabyggnader.4164.html"
+    },
+    {
+      "citat": "Ändra fasad på en- eller tvåbostadshus och komplementbyggnader AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0b5','f7c256bb-dee1-e978-f3c7-65fb460b66ae','MenuItems',[],{\"items\":[{\"name\":\"",
+      "rubrik": "Ändra fasad på en- eller tvåbostadshus och komplementbyggnader",
+      "url": "https://vara.se/byggamiljoochinfrastruktur/bygganyttandraellerriva/bygglovsguiden/andrafasadpaenellertvabostadshusochkomplementbyggnader.1638.html"
+    },
+    {
+      "citat": "Tillsynsguiden AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0b5','e1732d5a-e246-919a-c6b0-20fdc1089d4a','MenuItems',[\"f7c256bb-dee1-e978-f3c7-65fb460b66ae\"],{\"items\":[{\"name\":\"Bygglovsgu",
+      "rubrik": "Tillsynsguiden",
+      "url": "https://vara.se/byggamiljoochinfrastruktur/bygganyttandraellerriva/tillsynsguiden.3933.html"
+    },
+    {
+      "citat": "Parker och torg AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0b5','03434580-af33-2004-608a-67366b4e3e12','MenuItems',[\"e1732d5a-e246-919a-c6b0-20fdc1089d4a\"],{\"items\":[{\"name\":\"Avfall oc",
+      "rubrik": "Parker och torg",
+      "url": "https://vara.se/byggamiljoochinfrastruktur/parkerochtorg.648.html"
+    },
+    {
+      "citat": "Uppleva och göra AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0b5','6dc3f914-d513-1cef-46ed-11620c4714ed','MenuItems',[\"03434580-af33-2004-608a-67366b4e3e12\"],{\"items\":[{\"name\":\"Barn och",
+      "rubrik": "Uppleva och göra",
+      "url": "https://vara.se/upplevaochgora.815.html"
+    }
+  ],
+  "eldstad_url": "https://vara.se/byggamiljoochinfrastruktur/bygganyttandraellerriva/bygglovsguiden/eldstadochrokkanal.1017.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1470",
+  "metod": "sitemap",
+  "namn": "Vara",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "vara",
+  "webb": "https://www.vara.se/",
+  "webb_titel": "Vara kommun"
+}

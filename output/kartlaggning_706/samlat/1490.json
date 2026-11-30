@@ -1,0 +1,78 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.boras.se/images/18.4653903f16e3a9b905c9921d/1574241909206/takmedskorsten.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.boras.se/download/18.4d9265fe178434fb62654cc/1616074238000/Enkel%20kontrollplan%20f%C3%B6r%20eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.boras.se/bobyggaochtrafik/byggarivaellerforandra/behoverjagbygglov/fasadandring.4.3353d1f3177732d0c5c1a102.html"
+    },
+    {
+      "citat": "Ändra konstruktion",
+      "rubrik": "Ändra konstruktion",
+      "url": "https://www.boras.se/bobyggaochtrafik/byggarivaellerforandra/behoverjagbygglov/andrakonstruktion.4.3353d1f3177732d0c5c1a236.html"
+    },
+    {
+      "citat": "Personuppgifter när du bygger, river eller förändrar AppRegistry.registerBootstrapData('12.316e670b192b28841b9745ab','12.316e670b192b28841b9745ab','AGNOSTIC_RENDERER'); AppRegistry.registerInitialStat",
+      "rubrik": "Personuppgifter när du bygger, river eller förändrar",
+      "url": "https://www.boras.se/bobyggaochtrafik/byggarivaellerforandra/personuppgifternardubyggerriverellerforandrar.4.59db80a9195a83af5677a08c.html"
+    },
+    {
+      "citat": "Byte till tyngre eldstad som påverkar byggnadens konstruktion.",
+      "rubrik": "Byte till tyngre eldstad som påverkar byggnadens konstruktion.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "När du gör en anmälan vill vi att du skickar in en prestandadeklaration för samtliga produkter som ska installeras. Då vet vi vad du installerar och kan bedöma produktens lämplighet utifrån bestämmels",
+      "rubrik": "När du gör en anmälan vill vi att du skickar in en prestandadeklaration för samt",
+      "url": ""
+    },
+    {
+      "citat": "När anläggningen är klar ska den godkännas av en sakkunnig besiktningsman, oftast skorstensfejarmästaren. Därefter skickar du besiktningsprotokollet (sotarintyget) till Samhällsbyggnadsnämnden och med",
+      "rubrik": "När anläggningen är klar ska den godkännas av en sakkunnig besiktningsman, oftas",
+      "url": ""
+    },
+    {
+      "citat": "Planritning i skala 1:100 (markera placering av eldstad)",
+      "rubrik": "Planritning",
+      "url": "https://www.boras.se/bobyggaochtrafik/byggarivaellerforandra/ritningardokumentochkartor/ritningar/planritning.4.3e518995175c86a3d1dc24ef.html"
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": "https://www.boras.se/bobyggaochtrafik/byggarivaellerforandra/bygglagarochregler/byggprodukter.4.1f1c5d17177db51e6f2dfb40.html"
+    },
+    {
+      "citat": "Fasadritning i skala 1:100 (krävs inte om du ansluter till en befintlig skorsten)",
+      "rubrik": "Fasadritning",
+      "url": "https://www.boras.se/bobyggaochtrafik/byggarivaellerforandra/ritningardokumentochkartor/ritningar/fasadritning.4.3e518995175c86a3d1dc24e3.html"
+    }
+  ],
+  "eldstad_url": "https://www.boras.se/bobyggaochtrafik/byggarivaellerforandra/behoverjagbygglov/kamin.4.3353d1f3177732d0c5c1a13c.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1490",
+  "metod": "sitemap",
+  "namn": "Borås",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "boras",
+  "webb": "https://www.boras.se/",
+  "webb_titel": "Borås Stad - Borås Stad"
+}

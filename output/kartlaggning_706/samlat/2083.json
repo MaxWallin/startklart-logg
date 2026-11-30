@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning skala 1:100 . På planritningen ska du markera ut placeringen av din kamin eller eldstad med ett kryss.",
+      "rubrik": "Planritning skala 1:100 . På planritningen ska du markera ut placeringen av din ",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration . Prestandadeklaration ska bland annat redovisa rumsvärmarens utsläpp av kolmonoxid (CO) och verkningsgrad (%).",
+      "rubrik": "Prestandadeklaration . Prestandadeklaration ska bland annat redovisa rumsvärmare",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration Prestandadeklaration för både eldstad och rökkanal",
+      "rubrik": "Prestandadeklaration Prestandadeklaration för både eldstad och rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning skala 1:100 . På fasadritningen ritar du in skorstenen och anger skorstenens höjd. Samtliga sidor av fasaden som påverkas måste redovisas.",
+      "rubrik": "Fasadritning skala 1:100 . På fasadritningen ritar du in skorstenen och anger sk",
+      "url": ""
+    },
+    {
+      "citat": "Senast uppdaterad: 2026-02-03 Du är här Bygga nytt, ändra eller riva - Ändrad användning - Byta takmaterial - Brygga - Kontrollplan - Förhandsbesked - Hur får du bygglov? &nbsp;- Vad är avgiften för e",
+      "rubrik": "Senast uppdaterad: 2026-02-03 Du är här Bygga nytt, ändra eller riva - Ändrad an",
+      "url": ""
+    },
+    {
+      "citat": "Bygga nytt, ändra eller riva Ändrad användning Byta takmaterial Brygga Kontrollplan Förhandsbesked Hur får du bygglov?",
+      "rubrik": "Bygga nytt, ändra eller riva Ändrad användning Byta takmaterial Brygga Kontrollp",
+      "url": "https://hedemora.se/bygga-nytt-andra-eller-riva/"
+    },
+    {
+      "citat": "Vad är avgiften för ett bygglov? Nybyggnad utanför detaljplan Ritningar vid bygglovsansökan och bygganmälan Kulturhistoriska byggnader - vad får man göra? Altan eller skyddad uteplats Komplementbyggna",
+      "rubrik": "Vad är avgiften för ett bygglov?",
+      "url": "https://hedemora.se/bygga-nytt-andra-eller-riva/hur-far-jag-bygglov/vad-kostar-ett-bygglov/"
+    }
+  ],
+  "eldstad_url": "https://hedemora.se/bygga-nytt-andra-eller-riva/eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2083",
+  "metod": "startsida",
+  "namn": "Hedemora",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "hedemora",
+  "webb": "https://www.hedemora.se/",
+  "webb_titel": "Hedemora – Dalarnas äldsta stad med bra företagsklimat"
+}

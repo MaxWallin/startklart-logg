@@ -1,0 +1,37 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:/images/",
+      "url": "https://orsa.se/images/18.6f887206199c8d31bde57211/1760444188587/Braskamin.webp"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://orsa.se/download/18.1bad9de61685a94e2bd6db5e/1548230351609/Exempelritning_installation%20av%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://orsa.se/download/18.1bad9de61685a94e2bd6c9e8/1548230354300/Anm%C3%A4lan%20om%20eldstad_r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://orsa.se/arkiv/digital-anslagstavla/bygglov/2026-11-02-bygglov-for-nybyggnad-av-fritidshus-samt-installation-av-eldstad-samt-komplementbyggnad.html"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2034",
+  "metod": "okand",
+  "namn": "Orsa",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "orsa",
+  "webb": "https://www.orsa.se/",
+  "webb_titel": "Orsa kommun - Orsa kommun"
+}

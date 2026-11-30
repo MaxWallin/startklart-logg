@@ -1,0 +1,61 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ronneby.se/download/18.346abbe115bc381a8fbc5ce/1493726155661/Eldstad%20och%20r%C3%B6kkanal,%20installationsanm%C3%A4lan.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ronneby.se/download/18.21f33684168332a31d8a365c/1547719528052/Kontrollplan%20f%C3%B6r%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ronneby.se/download/18.23bb3d6e18dd0a8a76d674/1708603945949/Kontrollplan%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ronneby.se/kommun--politik/folj-politiken/beslut-insyn-och-rattssakerhet/anslagstavla/bygglovsarenden/bygglov/2026-11-06-ansokan-om-bygglov-for-tillbyggnad-av-fritidshus-samt-installation-av-eldstad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ronneby.se/kommun--politik/folj-politiken/beslut-insyn-och-rattssakerhet/anslagstavla/bygglovsarenden/bygglov/2026-11-06-ansokan-om-bygglov-for-andrad-anvadning-och-tillbyggnad-samt-installation-av-eldstad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ronneby.se/kommun--politik/folj-politiken/beslut-insyn-och-rattssakerhet/anslagstavla/bygglovsarenden/bygglov/2026-11-18-bygglov-for-nybyggnad-av-fritidshus-samt-tillbyggnad-samt-installation-av-eldstad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ronneby.se/kommun--politik/folj-politiken/beslut-insyn-och-rattssakerhet/anslagstavla/bygglovsarenden/bygglov/2026-11-23-bygglov-for-nybyggnad-av-enbostadshus-samt-installation-av-eldstad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ronneby.se/kommun--politik/folj-politiken/beslut-insyn-och-rattssakerhet/anslagstavla/bygglovsarenden/bygglov/2026-11-24-ansokan-om-bygglov-for-nybyggnad-av-fritidshus-samt-rivning-samt-installation-av-eldstad-samt-komplementbyggnad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ronneby.se/kommun--politik/folj-politiken/beslut-insyn-och-rattssakerhet/anslagstavla/bygglovsarenden/bygglov/2026-11-26-ansokan-om-bygglov-for-nybyggnad-av-fritidshus-samt-rivning-samt-installation-av-eldstad-samt-komplementbyggnad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.ronneby.se/kommun--politik/folj-politiken/beslut-insyn-och-rattssakerhet/anslagstavla/bygglovsarenden/bygglov/2026-11-27-bygglov-for-nybyggnad-av-enbostadshus--samt-installation-av-eldstad.html"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1081",
+  "metod": "okand",
+  "namn": "Ronneby",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ronneby",
+  "webb": "https://www.ronneby.se/",
+  "webb_titel": "Ronneby kommun - Ronneby kommun"
+}

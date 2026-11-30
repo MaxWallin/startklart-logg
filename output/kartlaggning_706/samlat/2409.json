@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "En planritning som visar var i byggnaden installationen ska ske.",
+      "rubrik": "En planritning som visar var i byggnaden installationen ska ske.",
+      "url": ""
+    },
+    {
+      "citat": "Om fasaden påverkas, som till exempel av utanpåliggande rökkanal eller ny skorsten, krävs fasadritningar.",
+      "rubrik": "Om fasaden påverkas, som till exempel av utanpåliggande rökkanal eller ny skorst",
+      "url": ""
+    },
+    {
+      "citat": "Om det finns flera byggnader på fastigheten krävs en situationsplan som visar vilken byggnad som berörs av installationen.",
+      "rubrik": "Om det finns flera byggnader på fastigheten krävs en situationsplan som visar vi",
+      "url": ""
+    },
+    {
+      "citat": "I de fall att bärande konstruktion påverkas kan en konstruktionsritning krävas.",
+      "rubrik": "I de fall att bärande konstruktion påverkas kan en konstruktionsritning krävas.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.robertsfors.se/byggamiljoochinfrastruktur/energiochuppvarmning/eldstadkaminellerbranslepanna.981.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2409",
+  "metod": "sitemap",
+  "namn": "Robertsfors",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "robertsfors",
+  "webb": "https://www.robertsfors.se/",
+  "webb_titel": "Robertsfors kommun"
+}

@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "installationen av ny rökkanal sker utanpå byggnadens fasad och åtgärden därmed väsentligt påverkar byggnadens yttre utseende.",
+      "rubrik": "installationen av ny rökkanal sker utanpå byggnadens fasad och åtgärden därmed v",
+      "url": ""
+    },
+    {
+      "citat": "Ritningar i skala 1:100. Fasadritningar med redovisning av den nya rökkanalen placering på byggnadens fasad. Endast vid ny rökkanal utanpå byggnadens fasad.",
+      "rubrik": "Ritningar i skala 1:100. Fasadritningar med redovisning av den nya rökkanalen pl",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden. Endast om du i anmälan inte kan uppge att eldstaden klarar gällande utsläppskrav.",
+      "rubrik": "Prestandadeklaration för eldstaden. Endast om du i anmälan inte kan uppge att el",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan. Lämna in en egen framtagen kontrollplan eller använd det förslag till kontrollplan som finns i vår e-tjänst.",
+      "rubrik": "Kontrollplan. Lämna in en egen framtagen kontrollplan eller använd det förslag t",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.motala.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/guider-for-bygglov-och-anmalan/braskamin-eldstad-och-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0583",
+  "metod": "startsida",
+  "namn": "Motala",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "motala",
+  "webb": "https://www.motala.se/",
+  "webb_titel": "Motala kommun - startsida Motala kommun"
+}

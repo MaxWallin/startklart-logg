@@ -1,0 +1,131 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "http://www.stromstad.se/download/18.6efa39b5176840ef9a9fc06/1610526973595/Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "http://www.stromstad.se/download/18.4c0436f114c21790129fa8c/1487066484116/Fl%C3%B6desschema%20Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:docx",
+      "url": "https://www.stromstad.se/download/18.3c4333121a12f76ddf8c151/1792410475129/5%20Exempel%20p%C3%A5%20kontrollplan%20f%C3%B6r%20installation%20av%20eldstad-r%C3%B6kkanal.docx"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.stromstad.se/images/18.346fc426178ada9a60419d5a/1739263832384/Eldstad%20i%20skogen.webp"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.stromstad.se/images/18.346fc426178ada9a60419d5b/1739263836992/Eldstad%20vid%20vindskyddet.webp"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.stromstad.se/images/18.79c67f1f177db55006773f1/1614937466179/(2)%20eldstad.png"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.stromstad.se/images/18.79c67f1f177db55006773ec/1726478274577/eldstad.webp"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.stromstad.se/images/18.69859897191974063572c0ce/1725541457991/Eldstad.webp"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.stromstad.se/images/18.45257d0218c8adce2ad446df/1704373805560/Skorsten.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "rubrik": "Bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Plan- och fasadritningar",
+      "rubrik": "Plan- och fasadritningar",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på kontrollplan",
+      "rubrik": "Förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning behövs om du ska göra en ny rökkanal.",
+      "rubrik": "Fasadritning behövs om du ska göra en ny rökkanal.",
+      "url": ""
+    },
+    {
+      "citat": "2. Ta fram kontrollplan",
+      "rubrik": "2. Ta fram kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver alltid ta fram en kontrollplan, oavsett om du ska ansöka om bygglov eller göra en anmälan. Kontrollplanen är till för att säkerställa att bygget blir korrekt utfört och att det kommer att h",
+      "rubrik": "Du behöver alltid ta fram en kontrollplan, oavsett om du ska ansöka om bygglov e",
+      "url": ""
+    },
+    {
+      "citat": "Exempel på kontrollplaner Öppnas i nytt fönster.",
+      "rubrik": "Exempel på kontrollplaner",
+      "url": "https://www.stromstad.se/byggaboochmiljo/bygglovsprocessen/kontrollplan.4.1f9b4b55190a6eb5926b5a76.html"
+    },
+    {
+      "citat": "3. Ta fram en fasadritning",
+      "rubrik": "3. Ta fram en fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningens syfte är att visa var på fastigheten skorstenen kommer.",
+      "rubrik": "Fasadritningens syfte är att visa var på fastigheten skorstenen kommer.",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver fasadritningar från två håll. Kortsida och långsida (gavel).",
+      "rubrik": "Du behöver fasadritningar från två håll. Kortsida och långsida (gavel).",
+      "url": ""
+    },
+    {
+      "citat": "4. Ta fram en planritning",
+      "rubrik": "4. Ta fram en planritning",
+      "url": ""
+    },
+    {
+      "citat": "Planritningen är en ritning över de våningsplan där eldstaden placeras.",
+      "rubrik": "Planritningen är en ritning över de våningsplan där eldstaden placeras.",
+      "url": ""
+    },
+    {
+      "citat": "5. Ta fram prestandadeklaration (Typgodkännande)",
+      "rubrik": "5. Ta fram prestandadeklaration (Typgodkännande)",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.stromstad.se/byggaboochmiljo/bygglovochanmalanbygganyttandraellerriva/bygglovsmeny/eldstadochrokkanal.5.7d9f24fa1919732f223278f3.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1486",
+  "metod": "sitemap",
+  "namn": "Strömstad",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "stromstad",
+  "webb": "https://www.stromstad.se/",
+  "webb_titel": "Strömstad - Strömstad"
+}

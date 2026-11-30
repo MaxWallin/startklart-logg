@@ -1,0 +1,24 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "I vissa fall, om skorstenen tydligt påverkar byggnadens utseende, kan det även behövas ett bygglov. Det gäller främst om skorstenen placeras nära takfoten eller dras utanpå en fasad. E-tjänst: https:/",
+      "rubrik": "https://minasidor.ockero.se/eldstad",
+      "url": "https://minasidor.ockero.se/eldstad"
+    }
+  ],
+  "eldstad_url": "https://www.ockero.se/var-service/e-tjanster-och-blanketter/bo-trafik-och-miljo/bygga-andra-riva/anmalan-om-eldstad-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1407",
+  "metod": "startsida",
+  "namn": "Öckerö",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ockero",
+  "webb": "https://www.ockero.se/",
+  "webb_titel": "Öckerö | skärgårdskommunen utanför Göteborg"
+}

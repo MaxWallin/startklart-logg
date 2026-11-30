@@ -1,0 +1,18 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "https://www.kalix.se/Boende/Energi/Eldstad-och-vedeldning/",
+  "eldstadsspecifik": false,
+  "inskicksvag": "e-tjanst",
+  "kod": "2514",
+  "metod": "sitemap",
+  "namn": "Kalix",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "kalix",
+  "webb": "https://www.kalix.se/",
+  "webb_titel": "Startsidan f&#246;r kalix.se"
+}

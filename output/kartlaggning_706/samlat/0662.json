@@ -1,0 +1,88 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.gislaved.se/download/18.726e82be18b1cbd58b12f662/1700572674827/Kontrollplan%20f%C3%B6r%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.gislaved.se/download/18.672c071a18d78ffe3cb86c3/1707749266855/Beg%C3%A4ran%20avregistrering%20eldstad%20(R%C3%A4ddningstj%C3%A4nstens%20blankett).pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Produktblad eller prestandadeklaration",
+      "rubrik": "Produktblad eller prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Vid installation av ny eller begagnad eldstad ska prestandadeklaration bifogas anmälan. Du hittar informationen i kaminens/eldstadens produktblad eller liknande. Där framgår exempelvis koldioxidutsläp",
+      "rubrik": "Vid installation av ny eller begagnad eldstad ska prestandadeklaration bifogas a",
+      "url": ""
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "En planritning visar själva byggnaden uppifrån.",
+      "rubrik": "En planritning visar själva byggnaden uppifrån.",
+      "url": ""
+    },
+    {
+      "citat": "Planritningarna ska vara i skala 1:100.",
+      "rubrik": "Planritningarna ska vara i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning- om det är en ny rökkanal",
+      "rubrik": "Fasadritning- om det är en ny rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna är till för att visa att skorstenen är tillräckligt hög och var den ska placeras.",
+      "rubrik": "Fasadritningarna är till för att visa att skorstenen är tillräckligt hög och var",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar ska vara i skala 1:100 och visa byggnaden från alla berörda väderstreck, väderstrecken ska stå med vid sin respektive fasad.",
+      "rubrik": "Fasadritningar ska vara i skala 1:100 och visa byggnaden från alla berörda väder",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna behöver inte vara måttsatta, men det ska finnas skalangivelse och skalstock (ett måttsatt skalstreck som visar skalan).",
+      "rubrik": "Fasadritningarna behöver inte vara måttsatta, men det ska finnas skalangivelse o",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan och slutbesked",
+      "rubrik": "Förslag till kontrollplan och slutbesked",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan beskriver de kontroller som ska göras och vem eller vilka som ska utföra kontrollen. Den behövs för att det som du förändrar, tar bort eller bygger till ska vara säkert och följa samhä",
+      "rubrik": "En kontrollplan beskriver de kontroller som ska göras och vem eller vilka som sk",
+      "url": "https://www.gislaved.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglov-steg-for-steg/kontrollansvarig-riskbedomning-och-kontrollplan"
+    },
+    {
+      "citat": "Förslag till kontrollplan för eldstad pdf, 91.7 kB.",
+      "rubrik": "Förslag till kontrollplan för eldstad",
+      "url": "https://www.gislaved.se/download/18.726e82be18b1cbd58b12f662/1700572674827/Kontrollplan%20f%C3%B6r%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.gislaved.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0662",
+  "metod": "sitemap",
+  "namn": "Gislaved",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "gislaved",
+  "webb": "https://www.gislaved.se/",
+  "webb_titel": "Gislaveds kommun"
+}

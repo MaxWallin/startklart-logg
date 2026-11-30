@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Situationsplan behövs bara när det finns flera enbostadshus på tomten, markera vilken byggnad det gäller",
+      "rubrik": "Situationsplan",
+      "url": "https://www.vasteras.se/bygga-bo-och-miljo/fastigheter-lantmateri-och-kartor/kartor-och-geografisk-information-gis.html#Nybyggnadskartasituationsplanellertomtkartaforbygglov"
+    },
+    {
+      "citat": "en planritning som visar var eld­staden ska stå,",
+      "rubrik": "en planritning som visar var eld­staden ska stå,",
+      "url": ""
+    },
+    {
+      "citat": "en fasad­ritning som visar hur hög rök­kanalen eller skor­stenen blir och hur den är placerad på taket (krävs enbart när det blir ny skorsten eller rök­kanal)",
+      "rubrik": "en fasad­ritning som visar hur hög rök­kanalen eller skor­stenen blir och hur de",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan",
+      "rubrik": "Förslag till kontrollplan",
+      "url": "https://www.vasteras.se/bygga-bo-och-miljo/bygga-nytt-riva-eller-andra/bra-att-veta-infor-ett-byggprojekt/kontrollplan-och-kontrollansvarig-vid-bygg-och-rivning.html"
+    },
+    {
+      "citat": "En prestandadeklaration (den får du från till exempel den som tillverkar eldstaden (kaminen). Du behöver skicka med prestandadeklarationen vid anmälan om installation av eldstad (kamin) och rökkanal. ",
+      "rubrik": "En prestandadeklaration (den får du från till exempel den som tillverkar eldstad",
+      "url": ""
+    },
+    {
+      "citat": "Film: Så fyller du i en kontrollplan",
+      "rubrik": "Film: Så fyller du i en kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Vi får många frågor hur en kontrollplan ska fyllas i. Filmen ger svar på varför du skapar en kontrollplan och ger instruktion på hur du fyller i en kontrollplan. AppRegistry.registerBootstrapData('12.",
+      "rubrik": "Vi får många frågor hur en kontrollplan ska fyllas i. Filmen ger svar på varför ",
+      "url": ""
+    },
+    {
+      "citat": "Efter en godkänd besiktning skickar antingen du eller sotaren in ett intyg till oss. Du ska också skicka in den ifyllda och undertecknade kontrollplanen. Efter det kan vi skriva ut ett slutbesked som ",
+      "rubrik": "Efter en godkänd besiktning skickar antingen du eller sotaren in ett intyg till ",
+      "url": ""
+    },
+    {
+      "citat": "E-tjänst Lämna in intyg och kontrollplan AppRegistry.registerApp({applicationId:'box-link|0.0.2',htmlElementId:'svid12_1a53b43918df2d2dd225b404',route:'/',portletId:'12.1a53b43918df2d2dd225b404',local",
+      "rubrik": "Lämna in intyg och kontrollplan",
+      "url": "https://eservice.vasteras.se/VAS-BYGG-kompl"
+    }
+  ],
+  "eldstad_url": "https://www.vasteras.se/bygga-bo-och-miljo/bygga-nytt-riva-eller-andra/a-till-o-lista-med-byggprojekt/eldstad-eller-rokkanal-installera.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1980",
+  "metod": "startsida",
+  "namn": "Västerås",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "vasteras",
+  "webb": "https://www.vasteras.se/",
+  "webb_titel": "Västerås - Västerås"
+}

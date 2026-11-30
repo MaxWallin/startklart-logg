@@ -1,0 +1,87 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.borlange.se/images/18.14b38c6c19a59fb43ec14d3a/1763388647463/(2)%20(2)%20mp42948749-staplad-ved-och-eld-i-kamin.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.borlange.se/download/18.7107b40018b95d85faa1f99a/1761297790717/Anm%C3%A4lan%20Installation%20av%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.borlange.se/download/18.ef835c019668b1d0b3237a8/1746795541244/357-Exempelritning_Installation%20av%20braskamin%20Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.borlange.se/images/18.21aac08119a1231e68db592/1761746158908/mp59983854-brasa-i-kamin-och-staplad-ved.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.borlange.se/images/18.21aac08119a1231e68db595/1761746182895/(2)%20mp59983854-brasa-i-kamin-och-staplad-ved.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.borlange.se/images/18.21aac08119a1231e68db598/1761746233206/(2)%20(2)%20mp59983854-brasa-i-kamin-och-staplad-ved.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.borlange.se/images/18.21aac08119a1231e68db59e/1761746326064/(2)%20mp42948749-staplad-ved-och-eld-i-kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.borlange.se/images/18.21aac08119a1231e68db5a1/1761746368331/(2)%20(2)%20mp42948749-staplad-ved-och-eld-i-kamin.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "lägga en rökkanal utanpå fasaden",
+      "rubrik": "lägga en rökkanal utanpå fasaden",
+      "url": ""
+    },
+    {
+      "citat": "förslag på kontrollplan",
+      "rubrik": "förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration för rökkanal",
+      "rubrik": "prestandadeklaration för rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration för kamin",
+      "rubrik": "prestandadeklaration för kamin",
+      "url": ""
+    },
+    {
+      "citat": "planritning som visar eldstadens placering",
+      "rubrik": "planritning som visar eldstadens placering",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning, minst en kort- och långsida, som visar rökkanalens placering",
+      "rubrik": "fasadritning, minst en kort- och långsida, som visar rökkanalens placering",
+      "url": ""
+    },
+    {
+      "citat": "produktblad",
+      "rubrik": "produktblad",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.borlange.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/guider/eldstad-och-rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2081",
+  "metod": "sitemap",
+  "namn": "Borlänge",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "borlange",
+  "webb": "https://www.borlange.se/",
+  "webb_titel": "Borlänge"
+}

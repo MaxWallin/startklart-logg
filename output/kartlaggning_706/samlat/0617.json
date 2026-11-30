@@ -1,0 +1,56 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.gnosjo.se/bygga-bo-trafik-och-miljo/brandskydd-och-sotning/sotning-och-brandskyddskontroll/kaminer-och-eldstader"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.gnosjo.se/download/18.7c3e7dfb19b8bbafa95463b/1767797112342/Anm%C3%A4lan%20om%20installation%20av%20eldstad.pdf"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.gnosjo.se/images/18.233151b21a09f3354373b5/1789471068095/Braskamin-2026-09-15.webp"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.gnosjo.se/images/18.50618e4618b24ea6ff890a7/1699871500198/Eldstad.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadritning om en ny skorsten ska uppföras",
+      "rubrik": "Fasadritning om en ny skorsten ska uppföras",
+      "url": ""
+    },
+    {
+      "citat": "Planritning med eldstaden markerad i de fall man inte ersätter en gammal eldstad",
+      "rubrik": "Planritning med eldstaden markerad i de fall man inte ersätter en gammal eldstad",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration som redovisar verkningsgrad och kolmonoxidutsläpp, om gamla byggregler väljs",
+      "rubrik": "Prestandadeklaration som redovisar verkningsgrad och kolmonoxidutsläpp, om gamla",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.gnosjo.se/bygga-bo-trafik-och-miljo/bygga-nytt-andra-eller-riva/vill-du-bygga-andra-eller-riva/kamin-och-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0617",
+  "metod": "sitemap",
+  "namn": "Gnosjö",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "gnosjo",
+  "webb": "https://www.gnosjo.se/",
+  "webb_titel": "Gnosjö kommun"
+}

@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Innan arbetet påbörjas måste du ha fått ett beslut om startbesked från stadsbyggnadsförvaltningen. Innan du får använda din eldstad måste du ha ett slutbesked. För att du ska få ett slutbesked måste s",
+      "rubrik": "Innan arbetet påbörjas måste du ha fått ett beslut om startbesked från stadsbygg",
+      "url": ""
+    },
+    {
+      "citat": "Kom ihåg att följa kraven som finns i Boverkets bygg- och konstruktionsregler",
+      "rubrik": "Kom ihåg att följa kraven som finns i Boverkets bygg- och konstruktionsregler",
+      "url": ""
+    },
+    {
+      "citat": "Vid alla byggnadsarbeten du gör ska kraven som finns i Boverkets byggregler (BBR) och Boverkets konstruktionsregler (EKS) följas, även om din åtgärd inte kräver bygglov eller anmälan. Läs mer om BBR o",
+      "rubrik": "Läs mer om BBR och EKS hos Boverket",
+      "url": "https://www.boverket.se/sv/byggande/regler-for-byggande/om-boverkets--byggregler-bbr/"
+    },
+    {
+      "citat": "Planritningar: i skala 1:100 som redovisar tydligt eldstadens placering. Observera att rökkanalens placering ska redovisas i de våningsplan som berörs.",
+      "rubrik": "Planritningar: i skala 1:100 som redovisar tydligt eldstadens placering. Observe",
+      "url": ""
+    },
+    {
+      "citat": "Produktblad: som visar utsläpp av kolmonoxid (CO) och verkningsgrad.",
+      "rubrik": "Produktblad: som visar utsläpp av kolmonoxid (CO) och verkningsgrad.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklarationer: för både rökrör och kamin.",
+      "rubrik": "Prestandadeklarationer: för både rökrör och kamin.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar: i skala 1:100. På fasadritningarna ska skorstenens/rökkanalens höjd över taktäckningen, med mått i millimeter, framgå och väderstreck för fasaden ska anges.",
+      "rubrik": "Fasadritningar: i skala 1:100. På fasadritningarna ska skorstenens/rökkanalens h",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan: markera i vilken byggnad installationen ska utföras. Situationsplanen ska vara ritad på kommunens eller Lantmäteriets kartunderlag. Skriv ut kartunderlag AppRegistry.registerBootstrapD",
+      "rubrik": "Skriv ut kartunderlag",
+      "url": "https://gi.karlstad.se/tomtkarta/"
+    },
+    {
+      "citat": "Den kontrollansvarige måste ha en självständig ställning. Det betyder till exempel att den kontrollansvarige inte får vara nära släkt med den som utför åtgärden eller arbeta på samma företag. Läs mer ",
+      "rubrik": "Läs mer om kontrollansvarig",
+      "url": "https://karlstad.se/bygga-bo-och-leva-hallbart/bygglov-och-tillstand/riskbedomning-kontrollplan-och-kontrollansvarig"
+    }
+  ],
+  "eldstad_url": "https://karlstad.se/bygga-bo-och-leva-hallbart/bygglov-och-tillstand/vad-ska-du-bygga-eller-andra/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1780",
+  "metod": "sitemap",
+  "namn": "Karlstad",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "karlstad",
+  "webb": "https://www.karlstad.se/",
+  "webb_titel": "Karlstad.se | Karlstads kommun"
+}

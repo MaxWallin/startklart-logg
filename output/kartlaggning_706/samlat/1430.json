@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1430",
+  "metod": "okand",
+  "namn": "Munkedal",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "munkedal",
+  "webb": "https://www.munkedal.se/",
+  "webb_titel": "Munkedals kommun - Munkedals kommun"
+}

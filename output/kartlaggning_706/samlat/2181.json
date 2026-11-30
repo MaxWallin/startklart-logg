@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Situationsplan* I vilken byggnad på fastigheten ska kaminen installeras? Ska skickas in även om det bara finns en byggnad. Markera på en karta vilken byggnad det gäller.",
+      "rubrik": "Situationsplan*",
+      "url": "https://sandviken.se/byggaboochmiljo/bygganyttandraellerriva/ritningarochansokanibyggarenden.10386.html#rubrikSituationsplan"
+    },
+    {
+      "citat": "Planritning* I vilket rum och var i rummet ska kaminen installeras?",
+      "rubrik": "Planritning*",
+      "url": "https://sandviken.se/byggaboochmiljo/bygganyttandraellerriva/ritningarochansokanibyggarenden.10386.html#rubrikPlanritning"
+    },
+    {
+      "citat": "Fasadritning Behövs endast om om ny skorsten installeras i samband med installationen. Ska ny skorsten installeras så är det viktigt att den syns på ritningen och är måttsatt. Monteras den längs med f",
+      "rubrik": "Fasadritning",
+      "url": "https://sandviken.se/byggaboochmiljo/bygganyttandraellerriva/ritningarochansokanibyggarenden.10386.html#rubrikFasadritning"
+    },
+    {
+      "citat": "Produktinformation/prestandadeklaration* Ska visa att kamin följer miljökraven och har en säkerhetsklassning likt CE märkning. Den informationen krävs även för rökkanalen om ny skorstensmodul installe",
+      "rubrik": "Produktinformation/prestandadeklaration* Ska visa att kamin följer miljökraven o",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://sandviken.se/byggaboochmiljo/bygganyttandraellerriva/behoverjagbygglov/installeraeldstadellerkamin.24762.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2181",
+  "metod": "sitemap",
+  "namn": "Sandviken",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "sandviken",
+  "webb": "https://www.sandviken.se/",
+  "webb_titel": "Startsida - Sandvikens kommun"
+}

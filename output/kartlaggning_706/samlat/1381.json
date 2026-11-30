@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1381",
+  "metod": "okand",
+  "namn": "Laholm",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "laholm",
+  "webb": "https://www.laholm.se/",
+  "webb_titel": "Laholms kommun - Laholms kommun"
+}

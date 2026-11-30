@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://avesta.se/-/nyheter/bygga-bo-och-miljo/ska-du-installera-en-eldstad-eller-en-solenergianlaggning/"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2084",
+  "metod": "okand",
+  "namn": "Avesta",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "avesta",
+  "webb": "https://www.avesta.se/",
+  "webb_titel": "V&#228;lkommen till avesta.se"
+}

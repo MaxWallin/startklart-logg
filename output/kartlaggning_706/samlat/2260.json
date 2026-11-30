@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2260",
+  "metod": "okand",
+  "namn": "Ånge",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ange",
+  "webb": "https://www.ange.se/",
+  "webb_titel": "Välkommen till Ånge - Välkommen till Ånge"
+}

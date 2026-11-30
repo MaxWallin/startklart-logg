@@ -1,0 +1,88 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "innehall",
+      "url": "https://www.trollhattan.se/startsida/bygga-bo-och-miljo/kommunens-planarbete/detaljplaner/arkiv/kaminen3/"
+    },
+    {
+      "skal": "innehall",
+      "url": "https://www.trollhattan.se/startsida/bygga-bo-och-miljo/kommunens-planarbete/detaljplaner/planer-under-arbete/kvarteret-kaminen-och-anoden/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Du ska dra skorstenen p&aring; utsidan av fasaden och",
+      "rubrik": "Du ska dra skorstenen p&aring; utsidan av fasaden och",
+      "url": ""
+    },
+    {
+      "citat": "&auml;ndringen sker p&aring; en byggnad som inte &auml;r ett en- eller tv&aring;bostadshus, komplementbyggnad eller komplementbostadshus och&nbsp;&auml;ndringen g&ouml;rs p&aring; en fasad eller tak s",
+      "rubrik": "&auml;ndringen sker p&aring; en byggnad som inte &auml;r ett en- eller tv&aring;",
+      "url": ""
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "En planritning visar sj&auml;lva byggnaden uppifr&aring;n.",
+      "rubrik": "En planritning visar sj&auml;lva byggnaden uppifr&aring;n.",
+      "url": ""
+    },
+    {
+      "citat": "Planritningarna ska vara i skala 1:100.",
+      "rubrik": "Planritningarna ska vara i skala 1:100.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna &auml;r till f&ouml;r att visa att skorstenen &auml;r tillr&auml;ckligt h&ouml;g och var den ska placeras.",
+      "rubrik": "Fasadritningarna &auml;r till f&ouml;r att visa att skorstenen &auml;r tillr&aum",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar ska vara i skala 1:100 och visa byggnaden fr&aring;n alla ber&ouml;rda v&auml;derstreck, v&auml;derstrecken ska st&aring; med vid sin respektive fasad.",
+      "rubrik": "Fasadritningar ska vara i skala 1:100 och visa byggnaden fr&aring;n alla ber&oum",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningarna beh&ouml;ver inte vara m&aring;ttsatta, men det ska finnas skalangivelse och skalstock (ett m&aring;ttsatt skalstreck som visar skalan).",
+      "rubrik": "Fasadritningarna beh&ouml;ver inte vara m&aring;ttsatta, men det ska finnas skal",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration &auml;r en deklaration av att eldstaden uppfyller angivna egenskaper.",
+      "rubrik": "Prestandadeklaration &auml;r en deklaration av att eldstaden uppfyller angivna e",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklarationen kr&auml;vs f&ouml;r att produkten ska f&aring; CE-m&auml;rkas och s&auml;ljas inom EU och Norge efter 1 juli 2013. Deklarationen ska finnas hos &aring;terf&ouml;rs&auml;ljaren.",
+      "rubrik": "Prestandadeklarationen kr&auml;vs f&ouml;r att produkten ska f&aring; CE-m&auml;",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.trollhattan.se/startsida/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide---vad-ska-du-bygga/eldstad-eller-braskamin/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1488",
+  "metod": "sitemap",
+  "namn": "Trollhättan",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "trollhattan",
+  "webb": "https://www.trollhattan.se/",
+  "webb_titel": "Trollh&#xE4;ttans Stad - Trollhättans stad"
+}

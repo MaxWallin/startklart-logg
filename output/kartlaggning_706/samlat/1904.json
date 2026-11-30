@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.skinnskatteberg.se/bygga-bo-och-miljo/bygglov/fasadandring/"
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": "https://www.skinnskatteberg.se/bygga-bo-och-miljo/bygglov/kontrollplan/"
+    },
+    {
+      "citat": "Om din byggnad ligger inom detaljplan eller inom ett utpekat område och åtgärden kan medföra att fasaden eller byggnadens uttryck påverkas kan det krävas bygglov för åtgärden. För att se om din fastig",
+      "rubrik": "kulturarvskartan",
+      "url": "https://kulturarvvastmanland.se/databas/sok/karta?q="
+    },
+    {
+      "citat": "Planritning, skala 1:100 där eldstadens placering framgår",
+      "rubrik": "Planritning, skala 1:100 där eldstadens placering framgår",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningar skala 1:100 med skorsten inritad om ny skorsten uppförs",
+      "rubrik": "Fasadritningar skala 1:100 med skorsten inritad om ny skorsten uppförs",
+      "url": ""
+    },
+    {
+      "citat": "Typgodkännandebevis för eldstad (t.ex. prestandadeklaration)",
+      "rubrik": "Typgodkännandebevis för eldstad (t.ex. prestandadeklaration)",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Efter installationen ska intyg från sotare lämnas in för att du ska få ett slutbesked. Åtgärden får inte tas i bruk förrän du mottagit ett slutbesked.",
+      "rubrik": "Efter installationen ska intyg från sotare lämnas in för att du ska få ett slutb",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.skinnskatteberg.se/bygga-bo-och-miljo/bygglov/eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1904",
+  "metod": "startsida",
+  "namn": "Skinnskatteberg",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "skinnskatteberg",
+  "webb": "https://www.skinnskatteberg.se/",
+  "webb_titel": "Information om Skinnskattebergs Kommun - Här bor du större"
+}

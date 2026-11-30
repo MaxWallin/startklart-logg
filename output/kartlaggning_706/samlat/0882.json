@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning som redovisar var eldstaden placeras",
+      "rubrik": "Planritning som redovisar var eldstaden placeras",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan/karta &ouml;ver fastigheten d&auml;r ni markerar vilken byggnad installationen sker i",
+      "rubrik": "Situationsplan/karta &ouml;ver fastigheten d&auml;r ni markerar vilken byggnad i",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som redovisar skorstensh&ouml;jden &ouml;ver taknock (vid installation av r&ouml;kkanal)",
+      "rubrik": "Fasadritning som redovisar skorstensh&ouml;jden &ouml;ver taknock (vid installat",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration &ouml;ver den eldstad som ska installeras",
+      "rubrik": "Prestandadeklaration &ouml;ver den eldstad som ska installeras",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration &ouml;ver den r&ouml;kkanal som ska installeras",
+      "rubrik": "Prestandadeklaration &ouml;ver den r&ouml;kkanal som ska installeras",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.oskarshamn.se/bygga-bo-miljo/bygga-nytt-bygga-till-andra-eller-riva/anmalningsarenden/eldstad-och-kamin---installation-eller-byte/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0882",
+  "metod": "sitemap",
+  "namn": "Oskarshamn",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "oskarshamn",
+  "webb": "https://www.oskarshamn.se/",
+  "webb_titel": "V&#228;lkommen till Oskarshamns kommun - Oskarshamns kommun"
+}

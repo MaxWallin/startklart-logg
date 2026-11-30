@@ -8,8 +8,11 @@ Regler för nattarbete: gren natt/<datum> (aldrig main), ingen deploy, inga mejl
 Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): ca 370 rader -> 37. Allt aldre ligger i output/arkiv/backlog_klara.md (avsnitt Arkiverat 2026-11-25); klassning med bevis i output/backlog_634/klassning.json. Samma lista visas i StartKlart OS (fliken Backlog).
 
 ## Aktiv
+- [1, Max + Claude, Kö och arbetssätt] (Max 2026-11-29) Kon och testerna pa egen server: Hetzner CCX13 (A, Godkanns), hemligheter far kopieras (Godkanns). Plan output/spec/plan_ko_server.md. 2026-11-30: Max bestaller servern, Claude etapp 1 — 2026-11-29
+- [1, Claude, natt, Backup] (Max 2026-11-29 Godkanns) Nattlig text-backup av output/ till privat repo startklart-logg: nattchatten lagger jobb enligt output/spec/mall_backup_natt.md varje natt (forsta backup 34eafdb 2026-11-29) — 2026-11-29
+- [1, Du, Backup] Full kopia av Macen (binart 2,5 GB + .env + lokal_hemligt/) till extern disk/iCloud; hemligheterna i losenordshanterare; paminnelse fore token gar ut — 2026-11-29
 - [1, Max + Claude, Kommunprofiler] (Max 2026-11-29) Inloggad kartlaggning: forst de 11 helt klara, sedan norra Sthlm + Uppsala (0191, 0139, 0184, 0183, 0114, 0187, 0380), sedan efter smahus/storlek, 0180 exkluderad — plan output/spec/plan_kartlaggning_inloggad.md; 694 forberedelse KOR; kvall med Max BankID — 2026-11-29
-- [1, Claude, Server och drift] (Max 2026-11-29 prio 1 i dag, 1c) A-matt hogst 6,0 m valideras pa servern — 687 KLAR f75f165, 689-rattning (mat fran oklampad placering) STOPP 689/690 av miljofel (live_server/Neon), 691 KOR; deploy separat med Max Godkanns — 2026-11-29
+- [1, Claude, Server och drift] (Max 2026-11-29 prio 1 i dag, 1c) A-matt hogst 6,0 m valideras pa servern — KLAR, PRODUKTION b7752e0 (699); deploy separat med Max Godkanns — 2026-11-29
 - [1, Claude, deploy du, Formular] (Max 2026-11-29 Godkanns: de 120 niva 1-kandidaterna ur 685 far niva 1, ovriga 170 niva 0 med varning) Alla 290 i formularet — Max valjer varningstext; deploy med Godkanns — 2026-11-29
 - [1, Claude, deploy du, Kopieringsskydd] HOGST PRIO (Max 2026-11-26, bekraftat 11-27: samla deploy) Skydd del C2 (C1 klar 639d): regellogiken från webbläsaren till servern + minifierad kod — Det sista stora skyddssteget; ritmotorn och reglerna blir då osynliga för testare. — 2026-11-25 649 kartlaggning i kvall.
   - 2026-11-27: Max Godkanns testandringar C2a + 647/648. 658 STOPP (21 fler tester) -> Max Godkanns 08:35 -> 647/648 KLAR 664 main d65af5a. C2a KLAR 663 main d74fe11 (svit 4501/0). C2a + 647/648 i PRODUKTION d65af5a (deploy 665b). C2a + C2c i PRODUKTION 73badda (deploy 669). C2a + C2b + C2c i PRODUKTION bec139b (deploy 672). Kvar (Max 2026-11-28: 1a hogst upp, C2f Godkanns, C2d/C2e utgar): C2f I PRODUKTION 08e81a3 (deploy 679). Kvar: minifiering (Max Godkanns 2026-11-28) minifiering I PRODUKTION 353c876 (deploy 682), larm. A-matt-servervalidering prio 2 (eget facit).
@@ -50,6 +53,10 @@ Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): c
 - [3, Du, Formulär] Kartbakgrund från Lantmäteriet i stället för OpenStreetMap — Du sa avvakta 2026-11-11. — 2026-11-25
 
 ## Klart 2026-11-29
+- [KLAR 702-704] Forsta backup av output/ (text) till startklart-logg 34eafdb; skripten f7ea16f
+- [KLAR 699+701, PRODUKTION b7752e0] A-matt hogst 6,0 m valideras pa servern (687+689), efterkontroll env + (a)-(bg) OK
+- [KLAR 695/696] Pilotkontrollen MATRIS 11 (7/11 PASS), 7 testfastigheter
+- [KLAR 697] Textbackup till claude.ai-projektet backup_2026-11-29/
 - [KLAR 688] Kontrollerat larmtest: testlarm TEST-688 levererat till info-inkorgen (Gmail, INBOX) — 2026-11-29
 - [KLAR 687 main f75f165, rattning 689 kor] A-matt hogst 6,0 m pa servern — 2026-11-29
 - [KLAR 686 main aab4184] Ihopslagning natt/2026-11-29 (685) ff pa main, grenen raderad — 2026-11-29

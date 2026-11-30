@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Om åtgärden du ska göra påverkar byggnadens yttre utseende avsevärt ska du istället söka bygglov för fasadändring.",
+      "rubrik": "Om åtgärden du ska göra påverkar byggnadens yttre utseende avsevärt ska du istäl",
+      "url": ""
+    },
+    {
+      "citat": "Så söker du bygglov för ändringar på fasaden",
+      "rubrik": "Så söker du bygglov för ändringar på fasaden",
+      "url": "https://www.hallsberg.se/boende-och-trafik/bygglov-och-andra-lov/bygglov-och-anmalan/se-hur-du-soker-bygglov-eller-anmaler-din-atgard/gora-andringar-pa-husfasaden.html"
+    },
+    {
+      "citat": "Situationsplan. En situationsplan är en ritning som visar fastigheten (tomten), dess byggnader och omgivningen ovanifrån.",
+      "rubrik": "Situationsplan. En situationsplan är en ritning som visar fastigheten (tomten), ",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning. Fasadritningar från alla håll med skorstenen inritad.",
+      "rubrik": "Fasadritning. Fasadritningar från alla håll med skorstenen inritad.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning. Planritning med eldstaden inritad.",
+      "rubrik": "Planritning. Planritning med eldstaden inritad.",
+      "url": ""
+    },
+    {
+      "citat": "Produktinformation, kallas också prestandadeklaration.",
+      "rubrik": "Produktinformation, kallas också prestandadeklaration.",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan. Läs om kontrollplaner .",
+      "rubrik": "Läs om kontrollplaner",
+      "url": "https://www.hallsberg.se/boende-och-trafik/bygglov-och-andra-lov/bygglov-och-anmalan/riskbedomning-kontrollplan-och-kontrollansvarig.html"
+    },
+    {
+      "citat": "För att du ska få slutbesked ska du skicka in ett protokoll från skorstensfejarmästaren på att installationen är godkänd och den signerade kontrollplanen.",
+      "rubrik": "För att du ska få slutbesked ska du skicka in ett protokoll från skorstensfejarm",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.hallsberg.se/boende-och-trafik/bygglov-och-andra-lov/bygglov-och-anmalan/se-hur-du-soker-bygglov-eller-anmaler-din-atgard/eldstad-och-rokkanal.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1861",
+  "metod": "sitemap",
+  "namn": "Hallsberg",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "hallsberg",
+  "webb": "https://www.hallsberg.se/",
+  "webb_titel": "Hallsbergs kommun - Hallsbergs kommun"
+}

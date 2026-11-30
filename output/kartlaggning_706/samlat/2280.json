@@ -1,0 +1,31 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Ansökan om bygglov - Förändring av fasadens utseende eller takmaterial",
+      "rubrik": "Ansökan om bygglov - Förändring av fasadens utseende eller takmaterial",
+      "url": "https://harnosand.se/e-tjanster-och-blanketter/bygga-bo-och-miljo/bygglov-anmalan-och-ansokan/ansokan-om-bygglov---forandring-av-fasadens-utseende-eller-takmaterial.html"
+    },
+    {
+      "citat": "Kontrollplan rivning",
+      "rubrik": "Kontrollplan rivning",
+      "url": "https://harnosand.se/e-tjanster-och-blanketter/bygga-bo-och-miljo/bygglov-anmalan-och-ansokan/kontrollplan-rivning.html"
+    }
+  ],
+  "eldstad_url": "https://harnosand.se/e-tjanster-och-blanketter/bygga-bo-och-miljo/bygglov-anmalan-och-ansokan/anmalan-om-eldstad-rokkanal.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2280",
+  "metod": "startsida",
+  "namn": "Härnösand",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "harnosand",
+  "webb": "https://www.harnosand.se/",
+  "webb_titel": "Harnosand.se - Harnosand.se"
+}

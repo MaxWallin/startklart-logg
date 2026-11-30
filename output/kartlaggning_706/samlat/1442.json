@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://www.vargarda.se/nyheter-evenemang-drift-arkiv/nyheter/2024/2024-02-12-tand-i-toppen---lar-dig-elda-i-vedkaminen-pa-ett-satt-som-gynnar-miljo-halsa-och-planbok..html"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1442",
+  "metod": "okand",
+  "namn": "Vårgårda",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "vargarda",
+  "webb": "https://www.vargarda.se/",
+  "webb_titel": "Vårgårda kommun"
+}

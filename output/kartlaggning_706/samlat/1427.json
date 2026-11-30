@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan",
+      "rubrik": "Förslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Exempel på kontrollplan för eldstad/rökkanal Pdf, 508.8 kB, öppnas i nytt fönster.",
+      "rubrik": "Exempel på kontrollplan för eldstad/rökkanal",
+      "url": "https://www.sotenas.se/download/18.cb7c49e15c9eec5bdaed0cf/1497612842052/Exempel%20p%C3%A5%20kontrollplan%20f%C3%B6r%20eldst%C3%A4der%20och%20r%C3%B6kkanaler.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.sotenas.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1427",
+  "metod": "startsida",
+  "namn": "Sotenäs",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "sotenas",
+  "webb": "https://www.sotenas.se/",
+  "webb_titel": "Sotenäs kommun - Sotenäs kommun"
+}

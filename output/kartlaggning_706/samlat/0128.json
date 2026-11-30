@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://salem.se/download/18.3e3fd18b1a08673507b156f/1789102621236/Checklista%20anm%C3%A4lan%20f%C3%B6r%20installation%20av%20eldstad%20p%C3%A5%20en-%20och%20tv%C3%A5bostadshus.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0128",
+  "metod": "okand",
+  "namn": "Salem",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "salem",
+  "webb": "https://www.salem.se/",
+  "webb_titel": "Salems kommun - Salems kommun"
+}

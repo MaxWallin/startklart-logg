@@ -1,0 +1,26 @@
+{
+  "antal_hamtningar": 13,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "innehall",
+      "url": "https://www.alvsbyn.se/bygga-bo-och-miljo/bygga-andra-eller-riva/bygganmalan/eldstad/"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2560",
+  "metod": "okand",
+  "namn": "Älvsbyn",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "alvsbyn",
+  "webb": "https://www.alvsbyn.se/",
+  "webb_titel": "Start | Ãlvsbyns kommun"
+}

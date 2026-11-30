@@ -1,0 +1,89 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "rubrik": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "förslag på kontrollplan",
+      "rubrik": "förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "ritningar, som plan - och ev. fasadritning",
+      "rubrik": "ritningar, som plan - och ev. fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "situationsplan på kartunderlag",
+      "rubrik": "situationsplan på kartunderlag",
+      "url": ""
+    },
+    {
+      "citat": "Hämta ut karta från Lantmäteriet Länk till annan webbplats, öppnas i nytt fönster. Steg 2 - Gör klart situationsplanen $svjq(document).ready(function(){ var config = { headerSelector: '#svid10_3ee9851",
+      "rubrik": "Hämta ut karta från Lantmäteriet",
+      "url": "https://minkarta.lantmateriet.se/"
+    },
+    {
+      "citat": "Gör klart din situationsplan",
+      "rubrik": "Gör klart din situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "En situationsplan visar fastigheten med fastighetsgränser, alla existerande (befintliga) byggnader, anläggningar och omgivningen sedd uppifrån.",
+      "rubrik": "En situationsplan visar fastigheten med fastighetsgränser, alla existerande (bef",
+      "url": ""
+    },
+    {
+      "citat": "Det är viktigt att du skickar med rätt handlingar när du söker bygglov/anmälan. Handlingarna ska vara fackmannamässigt utförda. Det innebär exempelvis att ritningar ska vara skalenliga, måttsatta och ",
+      "rubrik": "Det är viktigt att du skickar med rätt handlingar när du söker bygglov/anmälan. ",
+      "url": ""
+    },
+    {
+      "citat": "En beskrivning av eldstad och rökkanal som intygar att de är CE-märkta. Detta kan du redovisa genom att bifoga ett produktblad eller prestandadeklaration från tillverkaren av din nya eldstad och rökka",
+      "rubrik": "En beskrivning av eldstad och rökkanal som intygar att de är CE-märkta. Detta ka",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplanen är viktig",
+      "rubrik": "Kontrollplanen är viktig",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver alltid skicka in en kontrollplan, oavsett om du ska ansöka om lov eller göra en anmälan. Kontrollplanen är till för att säkerställa att bygget blir korrekt utfört och att det kommer att hål",
+      "rubrik": "Du behöver alltid skicka in en kontrollplan, oavsett om du ska ansöka om lov ell",
+      "url": ""
+    },
+    {
+      "citat": "Hur du fyller i en kontrollplan samt färdiga förslag på kontrollplan Öppnas i nytt fönster. Steg 7 - Skicka in din anmälan $svjq(document).ready(function(){ var config = { headerSelector: '#svid12_3ee",
+      "rubrik": "Hur du fyller i en kontrollplan samt färdiga förslag på kontrollplan",
+      "url": "https://www.markaryd.se/sidor/bygga-bo-och-miljo/bygga-nytt-andra-riva/kontrollplan.html"
+    },
+    {
+      "citat": "Du kan göra anmälan direkt via vår e-tjänst. Tänk på att skicka in varje handlingstyp i egen PDF, det vill säga anmälan i en PDF, fasadritning i en PDF, kontrollplan i en PDF och så vidare.",
+      "rubrik": "Du kan göra anmälan direkt via vår e-tjänst. Tänk på att skicka in varje handlin",
+      "url": ""
+    },
+    {
+      "citat": "Du kan även anmäla genom att fylla i blanketten ”Eldstad och rökkanal” som du hittar på samma sida som e-tjänsten. Blanketten sparar du ner, fyller i och skickar in via mail till byggr@markaryd.se . T",
+      "rubrik": "byggr@markaryd.se",
+      "url": "mailto:byggr@markaryd.se"
+    }
+  ],
+  "eldstad_url": "https://www.markaryd.se/sidor/bygga-bo-och-miljo/bygga-nytt-andra-riva/eldstad.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0767",
+  "metod": "startsida",
+  "namn": "Markaryd",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "markaryd",
+  "webb": "https://www.markaryd.se/",
+  "webb_titel": "Markaryd - Markaryd"
+}

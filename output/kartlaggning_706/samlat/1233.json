@@ -1,0 +1,47 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://vellinge.se/kommun-och-politik/demokrati-och-insyn/anslagstavla/anslagstavla/2026-11-20-falsterbo-843---till--och-ombyggnad-av-enbostadshus-med-eldstad-samt-nybyggnad-av-plank"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://vellinge.se/kommun-och-politik/demokrati-och-insyn/anslagstavla/anslagstavla/2026-11-20-ostra-grevie-1129---andrad-anvandning---fran-garage-till-bostadshus-eldstad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://vellinge.se/kommun-och-politik/demokrati-och-insyn/anslagstavla/anslagstavla/2026-11-18-kampinge-102---tillbyggnad-av-enbostadshus-med-eldstad-samt-marklov-for-tradfallning"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://vellinge.se/kommun-och-politik/demokrati-och-insyn/anslagstavla/anslagstavla/2026-11-24-hollviken-1955---nybyggnad-av-enbostadshus-med-lovbefriad-tillbyggnad-och-eldstad-nybyggnad-komplementbyggnad---garage-samt-rivning-av-del-av-komplementbyggnad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://vellinge.se/kommun-och-politik/demokrati-och-insyn/anslagstavla/anslagstavla/2026-11-26-hollviken-19145---nybyggnad-av-enbostadshus-med-eldstad-nybyggnad-av-carport-marklov-for-tradfallning-samt-rivning-av-fritidshus"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://vellinge.se/kommun-och-politik/demokrati-och-insyn/anslagstavla/anslagstavla/2026-11-27-hokopinge-3066---nybyggnad-av-enbostadshus-med-eldstad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://vellinge.se/kommun-och-politik/demokrati-och-insyn/anslagstavla/anslagstavla/2026-11-27-hollviken-3105---nybyggnad-av-enbostadshus-med-lovbefriad-tillbyggnad-och-eldstad-rivning-av-befintlig-byggnad-samt-marklov-for-tradfallning"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "https://vellinge.se/bygga-och-bo/bygga-nytt-bygga-om-bygga-till/anmalan-vid-ombyggnation-eller-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1233",
+  "metod": "sitemap",
+  "namn": "Vellinge",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "vellinge",
+  "webb": "https://www.vellinge.se/",
+  "webb_titel": "Vellinge kommun"
+}

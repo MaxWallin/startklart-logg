@@ -1,0 +1,74 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.skara.se/byggaboochmiljo/brandskyddochsotning/sotningavkaminerocheldstader.2383.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "En planritning",
+      "rubrik": "En planritning",
+      "url": ""
+    },
+    {
+      "citat": "En fasadritning (om du ska ha en ny skorsten)",
+      "rubrik": "En fasadritning (om du ska ha en ny skorsten)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden och rökkanalen",
+      "rubrik": "Prestandadeklaration för eldstaden och rökkanalen",
+      "url": ""
+    },
+    {
+      "citat": "Vid nyinstallation måste du skicka in ett sotningsintyg och invänta slutbesked innan du får ta din eldstad i bruk",
+      "rubrik": "Vid nyinstallation måste du skicka in ett sotningsintyg och invänta slutbesked i",
+      "url": ""
+    },
+    {
+      "citat": "Vedeldning Anmälan byggnadsåtgärder som inte kräver bygglov (länk till annan webbplats) AppRegistry.registerBootstrapData('12.7d6accc918fc2e13e591ffe2','9178fcb0-bcc8-8e40-d5e9-cbce5c78e98a','main',[]",
+      "rubrik": "Vedeldning",
+      "url": "https://skara.se/byggaboochmiljo/energiochuppvarmning/vedeldning.1735.html"
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.skara.se/byggaboochmiljo/bygganyttandraellerriva/vadskadubygga/fasadandring.1980.html"
+    },
+    {
+      "citat": "Ändring av bärande konstruktion AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0db','c7f7b558-11f6-f50e-7c60-e5b0176be4f5','MenuItems',[],{\"items\":[{\"name\":\"Altan, trädäck\",\"linkText\":\"Alt",
+      "rubrik": "Ändring av bärande konstruktion",
+      "url": "https://www.skara.se/byggaboochmiljo/bygganyttandraellerriva/vadskadubygga/andringavbarandekonstruktion.2011.html"
+    },
+    {
+      "citat": "Bygglovsrapporten 2026 —En nationell översikt av bygglovprocessen AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0db','6e656745-e8b7-62b7-28d0-c92a448ec119','MenuItems',[\"c7f7b558-11f6-f50",
+      "rubrik": "Bygglovsrapporten 2026 —En nationell översikt av bygglovprocessen",
+      "url": "https://bygglov.se/bygglovsrapporten"
+    },
+    {
+      "citat": "Brandskydd och sotning AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0db','dfb1c807-3973-e5a7-fd41-a25c0affd54f','MenuItems',[\"6e656745-e8b7-62b7-28d0-c92a448ec119\"],{\"items\":[{\"name\":\"By",
+      "rubrik": "Brandskydd och sotning",
+      "url": "https://www.skara.se/byggaboochmiljo/brandskyddochsotning.2380.html"
+    },
+    {
+      "citat": "Kommun och politik AppRegistry.registerBootstrapData('12.37f8592b19b35a509532e0db','7275e565-3440-0fd5-faed-66f7c2aaf1b6','MenuItems',[\"dfb1c807-3973-e5a7-fd41-a25c0affd54f\"],{\"items\":[{\"name\":\"Försko",
+      "rubrik": "Kommun och politik",
+      "url": "https://www.skara.se/kommunochpolitik.31.html"
+    }
+  ],
+  "eldstad_url": "https://www.skara.se/byggaboochmiljo/bygganyttandraellerriva/vadskadubygga/eldstadbraskaminochskorsten.1978.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1495",
+  "metod": "sitemap",
+  "namn": "Skara",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "skara",
+  "webb": "https://www.skara.se/",
+  "webb_titel": "Skara kommun"
+}

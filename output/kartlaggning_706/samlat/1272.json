@@ -1,0 +1,56 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.bromolla.se/bygga-bo-och-miljo/brandskydd-sotning/sotning/eldstader-och-rokkanaler/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Prestandadeklaration/produktfaktablad &ndash; p&aring; vilken typ av kamin och/eller r&ouml;kkanal som ska installeras. Verkningsgrad (%) samt utsl&auml;pp av CO ska vara angivet, &auml;ven om produkt",
+      "rubrik": "Prestandadeklaration/produktfaktablad &ndash; p&aring; vilken typ av kamin och/e",
+      "url": ""
+    },
+    {
+      "citat": "Planritning (i skala 1:100) &ndash; vid installation eller &auml;ndring av en eldstad ska du bifoga en planritning d&auml;r eldstadens placering &auml;r tydligt markerad.",
+      "rubrik": "Planritning (i skala 1:100) &ndash; vid installation eller &auml;ndring av en el",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning (i skala 1:100) &ndash; vid installation eller &auml;ndring av r&ouml;kkanal (skorsten) ska du bifoga en fasadritning d&auml;r skorstenens placering &auml;r inritad. Skorstenen b&ouml;r m",
+      "rubrik": "Fasadritning (i skala 1:100) &ndash; vid installation eller &auml;ndring av r&ou",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan (i skala 1:400) som visar byggnadernas placering p&aring; tomten och d&auml;r byggnaden som eldstaden ska installeras i &auml;r markerad.",
+      "rubrik": "Situationsplan (i skala 1:400) som visar byggnadernas placering p&aring; tomten ",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan - f&ouml;r mer information se Boverket - Kontrollplanens inneh&aring;ll Riskbed&ouml;mning och kontrollplan",
+      "rubrik": "Boverket - Kontrollplanens inneh&aring;ll",
+      "url": "https://www.boverket.se/sv/PBL-kunskapsbanken/lov--byggande/byggprocessen/kontrollplan/kontrollplanens-innehall"
+    },
+    {
+      "citat": "N&auml;r din anm&auml;lan/ans&ouml;kan har kommit in granskar vi den. Om vi saknar n&aring;got i dina ans&ouml;kningshandlingar kontaktar vi dig. N&auml;r granskningen &auml;r klar utf&auml;rdar vi et",
+      "rubrik": "N&auml;r din anm&auml;lan/ans&ouml;kan har kommit in granskar vi den. Om vi sakn",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.bromolla.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/eldstader-och-rokkanaler/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1272",
+  "metod": "startsida",
+  "namn": "Bromölla",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "bromolla",
+  "webb": "https://www.bromolla.se/",
+  "webb_titel": "Start - Brom&#xF6;lla Kommun"
+}

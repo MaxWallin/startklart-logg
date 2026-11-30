@@ -1,0 +1,36 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Fasadändring och skyltar",
+      "rubrik": "Fasadändring och skyltar",
+      "url": "https://www.eda.se/bygga-nytt-ändra-eller-riva/fasadändring-och-skyltar__3359"
+    },
+    {
+      "citat": "Nya eldstäder ska uppfylla gällande tekniska krav. Detta verifieras normalt genom CE‑märkning och prestandadeklaration från tillverkaren.",
+      "rubrik": "Nya eldstäder ska uppfylla gällande tekniska krav. Detta verifieras normalt geno",
+      "url": ""
+    },
+    {
+      "citat": "Vissa eldstadstyper kan omfattas av särskilda regler eller undantag i produktregelverk. Bifoga därför alltid produktens prestandadeklaration i din anmälan eller kontakta oss om du är osäker.",
+      "rubrik": "Vissa eldstadstyper kan omfattas av särskilda regler eller undantag i produktreg",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.eda.se/bygga-nytt-ändra-eller-riva/kaminer-och-eldstäder__439",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1730",
+  "metod": "startsida",
+  "namn": "Eda",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "eda",
+  "webb": "https://www.eda.se/",
+  "webb_titel": "Hem"
+}

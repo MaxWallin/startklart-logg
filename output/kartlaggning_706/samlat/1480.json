@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1480",
+  "metod": "okand",
+  "namn": "Göteborg",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "goteborg",
+  "webb": "https://www.goteborg.se/",
+  "webb_titel": "Start - Göteborgs Stad"
+}

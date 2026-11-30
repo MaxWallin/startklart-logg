@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.ragunda.se/images/18.141825bb19afcca268a14b6/1768993865496/eldstad_730px.webp"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2303",
+  "metod": "okand",
+  "namn": "Ragunda",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ragunda",
+  "webb": "https://www.ragunda.se/",
+  "webb_titel": "Ragunda kommun"
+}

@@ -1,0 +1,29 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.kavlinge.se/download/18.68cf56cf1786deca406a524/1620051137230/KONTROLLPLAN+f%C3%B6r+installaton+av+eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:docx",
+      "url": "https://www.kavlinge.se/download/18.68cf56cf1786deca406affc/1620288572437/KONTROLLPLAN+f%C3%B6r+installaton+av+eldstad.docx"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1261",
+  "metod": "okand",
+  "namn": "Kävlinge",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "kavlinge",
+  "webb": "https://www.kavlinge.se/",
+  "webb_titel": "Kävlinge kommun"
+}

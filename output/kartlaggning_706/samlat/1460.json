@@ -1,0 +1,37 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.bengtsfors.se/download/18.57bb137219d0c086f97c6be/1789549427853/Anm%C3%A4lan%20om%20eldstad%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "http://www.bengtsfors.se/download/18.3678bade19bb68a097882f51/1769698121589/Eldstad%20-%20Riskbed%C3%B6mning%20och%20kontrollplan%202024.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "http://www.bengtsfors.se/images/18.5fc44e8b19936f49872824b6/1758621487772/Alexander_Skogli_eldstad.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.bengtsfors.se/images/18.6c44725619ae7c75905a88/1764857497506/braskamin.jpg"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1460",
+  "metod": "okand",
+  "namn": "Bengtsfors",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "bengtsfors",
+  "webb": "https://www.bengtsfors.se/",
+  "webb_titel": "Bengtsfors kommun"
+}

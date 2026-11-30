@@ -1,0 +1,22 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "robots_disallow",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0163",
+  "metod": "robots",
+  "namn": "Sollentuna",
+  "osakert": [
+    "startsida:robots_disallow",
+    "kandidat:robots",
+    "webb_ej_natt:robots_disallow",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "sollentuna",
+  "webb": "kalla_saknas"
+}

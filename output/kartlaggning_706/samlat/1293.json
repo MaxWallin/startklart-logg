@@ -1,0 +1,29 @@
+{
+  "antal_hamtningar": 5,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Kartutdrag (om det finns flera byggnader på fastigheten) Planritning Sektionsritning Fasadritning (om utsidan påverkas) Prestandadeklaration för eldstad/rökkanal",
+      "rubrik": "Kartutdrag (om det finns flera byggnader på fastigheten) Planritning Sektionsrit",
+      "url": ""
+    },
+    {
+      "citat": "Där intygar du att åtgärderna är utförda enligt de handlingar som har legat till grund för startbeskedet. Likaså krävs att sotaren godkänner installationen (eldstad och rökkanal). Ett besiktningsintyg",
+      "rubrik": "Där intygar du att åtgärderna är utförda enligt de handlingar som har legat till",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.hassleholm.se/bygga-bo-och-miljo/allt-om-bygglov/bygglovsguiden---vad-vill-du-gora/eldstad-kamin-panna-skorsten",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1293",
+  "metod": "startsida",
+  "namn": "Hässleholm",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "hassleholm",
+  "webb": "https://www.hassleholm.se/",
+  "webb_titel": "Hässleholms kommun"
+}

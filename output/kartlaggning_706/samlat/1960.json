@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1960",
+  "metod": "okand",
+  "namn": "Kungsör",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "kungsor",
+  "webb": "https://www.kungsor.se/",
+  "webb_titel": "Kungsörs kommun - Kungsörs kommun"
+}

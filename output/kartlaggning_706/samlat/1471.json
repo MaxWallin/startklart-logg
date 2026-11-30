@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Ändringar i bärande konstruktion",
+      "rubrik": "Ändringar i bärande konstruktion",
+      "url": "https://www.gotene.se/byggaboochmiljo/byggarivaochforandra/anmalningspliktigaatgarder/andringaribarandekonstruktion.265685.html"
+    },
+    {
+      "citat": "Planritning där braskaminen/eldstadens placering är markerad.",
+      "rubrik": "Planritning där braskaminen/eldstadens placering är markerad.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning där skorstenen är inritad (krävs inte om du ansluter till en befintlig skorsten).",
+      "rubrik": "Fasadritning där skorstenen är inritad (krävs inte om du ansluter till en befint",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration (gäller endast vid installation av kamin eller panna som eldas med pellets eller ved)",
+      "rubrik": "Prestandadeklaration (gäller endast vid installation av kamin eller panna som el",
+      "url": ""
+    },
+    {
+      "citat": "Tillverkaren ska redovisa en prestandadeklaration som redovisar utsläpp av koloxid och verkningsgrad. Produkten ska klara tillåtna värden för utsläpp av koloxid (kolmonoxid och koldioxid) samt nivåer ",
+      "rubrik": "Tillverkaren ska redovisa en prestandadeklaration som redovisar utsläpp av kolox",
+      "url": ""
+    },
+    {
+      "citat": "Du får hem ett beslut om att få påbörja installationen i form av ett startbesked. Av startbeskedet framgår även vad som krävs för att du ska få ett slutbesked. Oftast räcker det med att du, efter att ",
+      "rubrik": "Du får hem ett beslut om att få påbörja installationen i form av ett startbesked",
+      "url": ""
+    },
+    {
+      "citat": "Du måste inkludera ansökan, planritning, fasadritning, prestandadeklaration, och typbeteckning på rökkanal i din anmälan.",
+      "rubrik": "Du måste inkludera ansökan, planritning, fasadritning, prestandadeklaration, och",
+      "url": ""
+    },
+    {
+      "citat": "Läs mer om svaret på: Braskamin och eldstad { \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\":\"Question\",\"name\":\"Vad är ditt ansvar vid installation och eldning av en eld",
+      "rubrik": "Braskamin och eldstad",
+      "url": "https://www.gotene.se/byggaboochmiljo/byggarivaochforandra/anmalningspliktigaatgarder/braskaminocheldstad.265683.html"
+    }
+  ],
+  "eldstad_url": "https://www.gotene.se/byggaboochmiljo/byggarivaochforandra/anmalningspliktigaatgarder/braskaminocheldstad.265683.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1471",
+  "metod": "sitemap",
+  "namn": "Götene",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "gotene",
+  "webb": "https://www.gotene.se/",
+  "webb_titel": "Götene kommun - Götene kommun"
+}

@@ -1,0 +1,41 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning, var i huset eldstaden ska placeras",
+      "rubrik": "Planritning, var i huset eldstaden ska placeras",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som visar befintlig och/eller ny skorsten alternativt foto",
+      "rubrik": "Fasadritning som visar befintlig och/eller ny skorsten alternativt foto",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "När du är klar ska en sotare besikta din installation. Om det ser bra ut får du ett intyg på att den är godkänd. Intyget skickar du in till oss tillsammans med den signerade kontrollplanen och ett slu",
+      "rubrik": "E-tjänst för anmälan",
+      "url": "https://etjanster.dalsit.se/?groupId=28"
+    }
+  ],
+  "eldstad_url": "https://www.fargelanda.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/installation-av-eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1439",
+  "metod": "startsida",
+  "namn": "Färgelanda",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "fargelanda",
+  "webb": "https://www.fargelanda.se/",
+  "webb_titel": "F&#xE4;rgelanda kommun"
+}

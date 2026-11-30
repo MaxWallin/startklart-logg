@@ -1,0 +1,37 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.bollebygd.se/download/18.281d9b4a19eb482ffff116b5/1781511958424/Kortfattat%20om%20vedeldning%20i%20kamin%20ThB.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.bollebygd.se/images/18.281d9b4a19eb482ffff12512/1781517854132/eldstad.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.bollebygd.se/images/18.281d9b4a19eb482ffff6ce8/1781264502172/eldstad.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.bollebygd.se/images/18.281d9b4a19eb482ffff127f0/1781517883522/eldstad.jpg"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1443",
+  "metod": "okand",
+  "namn": "Bollebygd",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "bollebygd",
+  "webb": "https://www.bollebygd.se/",
+  "webb_titel": "Bollebygd"
+}

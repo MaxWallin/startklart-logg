@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0512",
+  "metod": "okand",
+  "namn": "Ydre",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ydre",
+  "webb": "https://www.ydre.se/",
+  "webb_titel": "Startsida - Ydre"
+}

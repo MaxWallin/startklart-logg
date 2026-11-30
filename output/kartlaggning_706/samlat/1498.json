@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1498",
+  "metod": "okand",
+  "namn": "Tidaholm",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "tidaholm",
+  "webb": "https://www.tidaholm.se/",
+  "webb_titel": "Tidaholm"
+}

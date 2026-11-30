@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0360",
+  "metod": "okand",
+  "namn": "Tierp",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "tierp",
+  "webb": "https://www.tierp.se/",
+  "webb_titel": "Tierps kommun - tierp.se"
+}

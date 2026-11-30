@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.ekero.se/download/18.d9ec095172e6db9637deee/1593517756238/Exempel%20p%C3%A5%20kontrollplan%20f%C3%B6r%20eldstadprojekt.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0125",
+  "metod": "okand",
+  "namn": "Ekerö",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "ekero",
+  "webb": "https://www.ekero.se/",
+  "webb_titel": "Ekerö kommun - Ekerö kommun"
+}

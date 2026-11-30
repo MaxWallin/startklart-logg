@@ -1,0 +1,38 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://sater.se/bygga-bo-miljo/eldstader-braskaminer-sotning/"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://sater.se/bygga-bo-miljo/eldstader-braskaminer-sotning/elda-pa-ratt-satt/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "byta en befintlig eldstad till en tyngre om det kräver förstärkning i byggnadens bärande konstruktion",
+      "rubrik": "byta en befintlig eldstad till en tyngre om det kräver förstärkning i byggnadens",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver i regel söka bygglov för en ny rökkanal på fasad.",
+      "rubrik": "Du behöver i regel söka bygglov för en ny rökkanal på fasad.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://sater.se/bygga-bo-miljo/bygga-nytt-bygga-om-bygga-till-riva/anmalan/andra-inomhus/eldstad-braskamin-och-skorsten/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2082",
+  "metod": "sitemap",
+  "namn": "Säter",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "sater",
+  "webb": "https://www.sater.se/",
+  "webb_titel": "Säters kommun | Välkommen till Säters kommun i södra Dalarna"
+}

@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Du behöver göra en anmälan och få ett startbesked innan du får installera eller ändra en eldstad eller kamin. Ska du dra en rökkanal på utsidan av fasaden eller om det påverkar byggnadens yttre utseen",
+      "rubrik": "Du behöver göra en anmälan och få ett startbesked innan du får installera eller ",
+      "url": ""
+    },
+    {
+      "citat": "Behöver jag kontrollplan och kontrollansvarig?",
+      "rubrik": "Behöver jag kontrollplan och kontrollansvarig?",
+      "url": ""
+    },
+    {
+      "citat": "Ja, du behöver en kontrollplan . Kontrollplanen är ett dokument som beskriver den kontroll som en byggherre ska utföra i ett byggprojekt för att uppfylla bestämmelserna i Plan- och bygglagen. I de fle",
+      "rubrik": "kontrollplan",
+      "url": "https://www.lindesberg.se/bygga-bo-och-miljo/bygglov/ritningar-och-handlingar-for-bygglov/kontrollplan"
+    },
+    {
+      "citat": "Kontrollplan och riskbedömning",
+      "rubrik": "Kontrollplan och riskbedömning",
+      "url": "https://www.lindesberg.se/bygga-bo-och-miljo/bygglov/ritningar-och-handlingar-for-bygglov/kontrollplan"
+    },
+    {
+      "citat": "Prestandadeklaration och produktinformation",
+      "rubrik": "Prestandadeklaration och produktinformation",
+      "url": ""
+    },
+    {
+      "citat": "Innan du börjar använda din eldstad eller kamin så behöver installationen besiktas av en sakkunnig. Efter besiktningen behöver du skicka in besiktningsprotokoll tillsammans med signerad kontrollplan.",
+      "rubrik": "Innan du börjar använda din eldstad eller kamin så behöver installationen besikt",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.lindesberg.se/bygga-bo-och-miljo/bygglov/behover-jag-bygglov/anmalan-for-att-installera-kamin-eller-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1885",
+  "metod": "sitemap",
+  "namn": "Lindesberg",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "lindesberg",
+  "webb": "https://www.lindesberg.se/",
+  "webb_titel": "Lindesberg.se - Lindesbergs kommun"
+}

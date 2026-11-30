@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "kalla": "sektion",
+      "rubrik": "bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "plan- och fasadritning",
+      "kalla": "sektion",
+      "rubrik": "plan- och fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration",
+      "kalla": "sektion",
+      "rubrik": "prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "förslag på kontrollplan",
+      "kalla": "sektion",
+      "rubrik": "förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "tillbyggnaden innebär att du gör ingrepp i den bärande konstruktionen eller om du vill installera ventilation, vatten- och avlopp, eldstad, rökkanal eller imkanal. Det krävs även anmälan om tillbyggna",
+      "kalla": "sida",
+      "rubrik": "tillbyggnaden innebär att du gör ingrepp i den bärande konstruktionen eller om d",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://lidingo.se/bygga-bo/bygglov/vad-vill-du-gora/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0186",
+  "metod": "websearch",
+  "namn": "Lidingö",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": "Eldstad, installation eller ändring",
+  "slug": "lidingo",
+  "webb": "https://www.lidingo.se/",
+  "webb_titel": "Lidingö"
+}

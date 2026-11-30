@@ -1,0 +1,130 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.uddevalla.se/download/18.201b6461160c09707501046/1563268451691/Enkel%20kontrollplan-%20Eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.uddevalla.se/download/18.7f2b4df819a7bcb4d6a29e/1763023013730/Kontrollplan%20-%20Eldstad%20och%20r%C3%B6kkanal%20%C3%84ldre%20byggregler.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.uddevalla.se/download/18.7f2b4df819a7bcb4d6a2a0/1763023095697/Kontrollplan%20-%20Eldstad%20och%20r%C3%B6kkanal%20Nya%20byggregler.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.uddevalla.se/images/18.1bddefc61900fdb4cb2d219/1719488543322/kamin%20warm.jpg"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.uddevalla.se/images/18.282ea89f19ed4413a1bfe83/1783491793349/PBL_Eldstad.png"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://www.uddevalla.se/images/18.282ea89f19ed4413a1bfea9/1783493087204/(2)%20PBL_Eldstad.webp"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.uddevalla.se/kommun-och-politik/overklaga-beslut-rattsakerhet/uddevalla-kommuns-anslagstavla/digital-anslagstavla-bygglov/2026-09-29-bygglov-for-nybyggnad-av-enbostadshus-samt-installation-av-eldstad-samt-komplementbyggnad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.uddevalla.se/kommun-och-politik/overklaga-beslut-rattsakerhet/uddevalla-kommuns-anslagstavla/digital-anslagstavla-bygglov/2026-09-22-bygglov-for-nybyggnad-av-enbostadshus-samt-rivning-samt-installation-av-eldstad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.uddevalla.se/kommun-och-politik/overklaga-beslut-rattsakerhet/uddevalla-kommuns-anslagstavla/digital-anslagstavla-bygglov/2026-09-21-bygglov-for-nybyggnad-av-enbostadshus-samt-installation-av-eldstad.html"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://www.uddevalla.se/kommun-och-politik/overklaga-beslut-rattsakerhet/uddevalla-kommuns-anslagstavla/digital-anslagstavla-bygglov/2026-09-17-bygglov-for-nybyggnad-av-enbostadshus-installation-av-eldstad-samt-rivning-av-befintligt-bostadshus.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Kommun och Politik Sök Search Uddevalla kommun Toggle navigation Meny Sök Sök AppRegistry.registerBootstrapData('12.5388b67517d26c82b43115','d6eaa8dc-45b1-2c93-40ac-ef38bff55949','main',[],undefined);",
+      "rubrik": "Kommun och Politik",
+      "url": "https://www.uddevalla.se/kommun-och-politik.html"
+    },
+    {
+      "citat": "Förslag till kontrollplan",
+      "rubrik": "Förslag till kontrollplan",
+      "url": "https://www.uddevalla.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/kontrollplan-och-kontrollansvarig.html"
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar eldstadens placering",
+      "rubrik": "Planritning",
+      "url": "https://www.uddevalla.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/ritningar-och-handlingar-for-bygglov/planritning.html"
+    },
+    {
+      "citat": "Fasadritning som visar att skorsten går över nock",
+      "rubrik": "Fasadritning",
+      "url": "https://www.uddevalla.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/ritningar-och-handlingar-for-bygglov/fasadritning.html"
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Vid installationsbesiktingen får du ett besiktningsprotokoll (sakkunnighetsintyg) av skorstensfejarteknikern som ska skickas in till samhällsbyggnad.",
+      "rubrik": "Vid installationsbesiktingen får du ett besiktningsprotokoll (sakkunnighetsintyg",
+      "url": ""
+    },
+    {
+      "citat": "Under installationen av din kamin/rökkanal ska du redovisa i kontrollplanen att kontrollerna är gjorda.",
+      "rubrik": "Under installationen av din kamin/rökkanal ska du redovisa i kontrollplanen att ",
+      "url": ""
+    },
+    {
+      "citat": "När installationen är gjord skriver du under den ifyllda kontrollplanen och skickar den till samhällsbyggnadsnämnden tillsammans med protokollet från installationsbesiktningen.",
+      "rubrik": "När installationen är gjord skriver du under den ifyllda kontrollplanen och skic",
+      "url": ""
+    },
+    {
+      "citat": "Missa inte att kontrollplanen ska vara:",
+      "rubrik": "Missa inte att kontrollplanen ska vara:",
+      "url": ""
+    },
+    {
+      "citat": "Samhällsbyggnadsnämnden fattar därefter beslut om slutbesked utifrån den ifyllda kontrollplanen och protokollet från installationsbesiktningen.",
+      "rubrik": "Samhällsbyggnadsnämnden fattar därefter beslut om slutbesked utifrån den ifyllda",
+      "url": ""
+    },
+    {
+      "citat": "Vanliga frågor och svar Hur söker jag bygglov och hur går det till? Hur lång tid tar det att få ett bygglov/förhandsbesked? Vad är ett startbesked och när gäller det? Är det tillåtet att måla om, byta",
+      "rubrik": "Hur söker jag bygglov och hur går det till?",
+      "url": "https://www.uddevalla.se/bygga-bo-och-miljo/fragor-och-svar-bygga-bo-miljo/fragor-o-svar-bygga-bo-miljo/hur-gar-det-till-att-soka-lov/2024-05-27-hur-soker-jag-bygglov-och-hur-gar-det-till.html"
+    },
+    {
+      "citat": "Ändra fasad, tak eller färg",
+      "rubrik": "Ändra fasad, tak eller färg",
+      "url": "https://www.uddevalla.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/behover-jag-bygglov/andra-fasad-tak-eller-farg.html"
+    },
+    {
+      "citat": "Kontrollplan och kontrollansvarig",
+      "rubrik": "Kontrollplan och kontrollansvarig",
+      "url": "https://www.uddevalla.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/kontrollplan-och-kontrollansvarig.html"
+    }
+  ],
+  "eldstad_url": "https://www.uddevalla.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/behover-jag-bygglov/kamin-eller-eldstad.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1485",
+  "metod": "sitemap",
+  "namn": "Uddevalla",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "uddevalla",
+  "webb": "https://www.uddevalla.se/",
+  "webb_titel": "Uddevalla kommun - Uddevalla kommun"
+}

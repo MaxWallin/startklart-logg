@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1275",
+  "metod": "okand",
+  "namn": "Perstorp",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "perstorp",
+  "webb": "https://www.perstorp.se/",
+  "webb_titel": "Perstorps kommun - Perstorps kommun"
+}

@@ -1,0 +1,53 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvkarleby.se/download/18.5ec5a035174aaf3d59f108/1600977135943/A4%20-%20Till%20dig%20som%20planerar%20att%20installera%20en%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvkarleby.se/download/18.2ff4d30018524cc0f8e552/1672574974861/F%C3%B6rslag%20till%20kontrollplan%20Eldstad%20(2).pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvkarleby.se/download/18.987270a16e9d580c114e8/1576046655210/F%C3%B6rslag%20till%20kontrollplan%20Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvkarleby.se/download/18.325a8c21171b60f8460109/1588773219088/Anm%C3%A4lan%20om%20eldstad_r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvkarleby.se/download/18.c933624198bb7d5c6a1705/1755610517028/F%C3%B6rslag%20till%20kontrollplan%20eldstad%20enligt%20Boverkets%20byggregler.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvkarleby.se/download/18.c933624198bb7d5c6a1702/1755610473870/F%C3%B6rslag%20till%20kontrollplan%20eldstad%20enligt%20m%C3%B6jligheternas%20byggregler.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.alvkarleby.se/download/18.6cd3bc61184288ff02394c/1669980762460/A4%20-%20Till%20dig%20som%20planerar%20att%20installera%20en%20eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Planerar du att sätta en ny rökkanal på husets fasad istället för genom taket? Då kan du behöva bygglov för fasadändring istället för en anmälan.",
+      "rubrik": "Planerar du att sätta en ny rökkanal på husets fasad istället för genom taket? D",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.alvkarleby.se/bygga-bo-och-miljo/anmalan/kaminer-och-eldstader.html",
+  "eldstadsspecifik": false,
+  "inskicksvag": "blankett",
+  "kod": "0319",
+  "metod": "sitemap",
+  "namn": "Älvkarleby",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "alvkarleby",
+  "webb": "https://www.alvkarleby.se/",
+  "webb_titel": "Älvkarleby.se - Älvkarleby kommuns webbplats"
+}

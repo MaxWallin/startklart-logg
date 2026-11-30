@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.dorotea.se/bygg-bo-och-miljo/brandskydd-sotning/sotning/kaminer-och-eldstader/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Planritning där du visar var du vill placera eldstaden samt en ritning med gavelfasad som visar skorstenens läge och höjd över taknock.",
+      "rubrik": "Planritning där du visar var du vill placera eldstaden samt en ritning med gavel",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden och rökkanaler (beställs hos leverantör).",
+      "rubrik": "Prestandadeklaration för eldstaden och rökkanaler (beställs hos leverantör).",
+      "url": ""
+    },
+    {
+      "citat": "Ett godkänt besiktningsintyg från en skorstensfejarmästare.",
+      "rubrik": "Ett godkänt besiktningsintyg från en skorstensfejarmästare.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.dorotea.se/bygg-bo-och-miljo/bygga-nytt-andra-eller-riva/kaminer-och-eldstader/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2425",
+  "metod": "startsida",
+  "namn": "Dorotea",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "dorotea",
+  "webb": "https://www.dorotea.se/",
+  "webb_titel": "Start | Dorotea Kommun"
+}

@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:sotning",
+      "url": "https://lomma.se/byggaboochmiljo/brandskyddsotning/eldaikamin.1542.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "planritning som visar eldstadens placering i byggnaden",
+      "rubrik": "planritning som visar eldstadens placering i byggnaden",
+      "url": ""
+    },
+    {
+      "citat": "fasadritning där skorsten finns inritad",
+      "rubrik": "fasadritning där skorsten finns inritad",
+      "url": ""
+    },
+    {
+      "citat": "förslag till kontrollplan Senast uppdaterad 14 november 2025",
+      "rubrik": "förslag till kontrollplan Senast uppdaterad 14 november 2025",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan och kontrollansvarig",
+      "rubrik": "Kontrollplan och kontrollansvarig",
+      "url": "https://lomma.se/byggaboochmiljo/bygganyttandraellerriva/kontrollplanochkontrollansvarig.1470.html"
+    },
+    {
+      "citat": "Expresslov AppRegistry.registerBootstrapData('12.64aee84e19c47a6f5ae49c0','05ec68b4-c88f-ce3f-ad1f-562588a722ff','MenuItems',[\"91e92a1d-ed91-3fce-9978-cabed11e7f0a\"],{\"items\":[{\"name\":\"Nya regler för ",
+      "rubrik": "Expresslov",
+      "url": "https://lomma.se/byggaboochmiljo/bygganyttandraellerriva/expresslov.4274.html"
+    },
+    {
+      "citat": "Miljö- och byggnadsnämndens digitala diarium AppRegistry.registerBootstrapData('12.64aee84e19c47a6f5ae49c0','5f42dc44-e943-91e2-50e6-2e3536e8687f','MenuItems',[\"05ec68b4-c88f-ce3f-ad1f-562588a722ff\"],",
+      "rubrik": "Miljö- och byggnadsnämndens digitala diarium",
+      "url": "https://lomma.se/byggaboochmiljo/miljoochbyggnadsnamndensdigitaladiarium.4257.html"
+    },
+    {
+      "citat": "Felanmälan AppRegistry.registerBootstrapData('12.64aee84e19c47a6f5ae49c0','a66f0484-060a-8075-5b89-b6c1de53557d','MenuItems',[\"5f42dc44-e943-91e2-50e6-2e3536e8687f\"],{\"items\":[{\"name\":\"Barn och utbild",
+      "rubrik": "Felanmälan",
+      "url": "https://lomma.se/kommunochpolitik/politikochdemokrati/dialogochsynpunkter/felanmalan.1364.html"
+    }
+  ],
+  "eldstad_url": "https://lomma.se/byggaboochmiljo/bygganyttandraellerriva/vadskadubyggaellerandra/kaminerocheldstader.1450.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1262",
+  "metod": "sitemap",
+  "namn": "Lomma",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "lomma",
+  "webb": "https://www.lomma.se/",
+  "webb_titel": "Lomma kommun"
+}

@@ -1,0 +1,60 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "F&ouml;rslag till kontrollplan",
+      "rubrik": "F&ouml;rslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Planritning d&auml;r eldstadens placering &auml;r markerad (valfri skala, A3 eller A4)",
+      "rubrik": "Planritning d&auml;r eldstadens placering &auml;r markerad (valfri skala, A3 ell",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning , om skorstenen p&aring;verkar byggnadens yttre utseende , i valfri skala p&aring; A3 eller A4",
+      "rubrik": "Fasadritning , om skorstenen p&aring;verkar byggnadens yttre utseende , i valfri",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration f&ouml;r eldstaden samt r&ouml;kr&ouml;r om s&aring;dant installeras",
+      "rubrik": "Prestandadeklaration f&ouml;r eldstaden samt r&ouml;kr&ouml;r om s&aring;dant in",
+      "url": ""
+    },
+    {
+      "citat": "Det enklaste &auml;r att anv&auml;nda v&aring;r e-tj&auml;nst NovaBygg n&auml;r du ska skicka din anm&auml;lan. Du f&aring;r d&aring; tillg&aring;ng till enkla steg- f&ouml;r steg-anvisningar, kan f&o",
+      "rubrik": "Det enklaste &auml;r att anv&auml;nda v&aring;r e-tj&auml;nst NovaBygg n&auml;r ",
+      "url": "https://minut.karlsborg.se/MenuGroup2.aspx?groupId=1"
+    },
+    {
+      "citat": "Innan du b&ouml;rjar installera braskamin eller annan eldstad m&aring;ste du ha ett startbesked fr&aring;n byggnadsn&auml;mnden. Startbeskedet erh&aring;lls efter att anm&auml;lan och f&ouml;rslag til",
+      "rubrik": "Information om startbesked hittar du h&auml;r.",
+      "url": "https://www.karlsborg.se/bygga-bo--miljo/bygglov-och-anmalan/bygglovsprocessen/"
+    },
+    {
+      "citat": "Innan installationen tas i bruk m&aring;ste du ha ett slutbesked. Slutbesked erh&aring;lls genom att l&auml;mna in den undertecknade kontrollplanen samt intyg fr&aring;n skorstensfejarm&auml;stare.&nb",
+      "rubrik": "Information om slutbesked hittar du h&auml;r.",
+      "url": "https://www.karlsborg.se/bygga-bo--miljo/bygglov-och-anmalan/bygglovsprocessen/"
+    },
+    {
+      "citat": "Kontrollplan f&#xF6;r eldstad ny-kontrollplan-eldstad.pdf",
+      "kalla": "pdf",
+      "rubrik": "Kontrollplan f&#xF6;r eldstad",
+      "url": "https://www.karlsborg.se/globalassets/documents/forvaltningarna/samhallsbyggnadsforvaltningen/plan--och-byggenheten/bygga-eller-riva/ny-kontrollplan-eldstad.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.karlsborg.se/bygga-bo--miljo/bygglov-och-anmalan/vad-vill-du-bygga/eldstad-och-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1446",
+  "metod": "startsida",
+  "namn": "Karlsborg",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "karlsborg",
+  "webb": "https://www.karlsborg.se/",
+  "webb_titel": "Karlsborgs kommun - Guldplatsen vid V&#xE4;ttern - Karlsborg kommun"
+}

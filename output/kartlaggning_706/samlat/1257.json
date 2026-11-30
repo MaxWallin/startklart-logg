@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.orkelljunga.se/download/18.2d88639f186b2b7c6e29c73f/1678174078579/Kontrollplan%20Eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Planritning, där braskaminen eller eldstadens placering är markerad.",
+      "rubrik": "Planritning, där braskaminen eller eldstadens placering är markerad.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning, där skorstenen är inritad.",
+      "rubrik": "Fasadritning, där skorstenen är inritad.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration/produktblad över vald eldstad/kamin. Detta medföljer oftast vid köp av eldstad/kamin.",
+      "rubrik": "Prestandadeklaration/produktblad över vald eldstad/kamin. Detta medföljer oftast",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.orkelljunga.se/16/bygga-bo-och-miljo/bygglov/eldstad-och-rokkanal.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1257",
+  "metod": "sitemap",
+  "namn": "Örkelljunga",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "orkelljunga",
+  "webb": "https://www.orkelljunga.se/",
+  "webb_titel": "Örkelljunga - Startsida"
+}

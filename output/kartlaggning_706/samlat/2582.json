@@ -1,0 +1,31 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Vid eldstad: En planritning där placeringen framgår tydligt.",
+      "kalla": "sektion",
+      "rubrik": "Vid eldstad: En planritning där placeringen framgår tydligt.",
+      "url": ""
+    },
+    {
+      "citat": "Vid rökkanal: En fasadritning som visar placeringen och höjden på skorstenen över taknocken.",
+      "kalla": "sektion",
+      "rubrik": "Vid rökkanal: En fasadritning som visar placeringen och höjden på skorstenen öve",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.boden.se/bygga-och-boende/bygga-och-riva/tomtskotsel-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2582",
+  "metod": "startsida",
+  "namn": "Boden",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": "Installera eldstad eller rökkanal – anmälan och beslut",
+  "slug": "boden",
+  "webb": "https://www.boden.se/",
+  "webb_titel": "boden.se - boden.se"
+}

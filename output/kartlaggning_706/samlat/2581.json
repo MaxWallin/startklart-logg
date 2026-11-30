@@ -1,0 +1,31 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Om du ska uppföra en ny skorsten eller rökkanal som har en stor påverkan på byggnadens yttre utseende. Till exempel om du vill lägga en rökkanal utanpå fasaden eller att skorstenen är väldigt hög elle",
+      "rubrik": "Om du ska uppföra en ny skorsten eller rökkanal som har en stor påverkan på bygg",
+      "url": ""
+    },
+    {
+      "citat": "Handlingar, ritningar och kontrollplaner",
+      "rubrik": "Handlingar, ritningar och kontrollplaner",
+      "url": "https://www.pitea.se/invanare/Boende-miljo/bygga/bygglov---bygga-nytt-andra-eller-riva/handlingar-ritningar-och-kontrollplaner/"
+    }
+  ],
+  "eldstad_url": "https://www.pitea.se/invanare/Boende-miljo/bygga/bygglov---bygga-nytt-andra-eller-riva/behover-jag-soka-bygglov/eldstad-eller-kamin/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2581",
+  "metod": "sitemap",
+  "namn": "Piteå",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "pitea",
+  "webb": "https://www.pitea.se/",
+  "webb_titel": "Pite&#229;"
+}

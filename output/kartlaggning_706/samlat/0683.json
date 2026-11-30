@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0683",
+  "metod": "okand",
+  "namn": "Värnamo",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "varnamo",
+  "webb": "https://www.varnamo.se/",
+  "webb_titel": "Varnamo.se - Värnamo kommun"
+}

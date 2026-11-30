@@ -1,0 +1,45 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.osby.se/download/18.7c37c254177629e7fd0224f/1612279762914/Kontrollplan%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.osby.se/download/18.24ba59d617c49a6f4f0a442/1633348215079/Anm%C3%A4lan%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.osby.se/download/18.24ba59d617c49a6f4f0a445/1633348215244/Infoblankett%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.osby.se/download/18.1b7dcd241a1cace57aa442b7/1794915604184/Grannh%C3%B6rande%20-%20Bygglov%20f%C3%B6r%20nybyggnad%20av%20enbostadshus%20samt%20installation%20av%20eldstad,%20Sm%C3%A5latorp%201.5.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.osby.se/download/18.5245cbc716f848b2cc6181cc/1578574824818/Anm%C3%A4lan%20om%20eldstad_r%C3%B6kkanal%20(pdf).pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.osby.se/download/18.58cb37dd160e4eb0cd214e0/1516367286904/Kontrollplan%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1273",
+  "metod": "okand",
+  "namn": "Osby",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "osby",
+  "webb": "https://www.osby.se/",
+  "webb_titel": "På spåret och naturligt nära - Osby kommun"
+}

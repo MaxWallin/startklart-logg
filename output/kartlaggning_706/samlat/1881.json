@@ -1,0 +1,69 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.kumla.se/download/18.7dfb682119a155693f7491a/1762934777006/Kontrollplan%20Eldstad%20-%20Kumla%20kommun.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Kontrollplaner, riskbedömningar och kontrollansvarig",
+      "rubrik": "Kontrollplaner, riskbedömningar och kontrollansvarig",
+      "url": "https://www.kumla.se/bygga-bo-och-miljo/bygglov/sok-tillstand-for-en-atgard/exempel-riktlinje--checklistor/kontrollplaner-riskbedomningar-och-kontrollansvarig.html"
+    },
+    {
+      "citat": "Riskbedömning, kontrollplan och kontrollansvarig",
+      "rubrik": "Riskbedömning, kontrollplan och kontrollansvarig",
+      "url": "https://www.kumla.se/bygga-bo-och-miljo/bygglov/riskbedomning-kontrollplan-och-kontrollansvarig.html"
+    },
+    {
+      "citat": "Situationsplan En situationsplan är en ritning som visar fastigheten (tomten), dess byggnader och omgivningen ovanifrån.",
+      "rubrik": "Situationsplan En situationsplan är en ritning som visar fastigheten (tomten), d",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning Fasadritningar från alla håll med skorstenen inritad.",
+      "rubrik": "Fasadritning Fasadritningar från alla håll med skorstenen inritad.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning Planritning med eldstaden inritad.",
+      "rubrik": "Planritning Planritning med eldstaden inritad.",
+      "url": ""
+    },
+    {
+      "citat": "Produktinformation Också kallad prestandadeklaration.",
+      "rubrik": "Produktinformation Också kallad prestandadeklaration.",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan En kontrollplan beskriver vilka kontroller du som byggherre ska göra under byggprocessen.",
+      "rubrik": "Förslag till kontrollplan En kontrollplan beskriver vilka kontroller du som bygg",
+      "url": ""
+    },
+    {
+      "citat": "För eldstäder vill vi att du använder Kumla kommuns framtagna kontrollplan, som finns nedan.",
+      "rubrik": "För eldstäder vill vi att du använder Kumla kommuns framtagna kontrollplan, som ",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan Eldstad - Kumla kommun pdf, 148.8 kB, öppnas i nytt fönster.",
+      "rubrik": "Kontrollplan Eldstad - Kumla kommun",
+      "url": "https://www.kumla.se/download/18.7dfb682119a155693f7491a/1762934777006/Kontrollplan%20Eldstad%20-%20Kumla%20kommun.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.kumla.se/bygga-bo-och-miljo/bygglov/sok-tillstand-for-en-atgard/exempel-riktlinje--checklistor/checklista-eldstad-rokkanal-anmalan.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1881",
+  "metod": "sitemap",
+  "namn": "Kumla",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "kumla",
+  "webb": "https://www.kumla.se/",
+  "webb_titel": "Kumla kommun - Startsida"
+}

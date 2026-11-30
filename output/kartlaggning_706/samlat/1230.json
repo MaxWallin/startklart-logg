@@ -1,0 +1,33 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://staffanstorp.se/nyheter/nyinvigning-av-skorstenskronan-installd/"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://staffanstorp.se/nyheter/140-arig-skorsten-far-ljuskrona/"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://staffanstorp.se/nyheter/140-arig-skorsten-nyinvigs-med-ljuskrona/"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1230",
+  "metod": "okand",
+  "namn": "Staffanstorp",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "staffanstorp",
+  "webb": "https://www.staffanstorp.se/",
+  "webb_titel": "Staffanstorps kommun"
+}

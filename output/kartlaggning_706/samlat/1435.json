@@ -1,0 +1,129 @@
+{
+  "antal_hamtningar": 13,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "innehall",
+      "url": "https://www.tanum.se/kommunpolitik/nyhetsarkiv/tipstilldigsomeldaridineldstad.5.69411aa41837ddd0e959b08e.html"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.tanum.se/images/18.7664b4813898b7df9859c02/1445607576182/eldstad.jpg"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.tanum.se/images/18.27f690c71969f5375e61942e/1747149314169/eldstad%202.png"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.tanum.se/images/18.4d481043167531ff27a16fa8/1543331417445/kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.tanum.se/images/18.44d802491811b873ce8efd95/1654848073704/skorsten.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.tanum.se/download/18.29fe7e771a1c474b76e16ad/1794392781824/Tanum%20Kontrollplan%20installation%20av%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.tanum.se/download/18.32f5c0e3174e609f8b85d41e/1601888881026/Anm%C3%A4lan%20om%20installation%20av%20eldstad%20alt.%20r%C3%B6kkanal.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Till exempel om du vill lägga en rökkanal utanpå fasaden eller skorstenen är väldigt stor eller hög i förhållande till byg",
+      "rubrik": "Bygga en ny skorsten eller rökkanal med stor påverkan på byggnadens karaktär. Ti",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan, se exempel. pdf, 1.2 MB, öppnas i nytt fönster. (pdf, 1.2 MB)",
+      "rubrik": "Kontrollplan, se exempel.",
+      "url": "https://www.tanum.se/download/18.29fe7e771a1c474b76e16ad/1794392781824/Tanum%20Kontrollplan%20installation%20av%20eldstad.pdf"
+    },
+    {
+      "citat": "Situationsplan över tomten där det framgår i vilken byggnad eldstaden ska installeras. Kartunderlag till detta kan du beställa hos kundcenter.",
+      "rubrik": "Situationsplan över tomten där det framgår i vilken byggnad eldstaden ska instal",
+      "url": ""
+    },
+    {
+      "citat": "Enkel planritning där även befintliga eldstäder ska redovisas.",
+      "rubrik": "Enkel planritning där även befintliga eldstäder ska redovisas.",
+      "url": ""
+    },
+    {
+      "citat": "Enkel fasadritning/foto med skiss där eventuellt utvändig skorsten redovisas.",
+      "rubrik": "Enkel fasadritning/foto med skiss där eventuellt utvändig skorsten redovisas.",
+      "url": ""
+    },
+    {
+      "citat": "Det är byggherren som ansvarar för att åtgärden uppfyller kraven för den tilltänkta åtgärden/installationen. Detta innebär att byggherren ska påvisa i sin kontrollplan att åtgärden kontrolleras och up",
+      "rubrik": "Det är byggherren som ansvarar för att åtgärden uppfyller kraven för den tilltän",
+      "url": ""
+    },
+    {
+      "citat": "2. Ta fram en situationsplan",
+      "rubrik": "2. Ta fram en situationsplan",
+      "url": ""
+    },
+    {
+      "citat": "Det räcker med ett kartutdrag ur Lantmäteriets karttjänst som underlag för din situationsplan. Du behöver själv kontrollera att kartunderlaget är korrekt. På länken nedan kan du själv hämta ett kartun",
+      "rubrik": "Det räcker med ett kartutdrag ur Lantmäteriets karttjänst som underlag för din s",
+      "url": ""
+    },
+    {
+      "citat": "På situationsplanen ska du redovisa vilken byggnad som åtgärden avser.",
+      "rubrik": "På situationsplanen ska du redovisa vilken byggnad som åtgärden avser.",
+      "url": ""
+    },
+    {
+      "citat": "3. Ta fram fasadritning",
+      "rubrik": "3. Ta fram fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningens syfte är att visa var på byggnaden skorstenen kommer.",
+      "rubrik": "Fasadritningens syfte är att visa var på byggnaden skorstenen kommer.",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver fasadritningar från två håll. Kortsida och långsida (gavel).",
+      "rubrik": "Du behöver fasadritningar från två håll. Kortsida och långsida (gavel).",
+      "url": ""
+    },
+    {
+      "citat": "Exempel Fasadritning pdf, 393.7 kB, öppnas i nytt fönster. (pdf, 393.7 kB)",
+      "rubrik": "Exempel Fasadritning",
+      "url": "https://www.tanum.se/download/18.16567a01196ebf355aa32e/1747725124358/Exempel%20Fasadritningar.pdf"
+    },
+    {
+      "citat": "4. Ta fram en planritning",
+      "rubrik": "4. Ta fram en planritning",
+      "url": ""
+    },
+    {
+      "citat": "Planritningen är en ritning över de våningsplan där eldstaden placeras.",
+      "rubrik": "Planritningen är en ritning över de våningsplan där eldstaden placeras.",
+      "url": ""
+    },
+    {
+      "citat": "Exempel Planritning pdf, 871.1 kB, öppnas i nytt fönster. Exempel Planritningar.pdf",
+      "kalla": "pdf",
+      "rubrik": "Exempel Planritning pdf, 871.1 kB, öppnas i nytt fönster.",
+      "url": "https://www.tanum.se/download/18.16567a01196ebf355aa32d/1747725115583/Exempel%20Planritningar.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.tanum.se/byggabomiljoinfrastruktur/bygglovochanmalanbygganyttandraellerriva/eldstaderochrokkanal.4.be511321969f60c66b8ffa.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1435",
+  "metod": "sitemap",
+  "namn": "Tanum",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "tanum",
+  "webb": "https://www.tanum.se/",
+  "webb_titel": "Tanums kommun - Tanums kommun"
+}

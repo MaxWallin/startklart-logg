@@ -1,0 +1,83 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.rattvik.se/download/18.548e4db41539311e87cbb4b3/1481707110300/Exempelritning%20installation%20av%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.rattvik.se/download/18.1b09dadb18ec1a9aee86dd9c/1713260344312/Bilaga%20eldstad%20blankett.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.rattvik.se/download/18.5cb141e71707b6f8fba6d68d/1583422086137/Eldstad%20exempel.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.rattvik.se/download/18.2fba2e23152ed6901dabd35c/1713260839975/Kontrollplan%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.rattvik.se/download/18.3a351b2c16ecabe2459eaf8/1575461780635/Anm%C3%A4lan%20om%20eldstad_r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.rattvik.se/images/18.216c462a149c8def51bc19e/1481707124609/Skorstensfejartekniker_m_ved.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.rattvik.se/images/18.216c462a149c8def51bc1a3/1481707045223/Sotare_p%C3%A5_tegelskorsten.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.rattvik.se/images/18.5e23002d14a1453506dd2c0/1481707115222/Sotare_p%C3%A5_tegelskorsten%20gr%C3%B6nt%20tr%C3%A4d%20i%20bakgrunden.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Situationsplan som visar vilken byggnad installationen avser",
+      "rubrik": "Situationsplan som visar vilken byggnad installationen avser",
+      "url": ""
+    },
+    {
+      "citat": "Plan- och fasadritning",
+      "rubrik": "Plan- och fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan eldstad och rökkanal",
+      "rubrik": "Kontrollplan eldstad och rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "För att erhålla slutbesked och få börja använda eldstaden – rökkanalen krävs ett godkänt besiktningsprotokoll från en skorstensfejartekniker, som intygar att installationen är korrekt utförd och brand",
+      "rubrik": "För att erhålla slutbesked och få börja använda eldstaden – rökkanalen krävs ett",
+      "url": ""
+    },
+    {
+      "citat": "Elda rätt (pdf) - Naturvårdsverket Länk till annan webbplats, öppnas i nytt fönster. Exempelritning installation av eldstad pdf, 125 kB, öppnas i nytt fönster. Kontrollplan eldstad och rökkanal pdf, 1",
+      "rubrik": "Elda rätt (pdf) - Naturvårdsverket",
+      "url": "https://www.naturvardsverket.se/globalassets/media/publikationer-pdf/8300/978-91-620-8392-2.pdf"
+    },
+    {
+      "citat": "Kontrollplan eldstad och rökkanal pdf, 175.5 kB, öppnas i nytt fönster. Kontrollplan eldstad och r%C3%B6kkanal.pdf",
+      "kalla": "pdf",
+      "rubrik": "Kontrollplan eldstad och rökkanal pdf, 175.5 kB, öppnas i nytt fönster.",
+      "url": "https://www.rattvik.se/download/18.2fba2e23152ed6901dabd35c/1713260839975/Kontrollplan%20eldstad%20och%20r%C3%B6kkanal.pdf"
+    }
+  ],
+  "eldstad_url": "https://www.rattvik.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/kaminer-och-eldstader.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2031",
+  "metod": "sitemap",
+  "namn": "Rättvik",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "rattvik",
+  "webb": "https://www.rattvik.se/",
+  "webb_titel": "Välkommen till Rättvik"
+}

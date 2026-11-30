@@ -1,0 +1,1 @@
+Fortsatt session 707: las output/spec/mall_backup_natt.md och output/korningar/707/. Gor inte om en commit eller push som redan ar klar (jamfor HEAD och origin/main i /Users/max/startklart-logg). Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

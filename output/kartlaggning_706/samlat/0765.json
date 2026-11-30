@@ -1,0 +1,94 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "Planritningen ska redovisa var i byggnaden eldstaden placeras. Består byggnaden av flera plan ska rökkanalens placering markeras på samtliga plan. Exempel på ritningar för bygglov och anmälan Länk til",
+      "rubrik": "Exempel på ritningar för bygglov och anmälan",
+      "url": "https://www.almhult.se/byggabomiljo/bygganyttandraellerriva/exempelparitningarforbygglovochanmalan.4632.html#h-Nybyggnadavenbostadshus"
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritningen ska redovisa var skorstenen är placerad samt hur högt den mynnar över taktäckningen. En skorsten ska mynna minst en meter ovanför taktäckningen om den byggs enligt de nya byggreglerna.",
+      "rubrik": "Fasadritningen ska redovisa var skorstenen är placerad samt hur högt den mynnar ",
+      "url": ""
+    },
+    {
+      "citat": "Är din eldstad inte CE-märkt enligt Ekodesigndirektivet behöver miljö- och byggnämnden göra en bedömning av om kravet gällande begränsning av olägenheter till följd av förbränningsgaser kan uppfyllas.",
+      "rubrik": "Är din eldstad inte CE-märkt enligt Ekodesigndirektivet behöver miljö- och byggn",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration och CE-märkning för rökkanalen",
+      "rubrik": "Prestandadeklaration och CE-märkning för rökkanalen",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration och CE-märkning för rökkanalen behöver inte lämnas in om du endast gör en anmälan för att installera en eldstad till befintlig rökkanal och skorsten.",
+      "rubrik": "Prestandadeklaration och CE-märkning för rökkanalen behöver inte lämnas in om du",
+      "url": ""
+    },
+    {
+      "citat": "Vilken konstruktion eldstaden placeras på",
+      "rubrik": "Vilken konstruktion eldstaden placeras på",
+      "url": ""
+    },
+    {
+      "citat": "I din anmälan ska du beskriva vilken typ av konstruktion eldstaden placeras på. Använder du vår e-tjänst har du möjlighet att fylla i det där.",
+      "rubrik": "I din anmälan ska du beskriva vilken typ av konstruktion eldstaden placeras på. ",
+      "url": ""
+    },
+    {
+      "citat": "Kiwa – Idun Länk till annan webbplats. Rise – Certifikat Länk till annan webbplats. Läs mer om Riskbedömning, kontrollplan och kontrollansvarig",
+      "rubrik": "Kiwa – Idun",
+      "url": "https://idun.kiwa.se/certificates"
+    },
+    {
+      "citat": "Riskbedömning och kontrollplan",
+      "rubrik": "Riskbedömning och kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Oftast behöver det inte lämnas in någon riskbedömning och kontrollplan vid en installation eller ändring av eldstad och rökkanal. En bedömning av behovet görs i varje enskilt fall. Behovet kan uppstå ",
+      "rubrik": "Läs mer om Riskbedömning, kontrollplan och kontrollansvarig",
+      "url": "https://www.almhult.se/byggabomiljo/bygganyttandraellerriva/riskbedomningkontrollplanochkontrollansvarig.1635.html"
+    },
+    {
+      "citat": "Verifierad och signerad kontrollplan – om vi har krävt en kontrollplan för att kunna ge dig starbesked",
+      "rubrik": "Verifierad och signerad kontrollplan – om vi har krävt en kontrollplan för att k",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning – en fasadritning redovisar skorstenens samtliga synliga fasader. Placeras skorstenen på en byggnad ska även byggnaden redovisas på fasadritningarna.",
+      "rubrik": "Fasadritning – en fasadritning redovisar skorstenens samtliga synliga fasader. P",
+      "url": ""
+    },
+    {
+      "citat": "Material och kulörbeskrivning - En kulör- och materialbeskrivning redovisar vilka material och kulörer skorstenen utförs i. Kulörer anges med NCS-kod eller RAL-färg. Om du ansöker via vår e-tjänst fin",
+      "rubrik": "Material och kulörbeskrivning - En kulör- och materialbeskrivning redovisar vilk",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.almhult.se/byggabomiljo/bygganyttandraellerriva/bygglovsguiden/eldstadskorstenochrokkanal.9872.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0765",
+  "metod": "sitemap",
+  "namn": "Älmhult",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "almhult",
+  "webb": "https://www.almhult.se/",
+  "webb_titel": "Älmhults kommun"
+}

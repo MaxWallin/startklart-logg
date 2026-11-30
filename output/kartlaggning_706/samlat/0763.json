@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0763",
+  "metod": "okand",
+  "namn": "Tingsryd",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "tingsryd",
+  "webb": "https://www.tingsryd.se/",
+  "webb_titel": "Tingsryds kommun - Tingsryds kommun"
+}

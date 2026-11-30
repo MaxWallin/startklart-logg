@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning som visar eldstadens placering.",
+      "rubrik": "Planritning som visar eldstadens placering.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning där skorstenen är inritad.",
+      "rubrik": "Fasadritning där skorstenen är inritad.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration eller liknande på eldstad och skorsten. Utsläppsnivå och verkningsgrad ska finnas med.",
+      "rubrik": "Prestandadeklaration eller liknande på eldstad och skorsten. Utsläppsnivå och ve",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan. Kontrollplanen är som en checklista med olika punkter som ser till att det du ska bygga följer plan- och bygglagen. Kontrollplanen ska du bifoga separat i din ansökan.",
+      "rubrik": "Kontrollplan. Kontrollplanen är som en checklista med olika punkter som ser till",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://lerum.se/bygga-bo-och-miljo/bygga-riva-och-forandra/vad-ska-du-bygga-/kamin-och-eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1441",
+  "metod": "sitemap",
+  "namn": "Lerum",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "lerum",
+  "webb": "https://www.lerum.se/",
+  "webb_titel": "Lerums kommun"
+}

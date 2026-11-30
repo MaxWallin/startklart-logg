@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "För att få installera en eldstad/kassett måste du lämna in en anmälan. I vissa fall, om skorstenen tydligt påverkar byggnadens utseende, kan det även behövas ett bygglov. Det gäller främst om skorsten",
+      "rubrik": "För att få installera en eldstad/kassett måste du lämna in en anmälan. I vissa f",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan/tomtkarta Utdrag ur kommunens webbkarta. Markera skorstenens placering. Mer information om situationsplan.",
+      "rubrik": "kommunens webbkarta.",
+      "url": "https://karta.botkyrka.se/spatialmap"
+    },
+    {
+      "citat": "Fasadritning i skala 1:100 Redovisa alla fasader som påverkas av skorstenens placering. Markera den nya skorstenen tydligt. Måttsätt skorstenens bredd och höjd. Mer information om fasadritning .",
+      "rubrik": "fasadritning",
+      "url": "https://www.botkyrka.se/boende-och-narmiljo/bygglov-och-tillstand/sa-soker-du-bygglov/bygglov-a-o/fasadritning"
+    },
+    {
+      "citat": "Planritning i skala 1:100 Rita in kaminen och skorstenens placering. Alla berörda plan ska redovisas. Mer information om planritning .",
+      "rubrik": "planritning",
+      "url": "https://www.botkyrka.se/boende-och-narmiljo/bygglov-och-tillstand/sa-soker-du-bygglov/bygglov-a-o/planritning"
+    },
+    {
+      "citat": "Kontrollplan En kontrollplan är ett dokument som beskriver vilka kontroller som ska göras under byggprocessen. Mer information om kontrollplan.",
+      "rubrik": "kontrollplan.",
+      "url": "https://www.botkyrka.se/boende-och-narmiljo/bygglov-och-tillstand/sa-soker-du-bygglov/bygglov-a-o/kontrollplan"
+    },
+    {
+      "citat": "Specifikation/produktblad på eldstad En enklare beskrivning med information om eldstaden du vill installera. Oftast går det att ladda hem produktspecifikationer från leverantörens webbplats.",
+      "rubrik": "Specifikation/produktblad på eldstad En enklare beskrivning med information om e",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.botkyrka.se/boende-och-narmiljo/bygglov-och-tillstand/sa-soker-du-bygglov/bygglov-a-o/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0127",
+  "metod": "startsida",
+  "namn": "Botkyrka",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "botkyrka",
+  "webb": "https://www.botkyrka.se/",
+  "webb_titel": "Botkyrka kommun - Botkyrka kommun"
+}

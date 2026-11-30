@@ -1,0 +1,21 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0684",
+  "metod": "okand",
+  "namn": "Sävsjö",
+  "osakert": [
+    "startsida:robots_disallow",
+    "webb_ej_natt:robots_disallow",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "savsjo",
+  "webb": "kalla_saknas"
+}

@@ -1,0 +1,44 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Kontrollplan för byggprojekt",
+      "rubrik": "Kontrollplan för byggprojekt",
+      "url": "https://www.kinda.se/byggaboochmiljo/byggaochplanera/bygganyttandraellerriva/kontrollplanforbyggprojekt.4.7af26dcc19fa2caddf36fe7d.html"
+    },
+    {
+      "citat": "Författarsamtal: När fasaden rämnar",
+      "rubrik": "Författarsamtal: När fasaden rämnar",
+      "url": "https://www.kinda.se/stodochomsorg/psykiskhalsaochberoende/psykiskhalsa/fokuspapsykiskhalsaiostergotland/forfattarsamtalnarfasadenramnar.4.1b3536141a00e6467791acdb.html"
+    },
+    {
+      "citat": "Undermeny AppRegistry.registerBootstrapData('12.5926e6291a0e76592308c1c','12.5926e6291a0e76592308c1c','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.5926e6291a0e76592308c1c',{\"portletName\"",
+      "rubrik": "Undermeny AppRegistry.registerBootstrapData('12.5926e6291a0e76592308c1c','12.592",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som visar skorstenens placering och utformning",
+      "rubrik": "Fasadritning som visar skorstenens placering och utformning",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar eldstadens placering i byggnaden",
+      "rubrik": "Planritning som visar eldstadens placering i byggnaden",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.kinda.se/byggaboochmiljo/byggaochplanera/bygganyttandraellerriva/bygglovochandralov/kaminerocheldstader.4.15d59a7c151bb4254b79967a.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0513",
+  "metod": "startsida",
+  "namn": "Kinda",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "kinda",
+  "webb": "https://www.kinda.se/",
+  "webb_titel": "A different Kinda life - Kinda.se"
+}

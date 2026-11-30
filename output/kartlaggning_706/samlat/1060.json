@@ -1,0 +1,24 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Det är inte tillåtet att sätta in en ny kamin, eldstad, kassett eller skorsten innan man gjort en anmälan och fått ett startbesked. Till en anmälan ska produktbeskrivning och prestandadeklaration elle",
+      "rubrik": "Det är inte tillåtet att sätta in en ny kamin, eldstad, kassett eller skorsten i",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.olofstrom.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1060",
+  "metod": "startsida",
+  "namn": "Olofström",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "olofstrom",
+  "webb": "https://www.olofstrom.se/",
+  "webb_titel": "Olofström - Olofström"
+}

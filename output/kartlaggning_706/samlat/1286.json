@@ -1,0 +1,48 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://ystad.se/kommun-och-politik/sa-styrs-ystads-kommun/den-politiska-styrningen/anslagstavla/bygglov/2026-11-10-bygglov-for-nybyggnad-av-fritidshus-rivning-samt-installation-av-eldstad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://ystad.se/kommun-och-politik/sa-styrs-ystads-kommun/den-politiska-styrningen/anslagstavla/bygglov/2026-11-18-bygglov-for-nybyggnad-av-kolonistuga-samt-rivning-och-installation-av-eldstad"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadritning om du behöver bygglov",
+      "rubrik": "Fasadritning om du behöver bygglov",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på kontrollplan",
+      "rubrik": "Förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Produktblad och prestandadeklaration för eldstaden",
+      "rubrik": "Produktblad och prestandadeklaration för eldstaden",
+      "url": ""
+    },
+    {
+      "citat": "Produktblad för rökkanalen om det är ny installation",
+      "rubrik": "Produktblad för rökkanalen om det är ny installation",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://ystad.se/bygga-och-bo/bygglov/bygga-riva-eller-andra/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1286",
+  "metod": "sitemap",
+  "namn": "Ystad",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "ystad",
+  "webb": "https://www.ystad.se/",
+  "webb_titel": "Ystads kommun - Municipality of Ystad"
+}

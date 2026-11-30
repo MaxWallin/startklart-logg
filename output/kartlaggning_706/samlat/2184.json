@@ -1,0 +1,48 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://hudiksvall.se/Bromangymnasiet/Sidor/Elev-pa-Bromangymnasiet/Artikellistning---Elev-pa-Bromangymnasiet/Nyheter---Elev-pa-Bromangymnasiet/2022-12-06-Elever-tillverkar-kaminer-till-Ukraina.html"
+    },
+    {
+      "skal": "vag:nyheter",
+      "url": "https://hudiksvall.se/Bromangymnasiet/Arkiv/Nyheter/Nyheter/2022-12-06-Elever-tillverkar-kaminer-till-Ukraina.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Planritning – redovisning av eldstadens placering i byggnaden",
+      "rubrik": "Planritning – redovisning av eldstadens placering i byggnaden",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning – redovisning av skorstenens utformning och höjd över tak enligt Boverkets byggregler (BBR).",
+      "rubrik": "Fasadritning – redovisning av skorstenens utformning och höjd över tak enligt Bo",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan – markera den byggnad som eldstaden ska installeras i.",
+      "rubrik": "Situationsplan – markera den byggnad som eldstaden ska installeras i.",
+      "url": ""
+    },
+    {
+      "citat": "Efter besiktningen skickar skorstensfejarmästaren in sotarintyg till byggnadsnämnden och när ifylld slutanmälan inlämnats av byggherren utfärdar byggnadsnämnden slutbesked.",
+      "rubrik": "Efter besiktningen skickar skorstensfejarmästaren in sotarintyg till byggnadsnäm",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://hudiksvall.se/Sidor/Bo-och-leva/Bygga/Bygglov/Installation-av-eldstad-eller-rokkanal.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2184",
+  "metod": "sitemap",
+  "namn": "Hudiksvall",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "hudiksvall",
+  "webb": "https://www.hudiksvall.se/",
+  "webb_titel": "Hudiksvalls kommun"
+}

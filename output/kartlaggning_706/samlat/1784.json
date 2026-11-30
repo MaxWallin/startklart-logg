@@ -1,0 +1,37 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.arvika.se/download/18.60d517af184e6791f9a2aeee/1670500898122/Exempel%20Enkel%20kontrollplan%20Eldstad%20och%20r%C3%B6kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:docx",
+      "url": "https://www.arvika.se/download/18.268286c418857c0f6fe4a2/1686721496338/Enkel%20kontrollplan%20eldstad%20och%20ro%CC%88kkanal.docx"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.arvika.se/download/18.268286c418857c0f6fe498/1686657604642/Enkel%20kontrollplan%20eldstad%20och%20ro%CC%88kkanal.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.arvika.se/download/18.26232c0f185620f6f0a522d6/1712231718142/Anm%C3%A4lan%20eldstad.pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1784",
+  "metod": "okand",
+  "namn": "Arvika",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "arvika",
+  "webb": "https://www.arvika.se/",
+  "webb_titel": "Arvika kommun"
+}

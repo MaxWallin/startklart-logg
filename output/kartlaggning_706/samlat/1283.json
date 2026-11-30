@@ -1,0 +1,23 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://helsingborg.se/nyheter/du-behover-gora-en-anmalan-om-du-vill-installera-en-kamin-eller-eldstad/"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "https://helsingborg.se/bo-bygga-och-miljo/eldning-och-brandskydd/kaminer-och-eldstader/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1283",
+  "metod": "sitemap",
+  "namn": "Helsingborg",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "helsingborg",
+  "webb": "https://www.helsingborg.se/",
+  "webb_titel": "Helsingborg.se | Helsingborgs stad"
+}

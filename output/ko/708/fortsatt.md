@@ -1,0 +1,1 @@
+Fortsatt session 708: las output/spec/708_icloud_natt.md, output/korningar/708/ och output/backup_logg/icloud.log. Kor inte om en korning som redan blivit klar (ny rad BACKUP_ICLOUD OK). Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

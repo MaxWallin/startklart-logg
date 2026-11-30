@@ -1,0 +1,39 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning, skala 1:100",
+      "rubrik": "Planritning, skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning - om du ska ha en ny skorsten/rökkanal, skala 1:100",
+      "rubrik": "Fasadritning - om du ska ha en ny skorsten/rökkanal, skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden och rökkanal",
+      "rubrik": "Prestandadeklaration för eldstaden och rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan",
+      "rubrik": "Förslag till kontrollplan",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://lidkoping.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/eldstad-eller-braskamin",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1494",
+  "metod": "sitemap",
+  "namn": "Lidköping",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "lidkoping",
+  "webb": "https://www.lidkoping.se/",
+  "webb_titel": "Lidköpings kommun - Lidköpings kommun"
+}

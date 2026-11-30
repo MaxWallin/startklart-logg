@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:svg",
+      "url": "https://norrkoping.se/images/18.782d6f371a0adaf9c2d2b62/1790684181463/Bygglov-illustrationer_Eldstad.svg"
+    },
+    {
+      "skal": "filtyp:svg",
+      "url": "https://norrkoping.se/images/18.782d6f371a0adaf9c2d127f/1790684067191/Bygglov-illustrationer-Eldstad-puff.svg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://norrkoping.se/images/18.2c21efd6195ada2ead51d3ed/1743665019369/Kamin%20Glotternbastun.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://norrkoping.se/images/18.181175741a0423646d06d00/1788530990832/skorstenar-500px.jpg"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://norrkoping.se/kommun-och-politik/beslut-dokument-taxor-och-avgifter/anslagstavla-plan--och-bygglagen/bygglovsanslag/2026-11-12-beslut----jarstad-323---bygglov-och-lokaliseringsprovning-for-nybyggnad-av-enbostadshus-samt-installation-av-eldstad"
+    },
+    {
+      "skal": "vag:anslagstavla",
+      "url": "https://norrkoping.se/kommunochpolitik/beslutdokumenttaxorochavgifter/anslagstavlaplanochbygglagen/bygglovsanslag/beslutjarstad323bygglovochlokaliseringsprovningfornybyggnadavenbostadshussamtinstallationaveldstad.5.438510831a1c9391c941f36.html"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "en enkel situationsplan som visar byggnadernas placering på tomten och i vilken byggnad eldstaden ska finnas",
+      "rubrik": "en enkel situationsplan som visar byggnadernas placering på tomten och i vilken ",
+      "url": ""
+    },
+    {
+      "citat": "en planritning som visar eldstadens placering i byggnaden",
+      "rubrik": "en planritning som visar eldstadens placering i byggnaden",
+      "url": ""
+    },
+    {
+      "citat": "en fasadritning som visar rökkanal/skorsten",
+      "rubrik": "en fasadritning som visar rökkanal/skorsten",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://norrkoping.se/boende-trafik-och-miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "0581",
+  "metod": "sitemap",
+  "namn": "Norrköping",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "norrkoping",
+  "webb": "https://www.norrkoping.se/",
+  "webb_titel": "Norrkoping - Norrköpings kommun"
+}

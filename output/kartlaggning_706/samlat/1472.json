@@ -1,0 +1,59 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning som tydligt visar eldstadens placering i byggnaden.",
+      "rubrik": "Planritning som tydligt visar eldstadens placering i byggnaden.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som tydligt visar var r&ouml;kkanalen g&aring;r genom bj&auml;lklag/yttertak samt skorstenens h&ouml;jd &ouml;ver taknock och takt&auml;ckning. Ange m&aring;tten p&aring; ritningen.",
+      "rubrik": "Fasadritning som tydligt visar var r&ouml;kkanalen g&aring;r genom bj&auml;lklag",
+      "url": ""
+    },
+    {
+      "citat": "F&ouml;rslag till kontrollplan som inneh&aring;ller de punkter&nbsp;som ska kontrolleras f&ouml;r att garantera &aring;tg&auml;rdens kvalitet.",
+      "rubrik": "F&ouml;rslag till kontrollplan som inneh&aring;ller de punkter&nbsp;som ska kont",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration p&aring; eldstad som visar&nbsp;verkningsgrad och utsl&auml;pp av kolmonoxid (CO). Enligt de till&aring;tna v&auml;rdena f&ouml;r rumsv&auml;rmare, Boverkets byggregler tabell 6:7",
+      "rubrik": "Prestandadeklaration p&aring; eldstad som visar&nbsp;verkningsgrad och utsl&auml",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration p&aring; r&ouml;kkanal.",
+      "rubrik": "Prestandadeklaration p&aring; r&ouml;kkanal.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration p&aring; eldstad som visar verkningsgrad och utsl&auml;pp av kolmonoxid (CO). Enligt de till&aring;tna v&auml;rdena f&ouml;r rumsv&auml;rmare, Boverkets byggregler tabell 6:7412.",
+      "rubrik": "Prestandadeklaration p&aring; eldstad som visar verkningsgrad och utsl&auml;pp a",
+      "url": ""
+    },
+    {
+      "citat": "Ifylld och underskriven kontrollplan.",
+      "rubrik": "Ifylld och underskriven kontrollplan.",
+      "url": ""
+    },
+    {
+      "citat": "Exempel p&#xE5; prestandadeklaration",
+      "rubrik": "Exempel p&#xE5; prestandadeklaration",
+      "url": "https://www.tibro.se/link/942d9ec3e2144772975cd840432b38f6.aspx"
+    }
+  ],
+  "eldstad_url": "https://www.tibro.se/Byggnation-och-boende/Byggnation/bygglov-och-byggregler/anmalan/kamin-och-eldstader/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1472",
+  "metod": "startsida",
+  "namn": "Tibro",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "tibro",
+  "webb": "https://www.tibro.se/",
+  "webb_titel": "Startsida - Tibro kommun"
+}

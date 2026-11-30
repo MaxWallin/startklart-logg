@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "förslag på kontrollplan",
+      "rubrik": "förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "prestandadeklaration, produktblad och liknande",
+      "rubrik": "prestandadeklaration, produktblad och liknande",
+      "url": ""
+    },
+    {
+      "citat": "planritning",
+      "rubrik": "planritning",
+      "url": ""
+    },
+    {
+      "citat": "Steg 1: Skapa en kontrollplan /* globals SolUtils */ window.svDocReady(function () { var config = { headerSelector: '#svid12_689c53ed18388fd1925eba0 .sol-js-toggle-collapse', contentSelector: '#svid12",
+      "rubrik": "Steg 1: Skapa en kontrollplan /* globals SolUtils */ window.svDocReady(function ",
+      "url": ""
+    },
+    {
+      "citat": "En kontrollplan är ett dokument som beskriver vilka kontroller som ska utföras i ett projekt och behövs för att säkerställa att det du ska bygga, riva eller förändra uppfyller gällande regler och tekn",
+      "rubrik": "En kontrollplan är ett dokument som beskriver vilka kontroller som ska utföras i",
+      "url": ""
+    },
+    {
+      "citat": "Steg 2: Bifoga prestandadeklaration /* globals SolUtils */ window.svDocReady(function () { var config = { headerSelector: '#svid12_689c53ed18388fd1925eba1 .sol-js-toggle-collapse', contentSelector: '#",
+      "rubrik": "Steg 2: Bifoga prestandadeklaration /* globals SolUtils */ window.svDocReady(fun",
+      "url": ""
+    },
+    {
+      "citat": "En prestandadeklaration är en beskrivning av eldstaden och rökkanalen som intygar att de är CE-märkta (miljömärkta och godkända) och beskriver utsläpp och verkningsgrad. Detta kan du redovisa genom at",
+      "rubrik": "En prestandadeklaration är en beskrivning av eldstaden och rökkanalen som intyga",
+      "url": ""
+    },
+    {
+      "citat": "Steg 3: Ta fram planritning /* globals SolUtils */ window.svDocReady(function () { var config = { headerSelector: '#svid12_689c53ed18388fd1925eba2 .sol-js-toggle-collapse', contentSelector: '#svid12_6",
+      "rubrik": "Steg 3: Ta fram planritning /* globals SolUtils */ window.svDocReady(function ()",
+      "url": ""
+    },
+    {
+      "citat": "Planritning Planritningen (en enkel skiss räcker) ska visa planlösningen med rumsanvändning (vilken typ av rum det är). På planritningen ska du ange var placeringen av eldstaden är.",
+      "rubrik": "Planritning Planritningen (en enkel skiss räcker) ska visa planlösningen med rum",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.arjang.se/kommunalservice/startsida/byggaboochmiljo/bygganyttrivaellerandra/eldstadsasomkaminugnellerspis.6692.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1765",
+  "metod": "sitemap",
+  "namn": "Årjäng",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "arjang",
+  "webb": "https://www.arjang.se/",
+  "webb_titel": "Årjäng - Årjäng"
+}

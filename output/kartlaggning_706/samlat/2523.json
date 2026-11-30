@@ -1,0 +1,86 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://gallivare.se/arkiv/nyheter/2016/2016-06-22-eldstad-och-flatverk"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://gallivare.se/images/18.3409dae11877922a0404d506/1681988584343/EldstadochFl%C3%A4tverk_Nuolaj%C3%A4rvi.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://gallivare.se/download/18.76e009d118e5f745d98d3f5/1711624179516/Eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://gallivare.se/images/18.61bf24f419e6366026b353b5/1779961012442/Eldstad%20Rallarstigen%20960x540.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "installationen tydligt påverkar byggnadens utseende. Till exempel om du vill lägga en rökkanal utanpå fasaden eller att skorstenen är väldigt hög eller stor i förhållande till byggnaden. Det görs en h",
+      "rubrik": "installationen tydligt påverkar byggnadens utseende. Till exempel om du vill läg",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för kaminen I Boverkets byggregler finns krav på verkningsgrad och utsläpp av kolmonoxid, CO. Detta ska framgå:",
+      "rubrik": "Prestandadeklaration för kaminen I Boverkets byggregler finns krav på verkningsg",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för skorstenen Krävs om ett nytt rökrör ska installas, inte om kaminen installeras till en befintlig skorsten.",
+      "rubrik": "Prestandadeklaration för skorstenen Krävs om ett nytt rökrör ska installas, inte",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan Situationsplan är en karta som visar fastigheten eller tomten med byggnader. Detta ska framgå av situationsplanen:",
+      "rubrik": "Situationsplan Situationsplan är en karta som visar fastigheten eller tomten med",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan.pdf Pdf, 109.3 kB, öppnas i nytt fönster.",
+      "rubrik": "Situationsplan.pdf",
+      "url": "https://gallivare.se/download/18.50f517cf19637ff7ea719426/1744801474099/Situationsplan.pdf"
+    },
+    {
+      "citat": "Fasadritningar Fasadritningar visar byggnadens utsida. Fasadritningar ska lämnas in för alla fasader som skorstenen syns från. Ritningarna ska redovisa:",
+      "rubrik": "Fasadritningar Fasadritningar visar byggnadens utsida. Fasadritningar ska lämnas",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning.pdf Pdf, 90.1 kB, öppnas i nytt fönster.",
+      "rubrik": "Fasadritning.pdf",
+      "url": "https://gallivare.se/download/18.50f517cf19637ff7ea719491/1744801574722/Fasadritning.pdf"
+    },
+    {
+      "citat": "Fasad- eller takändring",
+      "rubrik": "Fasad- eller takändring",
+      "url": "https://gallivare.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga-eller-andra/fasad--eller-takandring"
+    },
+    {
+      "citat": "Kontrollplaner",
+      "rubrik": "Kontrollplaner",
+      "url": "https://gallivare.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga-eller-andra/kontrollplaner"
+    },
+    {
+      "citat": "Naturvård, parker Undersidor för Naturvård, parker AppRegistry.registerBootstrapData('12.4b2099d3183113ac836bfe','12.4b2099d3183113ac836bfe','AGNOSTIC_RENDERER'); AppRegistry.registerInitialState('12.",
+      "rubrik": "Naturvård, parker",
+      "url": "https://gallivare.se/bygga-bo-och-miljo/naturvard-parker"
+    }
+  ],
+  "eldstad_url": "https://gallivare.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga-eller-andra/eldstad-kamin--rokkanal",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2523",
+  "metod": "sitemap",
+  "namn": "Gällivare",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "gallivare",
+  "webb": "https://www.gallivare.se/",
+  "webb_titel": "Gällivare kommun"
+}

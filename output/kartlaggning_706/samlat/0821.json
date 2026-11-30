@@ -1,0 +1,19 @@
+{
+  "antal_hamtningar": 0,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0821",
+  "metod": "okand",
+  "namn": "Högsby",
+  "osakert": [
+    "webbplats_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "",
+  "webb": "kalla_saknas"
+}

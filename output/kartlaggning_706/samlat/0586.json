@@ -1,0 +1,43 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.mjolby.se/download/18.18e020761847739bfad3ffa2/1669620406476/Riktlinjer%20braskaminer.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.mjolby.se/images/18.18e020761847739bfad3ff91/1669620308379/Styrdokument%20riktlinjer%20braskaminer.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadritning vid installation av en ny rökkanal",
+      "rubrik": "Fasadritning vid installation av en ny rökkanal",
+      "url": ""
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.mjolby.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/kaminer-och-eldstader",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "0586",
+  "metod": "sitemap",
+  "namn": "Mjölby",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "mjolby",
+  "webb": "https://www.mjolby.se/",
+  "webb_titel": "Mjölby kommun"
+}

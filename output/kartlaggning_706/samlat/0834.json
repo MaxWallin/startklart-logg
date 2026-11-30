@@ -1,0 +1,34 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Planritning som redovisar eldstadens placering i fastigheten",
+      "rubrik": "Planritning som redovisar eldstadens placering i fastigheten",
+      "url": ""
+    },
+    {
+      "citat": "Minst två fasadritningar som redovisar skorstenen med höjd från taket där skorstenen passerar. (Inlämnas vid installation av rökkanal.)",
+      "rubrik": "Minst två fasadritningar som redovisar skorstenen med höjd från taket där skorst",
+      "url": ""
+    },
+    {
+      "citat": "Fabrikat och typ på en miljögodkänd eldstad och rökkanal som ska installeras. (prestandadeklaration)",
+      "rubrik": "Fabrikat och typ på en miljögodkänd eldstad och rökkanal som ska installeras. (p",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.torsas.se/bo-miljo-trafik/bygga-andra-riva/anmalan-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "0834",
+  "metod": "startsida",
+  "namn": "Torsås",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "torsas",
+  "webb": "https://www.torsas.se/",
+  "webb_titel": "Torsås kommun"
+}

@@ -1,0 +1,62 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://vindeln.se/download/18.2fc99f9e194882569c1577/1739363072760/Digitalt%20ifyllnadsbar%20kontrollplan%20f%C3%B6r%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://vindeln.se/images/18.435c9eab1850734d79f96b/1678089306859/Puff%20braskamin.jpg"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://vindeln.se/download/18.11ff4e2719e2a9c6ecf22f/1779449802944/F%C3%B6rslag%20till%20kontrollplan%20eldstad%20enligt%20BFS%202024%20%20(3).pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Om fasaden påverkas, som till exempel av utanpåliggande rökkanal eller ny skorsten, krävs fasadritningar.",
+      "rubrik": "Om fasaden påverkas, som till exempel av utanpåliggande rökkanal eller ny skorst",
+      "url": ""
+    },
+    {
+      "citat": "Om det finns flera byggnader på fastigheten krävs en situationsplan som visar vilken byggnad som berörs av installationen.",
+      "rubrik": "Om det finns flera byggnader på fastigheten krävs en situationsplan som visar vi",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration. Det är ett dokument som redovisar en produkts egenskaper och prestanda. Denna ska redovisa koloxidutsläpp och verkningsgrad. Dokumentet tillhandahålls av produkttillverkaren.",
+      "rubrik": "Prestandadeklaration. Det är ett dokument som redovisar en produkts egenskaper o",
+      "url": ""
+    },
+    {
+      "citat": "Behövs kontrollplan och kontrollansvarig?",
+      "rubrik": "Behövs kontrollplan och kontrollansvarig?",
+      "url": ""
+    },
+    {
+      "citat": "Du behöver en kontrollplan för att få börja bygga. En kontrollplan är ett dokument som beskriver den kontroll som en byggherre ska utföra i ett byggprojekt för att uppfylla bestämmelserna i Plan- och ",
+      "rubrik": "Du behöver en kontrollplan för att få börja bygga. En kontrollplan är ett dokume",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan för eldstad - Digitalt ifyllningsbar. Gäller fr.o.m. 1 dec 2025 Pdf, 272.5 kB, öppnas i nytt fönster.",
+      "rubrik": "Kontrollplan för eldstad - Digitalt ifyllningsbar. Gäller fr.o.m. 1 dec 2025",
+      "url": "https://vindeln.se/download/18.11ff4e2719e2a9c6ecf22f/1779449802944/F%C3%B6rslag%20till%20kontrollplan%20eldstad%20enligt%20BFS%202024%20%20(3).pdf"
+    }
+  ],
+  "eldstad_url": "https://vindeln.se/bygga-miljo-och-infrastruktur/bygga-andra-eller-riva/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "2404",
+  "metod": "sitemap",
+  "namn": "Vindeln",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "vindeln",
+  "webb": "https://www.vindeln.se/",
+  "webb_titel": "Vindelns kommun"
+}

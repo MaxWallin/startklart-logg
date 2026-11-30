@@ -1,0 +1,49 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "F&ouml;rslag till kontrollplan",
+      "rubrik": "F&ouml;rslag till kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Planritning (m&auml;rk ut var i huset eldstaden ska placeras), ritningen ska vara i skala 1:100 och A3- eller A4-format",
+      "rubrik": "Planritning (m&auml;rk ut var i huset eldstaden ska placeras), ritningen ska var",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning d&auml;r skorsten finns inritad, skala 1:100 i A3- eller A4-format",
+      "rubrik": "Fasadritning d&auml;r skorsten finns inritad, skala 1:100 i A3- eller A4-format",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration p&aring; eldstad samt r&ouml;kr&ouml;r om s&aring;dant installeras.",
+      "rubrik": "Prestandadeklaration p&aring; eldstad samt r&ouml;kr&ouml;r om s&aring;dant inst",
+      "url": ""
+    },
+    {
+      "citat": "Innan du b&ouml;rjar installera braskamin eller annan eldstad m&aring;ste du ha ett startbesked fr&aring;n byggnadsn&auml;mnden. Du f&aring;r startbeskedet efter att anm&auml;lan och f&ouml;rslag till",
+      "rubrik": "Innan du b&ouml;rjar installera braskamin eller annan eldstad m&aring;ste du ha ",
+      "url": ""
+    },
+    {
+      "citat": "Innan installationen tas i bruk m&aring;ste du ha ett slutbesked. Slutbesked erh&aring;lls genom att l&auml;mna in undertecknad kontrollplan samt intyg fr&aring;n skorstensfejarm&auml;staren.",
+      "rubrik": "Innan installationen tas i bruk m&aring;ste du ha ett slutbesked. Slutbesked erh",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://hjo.se/bostad--miljo/bygglov-och-anmalan/vad-vill-du-bygga/eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1497",
+  "metod": "sitemap",
+  "namn": "Hjo",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "hjo",
+  "webb": "https://www.hjo.se/",
+  "webb_titel": "Hjo kommun - Tr&#xE4;staden vid V&#xE4;ttern - Hjo kommun"
+}

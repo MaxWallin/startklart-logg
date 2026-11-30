@@ -1,0 +1,21 @@
+{
+  "antal_hamtningar": 8,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2418",
+  "metod": "okand",
+  "namn": "Malå",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "mala",
+  "webb": "https://www.mala.se/",
+  "webb_titel": "Startsida | Mal&#xE5; Kommun"
+}

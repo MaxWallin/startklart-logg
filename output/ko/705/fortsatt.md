@@ -1,0 +1,1 @@
+Fortsatt session 705: las output/spec/705_backup_icloud.md, output/korningar/705/ och output/backup_logg/icloud.log. Kor inte om en rsync som redan blivit klar. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

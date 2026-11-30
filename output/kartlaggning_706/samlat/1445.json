@@ -1,0 +1,86 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "http://www.essunga.se/download/18.4d092e01759507d7512ba7/1604589337879/exempelritning%20braskamin-skorstens.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "http://www.essunga.se/download/18.4d092e01759507d7512de4/1604589348168/Kontrollplan%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "http://www.essunga.se/images/18.2b9d495319fb73896f52119e/1789137182781/Exempelbild%20eldstad%20cgpt%20utan%20rubrik.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "http://www.essunga.se/images/18.417be8aa1804567beb6c4a2/1651576777066/eliassons%20kamin.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "http://www.essunga.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/fasadandring.html"
+    },
+    {
+      "citat": "Ändring av bärande konstruktion AppRegistry.registerBootstrapData('12.6a13007819df71ee260a5c2','e9fe0298-1e7a-2b03-4c2c-2cc49f5c9e32','MenuItems',[],{\"items\":[{\"name\":\"Altan, trädäck\",\"linkText\":\"Alta",
+      "rubrik": "Ändring av bärande konstruktion",
+      "url": "http://www.essunga.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/andring-av-barande-konstruktion.html"
+    },
+    {
+      "citat": "Ödehusinventering AppRegistry.registerBootstrapData('12.6a13007819df71ee260a5c2','8f79512c-c982-2847-20fb-3e2e59d7293e','MenuItems',[\"e9fe0298-1e7a-2b03-4c2c-2cc49f5c9e32\"],{\"items\":[{\"name\":\"Avgifter",
+      "rubrik": "Ödehusinventering",
+      "url": "http://www.essunga.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/odehusinventering.html"
+    },
+    {
+      "citat": "Medborgarhuset Amiralen - framtidens mötesplats i Nossebro AppRegistry.registerBootstrapData('12.6a13007819df71ee260a5c2','3fd0a466-44de-afb2-169e-c11cce963334','MenuItems',[\"8f79512c-c982-2847-20fb-3",
+      "rubrik": "Medborgarhuset Amiralen - framtidens mötesplats i Nossebro",
+      "url": "http://www.essunga.se/bygga-bo--miljo/medborgarhuset-amiralen---framtidens-motesplats-i-nossebro.html"
+    },
+    {
+      "citat": "Kommun &amp; politik AppRegistry.registerBootstrapData('12.6a13007819df71ee260a5c2','2da6fbe7-aa14-6a93-35df-572737e62d94','MenuItems',[\"3fd0a466-44de-afb2-169e-c11cce963334\"],{\"items\":[{\"name\":\"Utbil",
+      "rubrik": "Kommun &amp; politik",
+      "url": "http://www.essunga.se/kommun--politik.html"
+    },
+    {
+      "citat": "En planritning",
+      "rubrik": "En planritning",
+      "url": ""
+    },
+    {
+      "citat": "En fasadritning (om du ska ha en ny skorsten)",
+      "rubrik": "En fasadritning (om du ska ha en ny skorsten)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden och rökkanalen",
+      "rubrik": "Prestandadeklaration för eldstaden och rökkanalen",
+      "url": ""
+    },
+    {
+      "citat": "Vid nyinstallation måste du skicka in ett sotningsintyg och invänta slutbesked innan du får ta din eldstad i bruk",
+      "rubrik": "Vid nyinstallation måste du skicka in ett sotningsintyg och invänta slutbesked i",
+      "url": ""
+    },
+    {
+      "citat": "Vedeldning är en av de största källorna till hälsofarliga luftföroreningar i Sverige. Genom att elda på rätt sätt kan du bidra till att minska utsläppen, samtidigt som luften blir bättre där du bor. A",
+      "rubrik": "Anmälan byggnadsåtgärder som inte kräver bygglov",
+      "url": "https://sjalvservice.essunga.se/byggnadsatgarder"
+    }
+  ],
+  "eldstad_url": "http://www.essunga.se/bygga-bo--miljo/bygga-nytt-andra-eller-riva/vad-ska-du-bygga/eldstad-braskamin-och-skorsten.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1445",
+  "metod": "sitemap",
+  "namn": "Essunga",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "essunga",
+  "webb": "https://www.essunga.se/",
+  "webb_titel": "Essunga kommun"
+}

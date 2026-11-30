@@ -1,0 +1,57 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://finspang.se/images/18.593d9f916faedec34412b4f/1579594604364/braskamin-foto-rune-enstad-unsplash.jpg"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://finspang.se/images/18.a4816671919742f78614a01/1725265648304/Puff_skorsten.webp"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://finspang.se/images/18.176d3348187eadf3f0249f82/1684325864636/Skorstenen_som_sprangdes2.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://finspang.se/images/18.176d3348187eadf3f0249f86/1684326000399/Skorstenen_som_sprangdes.jpg"
+    },
+    {
+      "skal": "filtyp:docx",
+      "url": "https://finspang.se/download/18.28e3abdf16d6c5bf55838663/1570706259347/Kontrollplan,%20eldstad.docx"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://finspang.se/download/18.243076b117f44ad5051281dc/1646911647766/NY%20Exempelritningar%20Installation%20av%20ny%20eldstadDel1.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://finspang.se/download/18.243076b117f44ad5051281dd/1646911647788/NY%20Exempelritningar%20Installation%20av%20ny%20eldstadDel2.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://finspang.se/download/18.243076b117f44ad5051281de/1646911647830/NY%20Exempelritningar%20Installation%20av%20ny%20eldstadDel3.pdf"
+    },
+    {
+      "skal": "filtyp:docx",
+      "url": "https://finspang.se/download/18.25712817085ca3792182cd/1583318218057/Kontrollplan,%20eldstad.docx"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0562",
+  "metod": "okand",
+  "namn": "Finspång",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "finspang",
+  "webb": "https://www.finspang.se/",
+  "webb_titel": "Finspångs kommun - Finspångs kommun"
+}

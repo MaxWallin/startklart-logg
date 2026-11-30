@@ -1,0 +1,54 @@
+{
+  "antal_hamtningar": 10,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.sundbyberg.se/images/18.7d130ee1191784091766bc5/1724770171754/kaminer_eldst%C3%A4der.png"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "byta en befintlig eldstad till en tyngre om det kräver förstärkning i byggnadens bärande konstruktion",
+      "rubrik": "byta en befintlig eldstad till en tyngre om det kräver förstärkning i byggnadens",
+      "url": ""
+    },
+    {
+      "citat": "Du kan behöva söka bygglov för en fasadändring beroende på vilken byggnad och fasad du vill göra ändringen på.",
+      "rubrik": "Du kan behöva söka bygglov för en fasadändring beroende på vilken byggnad och fa",
+      "url": ""
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.sundbyberg.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/fasadandring"
+    },
+    {
+      "citat": "Fasad- och planritning skala 1:100",
+      "rubrik": "Fasad- och planritning skala 1:100",
+      "url": ""
+    },
+    {
+      "citat": "Produktblad",
+      "rubrik": "Produktblad",
+      "url": ""
+    },
+    {
+      "citat": "Kontrollplan",
+      "rubrik": "Kontrollplan",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.sundbyberg.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/bygglovsguide/kaminer-eldstader-och-skorsten",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0183",
+  "metod": "sitemap",
+  "namn": "Sundbyberg",
+  "osakert": [],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "sundbyberg",
+  "webb": "https://www.sundbyberg.se/",
+  "webb_titel": "Sundbybergs stad"
+}

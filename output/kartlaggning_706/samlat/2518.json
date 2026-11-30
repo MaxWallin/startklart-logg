@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2518",
+  "metod": "okand",
+  "namn": "Övertorneå",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "overtornea",
+  "webb": "https://www.overtornea.se/",
+  "webb_titel": "Välkommen till Övertorneå kommun"
+}

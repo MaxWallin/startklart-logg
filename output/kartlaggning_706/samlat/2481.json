@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "2481",
+  "metod": "okand",
+  "namn": "Lycksele",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "lycksele",
+  "webb": "https://www.lycksele.se/",
+  "webb_titel": "Lycksele kommun"
+}

@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.svenljunga.se/download/18.6ac5dd77164a798c8584466/1655971785356/Exempel%20p%C3%A5%20kontrollplan%20f%C3%B6r%20eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "byte till en tyngre eldstad som kan påverka byggnadens konstruktion",
+      "rubrik": "byte till en tyngre eldstad som kan påverka byggnadens konstruktion",
+      "url": ""
+    },
+    {
+      "citat": "Krav på CE-märkning och prestandadeklaration",
+      "rubrik": "Krav på CE-märkning och prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Planritning",
+      "rubrik": "Planritning",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning",
+      "rubrik": "Fasadritning",
+      "url": ""
+    },
+    {
+      "citat": "Sektionsritning",
+      "rubrik": "Sektionsritning",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration",
+      "rubrik": "Prestandadeklaration",
+      "url": ""
+    },
+    {
+      "citat": "Förslag på kontrollplan",
+      "rubrik": "Förslag på kontrollplan",
+      "url": ""
+    },
+    {
+      "citat": "Uppdaterad: 11 juni 2026 Bostäder och boendemiljö Bygga nytt, ändra eller riva Bygglovsprocessen Bygglovsguide Altan Attefallsåtgärder Balkong Bastu Bergvärme Brygga Bygga en Parkering Byggbod Carport",
+      "rubrik": "Bostäder och boendemiljö",
+      "url": "https://www.svenljunga.se/bygga-bo-miljo--trafik/bostader-och-boendemiljo"
+    }
+  ],
+  "eldstad_url": "https://www.svenljunga.se/bygga-bo-miljo--trafik/bygga-nytt-andra-eller-riva/bygglovsguide/eldstad",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1465",
+  "metod": "sitemap",
+  "namn": "Svenljunga",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "svenljunga",
+  "webb": "https://www.svenljunga.se/",
+  "webb_titel": "Svenljunga.se - Svenljunga.se"
+}

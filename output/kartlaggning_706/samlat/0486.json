@@ -1,0 +1,45 @@
+{
+  "antal_hamtningar": 11,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.strangnas.se/images/18.135316ab16d1a094fb1eb2e4/1568871944561/3D_Kjellgren_Kaminsky_190917.JPG"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.strangnas.se/images/18.757aa9d716d45cf8d6fc13d/1568873896125/3D_Kjellgren_Kaminsky_190917.JPG"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.strangnas.se/images/18.2095f6df17d7ed57a119892d/1638872396099/eld_eldstad_brasa_host_vinter_elda.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.strangnas.se/images/18.4d9656f518de5263c2c1c762/1709125135925/eld_eldstad_brasa_host_vinter_elda.jpg"
+    },
+    {
+      "skal": "innehall",
+      "url": "https://www.strangnas.se/arkiv/e-tjanster/e-tjanster/2018-09-11-eldstad-och-rokkanal-anmal-installation"
+    },
+    {
+      "skal": "innehall",
+      "url": "https://www.strangnas.se/download/18.45bb97016d160e0e3c33b80/1568206496146/Arkitektf%C3%B6rslag%20Kjellgren%20Kaminsky"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0486",
+  "metod": "okand",
+  "namn": "Strängnäs",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "strangnas",
+  "webb": "https://www.strangnas.se/",
+  "webb_titel": "Strängnäs kommun - Strängnäs kommun"
+}

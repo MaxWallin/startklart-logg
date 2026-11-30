@@ -1,0 +1,62 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:docx",
+      "url": "https://www.kramfors.se/download/18.135c270917ee3ffc82b18df/1644849320811/kontrollplan_eldstad.docx"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.kramfors.se/download/18.135c270917ee3ffc82b18e0/1644849320823/kontrollplan_eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.kramfors.se/download/18.22cd92b1808e7232f031a7/1652276925709/exempel_ritning_eldstad.pdf"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Bygglov kan behövas om eldstaden behöver en ny skorsten som påverkar byggnadens utseende mycket t.ex. om skorstenen placeras på en fasad. Läs mer på Måla om och byta fasad .",
+      "rubrik": "Måla om och byta fasad",
+      "url": "https://www.kramfors.se/bygga-bo--miljo/bygga-andra-eller-riva/villor-och-fritidshus/bygga-om-eller-andra/mala-om-och-byta-fasad.html"
+    },
+    {
+      "citat": "Situationsplan (eller fyll i e-tjänsten)",
+      "rubrik": "Situationsplan (eller fyll i e-tjänsten)",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar var i huset skorstenen placeras.",
+      "rubrik": "Planritning som visar var i huset skorstenen placeras.",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration, teknisk beskrivning eller CE-märkning.",
+      "rubrik": "Prestandadeklaration, teknisk beskrivning eller CE-märkning.",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning, om det är en ny skorsten. Finns det ingen fasadritning att utgå ifrån kan ett foto användas där den nya skorstenen ritas in. Fotot ska vara från gaveln och skorstenen ska måttsätts med t",
+      "rubrik": "Fasadritning, om det är en ny skorsten. Finns det ingen fasadritning att utgå if",
+      "url": ""
+    },
+    {
+      "citat": "Ritningarna ska vara fackmässigt utförda. Under Blanketter, exempel ritningar och kontrollplaner hittar du exempel på hur ritningar ska utformas och vad de ska innehålla.",
+      "rubrik": "Blanketter, exempel ritningar och kontrollplaner",
+      "url": "https://www.kramfors.se/bygga-bo--miljo/bygga-andra-eller-riva/stod-och-exempel-for-ansokan/blanketter-exempelritningar-och-kontrollplaner.html"
+    }
+  ],
+  "eldstad_url": "https://www.kramfors.se/bygga-bo--miljo/bygga-andra-eller-riva/villor-och-fritidshus/kamin-vedspis-och-andra-eldstader.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "2282",
+  "metod": "sitemap",
+  "namn": "Kramfors",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "kramfors",
+  "webb": "https://www.kramfors.se/",
+  "webb_titel": "Kramfors kommun | mitt i Höga kusten"
+}

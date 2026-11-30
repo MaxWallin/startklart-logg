@@ -1,0 +1,64 @@
+{
+  "antal_hamtningar": 13,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:nyheter",
+      "url": "https://www.landskrona.se/nyheter/elda-ratt-i-din-eldstad/"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Nya skorstenar som placeras på en- och tvåbostadshus ska helst vara små och placerade så nära taknocken som möjligt. En skorsten kan kräva bygglov om det krävs bygglov för fasadändring på byggnaden.",
+      "rubrik": "fasadändring",
+      "url": "https://www.landskrona.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/fasadandring/"
+    },
+    {
+      "citat": "Vara integrerad med färgerna på den bakomliggande fasaden.",
+      "rubrik": "Vara integrerad med färgerna på den bakomliggande fasaden.",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan. Situationsplan som visar vilken byggnad på tomten som berörs.",
+      "rubrik": "Situationsplan. Situationsplan som visar vilken byggnad på tomten som berörs.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning. På planritningen ska du markera eldstadens placering i byggnaden med ett x.",
+      "rubrik": "Planritning. På planritningen ska du markera eldstadens placering i byggnaden me",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration eller teknisk beskrivning av kaminen.",
+      "rubrik": "Prestandadeklaration eller teknisk beskrivning av kaminen.",
+      "url": ""
+    },
+    {
+      "citat": "Situationsplan som visar vilken byggnad på tomten som berörs och var den nya skorstenen placeras. Måttsätt till fastighetsgräns.",
+      "rubrik": "Situationsplan som visar vilken byggnad på tomten som berörs och var den nya sko",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som visar den nya skorstenens placering på taket och höjd. Måttsätt höjden.",
+      "rubrik": "Fasadritning som visar den nya skorstenens placering på taket och höjd. Måttsätt",
+      "url": ""
+    },
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.landskrona.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/fasadandring/"
+    }
+  ],
+  "eldstad_url": "https://www.landskrona.se/bygga-bo-och-miljo/bygga-nytt-andra-eller-riva/vad-vill-du-bygga/eldstad-kamin-och-rokkanal/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1282",
+  "metod": "sitemap",
+  "namn": "Landskrona",
+  "osakert": [],
+  "plattform": "open_eplatform",
+  "sektion": null,
+  "slug": "landskrona",
+  "webb": "https://www.landskrona.se/",
+  "webb_titel": "Landskrona stad"
+}

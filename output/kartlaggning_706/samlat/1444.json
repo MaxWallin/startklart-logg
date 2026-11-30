@@ -1,0 +1,69 @@
+{
+  "antal_hamtningar": 12,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.grastorp.se/download/18.4d092e01759507d751142ba/1605029870994/anmalan%20vedeldning%20eldstad,%20panna%20%20skorsten%20grastorp.pdf"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.grastorp.se/download/18.4d092e01759507d75114363/1605029872098/Exempel%20ritning%20eldstad.pdf"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://www.grastorp.se/images/18.6cf588241a0a93110e45ecf/1790165443281/Exempelbild%20eldstad%20cgpt%20utan%20rubrik.jpg"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Fasadändring",
+      "rubrik": "Fasadändring",
+      "url": "https://www.grastorp.se/bygga-bo-och-miljo/bo-och-bygga/bygga-nytt-andra-eller-riva/vad-ska-du-bygga-/fasadandring.html"
+    },
+    {
+      "citat": "Ändring av bärande konstruktion",
+      "rubrik": "Ändring av bärande konstruktion",
+      "url": "https://www.grastorp.se/bygga-bo-och-miljo/bo-och-bygga/bygga-nytt-andra-eller-riva/vad-ska-du-bygga-/andring-av-barande-konstruktion.html"
+    },
+    {
+      "citat": "En planritning",
+      "rubrik": "En planritning",
+      "url": ""
+    },
+    {
+      "citat": "En fasadritning (om du ska ha en ny skorsten)",
+      "rubrik": "En fasadritning (om du ska ha en ny skorsten)",
+      "url": ""
+    },
+    {
+      "citat": "Prestandadeklaration för eldstaden och rökkanalen",
+      "rubrik": "Prestandadeklaration för eldstaden och rökkanalen",
+      "url": ""
+    },
+    {
+      "citat": "Vid nyinstallation måste du skicka in ett sotningsintyg och invänta slutbesked innan du får ta din eldstad i bruk",
+      "rubrik": "Vid nyinstallation måste du skicka in ett sotningsintyg och invänta slutbesked i",
+      "url": ""
+    },
+    {
+      "citat": "Vedeldning är en av de största källorna till hälsofarliga luftföroreningar i Sverige. Genom att elda på rätt sätt kan du bidra till att minska utsläppen, samtidigt som luften blir bättre där du bor. A",
+      "rubrik": "Anmälan byggnadsåtgärder som inte kräver bygglov",
+      "url": "https://sjalvservice.grastorp.se/byggnadsatgarder"
+    }
+  ],
+  "eldstad_url": "https://www.grastorp.se/bygga-bo-och-miljo/bo-och-bygga/bygga-nytt-andra-eller-riva/vad-ska-du-bygga-/eldstad-braskamin-och-skorsten.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "blankett",
+  "kod": "1444",
+  "metod": "sitemap",
+  "namn": "Grästorp",
+  "osakert": [
+    "titel_mismatch"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "grastorp",
+  "webb": "https://www.grastorp.se/",
+  "webb_titel": "Startsida - Startsida"
+}

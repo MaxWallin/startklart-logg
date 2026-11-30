@@ -1,0 +1,61 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.mullsjo.se/images/18.633507bc182e95d0e7a34fd5/1663059923715/Eldstad.png"
+    },
+    {
+      "skal": "filtyp:png",
+      "url": "https://www.mullsjo.se/images/18.3fecf55318383cc18ff2c2cd/1665641403684/Eldstad%20640x426.png"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.mullsjo.se/boende-miljo-och-trafik/brandskydd-sotning-och-eldning/sotning-brandskyddskontroll-eldstader-och-braskaminer/installera-eldstad-rokror-eller-vedeldad-bastu"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.mullsjo.se/boende-miljo-och-trafik/brandskydd-sotning-och-eldning/sotning-brandskyddskontroll-eldstader-och-braskaminer/elda-ratt-och-sakert-i-din-eldstad"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.mullsjo.se/boende-miljo-och-trafik/brandskydd-sotning-och-eldning/sotning-brandskyddskontroll-eldstader-och-braskaminer"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.mullsjo.se/boende-miljo-och-trafik/brandskydd-sotning-och-eldning/sotning-brandskyddskontroll-eldstader-och-braskaminer/brandskyddskontroll-av-eldstad-skortsten"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.mullsjo.se/boende-miljo-och-trafik/brandskydd-sotning-och-eldning/sotning-brandskyddskontroll-eldstader-och-braskaminer/brandskyddskontroll-av-eldstad-skortsten/frister-tidsintervall-for-brandskyddskontroll"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.mullsjo.se/boende-miljo-och-trafik/brandskydd-sotning-och-eldning/sotning-brandskyddskontroll-eldstader-och-braskaminer/rengoring-sotning-av-eldstad"
+    },
+    {
+      "skal": "vag:sotning",
+      "url": "https://www.mullsjo.se/boende-miljo-och-trafik/brandskydd-sotning-och-eldning/sotning-brandskyddskontroll-eldstader-och-braskaminer/rengoring-sotning-av-eldstad/frister-tidsintervall-for-rengoring-sotning"
+    },
+    {
+      "skal": "filtyp:pdf",
+      "url": "https://www.mullsjo.se/download/18.69a0eaa216d6ce0ef0e8296/1569783447888/Anm%C3%A4lan%20om%20eldstad_r%C3%B6kkanal%20(pdf).pdf"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "0642",
+  "metod": "okand",
+  "namn": "Mullsjö",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "mullsjo",
+  "webb": "https://www.mullsjo.se/",
+  "webb_titel": "Mullsjö - Mullsjö"
+}

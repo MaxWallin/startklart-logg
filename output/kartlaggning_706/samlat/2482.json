@@ -1,0 +1,41 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "vag:/images/",
+      "url": "https://skelleftea.se/images/18.45e4d1dc187eadead392bb0/1702987879135/eldstad2.webp"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://skelleftea.se/images/18.1df384961a01d76bcaf3d5/1787215814051/mp42948746-staplad-ved-och-eld-i-kamin.jpg"
+    },
+    {
+      "skal": "filtyp:jpg",
+      "url": "https://skelleftea.se/images/18.1df384961a01d76bcaf3d8/1787215837496/(2)%20mp42948746-staplad-ved-och-eld-i-kamin.jpg"
+    },
+    {
+      "skal": "vag:/images/",
+      "url": "https://skelleftea.se/images/18.234a701c1863c067849272c/1704275404872/egg%20skorsten.webp"
+    }
+  ],
+  "bilagor": [
+    {
+      "citat": "Om du vill installera en ny skorsten på ett hus som är K-märkt och skorstenen placeras på fasaden. Ansök om bygglov (Länk till annan webbplats) AppRegistry.registerApp({applicationId:'se.soleilit.acti",
+      "rubrik": "Om du vill installera en ny skorsten på ett hus som är K-märkt och skorstenen pl",
+      "url": "https://sjalvservice.skelleftea.se/Bygglovansokan"
+    }
+  ],
+  "eldstad_url": "https://skelleftea.se/invanare/startsida/bygga-bo-och-miljo/energi-och-uppvarmning/eldstader-och-vedeldning",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2482",
+  "metod": "sitemap",
+  "namn": "Skellefteå",
+  "osakert": [],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "skelleftea",
+  "webb": "https://www.skelleftea.se/",
+  "webb_titel": "Skellefteå kommun - Skellefteå kommun"
+}

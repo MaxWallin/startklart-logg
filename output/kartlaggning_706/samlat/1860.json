@@ -1,0 +1,25 @@
+{
+  "antal_hamtningar": 9,
+  "avvikelser_mot_grund": [],
+  "avvisade": [
+    {
+      "skal": "innehall",
+      "url": "https://www.laxa.se/Bygg-och-miljo/Bygga-nytt-andra-eller-riva/Bygglovsguide/Kaminer-och-eldstader.html"
+    }
+  ],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1860",
+  "metod": "okand",
+  "namn": "Laxå",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "laxa",
+  "webb": "https://www.laxa.se/",
+  "webb_titel": "Laxå kommun - Laxå kommun"
+}

@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 7,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "kalla_saknas",
+  "eldstadsspecifik": false,
+  "inskicksvag": "okand",
+  "kod": "1862",
+  "metod": "okand",
+  "namn": "Degerfors",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "degerfors",
+  "webb": "https://www.degerfors.se/",
+  "webb_titel": "Degerfors kommun - Degerfors kommun"
+}
