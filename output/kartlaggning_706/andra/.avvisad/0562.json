@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "https://www.finspang.se/omsorgochtrygghet/beredskap-och-raddningstjanst/raddningstjanst/hem-och-fritid/eldning",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0562",
+  "metod": "pass2_start",
+  "namn": "Finspång",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "finspang",
+  "webb": "https://www.finspang.se/",
+  "webb_titel": "Finspångs kommun - Finspångs kommun"
+}

@@ -1,26 +1,13 @@
 {
-  "antal_hamtningar": 11,
+  "antal_hamtningar": 4,
   "avvikelser_mot_grund": [],
-  "avvisade": [
-    {
-      "skal": "filtyp:pdf",
-      "url": "https://malung-salen.se/download/18.43d5e5d91870d3eeb683518/1679662538579/Eldstad%20och%20r%C3%B6kkanal%20ifyllbar%20(bilaga%20till%20Anm%C3%A4lan).pdf"
-    },
-    {
-      "skal": "filtyp:pdf",
-      "url": "https://malung-salen.se/download/18.af5a4a018418b6a06c3e7ed/1669034429171/Erforderliga%20handlingar%20eldstad%20och%20r%C3%B6kkanal.pdf"
-    },
-    {
-      "skal": "innehall",
-      "url": "https://malung-salen.se/download/18.75a3baec18418ccdbc432b52/1668672196960/Kamineldning.mp4"
-    }
-  ],
+  "avvisade": [],
   "bilagor": [],
-  "eldstad_url": "kalla_saknas",
-  "eldstadsspecifik": false,
+  "eldstad_url": "https://www.malung-salen.se/bygga-bo-och-miljo/bygg-och-plan",
+  "eldstadsspecifik": true,
   "inskicksvag": "okand",
   "kod": "2023",
-  "metod": "okand",
+  "metod": "pass2_start",
   "namn": "Malung-Sälen",
   "osakert": [
     "eldstad_lank_saknas"

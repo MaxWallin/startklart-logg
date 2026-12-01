@@ -1,0 +1,20 @@
+{
+  "0115": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_slutfor": true,
+    "har_marke_rokkanal": false,
+    "har_nvi3000": true,
+    "har_skicka_in": true
+  },
+  "2380": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 2,
+    "har_fyll_i": true,
+    "har_slutfor": true,
+    "har_marke_rokkanal": true,
+    "har_nvi3000": true,
+    "har_skicka_in": true
+  }
+}

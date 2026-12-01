@@ -1,0 +1,42 @@
+# Kundguide (standardfall ny braskamin + ny skorsten)
+Kommun: Täby (0160)
+E-tjanst: https://service.taby.se/TAB-BYGG-PBL
+Undertext: Anmälan om eldstad / rökkanal | Täby kommun
+
+## Bilagor (upload_rader)
+- id=? etikett=Situationsplan lage=kravs filer=situationsplan
+- id=? etikett=Planritning lage=kravs filer=planritning
+- id=? etikett=Fasadritning lage=kravs filer=fasad
+- id=? etikett=Övriga filtyper lage=kravs filer=dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf; kontrollplan
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Välj fastighet
+   Din fastighet visas automatiskt när du loggat in. Klicka Nästa.
+3. Peka ut byggnad på kartan
+   Peka ut byggnaden/området på kartan. Klicka Nästa.
+4. Välj åtgärd
+   Välj Eldstad i listan. Klicka Nästa.
+5. Fyll i så här i e-tjänsten
+   Fyll i dessa Svar i e-tjänsten enligt tabellen: Under rubriken Uppgifter om eldstad eller rökkanalen listas följande punkter enbart som information (ingen inmatning): Märke och modell, Vikt, Vilken slags konstruktion eldstaden placeras på, Vem eller vilket företag som utför installationen, Hur förbränningsluft tillförs, Tilluftsintag på grannhus som kan störas av röken.
+    Huvud: Fält i e-tjänsten | Skriv/välj
+    - Beskriv ändring i fritext: Installation av eldstaden med utanpåliggande ny skorsten. Se bifogade handlingar.
+    - Påverkas fasad av installationen eller ändringen? *: Ja
+    - På vilken typ av byggnad ska ändringen utföras? *: Enbostadshus
+6. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - Situationsplan: situationsplan
+    - Planritning: planritning
+    - Fasadritning: fasad
+    - Övriga filtyper: dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf; kontrollplan
+7. Sökanderoll
+   Välj Privatperson när frågan dyker upp. Kontrollera e-post och telefon och klicka Nästa.
+8. Granska och skicka in
+   Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+
+## Noter
+- Installationen får inte börja förrän kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Kommunen ska ge besked inom fyra veckor från att anmälan är komplett, och tar ut en avgift enligt sin taxa.
+- Elda inte förrän du har fått slutbesked.

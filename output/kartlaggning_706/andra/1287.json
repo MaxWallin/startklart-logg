@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "https://www.trelleborg.se/bygga-bo-miljo/energi-och-varme/vedeldning/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "e-tjanst",
+  "kod": "1287",
+  "metod": "pass2_start",
+  "namn": "Trelleborg",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "trelleborg",
+  "webb": "https://www.trelleborg.se/",
+  "webb_titel": "Trelleborgs kommun - Trelleborgs kommuns officiella webbplats"
+}

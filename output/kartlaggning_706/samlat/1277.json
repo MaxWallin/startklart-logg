@@ -1,24 +1,50 @@
 {
-  "antal_hamtningar": 10,
+  "antal_hamtningar": 6,
   "avvikelser_mot_grund": [],
-  "avvisade": [
+  "avvisade": [],
+  "bilagor": [
     {
-      "skal": "filtyp:pdf",
-      "url": "https://astorp.se/download/18.2a743e318b37f7a58873a02/1698141063585/F%C3%B6rslag%20till%20kontrollplan%20eldstad,%20r%C3%B6kkanal.pdf"
+      "citat": "Om du vill dra rökkanalen på utsidan av huset kan du behöva bygglov för att ändra fasaden. Om du installerar en kasset i en befintlig kamin måste du också göra en anmälan. Skorstenen måste vara minst ",
+      "kalla": "sektion",
+      "rubrik": "Om du vill dra rökkanalen på utsidan av huset kan du behöva bygglov för att ändr",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som visar skorstenens placering och uttryck.",
+      "kalla": "sektion",
+      "rubrik": "Fasadritning som visar skorstenens placering och uttryck.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar skorstenens läge.",
+      "kalla": "sektion",
+      "rubrik": "Planritning som visar skorstenens läge.",
+      "url": ""
+    },
+    {
+      "citat": "Produktbeskrivning eller prestandadeklaration som redovisar kolmonoxidutsläpp och verkningsgrad. - Kolmonoxid (CO) på braskaminer, kökspannor och insatser ska vara på max 0,12 vol% eller 1500mg/m3. På",
+      "kalla": "sektion",
+      "rubrik": "Produktbeskrivning eller prestandadeklaration som redovisar kolmonoxidutsläpp oc",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan.",
+      "kalla": "sektion",
+      "rubrik": "Förslag till kontrollplan.",
+      "url": ""
     }
   ],
-  "bilagor": [],
-  "eldstad_url": "kalla_saknas",
-  "eldstadsspecifik": false,
+  "eldstad_url": "https://www.astorp.se/bygga-bo-miljo-och-trafik/miljo-och-halsoskydd/vedeldning.html",
+  "eldstadsspecifik": true,
   "inskicksvag": "okand",
   "kod": "1277",
-  "metod": "okand",
+  "metod": "pass2_start",
   "namn": "Åstorp",
   "osakert": [
     "eldstad_lank_saknas"
   ],
-  "plattform": "okand",
-  "sektion": null,
+  "plattform": "sokigo_byggr",
+  "sektion": "Braskamin och eldstad",
   "slug": "astorp",
   "webb": "https://www.astorp.se/",
   "webb_titel": "Åstorp - Åstorp"

@@ -1,0 +1,1 @@
+Fortsatt session 714 dar den slutade: las output/ko/714/prompt.md och output/korningar/714/. Starta ALDRIG sviten en gang till om BIR-start redan korts: kor BIR-status och vanta. Bara kommandona ordagrant ur prompten. Produktionsservern rors aldrig. Aldrig cd i Bash pa Macen, doda aldrig processer. Avsluta aldrig turen medan nagot kors.

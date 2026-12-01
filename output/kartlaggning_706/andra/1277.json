@@ -1,0 +1,51 @@
+{
+  "antal_hamtningar": 6,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Om du vill dra rökkanalen på utsidan av huset kan du behöva bygglov för att ändra fasaden. Om du installerar en kasset i en befintlig kamin måste du också göra en anmälan. Skorstenen måste vara minst ",
+      "kalla": "sektion",
+      "rubrik": "Om du vill dra rökkanalen på utsidan av huset kan du behöva bygglov för att ändr",
+      "url": ""
+    },
+    {
+      "citat": "Fasadritning som visar skorstenens placering och uttryck.",
+      "kalla": "sektion",
+      "rubrik": "Fasadritning som visar skorstenens placering och uttryck.",
+      "url": ""
+    },
+    {
+      "citat": "Planritning som visar skorstenens läge.",
+      "kalla": "sektion",
+      "rubrik": "Planritning som visar skorstenens läge.",
+      "url": ""
+    },
+    {
+      "citat": "Produktbeskrivning eller prestandadeklaration som redovisar kolmonoxidutsläpp och verkningsgrad. - Kolmonoxid (CO) på braskaminer, kökspannor och insatser ska vara på max 0,12 vol% eller 1500mg/m3. På",
+      "kalla": "sektion",
+      "rubrik": "Produktbeskrivning eller prestandadeklaration som redovisar kolmonoxidutsläpp oc",
+      "url": ""
+    },
+    {
+      "citat": "Förslag till kontrollplan.",
+      "kalla": "sektion",
+      "rubrik": "Förslag till kontrollplan.",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.astorp.se/bygga-bo-miljo-och-trafik/miljo-och-halsoskydd/vedeldning.html",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "1277",
+  "metod": "pass2_start",
+  "namn": "Åstorp",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": "Braskamin och eldstad",
+  "slug": "astorp",
+  "webb": "https://www.astorp.se/",
+  "webb_titel": "Åstorp - Åstorp"
+}

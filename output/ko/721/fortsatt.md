@@ -1,0 +1,1 @@
+Fortsatt session 721: las output/spec/721_natt_omkorning_720c.md och output/korningar/721/. Skapa inte grenen igen om den finns (git branch -a). Kor en fil bara om dess /tmp/svit_721<x>.log saknar 'SVIT RESULTAT'; starta aldrig tva sviter samtidigt. Inga andringar, inga commits. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

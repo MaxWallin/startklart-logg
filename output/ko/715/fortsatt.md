@@ -1,0 +1,1 @@
+Fortsatt session 715 dar den slutade: las output/spec/715_testsokvagar_linux.md och output/korningar/715/. Borja med git status och git log --oneline -3. Ar commiten redan gjord: bara push och rapport. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

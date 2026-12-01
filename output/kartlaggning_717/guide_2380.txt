@@ -1,0 +1,53 @@
+# Kundguide (standardfall ny braskamin + ny skorsten)
+Kommun: Östersund (2380)
+E-tjanst: https://eservice.ostersund.se/oversikt/external/312
+Undertext: Anmälan om eldstad / rökkanal | Östersunds kommun
+
+## Bilagor (upload_rader)
+- id=? etikett=PLANRITNING lage=kravs filer=planritning
+- id=? etikett=FASADRITNING lage=kravs filer=fasad
+- id=? etikett=KARTA SOM REDOVISAR SÖKT BYGGNAD/OMRÅDE lage=kravs filer=situationsplan
+- id=? etikett=Produktbeskrivning lage=kravs filer=dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+- id=? etikett=Övriga filtyper lage=valfri filer=kontrollplan
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Typ av ansökan/anmälan
+   Välj alternativet Lov- eller anmälningspliktig åtgärd. Klicka Nästa.
+3. Välj fastighet
+   Ange din fastighetsbeteckning (t.ex. MÅSEN 6) och välj din fastighet i listan när förslagen visas. Klicka Nästa. På nästa sida, Information om fastigheten: kryssa adressen (den är inte förkryssad) och klicka på aktuell byggnad/plats på kartan med handen, eller kryssa Jag har inte möjlighet att ange punkt i kartan. Klicka Nästa.
+4. Välj åtgärd
+   Välj Eldstad i listan. Klicka Nästa.
+5. Fyll i så här i e-tjänsten
+   Fyll i dessa Svar i e-tjänsten enligt tabellen:
+    Huvud: Fält i e-tjänsten | Skriv/välj
+    - Märke och modell på eldstaden *: Fyll i
+    - Märke och modell på rökkanalen *: Fyll i
+    - Vikt på eldstaden *: Fyll i
+    - Vilken slags konstruktion eldstaden placeras på *: Fyll i
+    - Vem eller vilket företag som utför installationen *: Fyll i
+    - Hur förbränningsluft tillförs eldstaden *: Via befintliga tilluftsventiler i rummet
+    - Tilluftsintag på grannhus *: Nej, inga kända tilluftsintag i närheten
+    - Beskriv åtgärd i fritext *: Installation av eldstaden med utanpåliggande ny skorsten. Se bifogade handlingar.
+    - Påverkas fasad av installationen eller ändringen? *: Ja
+    - I vilken typ av byggnad ska eldstaden installeras/ändras? *: Enbostadshus
+    - Ange när ni önskar börja bygga sökt åtgärd *: Datum efter startbesked (ÅÅÅÅ-MM-DD)
+    - Jag kommer att skicka in ett godkänt sotarprotokoll innan eldstaden tas i bruk: Kryssa i
+6. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - PLANRITNING: planritning
+    - FASADRITNING: fasad
+    - KARTA SOM REDOVISAR SÖKT BYGGNAD/OMRÅDE: situationsplan
+    - Produktbeskrivning: dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+    - Övriga filtyper: kontrollplan
+7. Sökanderoll och dina uppgifter
+   Välj Privatperson. Fyll i/kontrollera dina uppgifter. Välj Samma person och adress som ovan under Fakturamottagare och Nej under Medsökande. Klicka Nästa.
+8. Granska och skicka in
+   Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+
+## Noter
+- Installationen får inte börja förrän kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Kommunen ska ge besked inom fyra veckor från att anmälan är komplett, och tar ut en avgift enligt sin taxa.
+- Elda inte förrän du har fått slutbesked.

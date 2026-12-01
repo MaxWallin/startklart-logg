@@ -1,0 +1,6 @@
+**Formulardata till kundguiden:** `routes/eldstad.py::_em_entry` stoppar in ett semantiskt `kalla`-falt sa att kundguiden inte behover pattern-matcha etikett. Da kan tabellen alltid plocka ratt varde ur formulardatan oavsett om kommunens etikett avviker fran byggr. Berorar bara en rad kod.
+**Punktlistan i 0160:** Nar kunden fyller i Tabys informativa punktlista visas den som text i stegtexten. Overvag att lagga den som egna rader i tabellen med varde "Skriv i beskrivning" om layout-bredden racker.
+**Ange rum / Referens for 2580:** idag blir vardet alltid "Fyll i". Om formularet lagger till rum-falt (tabell i resultatsidan) kan kundguiden fylla i. Billig vinst.
+**Byggstart-datum:** Om profilen har `byggstart_offset_veckor` kan guiden rakna ut faktiskt datum (dagens + 6v) och skriva ut som default. Spar mojliga fel hos kunden.
+**2580 fasadritning vid ny skorsten:** `etjanst_svar.fasadritning_kravs_ny_skorsten=true` ar satt men anvands inte av upload_rader. Nasta session kan koppla det till logik i upload.py sa att fasadritning visas som "kravs" i bilagetabellen vid utanpaliggande skorsten.
+**gen_guide.py i output/kartlaggning_717:** generatorn ligger under output/ som tracakatalog. Bor kanske flyttas till scripts/ dir sa att varje session inte duplicerar koden.

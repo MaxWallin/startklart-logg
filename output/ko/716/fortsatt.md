@@ -1,0 +1,1 @@
+Fortsatt session 716 dar den slutade: las output/spec/716_kartlaggning_mot_profiler.md, output/kartlaggning_716/ och output/korningar/716/. Fortsatt med forsta kommun som saknar rad i diff.md. Inga andringar i kod/profiler. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

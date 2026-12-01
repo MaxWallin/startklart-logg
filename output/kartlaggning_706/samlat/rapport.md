@@ -3,23 +3,23 @@
 ## Sammanfattning
 
 - eldstad_ej_natt: 128
-- eldstadsspecifik: 153
+- eldstadsspecifik: 156
 - json: 290
-- niva1_kandidat: 120
+- niva1_kandidat: 121
 - robots: 1
 - webb_ej_natt: 23
 
 ## Plattform
 
-- okand: 169
+- okand: 167
 - open_eplatform: 30
-- sokigo_byggr: 91
+- sokigo_byggr: 93
 
 ## Inskicksvag
 
 - blankett: 38
-- e-tjanst: 78
-- okand: 174
+- e-tjanst: 79
+- okand: 173
 
 ## Per kommun
 
@@ -139,7 +139,7 @@
 | 1273 | Osby | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 1275 | Perstorp | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 1276 | Klippan | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
-| 1277 | Åstorp | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
+| 1277 | Åstorp | https://www.astorp.se/bygga-bo-miljo-och-trafik/miljo-och-ha | True | pass2_start | sokigo_byggr | okand | fasadritning|kontrollplan|planritning|prestandadeklaration | eldstad_lank_saknas |
 | 1278 | Båstad | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 1280 | Malmö | https://malmo.se/Bo-och-leva/Bygga-och-bo/Bygga-riva-eller-f | True | sitemap | open_eplatform | e-tjanst | fasadritning|kontrollplan|planritning|prestandadeklaration | - |
 | 1281 | Lund | https://lund.se/bygga-och-bo/allt-om-bygglov/bygga-nytt-andr | True | sitemap | sokigo_byggr | e-tjanst | fasadritning|planritning|prestandadeklaration|situationsplan | - |
@@ -148,7 +148,7 @@
 | 1284 | Höganäs | https://www.hoganas.se/boende-trafik--miljo/bygga-nytt-andra | True | sitemap | sokigo_byggr | okand |  | - |
 | 1285 | Eslöv | https://eslov.se/bygga-bo-miljo/bygga-nytt-andra-eller-riva/ | True | sitemap | sokigo_byggr | e-tjanst | kontrollplan|planritning|prestandadeklaration|sektionsritning | - |
 | 1286 | Ystad | https://ystad.se/bygga-och-bo/bygglov/bygga-riva-eller-andra | True | sitemap | sokigo_byggr | e-tjanst | fasadritning|kontrollplan|prestandadeklaration | - |
-| 1287 | Trelleborg | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
+| 1287 | Trelleborg | https://www.trelleborg.se/bygga-bo-miljo/energi-och-varme/ve | True | pass2_start | sokigo_byggr | e-tjanst |  | eldstad_lank_saknas |
 | 1290 | Kristianstad | https://www.kristianstad.se/byggaboochmiljo/bygganyttandrael | True | sitemap | sokigo_byggr | blankett | fasadritning|kontrollplan|prestandadeklaration | - |
 | 1291 | Simrishamn | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 1292 | Ängelholm | kalla_saknas | False | okand | okand | okand |  | webbplats_saknas |
@@ -247,7 +247,7 @@
 | 1983 | Köping | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 1984 | Arboga | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 2021 | Vansbro | https://www.vansbro.se/bygga-bo-och-miljo/bygga-nytt-andra-e | True | sitemap | sokigo_byggr | e-tjanst | fasadritning|kontrollplan|prestandadeklaration|situationsplan | - |
-| 2023 | Malung-Sälen | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
+| 2023 | Malung-Sälen | https://www.malung-salen.se/bygga-bo-och-miljo/bygg-och-plan | True | pass2_start | okand | okand |  | eldstad_lank_saknas |
 | 2026 | Gagnef | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 2029 | Leksand | kalla_saknas | False | okand | okand | okand |  | eldstad_lank_saknas |
 | 2031 | Rättvik | https://www.rattvik.se/bygga-bo-och-miljo/bygga-nytt-andra-e | True | sitemap | sokigo_byggr | blankett | fasadritning|kontrollplan|situationsplan | - |
@@ -428,7 +428,7 @@
 | 1273 | Osby | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 1275 | Perstorp | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 1276 | Klippan | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
-| 1277 | Åstorp | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
+| 1277 | Åstorp | saknar:situationsplan; osakert:eldstad_lank_saknas |
 | 1278 | Båstad | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 1280 | Malmö | saknar:situationsplan |
 | 1281 | Lund | saknar:kontrollplan |
@@ -437,7 +437,7 @@
 | 1284 | Höganäs | saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan |
 | 1285 | Eslöv | saknar:fasadritning|situationsplan; utover:sektionsritning |
 | 1286 | Ystad | saknar:planritning|situationsplan |
-| 1287 | Trelleborg | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
+| 1287 | Trelleborg | saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 1290 | Kristianstad | saknar:planritning|situationsplan |
 | 1291 | Simrishamn | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 1292 | Ängelholm | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:webbplats_saknas |
@@ -531,7 +531,7 @@
 | 1983 | Köping | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 1984 | Arboga | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 2021 | Vansbro | saknar:planritning |
-| 2023 | Malung-Sälen | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
+| 2023 | Malung-Sälen | saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 2026 | Gagnef | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 2029 | Leksand | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
 | 2031 | Rättvik | saknar:planritning|prestandadeklaration |
@@ -593,10 +593,3 @@
 | 2582 | Boden | saknar:kontrollplan|prestandadeklaration|situationsplan |
 | 2583 | Haparanda | saknar:kontrollplan; utover:konstruktionshandling |
 | 2584 | Kiruna | inte_eldstadsspecifik; saknar:fasadritning|kontrollplan|planritning|prestandadeklaration|situationsplan; osakert:eldstad_lank_saknas |
-
-
-## Pass2-vinnare (nya eldstadsspecifika via andra_pass.py)
-
-| kod | namn | ny url |
-|-----|------|--------|
-(inga: 0 vinnare pa 4 kandidater)

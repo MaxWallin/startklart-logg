@@ -1,0 +1,1 @@
+Fortsatt session 724: las output/spec/724_icloud_natt.md och output/korningar/724/. Starta inte backup_icloud.sh igen om /tmp/icloud_724.log visar att den kor eller ny rad 'BACKUP_ICLOUD OK' redan finns i output/backup_logg/icloud.log. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

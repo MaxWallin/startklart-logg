@@ -1,0 +1,52 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "omÂ Du byter ut en befintlig braskamin till en likvÃ¤rdig kamin krÃ¤vs ingen anmÃ¤lan omÂ anslutning skerÂ till befintlig godkÃ¤nd skorsten/rÃ¶kkanal, men sotarintyg krÃ¤vs.",
+      "rubrik": "omÂ Du byter ut en befintlig braskamin till en likvÃ¤rdig kamin krÃ¤vs ingen anm",
+      "url": ""
+    },
+    {
+      "citat": "om Du redan har en installerad godkÃ¤nd kamin och sÃ¤tter in ett nytt godkÃ¤nt skorstensrÃ¶r (stÃ¥lrÃ¶r) i befintlig murad skorsten fÃ¶r att fÃ¶rbÃ¤ttra skorstenen krÃ¤vs ingen anmÃ¤lan, men sotarinty",
+      "rubrik": "om Du redan har en installerad godkÃ¤nd kamin och sÃ¤tter in ett nytt godkÃ¤nt s",
+      "url": ""
+    },
+    {
+      "citat": "plan- och fasadritning med skala 1:100 med inritad eldstad och skorsten som visar eldstadens placering i byggnaden",
+      "rubrik": "plan- och fasadritning med skala 1:100 med inritad eldstad och skorsten som visa",
+      "url": ""
+    },
+    {
+      "citat": "i vissa fall krÃ¤vs en situationsplan som visar i vilken byggnad kommer att installeras eldstad med rÃ¶kkanal, om eldstaden inte installeras i huvudbyggnad (hus).",
+      "rubrik": "i vissa fall krÃ¤vs en situationsplan som visar i vilken byggnad kommer att inst",
+      "url": ""
+    },
+    {
+      "citat": "Om skorstenen tydligt pÃ¥verkar byggnadens utseende, t.ex. om den placeras nÃ¤ra takfoten eller dras utanpÃ¥ en fasad kan det i vissa fall (inom detaljplanelagt omrÃ¥de) Ã¤ven krÃ¤vas bygglov. Att tÃ¤",
+      "rubrik": "Om skorstenen tydligt pÃ¥verkar byggnadens utseende, t.ex. om den placeras nÃ¤ra",
+      "url": ""
+    },
+    {
+      "citat": "OBS! Det Ã¤r Du sjÃ¤lv som ser till att anlÃ¤ggningen kontrolleras och godkÃ¤nns och att kontrollplanen skickas in till samhÃ¤llsbyggnadskontoret. Efter att Du gjort detta utfÃ¤rdar samhÃ¤llsbyggnadsk",
+      "rubrik": "OBS! Det Ã¤r Du sjÃ¤lv som ser till att anlÃ¤ggningen kontrolleras och godkÃ¤nns",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.alvsbyn.se/bygga-bo-och-miljo/bygga-andra-eller-riva/bygganmalan/eldstad/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2560",
+  "metod": "pass2_start",
+  "namn": "Älvsbyn",
+  "osakert": [
+    "titel_mismatch",
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "alvsbyn",
+  "webb": "https://www.alvsbyn.se/",
+  "webb_titel": "Start | Ãlvsbyns kommun"
+}

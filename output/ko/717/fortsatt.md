@@ -1,0 +1,1 @@
+Fortsatt session 717 dar den slutade: las output/spec/717_kundguide_eldstadsfalt.md och output/korningar/717/. Borja med git status och git log --oneline -3. Kor sviten bara om den inte redan korts (se /tmp/svit_717.log). Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

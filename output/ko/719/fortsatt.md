@@ -1,0 +1,1 @@
+Fortsatt session 719 dar den slutade: las output/spec/719_efterkontroll_718.md, output/ko/719/prompt.md och output/korningar/719/. Bara serverkommandona ordagrant ur prompten. Ingen deploy. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

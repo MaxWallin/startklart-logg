@@ -1,0 +1,1 @@
+Fortsatt session 720b dar den slutade: las output/spec/720b_verifiering.md och output/korningar/720b/. Kor sviten bara om den inte redan korts (/tmp/svit_720b.log). Inga andringar. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

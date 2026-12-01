@@ -1,0 +1,1 @@
+Fortsatt session 717c dar den slutade: las output/spec/717c_kundguide_en_sida.md och output/korningar/717c/. Borja med git status och git log --oneline -3. Kor sviten bara om den inte redan korts (/tmp/svit_717c.log). Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

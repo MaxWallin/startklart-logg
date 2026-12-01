@@ -1,0 +1,1 @@
+Fortsatt session 713 dar den slutade: las output/ko/713/prompt.md och output/korningar/713/. Bara kommandona ordagrant ur prompten, inga tester, inget andras. Produktionsservern rors aldrig. Aldrig cd i Bash pa Macen. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,51 @@
+# Kundguide (Contura 556 Style + NVI 2000 utanpaliggande ny skorsten, enbostadshus, Eldab AB)
+Kommun: Lidingö (0186)
+E-tjanst: https://eservice.lidingo.se/PBL
+Undertext: Anmälan om eldstad / rökkanal | Lidingö stad
+
+## Bilagor (upload_rader)
+- id=? etikett=Situationsplan lage=kravs filer=situationsplan
+- id=? etikett=Planritning lage=kravs filer=planritning
+- id=? etikett=Fasadritning lage=kravs filer=fasad
+- id=? etikett=Förslag till kontrollplan lage=kravs filer=kontrollplan
+- id=? etikett=Prestandadeklaration lage=kravs filer=dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Typ av ansökan/anmälan
+   Välj alternativet Lov- eller anmälningspliktig åtgärd. Klicka Nästa.
+3. Sök fastighet
+   Ange din fastighetsbeteckning och välj din fastighet i listan när förslagen visas. Klicka Nästa. På nästa sida, Information om fastigheten: kryssa adressen, peka ut byggnaden på kartan eller kryssa Jag har inte möjlighet att ange punkt i kartan, klicka Nästa.
+4. Välj åtgärd
+   Välj Eldstad i listan. Klicka Nästa.
+5. Fyll i så här i e-tjänsten
+   Fyll i fälten så här:
+    Huvud: Fält i e-tjänsten | Skriv/välj
+    - Märke och modell *: Contura 556 Style
+    - Vikt *: 163 kg
+    - Vilken slags konstruktion eldstaden placeras på *: Platta på mark
+    - Vem eller vilket företag som utför installationen *: Eldab AB
+    - Hur förbränningsluft tillförs eldstaden *: Kontrollera: Via befintliga tilluftsventiler i rummet
+    - Tilluftsintag på grannhus *: Kontrollera: Nej, inga kända tilluftsintag i närheten
+    - Beskriv ändring i fritext *: Installation av Contura 556 Style med utanpåliggande ny skorsten (NVI 2000) i enbostadshus. Se bifogade handlingar.
+    - Påverkas fasad av installationen eller ändringen? *: Ja
+    - I vilken typ av byggnad ska installationen/ändringen utföras? *: Enbostadshus
+    - Ange önskat datum för byggstart *: Datum efter startbesked (ÅÅÅÅ-MM-DD)
+6. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - Situationsplan: situationsplan
+    - Planritning: planritning
+    - Fasadritning: fasad
+    - Förslag till kontrollplan: kontrollplan
+    - Prestandadeklaration: dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+7. Sökanderoll och dina uppgifter
+   Välj Privatperson. Fyll i/kontrollera dina uppgifter. Välj Samma person och adress som ovan under Fakturamottagare och Nej under Medsökande. Klicka Nästa.
+8. Granska och skicka in
+   Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+
+## Noter
+- Installationen får inte börja förrän kommunen har gett startbesked. Skicka startbeskedet vidare till Eldab AB.
+- Kommunen ska ge besked inom fyra veckor från att anmälan är komplett, och tar ut en avgift enligt sin taxa.
+- Elda inte förrän du har fått slutbesked.

@@ -1,0 +1,20 @@
+{
+  "antal_hamtningar": 4,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [],
+  "eldstad_url": "https://www.malung-salen.se/bygga-bo-och-miljo/bygg-och-plan",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "2023",
+  "metod": "pass2_start",
+  "namn": "Malung-Sälen",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "okand",
+  "sektion": null,
+  "slug": "malung-salen",
+  "webb": "https://www.malung-salen.se/",
+  "webb_titel": "Malung-Sälen"
+}

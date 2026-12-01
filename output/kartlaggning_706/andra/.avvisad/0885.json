@@ -1,0 +1,26 @@
+{
+  "antal_hamtningar": 3,
+  "avvikelser_mot_grund": [],
+  "avvisade": [],
+  "bilagor": [
+    {
+      "citat": "Byta till en tyngre eldstad som påverkar byggnadens konstruktion",
+      "rubrik": "Byta till en tyngre eldstad som påverkar byggnadens konstruktion",
+      "url": ""
+    }
+  ],
+  "eldstad_url": "https://www.borgholm.se/eldstader/",
+  "eldstadsspecifik": true,
+  "inskicksvag": "okand",
+  "kod": "0885",
+  "metod": "pass2_start",
+  "namn": "Borgholm",
+  "osakert": [
+    "eldstad_lank_saknas"
+  ],
+  "plattform": "sokigo_byggr",
+  "sektion": null,
+  "slug": "borgholm",
+  "webb": "https://www.borgholm.se/",
+  "webb_titel": "Borgholms kommun på Öland"
+}
