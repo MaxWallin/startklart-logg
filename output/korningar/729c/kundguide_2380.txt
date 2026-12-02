@@ -1,0 +1,95 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Östersunds kommun  ·  Masen 6
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+5 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Planritning.pdf
+2_Fasadritning.pdf
+3_Situationsplan.pdf
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  eservice.ostersund.se
+Skanna med mobilen
+Typ av ansökan/anmälan
+Kryssa Lov- eller anmälningspliktig åtgärd. Nästa.
+Välj fastighet och åtgärd
+Ange fastighetsbeteckning, välj fastigheten. Kryssa adressen, peka ut byggnaden på kartan (eller kryssa Jag har inte möjlighet att ange punkt i
+kartan). Välj Eldstad i listan.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Märke och modell på eldstaden *
+Fyll i
+Märke och modell på rökkanalen *
+Naldens Varmeindustri AB NVI 3000
+Vikt på eldstaden *
+Se prestandadeklarationen (bifogad)
+Vilken slags konstruktion eldstaden placeras på *
+Fyll i
+Vem eller vilket företag som utför installationen *
+Fyll i
+Hur förbränningsluft tillförs eldstaden *
+Kontrollera: Via befintliga tilluftsventiler i rummet
+Om det finns några tilluftsintag på grannhus som kan störas av röken *
+Kontrollera: Nej, inga kända tilluftsintag i närheten
+Beskriv åtgärd i fritext *
+Installation av eldstaden med invändig ny skorsten (Naldens Varmeindustri AB
+NVI 3000) i enbostadshus.
+Påverkas fasad av installationen eller ändringen? *
+Nej
+I vilken typ av byggnad ska eldstaden installeras/ändras? *
+Enbostadshus
+Ange när ni önskar börja bygga sökt åtgärd *
+Datum efter startbesked (ÅÅÅÅ-MM-DD)
+Jag kommer att skicka in ett godkänt sotarprotokoll innan eldstaden tas i
+bruk
+Kryssa i
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+PLANRITNING
+1_Planritning.pdf
+FASADRITNING
+2_Fasadritning.pdf
+KARTA SOM REDOVISAR SÖKT BYGGNAD/OMRÅDE
+3_Situationsplan.pdf
+Produktbeskrivning
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+Sökanderoll och dina uppgifter
+Välj Privatperson, kontrollera uppgifterna. Fakturamottagare: samma. Medsökande: Nej. Klicka Nästa.
+Granska och klicka Slutför
+Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+1
+2
+3
+4
+5
+6
+7
+Bra att veta
+Vänta med installationen tills du fått startbesked (besked inom fyra veckor). Elda inte förrän du har fått slutbesked. Avgift enligt kommunens taxa.
+Kryssa att du skickar in sotarprotokoll innan eldning.
+Bifoga en bilaga eller skriv en kommentar i e-tjänsten.
+Befintlig skorsten: bifoga foto under FOTO/MONTAGE.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Östersunds kommun skriver att skorstenen ska vara "minst 1 meter över taktäckning samt lägst upp till nock". Kommunen kan begära komplettering.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

@@ -1,0 +1,1 @@
+Fortsatt session 729b dar den slutade: las output/spec/729_kundguide_en_sida_0186_2380.md, output/ko/729b/prompt.md och output/korningar/729b/. Kontrollera git status och git log -3 forst; committa eller pusha aldrig tva ganger. Kor inte sviten igen om den redan korts. Aldrig cd, stash, reset eller --force. Avsluta aldrig turen medan nagot kors.

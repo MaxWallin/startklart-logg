@@ -1,0 +1,100 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Norrtälje kommun  ·  Norrtalje 1:1
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Situationsplan.pdf
+2_Planritning.pdf
+3_Fasadritning.pdf
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+6_Kontrollplan.pdf
+Öppna e-tjänsten och logga in
+Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+Öppna e-tjänsten  ·  service.norrtalje.se
+Skanna med mobilen
+Typ av ansökan
+Välj Lov- eller anmälningspliktig åtgärd. Klicka Nästa.
+Sök fastighet
+Ange din fastighetsbeteckning (t.ex. MARUM 8:32) och klicka Nästa. På nästa sida, Information om fastigheten: kryssa fastighetens adress, klicka
+Nästa.
+Vad ska du göra?
+Välj Eldstad i listan. Klicka Nästa.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Märke och modell *
+Fyll i
+Vikt *
+150 kg
+Vilken slags konstruktion eldstaden placeras på *
+Betongplatta på mark
+Vem eller vilket företag som utför installationen *
+Testfirma AB
+Hur förbränningsluft tillförs eldstaden *
+Rumsluft (ingen separat tilluft)
+Tilluftsintag på grannhus *
+Kontrollera: Nej, inga kända tilluftsintag
+Beskriv ändring i fritext *
+Installation av eldstaden med invändig skorsten (Testtillverkare Testmodell) i
+enbostadshus. Se bifogade handlingar.
+På vilken typ av byggnad ska ändringen utföras? *
+Enbostadshus
+Ange önskat datum för byggstart *
+ÅÅÅÅ-MM-DD (efter startbesked)
+Ladda upp handlingar
+Ladda upp filerna i rätt bilagefält i e-tjänsten:
+Fält i e-tjänsten
+Fil i zip-filen
+Situationsplan i skala 1:400, 1:500 eller 1:1000
+1_Situationsplan.pdf
+Planritning i skala 1:100
+2_Planritning.pdf
+Fasadritning i skala 1:100
+3_Fasadritning.pdf
+Övriga bilagor
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+6_Kontrollplan.pdf
+Sökanderoll och dina uppgifter
+Välj Privatperson, kontrollera uppgifterna. Under Fakturamottagare: Samma person och adress som ovan. Under Medsökande: Nej. Klicka Nästa.
+Granska och klicka Slutför
+Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+1
+2
+3
+4
+5
+6
+7
+8
+Bra att veta
+Vänta med installationen tills du fått startbesked.
+Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+Elda inte förrän du har fått slutbesked.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen när installationen är klar.
+3
+Boka besiktning hos sotaren (brandskyddskontroll).
+4
+Skicka in kontrollplanen och sotarens intyg till kommunen i e-tjänsten.
+5
+Vänta på slutbeskedet innan du eldar.
+Vad händer sen?
+Anmälan inlämnad
+2
+Startbesked
+3
+Testfirma AB installerar
+4
+Sotaren besiktar
+5
+Slutbesked
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

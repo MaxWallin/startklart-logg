@@ -1,0 +1,2 @@
+Spec 726 kraver SAMLAT i 721/rapport.md. Session 721 var en gren/omkorning-session (BJR, BJS) utan code-commit och dess rapport anvander nyckelord "natt/2026-12-01" och "SVIT RESULTAT" i stallet for SAMLAT. Antingen bor spec 726 justeras (ta bort 721-kravet), eller komplettera 721/rapport.md med en SAMLAT-rad som beskriver att 721 inte andrade kod. Max avgor.
+Overvag att granska specmallen sa att bara code-commit-sessioner kravs ha SAMLAT i deploy-forkontrollen.

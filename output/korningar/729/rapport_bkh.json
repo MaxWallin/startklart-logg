@@ -1,0 +1,62 @@
+{
+  "0160": {
+    "sidor": 1,
+    "tecken": 2663,
+    "rader_fyll_i": 12,
+    "warnings": 0
+  },
+  "0115": {
+    "sidor": 1,
+    "tecken": 3071,
+    "rader_fyll_i": 22,
+    "warnings": 0
+  },
+  "0188": {
+    "sidor": 1,
+    "tecken": 2902,
+    "rader_fyll_i": 22,
+    "warnings": 0
+  },
+  "0117": {
+    "sidor": 1,
+    "tecken": 2743,
+    "rader_fyll_i": 20,
+    "warnings": 0
+  },
+  "0162": {
+    "sidor": 1,
+    "tecken": 2806,
+    "rader_fyll_i": 12,
+    "warnings": 0
+  },
+  "0123": {
+    "sidor": 1,
+    "tecken": 2704,
+    "rader_fyll_i": 20,
+    "warnings": 0
+  },
+  "0163": {
+    "sidor": 1,
+    "tecken": 2744,
+    "rader_fyll_i": 22,
+    "warnings": 0
+  },
+  "0186": {
+    "sidor": 2,
+    "tecken": 3111,
+    "rader_fyll_i": 31,
+    "warnings": 1
+  },
+  "2380": {
+    "sidor": 2,
+    "tecken": 3490,
+    "rader_fyll_i": 35,
+    "warnings": 2
+  },
+  "2580": {
+    "sidor": 1,
+    "tecken": 2928,
+    "rader_fyll_i": 11,
+    "warnings": 0
+  }
+}

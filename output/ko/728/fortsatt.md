@@ -1,0 +1,1 @@
+Fortsatt session 728 dar den slutade: las output/spec/728_ihopslagning_natt_2026-12-01.md, output/ko/728/prompt.md och output/korningar/728/. Kontrollera forst git status och git log -3; gor aldrig merge eller push tva ganger. Aldrig cd, stash, reset, rebase eller --force. Avsluta aldrig turen medan nagot kors.

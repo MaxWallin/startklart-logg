@@ -1,0 +1,1 @@
+Fortsatt session 727 dar den slutade: las output/spec/727_efterkontroll_726b.md, output/ko/727/prompt.md och output/e2e_prod_727/. Inga ssh, inga mejl, ingen kodandring. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

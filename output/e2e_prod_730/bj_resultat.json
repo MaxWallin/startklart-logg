@@ -1,0 +1,187 @@
+{
+  "0160": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": false,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0115": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": true,
+    "har_prestandadeklarationen": false,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Fasadritning.pdf",
+      "2_Planritning.pdf",
+      "3_Situationsplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0188": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": false,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0117": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": false,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Prestandadeklaration_eldstad.pdf",
+      "4_Prestandadeklaration_skorsten.pdf",
+      "5_Situationsplan.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0162": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": false,
+    "har_granska_skicka_in": false,
+    "har_DoP": true,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Kontrollplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0123": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": true,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0163": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": true,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Kontrollplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Situationsplan.pdf"
+    ]
+  },
+  "0186": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": true,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "2380": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": true,
+    "har_prestandadeklarationen": true,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Situationsplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "2580": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "har_fyll_i": true,
+    "har_granska_klicka": true,
+    "har_vikt_eldstad": false,
+    "har_prestandadeklarationen": false,
+    "har_granska_skicka_in": false,
+    "har_DoP": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Prestandadeklaration_eldstad.pdf",
+      "4_Prestandadeklaration_skorsten.pdf"
+    ]
+  }
+}

@@ -1,23 +1,24 @@
 {
-  "antal_hamtningar": 15,
+  "antal_hamtningar": 3,
   "avvikelser_mot_grund": [],
-  "avvisade": [
+  "avvisade": [],
+  "bilagor": [
     {
-      "skal": "innehall",
-      "url": "https://www.borgholm.se/eldstader/"
+      "citat": "Byta till en tyngre eldstad som påverkar byggnadens konstruktion",
+      "rubrik": "Byta till en tyngre eldstad som påverkar byggnadens konstruktion",
+      "url": ""
     }
   ],
-  "bilagor": [],
-  "eldstad_url": "kalla_saknas",
-  "eldstadsspecifik": false,
+  "eldstad_url": "https://www.borgholm.se/eldstader/",
+  "eldstadsspecifik": true,
   "inskicksvag": "okand",
   "kod": "0885",
-  "metod": "okand",
+  "metod": "pass2_start",
   "namn": "Borgholm",
   "osakert": [
     "eldstad_lank_saknas"
   ],
-  "plattform": "okand",
+  "plattform": "sokigo_byggr",
   "sektion": null,
   "slug": "borgholm",
   "webb": "https://www.borgholm.se/",

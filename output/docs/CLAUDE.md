@@ -84,7 +84,7 @@ Alla API-nycklar i `.env` (lokal fil, ej i git). Laddas via `python-dotenv` i `s
 
 ## Produktion
 
-- **Produktion kör commit `b7752e0` sedan 2026-11-29 (session 699)** med `KUNDFLODE=1`, `SPAR_SALT`, `TAK_UNDANTAG` och `LARM_MEJL_TILL` i `/opt/startklart-secrets/mejl.env`. Migrationen `006_doktyp_produktblad.sql` väntar okörd (körs ej i denna session).
+- **Produktion kör commit `422daa2` sedan 2026-12-01 (session 726b)** med `KUNDFLODE=1`, `SPAR_SALT`, `TAK_UNDANTAG` och `LARM_MEJL_TILL` i `/opt/startklart-secrets/mejl.env`. Migrationen `006_doktyp_produktblad.sql` väntar okörd (körs ej i denna session).
 
 ## Skills
 

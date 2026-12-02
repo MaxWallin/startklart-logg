@@ -1,0 +1,1 @@
+Fortsatt session 735 dar den slutade: las output/spec/735_pilotklart_etjanst_svar.md, output/ko/735/prompt.md och output/korningar/735/. Kontrollera git status och git log -3 forst; committa aldrig tva ganger. Aldrig cd, stash, reset eller --force. Avsluta aldrig turen medan nagot kors.

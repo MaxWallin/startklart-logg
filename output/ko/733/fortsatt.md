@@ -1,0 +1,1 @@
+Fortsatt session 733 dar den slutade: las output/spec/733_pilotkontroll_lidingo.md, output/ko/733/prompt.md och output/korningar/733/. Las-bar: inga commits. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

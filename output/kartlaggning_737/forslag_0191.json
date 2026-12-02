@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "datum": "2026-12-01",
+    "kalla": "kartlaggning_0191_2026-12-01.md (Max BankID) + session 737 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0191.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": [
+        "situationsplan",
+        "planritning",
+        "fasadritning",
+        "prestandadeklaration",
+        "fotografi",
+        "ovriga_upplysningar"
+      ],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": [500, 1000], "kalla": "kartlaggning 2026-12-01 - ej tvingande men kommunen beg\u00e4r 1:500 eller 1:1000"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "kravs", "skalor": [100], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "fasadritning", "etikett": "Fasadritningar", "dokument": ["fasad"], "lage": "valfri", "skalor": [100], "kalla": "kartlaggning 2026-12-01 - ej tvingande"},
+        {"id": "prestandadeklaration", "etikett": "Prestandadeklaration", "dokument": ["dop_eldstad", "dop_skorsten"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-01 - tv\u00e5 filer i samma f\u00e4lt"},
+        {"id": "fotografi", "etikett": "Fotografi", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01 - enbart vid insats i \u00f6ppen spis; jpg eller pdf"}
+      ],
+      "filtyper": ["pdf"],
+      "format": "en_handling_per_fil",
+      "kalla": {"beskrivning": "Sigtuna e-tjanst BankID-kartlaggning 2026-12-01 (kartlaggning_0191)", "datum": "2026-12-01", "url": "https://e-bmf.sigtuna.se/oversikt/overview/61"},
+      "max_mb": 100,
+      "max_filnamn_tecken": 255,
+      "notering": "Endast pdf. Ladda bara upp en handling per fil. Kontrollplan saknar eget f\u00e4lt i e-tj\u00e4nsten trots att kommunen beg\u00e4r det \u2014 ange i \u00d6vriga upplysningar att den bifogas i Prestandadeklaration-f\u00e4ltet."
+    },
+    "dop_skorsten": {
+      "kalla": {"citat": "DoP skorsten ska bifogas i Prestandadeklaration-f\u00e4ltet tillsammans med DoP eldstad", "url": "https://e-bmf.sigtuna.se/oversikt/overview/61"},
+      "niva": "kravs"
+    },
+    "kundguide_noter": [
+      "Plattform Open ePlatform (samma som Lule\u00e5), ej Sokigo.",
+      "Sista knappen: 'G\u00e5 till signering' p\u00e5 F\u00f6rhandsgranska, sedan 'Signera och skicka in'.",
+      "Inga eldstadsf\u00e4lt (m\u00e4rke, vikt m.m.) \u2014 kundguiden fr\u00e5gar inte om dem.",
+      "Adresss\u00f6kning: s\u00f6k p\u00e5 gatuadress (fastighetsbeteckning ger inga tr\u00e4ffar).",
+      "Kontrollplan saknar eget bilagf\u00e4lt \u2014 nota i \u00d6vriga upplysningar.",
+      "Skala p\u00e5 situationsplan: 1:500 eller 1:1000 (kontrollera v\u00e5r skala)."
+    ],
+    "etjanst_svar": {
+      "falt": [],
+      "fritext_falt": null,
+      "fasadfraga": null,
+      "byggnadstyp": {
+        "etikett": "Byggnadstyp",
+        "alternativ": ["En- och tv\u00e5bostadshus", "Flerbostadshus", "Komplementbyggnad till en- och tv\u00e5bostadshus", "Fritidshus", "Verksamhetsbyggnad", "Annan typ av anl\u00e4ggning"],
+        "val_enbostadshus": "En- och tv\u00e5bostadshus"
+      },
+      "anmalan_avser": "Installation eller v\u00e4sentlig \u00e4ndring av eldstad och/eller r\u00f6kkanal",
+      "eldstad_eller_rokkanal": {
+        "etikett": "G\u00e4ller \u00e4rendet eldstad, r\u00f6kkanal eller b\u00e5da tv\u00e5?",
+        "alternativ": ["Eldstad", "R\u00f6kkanal", "B\u00e5da"],
+        "val_ny_eldstad_ny_skorsten": "B\u00e5da",
+        "val_ny_eldstad_befintlig_skorsten": "Eldstad"
+      },
+      "kontrollansvarig_fraga": "Har du f\u00f6rslag p\u00e5 kontrollansvarig? *",
+      "kontrollansvarig_svar_default": "Nej",
+      "sista_knapp": "G\u00e5 till signering",
+      "signering_knapp": "Signera och skicka in",
+      "kartpunkt_forvald": null,
+      "plattform": "open_eplatform"
+    }
+  },
+  "kod": "0191",
+  "namn": "Sigtuna",
+  "niva": 2,
+  "officiellt_namn": "Sigtuna kommun",
+  "pilot": false
+}

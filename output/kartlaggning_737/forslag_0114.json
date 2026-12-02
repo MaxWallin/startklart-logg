@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "datum": "2026-12-01",
+    "kalla": "kartlaggning_0114_2026-12-01.md (Max BankID) + session 737 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0114.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": [
+        "fasadritning",
+        "planritning",
+        "sektionsritning",
+        "situationsplan",
+        "kontrollplan",
+        "prestandadeklaration",
+        "ovrigt"
+      ],
+      "falt": [
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs", "skalor": [100], "kalla": "kartlaggning 2026-12-01 - kommunen beg\u00e4r GAVELFASAD som visar skorstenens h\u00f6jd \u00f6ver taknock"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "kravs", "skalor": [100], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "sektionsritning", "etikett": "Sektionsritning", "dokument": [], "lage": "kravs", "skalor": [100], "kalla": "kartlaggning 2026-12-01 - kommunen beg\u00e4r plan-, fasad- OCH sektionsritning"},
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "kontrollplan", "etikett": "F\u00f6rslag till kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "prestandadeklaration", "etikett": "Prestandadeklaration", "dokument": ["dop_eldstad", "dop_skorsten"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "ovrigt", "etikett": "\u00d6vrigt", "dokument": ["monteringsanvisning_eldstad", "monteringsanvisning_skorsten", "konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"}
+      ],
+      "filtyper": ["pdf", "gif", "jpeg", "jpg", "png", "tif", "tiff", "doc", "docx"],
+      "kalla": {"beskrivning": "Upplands Vasby e-tjanst BankID-kartlaggning 2026-12-01 (kartlaggning_0114)", "datum": "2026-12-01", "url": "https://ekontoret.upplandsvasby.se/UVK-BYGG-PBL"},
+      "max_mb": null,
+      "notering": "Sokigo ByggR (Steg N av 35). Separat sektionsritning-f\u00e4lt \u2014 kommunen beg\u00e4r plan-, fasad- och sektionsritning med eldstadens placering plus gavelfasad med skorstenens h\u00f6jd \u00f6ver taknock. Kartpunkt F\u00d6RVALD, adresskryss F\u00d6RKRYSSAD (annorlunda \u00e4n Solna/Uppsala)."
+    },
+    "dop_skorsten": {
+      "kalla": {"citat": "DoP skorsten laggs under Prestandadeklaration (eldstad och rokkanaler)", "url": "https://ekontoret.upplandsvasby.se/UVK-BYGG-PBL"},
+      "niva": "kravs"
+    },
+    "fasad_paverkas": {
+      "mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}
+    },
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "kundguide_noter": [
+      "Fasadfr\u00e5gan heter 'P\u00e5verkas fasad av installationen eller \u00e4ndringen? *' (Ja/Nej).",
+      "Alla sex eldstadsf\u00e4lt \u00e4r FRIVILLIGA (ingen *).",
+      "Byggnadstyper: Enbostadshus / Flerbostadshus / Tv\u00e5bostadshus / Annan byggnad.",
+      "Kartpunkten \u00e4r F\u00d6RVALD (koordinat visas) \u2014 kunden beh\u00f6ver inte peka.",
+      "Adresskryss \u00e4r F\u00d6RKRYSSAD \u2014 ingen kommentar om fastighetsdel kr\u00e4vs.",
+      "NYTT obligatoriskt f\u00e4lt i \u00d6vrig information: 'Planerar ni att anlita certifierade byggbed\u00f6mare i byggprocessen? *' Ja | Nej | Vet inte.",
+      "Kommunen beg\u00e4r GAVELFASAD som visar skorstenens h\u00f6jd \u00f6ver taknock och taktackningsmaterial.",
+      "Steg visas som 'Steg N av 35' i e-tj\u00e4nsten."
+    ],
+    "etjanst_svar": {
+      "falt": [
+        {"etikett": "M\u00e4rke och modell p\u00e5 eldstaden eller r\u00f6kkanalen", "obligatorisk": false, "kalla": "marke_modell"},
+        {"etikett": "Vikt p\u00e5 eldstaden", "obligatorisk": false, "kalla": "vikt"},
+        {"etikett": "Vilken slags konstruktion eldstaden placeras p\u00e5", "obligatorisk": false, "kalla": "underlag"},
+        {"etikett": "Vem eller vilket f\u00f6retag som utf\u00f6r installationen", "obligatorisk": false, "kalla": "installator"},
+        {"etikett": "Hur f\u00f6rbr\u00e4nningsluft tillf\u00f6rs eldstaden", "obligatorisk": false, "kalla": "forbranningsluft"},
+        {"etikett": "Om det finns n\u00e5gra tilluftsintag p\u00e5 grannhus som kan st\u00f6ras av r\u00f6ken", "obligatorisk": false, "kalla": "tilluft_grannar"}
+      ],
+      "fritext_falt": {"etikett": "Beskriv \u00e4ndring i fritext", "obligatorisk": false},
+      "fasadfraga": "P\u00e5verkas fasad av installationen eller \u00e4ndringen? *",
+      "byggnadstyp": {
+        "etikett": "P\u00e5 vilken typ av byggnad ska \u00e4ndringen utf\u00f6ras? *",
+        "alternativ": ["Enbostadshus", "Flerbostadshus", "Tv\u00e5bostadshus", "Annan byggnad"],
+        "val_enbostadshus": "Enbostadshus"
+      },
+      "byggstart": {"etikett": "Ange \u00f6nskat datum f\u00f6r byggstart", "tvingande": false},
+      "byggbedomare_fraga": {"etikett": "Planerar ni att anlita certifierade byggbed\u00f6mare i byggprocessen? *", "alternativ": ["Ja", "Nej", "Vet inte"], "tvingande": true, "val_default": "Nej"},
+      "sista_knapp": "Slutf\u00f6r",
+      "kartpunkt_forvald": true,
+      "adresskryss_forkryssad": true,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": true,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0114",
+  "namn": "Upplands V\u00e4sby",
+  "niva": 2,
+  "officiellt_namn": "Upplands V\u00e4sby kommun",
+  "pilot": false
+}

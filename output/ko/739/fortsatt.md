@@ -1,0 +1,1 @@
+Fortsatt session 739 dar den slutade: las output/spec/mall_backup_natt.md och output/korningar/739/. Gor inte om commit/push som redan ar klar (jamfor git -C /Users/max/startklart-logg rev-parse HEAD origin/main). Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

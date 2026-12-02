@@ -1,0 +1,72 @@
+{
+  "0160": {
+    "sidor": 1,
+    "tecken": 2822,
+    "rader_fyll_i": 12,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "0115": {
+    "sidor": 1,
+    "tecken": 3241,
+    "rader_fyll_i": 22,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "0188": {
+    "sidor": 1,
+    "tecken": 2676,
+    "rader_fyll_i": 20,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "0117": {
+    "sidor": 1,
+    "tecken": 2705,
+    "rader_fyll_i": 20,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "0162": {
+    "sidor": 1,
+    "tecken": 2976,
+    "rader_fyll_i": 12,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "0123": {
+    "sidor": 1,
+    "tecken": 2626,
+    "rader_fyll_i": 19,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "0163": {
+    "sidor": 1,
+    "tecken": 2683,
+    "rader_fyll_i": 21,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "0186": {
+    "sidor": 1,
+    "tecken": 2738,
+    "rader_fyll_i": 21,
+    "warnings": 1,
+    "har_fyll_i": true
+  },
+  "2380": {
+    "sidor": 1,
+    "tecken": 3067,
+    "rader_fyll_i": 25,
+    "warnings": 2,
+    "har_fyll_i": true
+  },
+  "2580": {
+    "sidor": 1,
+    "tecken": 3260,
+    "rader_fyll_i": 11,
+    "warnings": 2,
+    "har_fyll_i": true
+  }
+}

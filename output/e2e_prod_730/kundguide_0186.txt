@@ -1,0 +1,94 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Lidingö stad  ·  Järven 3
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Situationsplan.pdf
+2_Planritning.pdf
+3_Fasadritning.pdf
+4_Kontrollplan.pdf
+5_Prestandadeklaration_eldstad.pdf
+6_Prestandadeklaration_skorsten.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  eservice.lidingo.se
+Skanna med mobilen
+Typ av ansökan/anmälan
+Kryssa Lov- eller anmälningspliktig åtgärd. Nästa.
+Sök fastighet
+Ange fastighetsbeteckning, välj fastigheten. På nästa sida: kryssa adressen, peka ut byggnaden på kartan (eller kryssa Jag har inte möjlighet att
+ange punkt i kartan).
+Välj åtgärd
+Eldstad i listan. Nästa.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Märke och modell *
+Fyll i
+Vikt *
+Se prestandadeklarationen (bifogad)
+Vilken slags konstruktion eldstaden placeras på *
+Fyll i
+Vem eller vilket företag som utför installationen *
+Fyll i
+Hur förbränningsluft tillförs eldstaden *
+Kontrollera: Via befintliga tilluftsventiler i rummet
+Tilluftsintag på grannhus *
+Nej – ingen bostadsbyggnad inom 10 m enligt Lantmäteriets byggnadsdata
+(beräknat avstånd 19,3 m)
+Beskriv ändring i fritext *
+Installation av eldstaden med invändig ny skorsten (Näldens Värmeindustri AB
+NVI 3000) i enbostadshus.
+Påverkas fasad av installationen eller ändringen? *
+Nej
+I vilken typ av byggnad ska installationen/ändringen utföras? *
+Enbostadshus
+Ange önskat datum för byggstart *
+Datum efter startbesked (ÅÅÅÅ-MM-DD)
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+Situationsplan
+1_Situationsplan.pdf
+Planritning
+2_Planritning.pdf
+Fasadritning
+3_Fasadritning.pdf
+Förslag till kontrollplan
+4_Kontrollplan.pdf
+Prestandadeklaration
+5_Prestandadeklaration_eldstad.pdf
+6_Prestandadeklaration_skorsten.pdf
+Sökanderoll och dina uppgifter
+Välj Privatperson, kontrollera uppgifterna. Fakturamottagare: samma. Medsökande: Nej. Klicka Nästa.
+Granska och klicka Slutför
+Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+1
+2
+3
+4
+5
+6
+7
+8
+Bra att veta
+Vänta med installationen tills du fått startbesked (besked inom fyra veckor). Elda inte förrän du har fått slutbesked. Avgift enligt kommunens taxa.
+Ärenden syns inte på Mina sidor hos Lidingö; bekräftelser kommer via e-post.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

@@ -1,0 +1,90 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Sollentuna kommun  ·  Sollentuna 1:1
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Planritning.pdf
+2_Fasadritning.pdf
+3_Kontrollplan.pdf
+4_Prestandadeklaration_eldstad.pdf
+5_Situationsplan.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  samhallsbyggnad.sollentuna.se
+Skanna med mobilen
+Typ av ansökan/anmälan
+Kryssa Lov- eller anmälningspliktig åtgärd. Nästa.
+Sök fastighet
+Ange fastighetsbeteckning, välj fastigheten. På nästa sida: peka ut byggnaden på kartan (eller kryssa Jag har inte möjlighet att ange punkt i
+kartan).
+Välj åtgärd
+Eldstad i listan. Nästa.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Märke och modell *
+Fyll i
+Vikt *
+Se DoP (bifogad)
+Konstruktion eldstaden placeras på *
+Fyll i
+Företag som utför installationen *
+Fyll i
+Hur förbränningsluft tillförs *
+Kontrollera: Via tilluftsventiler i rummet
+Tilluftsintag på grannhus *
+Kontrollera: Nej, inga kända tilluftsintag
+Beskriv i fritext *
+Installation av eldstad med invändig ny skorsten (NVI 3000) i enbostadshus.
+Påverkas fasaden? *
+Nej
+Typ av byggnad *
+Enbostadshus
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+Planritning
+1_Planritning.pdf
+Fasadritning
+2_Fasadritning.pdf
+Kontrollplan
+3_Kontrollplan.pdf
+Prestandadeklaration
+4_Prestandadeklaration_eldstad.pdf
+prestandadeklaration_skorsten.pdf
+Övriga filtyper
+5_Situationsplan.pdf
+Sökanderoll och dina uppgifter
+Välj Privatperson, kontrollera uppgifterna. Fakturamottagare: samma. Medsökande: Nej. Klicka Nästa.
+Granska och klicka Slutför
+Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+1
+2
+3
+4
+5
+6
+7
+8
+Bra att veta
+Vänta med installationen tills du fått startbesked (besked inom fyra veckor). Elda inte förrän du har fått slutbesked. Avgift enligt kommunens taxa.
+Handläggning 2–4 veckor. Avgift 3 000–4 000 kr.
+Ny skorsten med stor fasadpåverkan kan kräva bygglov — kontakta kommunen först.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

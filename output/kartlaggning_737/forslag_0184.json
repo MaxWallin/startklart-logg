@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "datum": "2026-12-01",
+    "kalla": "kartlaggning_0184_2026-12-01.md (Max BankID) + session 737 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0184.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": [
+        "situationsplan",
+        "planritning",
+        "sektionsritning",
+        "fasadritning",
+        "kontrollplan",
+        "produktinformation",
+        "teknisk_beskrivning",
+        "ovriga"
+      ],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": [400, 500, 1000], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "valfri", "skalor": [100], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "sektionsritning", "etikett": "Sektionsritning", "dokument": [], "lage": "valfri", "skalor": [100], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_ny_skorsten", "skalor": [100], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "kontrollplan", "etikett": "Kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-01 - kommunen beg\u00e4r f\u00f6rslag till kontrollplan"},
+        {"id": "produktinformation", "etikett": "Produktinformation", "dokument": ["dop_eldstad", "dop_skorsten", "monteringsanvisning_eldstad", "monteringsanvisning_skorsten"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01 - produktbladsregel: DoP i Produktinformation (inget separat DoP-f\u00e4lt)"},
+        {"id": "teknisk_beskrivning", "etikett": "Teknisk beskrivning", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "ovriga", "etikett": "\u00d6vriga filtyper", "dokument": ["konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"}
+      ],
+      "filtyper": ["pdf", "gif", "jpeg", "jpg", "png", "tif", "tiff", "doc", "docx"],
+      "kalla": {"beskrivning": "Solna e-tjanst BankID-kartlaggning 2026-12-01 (kartlaggning_0184)", "datum": "2026-12-01", "url": "https://stadsbyggnad.solna.se/SOL-BYGG-PBL"},
+      "max_mb": null,
+      "notering": "Inget separat DoP-f\u00e4lt \u2014 produktbladsregel: DoP eldstad och DoP skorsten l\u00e4ggs i Produktinformation."
+    },
+    "dop_skorsten": {
+      "kalla": {"citat": "DoP skorsten laggs under Produktinformation (produktbladsregel)", "url": "https://stadsbyggnad.solna.se/SOL-BYGG-PBL"},
+      "niva": "valfri"
+    },
+    "fasad_paverkas": {
+      "mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}
+    },
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "kundguide_noter": [
+      "Fasadfr\u00e5gan heter 'P\u00e5verkas fasad av installationen eller \u00e4ndringen? *' (Ja/Nej).",
+      "Alla sex eldstadsf\u00e4lt \u00e4r FRIVILLIGA i Solna (ingen *).",
+      "Byggnadstyper: Enbostadshus / Flerbostadshus / Tv\u00e5bostadshus (ingen 'Annan byggnad' i Solnas lista).",
+      "Fakturamottagare och Meds\u00f6kande fr\u00e5gas (* obligatoriskt)."
+    ],
+    "etjanst_svar": {
+      "falt": [
+        {"etikett": "M\u00e4rke och modell p\u00e5 eldstaden eller r\u00f6kkanalen", "obligatorisk": false, "kalla": "marke_modell"},
+        {"etikett": "Vikt p\u00e5 eldstaden", "obligatorisk": false, "kalla": "vikt"},
+        {"etikett": "Vilken slags konstruktion eldstaden placeras p\u00e5", "obligatorisk": false, "kalla": "underlag"},
+        {"etikett": "Vem eller vilket f\u00f6retag som utf\u00f6r installationen", "obligatorisk": false, "kalla": "installator"},
+        {"etikett": "Hur f\u00f6rbr\u00e4nningsluft tillf\u00f6rs eldstaden", "obligatorisk": false, "kalla": "forbranningsluft"},
+        {"etikett": "Om det finns n\u00e5gra tilluftsintag p\u00e5 grannhus som kan st\u00f6ras av r\u00f6ken", "obligatorisk": false, "kalla": "tilluft_grannar"}
+      ],
+      "fritext_falt": {"etikett": "Beskriv \u00e4ndring i fritext", "obligatorisk": false},
+      "fasadfraga": "P\u00e5verkas fasad av installationen eller \u00e4ndringen? *",
+      "byggnadstyp": {
+        "etikett": "P\u00e5 vilken typ av byggnad ska \u00e4ndringen utf\u00f6ras? *",
+        "alternativ": ["Enbostadshus", "Flerbostadshus", "Tv\u00e5bostadshus"],
+        "val_enbostadshus": "Enbostadshus"
+      },
+      "byggstart": null,
+      "sista_knapp": "Slutf\u00f6r",
+      "kartpunkt_forvald": false,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": true,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0184",
+  "namn": "Solna",
+  "niva": 2,
+  "officiellt_namn": "Solna stad",
+  "pilot": false
+}

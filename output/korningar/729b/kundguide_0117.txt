@@ -1,0 +1,90 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Österåkers kommun  ·  Osteraker 1:1
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Planritning.pdf
+2_Fasadritning.pdf
+3_Prestandadeklaration_eldstad.pdf
+4_Prestandadeklaration_skorsten.pdf
+5_Situationsplan.pdf
+6_Kontrollplan.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  minut.osteraker.se
+Skanna med mobilen
+Typ ansökan/anmälan
+Kryssa Lov- eller anmälningspliktig åtgärd. Nästa.
+Sök fastighet
+Ange fastighetsbeteckning eller adress, välj fastigheten. På nästa sida: kryssa adressen och klicka på huset i kartan (eller kryssa Jag har inte
+möjlighet att ange punkt i kartan).
+Välj åtgärd
+Eldstad i listan. Nästa.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Märke och modell *
+Testtillverkare Testmodell
+Vikt *
+150 kg
+Konstruktion eldstaden placeras på *
+Betongplatta på mark
+Företag som utför installationen *
+Testfirma AB
+Hur förbränningsluft tillförs *
+Rumsluft (ingen separat tilluft)
+Tilluftsintag på grannhus *
+Kontrollera: Nej, inga kända tilluftsintag
+Beskriv i fritext *
+Installation av Testtillverkare Testmodell med invändig ny skorsten (NVI
+3000).
+Påverkas fasaden? *
+Nej
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+Planritning
+1_Planritning.pdf
+Fasadritning
+2_Fasadritning.pdf
+Prestandadeklaration
+3_Prestandadeklaration_eldstad.pdf
+4_Prestandadeklaration_skorsten.pdf
+Övriga filtyper
+5_Situationsplan.pdf
+6_Kontrollplan.pdf
+Sökanderoll och dina uppgifter
+Välj Privatperson, kontrollera uppgifterna. Fakturamottagare: samma. Medsökande: Nej. Klicka Nästa.
+Granska och klicka Slutför
+Kontrollera uppgifterna och klicka Slutför. Du får en bekräftelse via e-post från kommunen.
+1
+2
+3
+4
+5
+6
+7
+8
+Bra att veta
+Vänta med installationen tills du fått startbesked.
+Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+Slutbesked förutsätter ifylld kontrollplan och sotarens godkända protokoll.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Önskat datum för byggstart: ÅÅÅÅ-MM-DD (efter startbesked).
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

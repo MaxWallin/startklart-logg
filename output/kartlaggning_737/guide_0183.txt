@@ -1,0 +1,23 @@
+# Kundguide (standardfall ny braskamin + ny invandig skorsten)
+Kommun: Sundbyberg (0183)
+E-tjanst: 
+Undertext: Anmälan om eldstad / rökkanal | Sundbyberg kommun
+
+## Bilagor (upload_rader)
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Sökanderoll
+   Välj Privatperson när du får frågan. Fyll i dina uppgifter och klicka Nästa.
+3. Granska och skicka in
+   Kontrollera uppgifterna och klicka Skicka in. Du får en bekräftelse via e-post från kommunen.
+
+## Noter
+- Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+- Elda inte förrän du har fått slutbesked.
+
+## Ej verifierade
+- Bilagor (kommunen ej kartlagd)
+- Sökanderoll

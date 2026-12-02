@@ -1,0 +1,48 @@
+Pilot-kontroll 2026-12-01
+=========================
+
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+| Kod    | Namn           | Fastighet            | Fält OK  | Bilagor OK | Fasad OK  | HTTP  | Resultat  |
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+| 0160   | Täby           | LAHÄLL 12:9          | JA       | JA         | JA        | 200   | PASS      |
+| 0188   | Norrtälje      | MARUM 8:32           | JA       | JA         | JA        | 200   | PASS      |
+| 0162   | Danderyd       | MENJA 6              | JA       | JA         | JA        | 200   | PASS      |
+| 0117   | Österåker      | MARGRETELUND 13:4    | JA       | JA         | JA        | 200   | PASS      |
+| 0115   | Vallentuna     | HACKSTA 1:14         | JA       | JA         | JA        | 200   | PASS      |
+| 0163   | Sollentuna     | EREMITEN 20          | JA       | JA         | JA        | 200   | PASS      |
+| 0123   | Järfälla       | VIKSJÖ 5:43          | JA       | JA         | JA        | 200   | PASS      |
+| 0186   | Lidingö        | JÄRVEN 3             | JA       | JA         | JA        | 200   | PASS      |
+| 2380   | Östersund      | MÅSEN 6              | JA       | JA         | JA        | 200   | PASS      |
+| 2580   | Luleå          | ERSNÄS 18:22         | JA       | JA         | JA        | 200   | PASS      |
+| 2321   | Åre            | LIEN 3:18            | JA       | JA         | JA        | 200   | PASS      |
+| 0191   | 0191           | SJUDARGÅRDEN 1:102   | JA       | JA         | JA        | 422   | FAIL      |
+| 0139   | 0139           | FINNSTA 1:232        | JA       | JA         | JA        | 422   | FAIL      |
+| 0184   | 0184           | PRÄSTKRAGEN 2        | JA       | JA         | JA        | 422   | FAIL      |
+| 0183   | 0183           | LÖVSÅNGAREN 6        | JA       | JA         | JA        | 422   | FAIL      |
+| 0114   | 0114           | GRIMSTA 26:6         | JA       | JA         | JA        | 422   | FAIL      |
+| 0187   | 0187           | SKARPÖ 1:86          | JA       | JA         | JA        | 422   | FAIL      |
+| 0380   | 0380           | STORVRETA 56:2       | JA       | JA         | JA        | 422   | FAIL      |
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+
+Totalt: 11/18 PASS
+
+Fel:
+  0191 0191: Okand kommun_kod i MATRIS: 0191
+  0139 0139: Okand kommun_kod i MATRIS: 0139
+  0184 0184: Okand kommun_kod i MATRIS: 0184
+  0183 0183: Okand kommun_kod i MATRIS: 0183
+  0114 0114: Okand kommun_kod i MATRIS: 0114
+  0187 0187: Okand kommun_kod i MATRIS: 0187
+  0380 0380: Okand kommun_kod i MATRIS: 0380
+
+ZIP 0160 (Täby): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0188 (Norrtälje): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0162 (Danderyd): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Kontrollplan.pdf, 4_Prestandadeklaration_eldstad.pdf
+ZIP 0117 (Österåker): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Prestandadeklaration_eldstad.pdf, 4_Situationsplan.pdf, 5_Kontrollplan.pdf
+ZIP 0115 (Vallentuna): kundguide.pdf, 1_Fasadritning.pdf, 2_Planritning.pdf, 3_Situationsplan.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0163 (Sollentuna): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Kontrollplan.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Situationsplan.pdf
+ZIP 0123 (Järfälla): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 0186 (Lidingö): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 2380 (Östersund): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Situationsplan.pdf, 4_Prestandadeklaration_eldstad.pdf
+ZIP 2580 (Luleå): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Prestandadeklaration_eldstad.pdf
+ZIP 2321 (Åre): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf

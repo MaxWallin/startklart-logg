@@ -1,0 +1,1 @@
+Fortsatt session 736 dar den slutade: las output/ko/736/prompt.md och output/korningar/736/. Starta ALDRIG sviten pa servern igen om den redan startats - kor BLG-status-kommandot forst. Bara serverkommandon ordagrant ur prompten. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

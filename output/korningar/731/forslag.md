@@ -1,0 +1,3 @@
+Lagg till ett preflight-grep i svit.sh (eller eget skript) som bryter tidigt om nagon av de 22 referenserna i `docs/os/*.md` saknas lokalt. Ger samma felmeddelande for alla miljoer (Mac, server) och visar exakt vilken fil.
+Lagg samman `/tmp/svit_NNN.log.fasA` + `.fasB1` + `.fasB2` till `/tmp/svit_NNN.log.full` i slutet av svit.sh sa att en enda grep hittar FAILED-raden med fil+rad.
+`test_os_kvalitet_444.test_varje_kallhanvisning_fil_pekar_pa_existerande_fil` provar aven refs i `output/natt/backlog.md` etc. Overvag att hoja felmeddelandet sa att det sager "saknas (gitignored - rsync?)" nar filen ligger under en gitignored mapp, for snabbare rotorsaksanalys.

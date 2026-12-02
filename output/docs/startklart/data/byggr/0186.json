@@ -158,7 +158,8 @@
         "multipel": true,
         "lage": "valfri",
         "logiska_nycklar": [
-          "konstruktionshandling"
+          "monteringsanvisning_eldstad",
+          "monteringsanvisning_skorsten"
         ]
       },
       {
@@ -166,7 +167,9 @@
         "obligatorisk": false,
         "multipel": true,
         "lage": "valfri",
-        "logiska_nycklar": []
+        "logiska_nycklar": [
+          "konstruktionshandling"
+        ]
       },
       {
         "label": "Prestandadeklaration",

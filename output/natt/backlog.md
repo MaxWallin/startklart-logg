@@ -8,6 +8,8 @@ Regler för nattarbete: gren natt/<datum> (aldrig main), ingen deploy, inga mejl
 Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): ca 370 rader -> 37. Allt aldre ligger i output/arkiv/backlog_klara.md (avsnitt Arkiverat 2026-11-25); klassning med bevis i output/backlog_634/klassning.json. Samma lista visas i StartKlart OS (fliken Backlog).
 
 ## Aktiv
+- [1, Claude, Kommunprofiler] Fas B: profiler + kundguide for 0380, 0191, 0184, 0183, 0139, 0187, 0114 ur kartlaggningarna 2026-12-01 (som 716/717: diff forst, sedan profiler, pilotkontroll MATRIS, deploy med Max). Kontrollera skalor (Uppsala sit 1:400, Sigtuna 1:500/1:1000), sektionsritning (Vasby), kontrollplan-falt saknas (Sigtuna), sista knappar (Slutfor / Ga till signering / Ansok) — 2026-12-01
+- [1 HOGST UPP 2026-12-01 (Max 1A), Claude] (726b KLAR, PRODUKTION 422daa2; 727 efterkontroll KLAR OK; 728 ihopslagning KLAR main 91ecfd6; 729b KLAR 1c779ba men faltnamn forkortade -> Max 13:00 A: 729c KLAR c56428e (alla 10 en sida, exakta faltnamn); KLAR deploy 730, PRODUKTION c56428e) -> 731 KLAR -> 732 KLAR (server 4729/1: bara test 463 bild inom 5 s) -> 734 KLAR 2df5d6c (test 463 mockar renderingen) -> 736 KLAR: svit gron pa servern 4735/0 (15 min) = ETAPP 1 KLAR; nasta etapp 2 (Max /login, systemd, GitHub-skrivratt - Max beslutar) -> sedan server: 444/507/timeout gront, etapp 2 — 2026-12-01
 - [1 HOGST UPP 2026-11-30, Max + Claude, Kö och arbetssätt] (Max 2026-11-29; 2026-11-30 1a hogst upp; bestalld, startklart-ko 37.27.46.167; 711c etapp 1a KLAR: server installerad, Python 3.12, test 63/63; 714: svit pa servern 4585/3 pa ca 14 min; 715 testsokvagar KLAR 6648d08; kvar 444/507/timeout, sedan etapp 2 kon pa servern) Kon och testerna pa egen server: Hetzner CCX13 (A, Godkanns), hemligheter far kopieras (Godkanns). Plan output/spec/plan_ko_server.md. 2026-11-30: Max bestaller servern, Claude etapp 1 — 2026-11-29
 - [1, Claude, natt, Backup] (Max 2026-11-29 Godkanns) Nattlig text-backup av output/ till privat repo startklart-logg: nattchatten lagger jobb enligt output/spec/mall_backup_natt.md varje natt (forsta backup 34eafdb 2026-11-29) — 2026-11-29
 - [1, Du, Backup] Full kopia av Macen (binart 2,5 GB + .env + lokal_hemligt/) till extern disk/iCloud; hemligheterna i losenordshanterare; paminnelse fore token gar ut — 2026-11-29
@@ -39,23 +41,31 @@ Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): c
 - [3, Claude, natt, Kö och arbetssätt] Instabila webbläsartester (fyra filer) körs för sig — 2026-11-25
 - [3, Claude, Regler] BBR och BFS 2024:7 in i källbiblioteket — 2026-11-25
 
-- [2, Claude, natt, Skördare 290] Precision pass2: skarp vinnarvillkoret (innehall_ar_eldstad_anmalan) - 709 stickprov 2/6 falska (0562, 2023) — 2026-11-30
 - [3, Claude, natt, Skördare 290] 108 kommuner utan eldstadssida efter pass2 (.gjort-markor i output/kartlaggning_706/andra/): plattformsspecifik gang (byggr/open_eplatform) — 2026-11-30
 - [3, Claude, Kommunprofiler] Pilot 0163 0/4 bilagetraff (inga bilaga_rader pa sidan) — 2026-11-30
-- [3, Claude, natt, Backup] backup_icloud.sh: kontrollera att iCloud-roten finns fore spegling (forslag 705) — 2026-11-30
+- [3, Claude, natt, Backup] backup_icloud.sh: kontrollera att iCloud-roten finns fore spegling (forslag 705; nattspecen kontrollerar redan med ls -ld, 724 OK) — 2026-11-30
 - [3, Claude, natt, Skördare 290] 17 kommuner med webbplats som inte nas (robots/fel) + 6 utan webbplats i kommun_register.csv (0114, 0821, 1256, 1292, 1438, 1863) — config rors bara med beslut — 2026-11-29
 
 - [1, Claude, Kommunprofiler] (2026-11-30) Fas A3: profiler + kundguide for alla 10 e-tjanstkommuner [716 diff KLAR; 717+717b pa main c9de884; PRODUKTION 584a414 (deploy 718); efterkontroll 719 vantar Max; kvar: 2380 en sida + _KODER alla 10, Skicka in-text] mot kartlaggningarna 2026-11-30 (sex eldstadsfalt, fritext, Paverkas fasad, bilagerubriker, en ritning per PDF i 0162, byggstartsdatum) — 2026-11-30
-- [1, Max + Claude, Kommunprofiler] Inloggad kartlaggning kvar fas A: 2321 Are (e-post, blankett) - sedan fas B (0191, 0139, 0184, 0183, 0114, 0187, 0380) — 2026-11-30
+- [1, Max + Claude, Kommunprofiler] (Fas B KARTLAGD 2026-12-01: 0380, 0191, 0184, 0183, 0139, 0187, 0114) Inloggad kartlaggning kvar fas A: 2321 Are (e-post, blankett) — 2026-11-30
 
 - [2, Claude, natt, Ko och arbetssatt] Svit pa ko-servern helt gron: test_os_kvalitet_444 + test_nvi_kandidat_507 (AssertionError pa Linux) + en Playwright-timeout 5000 ms (714) - sedan etapp 2 (kon pa servern) — 2026-11-30
 
 - [1, Claude, Produktregister] (Max 2026-11-30 BESLUT) Produktblad = DoP i produktbladsfaltet om inget separat DoP-falt; Lidingo monteringsanvisning i Produktinformation -> 720 KLAR 422daa2; 720b verifiering KOR; deploy 721 fragas i morgonchatten — 2026-11-30
 
-- [1, Claude, Regler] Lidingo 0186: kommunen skriver att ny skorsten som paverkar yttre utseende kraver BYGGLOV (lidingo.se/bygga-bo/bygglov/vad-vill-du-gora/) - kontrollera profil/regler och vad formular + kundguide sager for utanpaliggande ny skorsten i 0186; Max beslutar vid avvikelse — 2026-11-30
+
+- [1, Claude, morgon] (KLAR 726b 2026-12-01, PRODUKTION 422daa2) Deploy av 720 (422daa2) som nummer 726: 720c-felen omkorda grona i 721 (natt 2026-12-01); prompt fran 718 men env-raden med \$ som 701, (a)-(bg)+(bj) obligatoriska; Max Godkanns. Darefter ff natt/2026-12-01 -> e07793a — 2026-12-01
+- [2, Claude, natt, Ko och arbetssatt] Utoka kanda instabila i deployspecar/svit: test_rokror_stos150_282, test_rattning_425, test_rivning_ui_439 (live_server 30 s), test_admin vid Neon 'No route to host' (720c; grona seriellt i 721) — 2026-12-01
+- [3, Claude, Kundguide] 0162 noten: skriv ut prestandadeklaration i stallet for DoP; svit.sh STOPP-grans skipped>10 for lag efter 729c (21 legitima) — 2026-12-01
+- [3, Claude, Kopieringsskydd] Servern tar emot rokkanal=utanpaliggande via API fast formularet sparrar det (733) - avvisa pa servern — 2026-12-01
+- [3, Claude, Kommunprofiler] Pilotkontrollens MATRIS saknar fas B-kommunerna 0191/0139/0184/0183/0114/0187/0380 (laggs nar de kartlagts) — 2026-12-01
+- [2, Claude, Server och drift] Mat fasadforhandsvisningens svarstid i produktion (riktig rendering 1,3 s Mac, >5 s ko-servern; test 463 mockar nu) — 2026-12-01
+- [2, Claude, natt, Ko och arbetssatt] test_ordning_steg3_284 instabilt under parallellism (ELD_VARUMARKEN 30 s) — 2026-12-01
+- [2, Claude, natt, Ko och arbetssatt] test_ag2_pilotrutan foll i 729c-sviten (Playwright, pilotrutan steg 1) - granska stabilitet — 2026-12-01
+- [3, Claude, natt, Skördare 290] omprova_pass2.py provar flyttad kod tva ganger (sedda-mangd); 0163 bilaga_rader (forslag 725) — 2026-12-01
 
 ## Kraver Max
-- [1, Du, Affär och juridik] Pilotstart: två firmor (Täby, Norrtälje) börjar använda tjänsten — Användningen i loggen visar bara våra egna tester. Utan riktiga användare vet vi inte vad som saknas. — 2026-11-25
+- [KLAR Max 2026-12-01: igang, enstaka anmalningar] Pilotstart: två firmor (Täby, Norrtälje) börjar använda tjänsten — Användningen i loggen visar bara våra egna tester. Utan riktiga användare vet vi inte vad som saknas. — 2026-11-25
 - [1, Du: ett klick, Kö och arbetssätt] Gör repot startklart-logg privat (i kväll), sedan nattlig backup — Macen har ingen backup i dag. — 2026-11-25
 - [KLAR Max 2026-11-29, se Aktiv] Vilka kommuner ska upp till nivå 2 (inloggad kartläggning) först? — Förslag: de största per plattform, så en kartläggning täcker många kommuner. — 2026-11-25
 - [2, Du: pengar, Server och drift] Testserver + GitHub som nav (automatiska tester, deploy-knapp), högst 500 kr/mån — Plan steg 4. Gör oss oberoende av Macen. — 2026-11-25
@@ -63,6 +73,21 @@ Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): c
 - [2, Du, Produktregister] Lidingö: måttskisser som produktblad + databasändring — Du sa vänta 2026-11-24. — 2026-11-25
 - [3, Du: BankID, Kommunprofiler] Åre: kontrollera e-tjänstens steg inloggat — 2026-11-25
 - [3, Du, Formulär] Kartbakgrund från Lantmäteriet i stället för OpenStreetMap — Du sa avvakta 2026-11-11. — 2026-11-25
+
+## Klart 2026-12-01
+- [KLAR] Inloggad kartlaggning fas B (7 kommuner) till sista sidan, inget skickat
+- [KLAR 736] Ko-servern etapp 1: hela sviten gron pa startklart-ko (4735/0, 15 min)
+- [STANGD Max 2026-12-01] Lidingo bygglov: utanpaliggande ar sparrad for alla; invandig = anmalan
+- [KLAR 735, main 74a04cd] Pilotkontrollen 11/11 (laser etjanst_svar ur kommunprofilen)
+- [KLAR 733] Pilotkontroll 7/11 (4 FAIL = verktyget laser fel kalla, kundguiden komplett) -> 735 KOR; Lidingo-kontroll klar
+- [KLAR 730, PRODUKTION c56428e] Deploy kundguiden en sida for alla 10 med exakta faltnamn; efterkontroll OK
+- [KLAR 729b+729c, main c56428e] Kundguiden en sida for alla 10 med e-tjanstens exakta faltnamn (ej i produktion)
+- [KLAR 727] Efterkontroll (a)-(bf) efter 726b OK
+- [KLAR 728, main 91ecfd6] Ihopslagning natt/2026-12-01 (skordarens pass2-precision)
+- [KLAR 726b, PRODUKTION 422daa2] Deploy av 720 (produktbladsregeln + kundguiden en sida); AVVIKELSE 0186/2380 2 sidor -> 729
+- [KLAR 721] 720c-felen omkorda fil for fil, alla grona (instabila)
+- [KLAR 722+725, natt/2026-12-01 e07793a, ej ihopslagen] Skordare pass2 precision: 0562/2023 bort, eldstadsspecifik 157, niva 1-kandidat 122, kalibrering 27/40
+- [KLAR 723/724] Nattlig backup: startklart-logg e4b8174, iCloud-spegel 8,6 GB
 
 ## Klart 2026-11-30
 - [KLAR] Inloggad kartlaggning till granska-sidan: 0160, 0115, 0188, 0117, 0162, 0123, 0163, 0186, 2380, 2580 (output/spec/kartlaggning_<kod>_2026-11-30.md)

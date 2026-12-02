@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "datum": "2026-12-01",
+    "kalla": "kartlaggning_0380_2026-12-01.md (Max BankID) + session 737 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0380.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": [
+        "situationsplan",
+        "planritning",
+        "fasadritning",
+        "kontrollplan",
+        "fullmakt",
+        "eu_forsakran",
+        "ovriga"
+      ],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "skalor": [400], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "skalor": [100], "kalla": "kartlaggning 2026-12-01"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "skalor": [100], "kalla": "kartlaggning 2026-12-01 - kan ersattas av foto vid befintlig skorsten"},
+        {"id": "kontrollplan", "etikett": "Kontrollplan", "dokument": ["kontrollplan"], "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "eu_forsakran", "etikett": "EU-f\u00f6rs\u00e4kran", "dokument": ["dop_eldstad"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01 - produktbladsregel: DoP eldstad under EU-f\u00f6rs\u00e4kran"},
+        {"id": "ovriga", "etikett": "\u00d6vriga filtyper", "dokument": ["dop_skorsten"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01 - DoP skorsten under \u00d6vriga eller EU-f\u00f6rs\u00e4kran"}
+      ],
+      "filtyper": ["pdf", "gif", "jpeg", "jpg", "png", "tif", "tiff", "doc", "docx"],
+      "format": "ensidiga",
+      "kalla": {"beskrivning": "Uppsala e-tjanst BankID-kartlaggning 2026-12-01 (kartlaggning_0380)", "datum": "2026-12-01", "url": "https://minut.uppsala.se/UPP-BYGG-PBL"},
+      "max_mb": 40,
+      "max_mb_totalt": 100,
+      "notering": "Situationsplan, ritningar och foton ska laddas upp som ensidiga filer, en i taget."
+    },
+    "dop_skorsten": {
+      "kalla": {"citat": "DoP skorsten laggs under EU-f\u00f6rs\u00e4kran eller \u00d6vriga filtyper", "url": "https://minut.uppsala.se/UPP-BYGG-PBL"},
+      "niva": "valfri"
+    },
+    "fasad_paverkas": {
+      "mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}
+    },
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "kundguide_noter": [
+      "Fasadfr\u00e5gan heter 'Kommer byggnadens yttre utseende att p\u00e5verkas? *' (OBS annan formulering).",
+      "DoP eldstad l\u00e4ggs under EU-f\u00f6rs\u00e4kran; DoP skorsten under \u00d6vriga filtyper.",
+      "Skala p\u00e5 situationsplanen: 1:400 enligt kommunens sida (kontrollera v\u00e5r skala).",
+      "Fasadritning kan ers\u00e4ttas av foto p\u00e5 hela fasaden vid befintlig skorsten."
+    ],
+    "etjanst_svar": {
+      "falt": [
+        {"etikett": "Vilket m\u00e4rke och modell \u00e4r det p\u00e5 eldstaden/r\u00f6kkanalen? *", "obligatorisk": true, "kalla": "marke_modell"},
+        {"etikett": "Hur mycket v\u00e4ger eldstaden?", "obligatorisk": false, "kalla": "vikt"},
+        {"etikett": "Vilken slags konstruktion ska eldstaden placeras p\u00e5?", "obligatorisk": false, "kalla": "underlag"},
+        {"etikett": "Vem ska utf\u00f6ra installationen?", "obligatorisk": false, "kalla": "installator"},
+        {"etikett": "Hur tillf\u00f6rs f\u00f6rbr\u00e4nningsluft till eldstaden?", "obligatorisk": false, "kalla": "forbranningsluft"},
+        {"etikett": "Finns det tilluftsventiler eller f\u00f6nster i n\u00e4rheten som kan inneb\u00e4ra att r\u00f6k fr\u00e5n din eldstad st\u00f6r grannar eller andra?", "obligatorisk": false, "kalla": "tilluft_grannar"}
+      ],
+      "fritext_falt": {"etikett": "Beskriv vad du ska g\u00f6ra i fritext:", "obligatorisk": false},
+      "fasadfraga": "Kommer byggnadens yttre utseende att p\u00e5verkas? *",
+      "byggnadstyp": {
+        "etikett": "I vilken typ av byggnad ska du installera/\u00e4ndra en eldstad eller r\u00f6kkanal? *",
+        "alternativ": ["Enbostadshus", "Flerbostadshus", "Tv\u00e5bostadshus", "Annan byggnad"],
+        "val_enbostadshus": "Enbostadshus"
+      },
+      "byggstart": {"etikett": "Ange \u00f6nskat datum f\u00f6r byggstart *", "tvingande": true, "format": "\u00c5\u00c5\u00c5\u00c5-MM-DD"},
+      "sista_knapp": "Slutf\u00f6r",
+      "kartpunkt_forvald": false,
+      "sok_fastighet_kryss": true,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0380",
+  "namn": "Uppsala",
+  "niva": 2,
+  "officiellt_namn": "Uppsala kommun",
+  "pilot": false
+}

@@ -1,0 +1,1 @@
+Fortsatt session 732 dar den slutade: las output/ko/732/prompt.md och output/korningar/732/. Starta ALDRIG sviten pa servern igen om den redan startats - kor BKW-status-kommandot forst. Bara serverkommandon ordagrant ur prompten. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

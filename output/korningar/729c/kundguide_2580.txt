@@ -1,0 +1,94 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Luleå kommun  ·  Lulea 1:1
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+4 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Planritning.pdf
+2_Fasadritning.pdf
+3_Prestandadeklaration_eldstad.pdf
+4_Prestandadeklaration_skorsten.pdf
+Öppna e-tjänsten och logga in
+Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+Öppna e-tjänsten  ·  sjalvservice.lulea.se
+Skanna med mobilen
+Kontaktuppgifter
+Välj Privatperson. Dina uppgifter förifylls från BankID. Fyll i e-postadress och mobiltelefon. Under Märkning av faktura, ange en referens
+(obligatorisk). Klicka Nästa.
+Anmälan
+Kryssa Eldstad och/eller Rökkanal. Välj om du behöver bygglov för skorstenen (normalt Nej). Klicka Nästa.
+Fastighet
+Skriv in fastighetsbeteckningen exakt som den står i kundguidens rubrik (versaler). Fyll i fastighetens adress. Välj byggnadstyp (vanligen En- eller
+tvåbostadshus). Klicka Nästa.
+Eldstad
+Välj typ av eldstad (t.ex. Braskamin) och vilken våning den ska placeras på samt rum. Klicka Nästa.
+Rökkanal
+Välj Befintlig skorsten eller Ny skorsten. Klicka Nästa.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+I vilken typ av byggnad ska eldstaden installeras? *
+En- eller tvåbostadshus
+Referens (Märkning av faktura) *
+Fyll i (t.ex. ditt namn eller projektbeteckning)
+Ange rum *
+Fyll i (t.ex. Vardagsrum)
+Uppdatera kontaktuppgifterna under mina uppgifter
+AVKRYSSA
+Ladda upp handlingar
+Ladda upp filerna i rätt bilagefält i e-tjänsten:
+Fält i e-tjänsten
+Fil i zip-filen
+Planritning
+1_Planritning.pdf
+Fasadritning
+2_Fasadritning.pdf
+Teknisk beskrivning och prestandadeklaration
+3_Prestandadeklaration_eldstad.pdf
+4_Prestandadeklaration_skorsten.pdf
+Granska och klicka Signera och skicka in
+Kontrollera uppgifterna och klicka Signera och skicka in. Du får en bekräftelse via e-post från kommunen.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Bra att veta
+Vänta med installationen tills du fått startbesked.
+Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+Fastighetsbeteckningen skrivs för hand i e-tjänsten — ange exakt som LULEA 1:1 (versaler).
+Fakturareferens (Märkning av faktura) är obligatorisk — fyll i din referens.
+Slutbesked kräver godkänt sotningsintyg efter installation.
+Om eldstaden är del av en bygglovsåtgärd anmäls den i bygglovsansökan i stället.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Luleå kommun skriver att skorstenen ska vara "skorstenen ska vara minst 1 meter över taktäckningsmaterialet och bör mynna över husets nock". Kommunen kan
+begära komplettering.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen när installationen är klar.
+3
+Boka besiktning hos sotaren (brandskyddskontroll).
+4
+Skicka in kontrollplanen och sotarens intyg till kommunen i e-tjänsten.
+5
+Vänta på slutbeskedet innan du eldar.
+Vad händer sen?
+Anmälan inlämnad
+2
+Startbesked
+3
+Testfirma AB installerar
+4
+Sotaren besiktar
+5
+Slutbesked
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

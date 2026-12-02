@@ -1,0 +1,34 @@
+{
+  "ai": {
+    "2580": {
+      "med_kh_zip": [
+        "1_Planritning.pdf",
+        "2_Fasadritning.pdf",
+        "3_Prestandadeklaration_eldstad.pdf",
+        "4_Prestandadeklaration_skorsten.pdf",
+        "5_Konstruktionshandling.pdf",
+        "kundguide.pdf"
+      ],
+      "utan_kh_varn": "[\"Konstruktionshandling saknas — bifoga konstruktionshandling för tung eldstad / utanpåliggande skorsten\", \"Tung eldstad (>400 kg) — konstruktionshandling kan krävas\", \"Huset är inte rektangulärt. Fas"
+    },
+    "2321": {
+      "med_kh_zip": [
+        "1_Situationsplan.pdf",
+        "2_Planritning.pdf",
+        "3_Fasadritning.pdf",
+        "4_Prestandadeklaration_eldstad.pdf",
+        "5_Prestandadeklaration_skorsten.pdf",
+        "6_Konstruktionshandling.pdf",
+        "kundguide.pdf"
+      ],
+      "utan_kh_varn": "[\"Konstruktionshandling saknas — bifoga konstruktionshandling för tung eldstad / utanpåliggande skorsten\", \"Tung eldstad (>400 kg) — konstruktionshandling kan krävas\", \"Under kravet (BFS 2024:7 4 kap."
+    }
+  },
+  "aj_status": 200,
+  "aj_fallet": null,
+  "ak_saknade": [],
+  "ak_varningar": [
+    "Prestandadeklaration skorsten saknas",
+    "Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar."
+  ]
+}

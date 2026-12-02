@@ -1,0 +1,1 @@
+Fortsatt session 740 dar den slutade: las output/spec/740_icloud_natt.md, output/korningar/740/ och sista raden i output/backup_logg/icloud.log. Starta inte backup_icloud.sh igen om den redan kor (ps -ax | grep backup_icloud). Doda aldrig processer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

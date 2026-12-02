@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "datum": "2026-12-01",
+    "kalla": "kartlaggning_0139_2026-12-01.md (Max BankID) + session 737 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0139.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": [
+        "planritning",
+        "fasadritning",
+        "situationsplan",
+        "markplaneringsritning",
+        "konstruktionsritning",
+        "sektionsritning",
+        "kontrollplan",
+        "prestandadeklaration",
+        "teknisk_beskrivning",
+        "ovriga_dokument"
+      ],
+      "falt": [
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "valfri", "skalor": [100], "kalla": "kartlaggning 2026-12-01 - tv\u00e5 slotar (Planritning 1 / Planritning 2)"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_ny_skorsten", "skalor": [100], "kalla": "kartlaggning 2026-12-01 - tv\u00e5 slotar (Fasadritning 1 / Fasadritning 2)"},
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "markplaneringsritning", "etikett": "Markplaneringsritning", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "konstruktionsritning", "etikett": "Konstruktionsritning", "dokument": ["konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "sektionsritning", "etikett": "Sektionsritning", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "kontrollplan", "etikett": "F\u00f6rslag till kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "prestandadeklaration", "etikett": "Prestandadeklaration", "dokument": ["dop_eldstad", "dop_skorsten"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "teknisk_beskrivning", "etikett": "Teknisk beskrivning", "dokument": ["monteringsanvisning_eldstad", "monteringsanvisning_skorsten"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01"},
+        {"id": "ovriga_dokument", "etikett": "\u00d6vriga dokument", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-01 - tv\u00e5 slotar (\u00d6vriga dokument 1 / 2)"}
+      ],
+      "filtyper": ["pdf"],
+      "kalla": {"beskrivning": "Upplands-Bro e-tjanst BankID-kartlaggning 2026-12-01 (kartlaggning_0139)", "datum": "2026-12-01", "url": "https://metjanster.upplands-bro.se"},
+      "max_mb_totalt": 200,
+      "notering": "Sokigo Medborgarservice (SAMMA plattform som Sundbyberg och Vaxholm), men egen bilagelista: inget Produktbeskrivning-f\u00e4lt; separat Prestandadeklaration-f\u00e4lt f\u00f6r DoP; tv\u00e5 slotar f\u00f6r plan-/fasad-/\u00f6vriga dokument. Laddtid 15-25 s mellan stegen."
+    },
+    "dop_skorsten": {
+      "kalla": {"citat": "DoP skorsten laggs under Prestandadeklaration", "url": "https://metjanster.upplands-bro.se"},
+      "niva": "kravs"
+    },
+    "kundguide_noter": [
+      "Sokigo Medborgarservice \u2014 samma formul\u00e4r som Sundbyberg och Vaxholm.",
+      "Inga eldstadsf\u00e4lt (m\u00e4rke, vikt m.m.) och ingen fasadfr\u00e5ga.",
+      "Kommunen kr\u00e4ver alltid korrekt kontrollplan \u2014 obligatorisk att bifoga.",
+      "Fastighetsbeteckning s\u00f6ks i Sok fastighet.",
+      "Kontaktcenter Kung\u00e4ngen och Bro accepterar inl\u00e4mning p\u00e5 blankett.",
+      "V\u00e4ntetid 15-25 s mellan stegen \u2014 kunden bor varnas."
+    ],
+    "etjanst_svar": {
+      "falt": [],
+      "fritext_falt": {"etikett": "Beskriv vad du vill g\u00f6ra?", "obligatorisk": false},
+      "fasadfraga": null,
+      "byggnadstyp": {
+        "etikett": "Typ av byggnad",
+        "alternativ": ["Enbostadshus", "Tv\u00e5bostadshus", "Parhus", "Fritidshus", "Flerbostadshus", "Rad- / kedjehus", "Verksamhet", "Ekonomibyggnad", "Garage", "Carport", "G\u00e4ststuga", "F\u00f6rr\u00e5d", "Annan byggnad / anl\u00e4ggning"],
+        "val_enbostadshus": "Enbostadshus",
+        "under_enbostadshus": ["\u00c4ganderatt", "Hyresr\u00e4tt", "Bostadsr\u00e4tt"],
+        "val_agande": "\u00c4ganderatt"
+      },
+      "anmalan_avser": {
+        "huvudgrupp": "Installation",
+        "underval": ["Eldstad", "R\u00f6kkanal"]
+      },
+      "byggstart": {"etikett": "Ange tidpunkt f\u00f6r planerad byggstart", "tvingande": false, "format": "MM/DD/\u00c5\u00c5\u00c5\u00c5"},
+      "kontrollansvarig_fraga": "Certifierad kontrollansvarig anm\u00e4ls",
+      "kontrollansvarig_svar_default": "ej_kryssad",
+      "sista_knapp": "Ans\u00f6k",
+      "kartpunkt_forvald": null,
+      "plattform": "sokigo_medborgarservice"
+    }
+  },
+  "kod": "0139",
+  "namn": "Upplands-Bro",
+  "niva": 2,
+  "officiellt_namn": "Upplands-Bro kommun",
+  "pilot": false
+}
