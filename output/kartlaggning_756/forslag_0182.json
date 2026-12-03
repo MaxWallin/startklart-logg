@@ -1,0 +1,68 @@
+{
+  "_meta": {
+    "datum": "2026-12-02",
+    "kalla": "kartlaggning_0182_2026-12-02.md (Max BankID) + session 756 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0182.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": ["planritning", "fasadritning", "kontrollplan", "ovriga"],
+      "falt": [
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - Planritning * med intyg 'Jag intygar att jag har markerat ut eldstadens placering p\u00e5 min planritning. ... *' Ja"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - Fasadritning * med intyg 'Jag intygar att skorstenens placering \u00e4r utsatt p\u00e5 fasadritningen samt att skorstenen g\u00e5r \u00f6ver nock p\u00e5 husets tak samt minst 1 meter \u00f6ver takt\u00e4ckning. ... *' Ja"},
+        {"id": "kontrollplan", "etikett": "Kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - Kontrollplan * med intyg 'Jag intygar att jag bifogar en kontrollplan som \u00e4r anpassad till den aktuella \u00e5tg\u00e4rden. Jag kan anv\u00e4nda kommunens mall f\u00f6r kontrollplan eller uppr\u00e4tta en egen. ... *' Ja"},
+        {"id": "ovriga", "etikett": "\u00d6vriga bilagor", "dokument": ["situationsplan", "dop_eldstad", "dop_skorsten", "monteringsanvisning_eldstad", "monteringsanvisning_skorsten", "konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - inget eget falt for prestandadeklaration/situationsplan (-> \u00d6vriga bilagor)"}
+      ],
+      "filtyper": ["pdf", "jpeg", "doc", "docx"],
+      "kalla": {"beskrivning": "Nacka e-tjanst BankID-kartlaggning 2026-12-02 (kartlaggning_0182)", "datum": "2026-12-02", "url": "https://stadsbyggnad.nacka.se/SB-PBL"},
+      "max_mb": null,
+      "notering": "Sokigo ByggR + AUTOMATISKT BESLUT (robot inom 2-5 min). Tre OBLIGATORISKA bilagor med intyg: Planritning, Fasadritning, Kontrollplan. Inget eget falt for situationsplan eller DoP (-> \u00d6vriga bilagor). Format: 'Vi tar enbart emot dessa format JPEG, PDF och WORD. OBS vi tar ej emot zip-filer'. Intyg om skorsten \u00f6ver nock + 1 m \u00f6ver takt\u00e4ckning - samma k\u00e4nda lucka som 0114 (gavelfasad)."
+    },
+    "dop_skorsten": {"kalla": {"beskrivning": "StartKlart produktbladsregel", "typ": "intern"}, "niva": "valfri"},
+    "fasad_paverkas": {"mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}},
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "fasad_text": "fasadritning som redovisar skorstenens placering, \u00f6ver nock och minst 1 m \u00f6ver takt\u00e4ckning",
+    "kundguide_noter": [
+      "AUTOMATISKT BESLUT - en robot granskar och skickar beslut inom 2-5 minuter om anm\u00e4lan \u00e4r komplett.",
+      "Steg 1 (f\u00f6rst, f\u00f6re fastighet): v\u00e4lj 'Privatperson' (eller 'Ombud som privatperson till annan privatperson' / 'F\u00f6retag, f\u00f6retagsombud eller f\u00f6rening').",
+      "INGEN fasadfr\u00e5ga, INGA eldstadsf\u00e4lt (m\u00e4rke, vikt m.m.).",
+      "Byggnadstyper: Enbostadshus / Flerbostadshus / Fritidshus / F\u00f6rr\u00e5d / Garage / Rad/kedjehus / Industrilokal / Tv\u00e5bostadshus / Annan byggnad.",
+      "Kartpunkten \u00e4r F\u00d6RVALD (koordinat visas) - ingen klickning beh\u00f6vs.",
+      "TRE OBLIGATORISKA bilagor med intyg: Planritning, Fasadritning, Kontrollplan. Kryssa intygen innan Sluf\u00f6r.",
+      "Intyget om fasadritning kr\u00e4ver att skorstenen g\u00e5r \u00f6ver nock OCH minst 1 m \u00f6ver takt\u00e4ckning - ritmotorn m\u00e5ste redovisa detta (samma k\u00e4nda lucka som Upplands V\u00e4sby 0114, del b).",
+      "Format: endast JPEG, PDF, WORD (inga zip-filer).",
+      "INGEN byggstartsfr\u00e5ga.",
+      "Fakturamottagare och Meds\u00f6kande fr\u00e5gas (* obligatoriskt). Mobil* (inte Telefon)."
+    ],
+    "etjanst_svar": {
+      "falt": [],
+      "fritext_falt": {"etikett": "Beskriv \u00e4ndring i fritext", "obligatorisk": false},
+      "fasadfraga": null,
+      "byggnadstyp": {"etikett": "P\u00e5 vilken typ av byggnad ska \u00e4ndringen utf\u00f6ras? *", "alternativ": ["Enbostadshus", "Flerbostadshus", "Fritidshus", "F\u00f6rr\u00e5d", "Garage", "Rad/kedjehus", "Industrilokal", "Tv\u00e5bostadshus", "Annan byggnad"], "val_enbostadshus": "Enbostadshus"},
+      "sokanderoll_steg": {"placering": "forst", "etikett": "Vem s\u00f6ker du som? *", "alternativ": ["Privatperson", "Ombud som privatperson till annan privatperson", "F\u00f6retag, f\u00f6retagsombud eller f\u00f6rening"], "val_default": "Privatperson", "kalla": "kartlaggning 2026-12-02 - Steg 1 (3 %)"},
+      "atgard": {"etikett": "V\u00e4lj en \u00e5tg\u00e4rd *", "val": "Eldstad och r\u00f6kkanal"},
+      "vad_vill_du_gora": {"etikett": "Vad vill du g\u00f6ra? *", "val": "Installation av eldstad/r\u00f6kkanal"},
+      "auto_beslut": {"typ": "robot", "tid_min": 2, "tid_max": 5, "kalla": "kartlaggning 2026-12-02 - 'en robot granskar anm\u00e4lan och skickar ett beslut inom fem minuter' + Steg 5 'inom tv\u00e5 minuter'"},
+      "bilaga_intyg": [
+        {"bilaga": "planritning", "text": "Jag intygar att jag har markerat ut eldstadens placering p\u00e5 min planritning.", "tvingande": true},
+        {"bilaga": "fasadritning", "text": "Jag intygar att skorstenens placering \u00e4r utsatt p\u00e5 fasadritningen samt att skorstenen g\u00e5r \u00f6ver nock p\u00e5 husets tak samt minst 1 meter \u00f6ver takt\u00e4ckning.", "tvingande": true},
+        {"bilaga": "kontrollplan", "text": "Jag intygar att jag bifogar en kontrollplan som \u00e4r anpassad till den aktuella \u00e5tg\u00e4rden.", "tvingande": true}
+      ],
+      "byggstart": null,
+      "sista_knapp": "Slutf\u00f6r",
+      "signering_efter_slutfor": true,
+      "kartpunkt_forvald": true,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": true,
+      "mobil_tvingande": true,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0182",
+  "namn": "Nacka",
+  "niva": 2,
+  "officiellt_namn": "Nacka kommun",
+  "pilot": false
+}

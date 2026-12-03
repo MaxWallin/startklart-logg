@@ -1,0 +1,50 @@
+# Kundguide (standardfall ny braskamin + ny invandig skorsten)
+Kommun: Vaxholm (0187)
+E-tjanst: https://metjanster.vaxholm.se
+Undertext: Anmälan om eldstad / rökkanal | Vaxholms stad
+
+## Bilagor (upload_rader)
+- id=? etikett=Förslag till kontrollplan lage=kravs filer=4_Kontrollplan.pdf
+- id=? etikett=Planritning lage=valfri filer=2_Planritning.pdf
+- id=? etikett=Prestandadeklaration lage=kravs filer=3_Prestandadeklaration_eldstad.pdf; 3b_Prestandadeklaration_skorsten.pdf
+- id=? etikett=Situationsplan lage=valfri filer=1_Situationsplan.pdf
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Sök fastighet
+   Ange din fastighetsbeteckning (t.ex. SKARPÖ 1:86) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
+3. Fyll i så här i e-tjänsten
+   Fyll i fälten så här:
+    Huvud: Fält i e-tjänsten | Svara så här
+    - Anmälan avser: Installation → kryssa Eldstad + Rökkanal
+    - Ange tidpunkt för planerad byggstart: Datum efter startbesked (MM/DD/ÅÅÅÅ)
+    - Typ av byggnad: Enbostadshus → Äganderatt
+    - Beskriv vad du vill göra?: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
+    - Certifierad kontrollansvarig anmäls: Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
+4. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - Förslag till kontrollplan: 4_Kontrollplan.pdf
+    - Planritning: 2_Planritning.pdf
+    - Prestandadeklaration: 3_Prestandadeklaration_eldstad.pdf; 3b_Prestandadeklaration_skorsten.pdf
+    - Situationsplan: 1_Situationsplan.pdf
+5. Personuppgifter
+   Namn, personnummer och adress är låsta (från BankID). Fyll i Telefon och E-postadress.
+6. Klicka Ansök
+   Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
+
+## Noter
+- Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+- Elda inte förrän du har fått slutbesked.
+- Sokigo Medborgarservice - samma formulär som Sundbyberg och Upplands-Bro.
+- Inga eldstadsfält (märke, vikt m.m.) och ingen fasadfråga.
+- Sista steget 'Personuppgifter': Namn, Personnummer och adress är låsta (från BankID). Fyll i Telefon och E-postadress.
+- Sista knappen heter 'Ansök' och skickar in anmälan direkt - det finns ingen granskningssida.
+- Kommunens egna dokument 'Höjdberäkning' och 'Kontrollplan eldstad' finns på vaxholm.se.
+- Flera slotar för plan-/fasad-/sektion-/övrigt dokument (x2).
+- Datum för byggstart finns (datumväljare, format MM/DD/ÅÅÅÅ i fältet).
+- Anmälan avser: Installation → kryssa Eldstad + Rökkanal.
+- Typ av byggnad: Enbostadshus → Äganderatt (standard).
+- Endast pdf, max 200 MB totalt.

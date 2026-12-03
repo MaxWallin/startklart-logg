@@ -1,0 +1,1 @@
+Fortsatt session 746 dar den slutade: las output/spec/746_pilotkontroll_fasB.md och output/korningar/746/. Kor ett svit.sh 746-anrop om och bara om /tmp/svit_746.log saknar SVIT RESULTAT och ingen svit kor (ls /tmp/startklart_svit.pid). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

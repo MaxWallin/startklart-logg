@@ -1,0 +1,62 @@
+{
+  "_meta": {
+    "datum": "2026-12-02",
+    "kalla": "kartlaggning_0126_2026-12-02.md (Max BankID) + session 756 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0126.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": ["fasadritning", "planritning", "ovriga"],
+      "falt": [
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_auto_beslut", "skalor": null, "kalla": "kartlaggning 2026-12-02 - vid auto-beslut (fasad=Nej) tvingande (med *); vid handlaggare frivillig"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "kravs_om_auto_beslut", "skalor": null, "kalla": "kartlaggning 2026-12-02 - vid auto-beslut tvingande, vid handlaggare frivillig"},
+        {"id": "ovriga", "etikett": "\u00d6vriga filtyper", "dokument": ["situationsplan", "kontrollplan", "dop_eldstad", "dop_skorsten", "monteringsanvisning_eldstad", "monteringsanvisning_skorsten", "konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - inget eget falt for kontrollplan, situationsplan eller prestandadeklaration (-> \u00d6vriga filtyper). Vid auto-beslut: \u00d6vriga filtyper + \u00d6vriga upplysningar F\u00d6RSVINNER"}
+      ],
+      "filtyper": ["pdf", "gif", "jpeg", "jpg", "png", "tif", "tiff", "doc", "docx"],
+      "kalla": {"beskrivning": "Huddinge e-tjanst BankID-kartlaggning 2026-12-02 (kartlaggning_0126)", "datum": "2026-12-02", "url": "https://bygg.huddinge.se/HUD-BYGG-PBL"},
+      "max_mb": null,
+      "notering": "Sokigo ByggR. Endast tre bilagef\u00e4lt. Automatiskt beslut-val vid fasad=Nej: d\u00e5 blir Fasadritning + Planritning tvingande och \u00d6vriga filtyper/upplysningar f\u00f6rsvinner. Kontrollplan, situationsplan och DoP har INGET eget f\u00e4lt - laddas under \u00d6vriga filtyper (inte tillg\u00e4ngliga vid auto-beslut). Beslut Max: hur ska guiden rekommendera kunden?"
+    },
+    "dop_skorsten": {"kalla": {"beskrivning": "StartKlart produktbladsregel", "typ": "intern"}, "niva": "valfri"},
+    "fasad_paverkas": {"mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}},
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "fasad_text": "fasadritning som visar skorstenens placering",
+    "kundguide_noter": [
+      "Fasadfr\u00e5gan heter 'P\u00e5verkas fasad av installationen eller \u00e4ndringen? *' (Ja/Nej).",
+      "INGA eldstadsf\u00e4lt (m\u00e4rke, vikt m.m.) - bara fritext och fasadfr\u00e5gan.",
+      "Byggnadstyper: Enbostadshus / Tv\u00e5bostadshus / Parhus / Fritidshus / Radhus / Flerbostadshus / Annan byggnad.",
+      "NYTT vid fasad=Nej: val 'automatiskt beslut' eller 'handl\u00e4ggare'. Automatiskt beslut kr\u00e4ver Fasadritning* + Planritning*. Intyg: skorsten utsatt p\u00e5 fasadritning, fasaden p\u00e5verkas inte, skorstenen minst 1 m \u00f6ver takt\u00e4ckning, eldstadens placering markerad p\u00e5 planritning, byggnaden uppf\u00f6rd i laga ordning.",
+      "Vid auto-beslut: INGET f\u00e4lt f\u00f6r \u00d6vriga filtyper eller \u00d6vriga upplysningar - kontrollplan, situationsplan och DoP kan inte skickas med.",
+      "INGET val 'Ombud f\u00f6r privatperson' (bara Privatperson / F\u00f6retag). F\u00f6r ombud: kryss 'Vill du ange ett ombud f\u00f6r ditt \u00e4rende?' Ja (fullmakt beh\u00f6vs).",
+      "E-post * + Mobil * obligatoriska (Mobil - inte Telefon).",
+      "Fakturamottagare fr\u00e5gas (* obligatoriskt), Meds\u00f6kande fr\u00e5gas INTE (bara ombud).",
+      "'S\u00f6k p\u00e5 adress' kan ge meddelandet 'Fastigheten p\u00e5 angiven adress \u00e4r inte levande' men N\u00e4sta g\u00e5r \u00e4nd\u00e5 vidare."
+    ],
+    "etjanst_svar": {
+      "falt": [],
+      "fritext_falt": {"etikett": "Beskriv \u00e4ndring i fritext", "obligatorisk": false},
+      "fasadfraga": "P\u00e5verkas fasad av installationen eller \u00e4ndringen? *",
+      "byggnadstyp": {"etikett": "P\u00e5 vilken typ av byggnad ska \u00e4ndringen utf\u00f6ras? *", "alternativ": ["Enbostadshus", "Tv\u00e5bostadshus", "Parhus", "Fritidshus", "Radhus", "Flerbostadshus", "Annan byggnad"], "val_enbostadshus": "Enbostadshus"},
+      "arendetyp": {"etikett": "Ange \u00e4rendetyp *", "val": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd"},
+      "atgard": {"etikett": "V\u00e4lj en \u00e5tg\u00e4rd *", "val": "Eldstad"},
+      "vad_vill_du_gora": {"etikett": "Vad vill du g\u00f6ra? *", "val": "Installation av eldstad eller r\u00f6kkanal"},
+      "auto_beslut_val": {"etikett": "Du har m\u00f6jlighet att f\u00e5 ett automatiskt beslut eftersom du har uppgett att fasaden inte p\u00e5verkas *", "alternativ": ["Jag vill g\u00e4rna att en handl\u00e4ggare tittar p\u00e5 mina handlingar och att beslutet d\u00e4rmed inte kommer att fattas automatiskt.", "Jag vill g\u00e4rna ha ett automatiskt beslut och intygar att: ..."], "villkorad": true, "villkor": "fasadfraga_svar == Nej", "val_default": "handlaggare", "val_default_kalla": "Beslut Max 2026-12-02 ut\u00f6ver 756: om auto-beslut valjs saknas ovrig_filtyper (kontrollplan/DoP/situationsplan kan inte skickas)"},
+      "byggstart": {"etikett": "Ange \u00f6nskat datum f\u00f6r byggstart", "tvingande": false, "format": null, "steg": "\u00d6vrig information", "kalla": "kartlaggning 2026-12-02 - Steg 9 \u00d6vrig information (91 %)"},
+      "sista_knapp": "Slutf\u00f6r",
+      "kartpunkt_forvald": false,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": false,
+      "ombud_kryssfraga": true,
+      "epost_tvingande": true,
+      "mobil_tvingande": true,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0126",
+  "namn": "Huddinge",
+  "niva": 2,
+  "officiellt_namn": "Huddinge kommun",
+  "pilot": false
+}

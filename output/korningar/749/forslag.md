@@ -1,0 +1,6 @@
+Till Max, i prioritetsordning:
+**Pre-existing cacheversion-bug fran 748**: `static/index.html` har `?v=20261128a` men 748:s commit a521acf andrade `static/js/pilot.js`, `static/js/ui.js` m.fl. Behovs bump: `?v=20261128a` -> `?v=20261202a` i alla fem rader (css/main.css, js/pilot.js, js/ui.js, js/api.js, js/map.js) + ev. fler. Inte i 749:s tillatna fillista; foreslar separat 749b-prompt eller att 749:s fillista utokas sa kan commit utforas.
+**749-commiten vantar pa gront**: Nar cacheversion ar fixad kan commit "Ko 749: Fas B efter kartlaggningens komplettering (0184, 0183, 0139)" skapas med 11 filer (10 modified + 1 untracked test).
+**0184 Mina ombud-steget ej fullt kartlagt**: Kartlaggningen namner fragan pa Sammanfattningssidan men vilket steg den dyker upp pa en logik-niva ar inte belagt. Nasta BankID-session kan bekrafta om fragan visas (den visas t.ex. bara nar sokanderoll = Privatperson?). Villkorad formulering 'Om den visas' tacker fallet.
+**0183/0139 byggstart visades 2026-12-01 men inte 2026-12-02**: Villkorad post i profilen tacker bada tillstanden. Om nasta BankID-session kan se villkoret (t.ex. 'bara om Enbostadshus') kan profilen berika faltet med `villkor: "..."`-nyckel.
+**Pymupdf-import-varning i gen_guides-helper**: `fitz` deprecated, anvand `pymupdf`. Helper-script, inte produktion; kan uppdateras senare.

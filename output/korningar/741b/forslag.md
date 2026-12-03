@@ -1,0 +1,1 @@
+Pyproj/PROJ_DATA-flaken (test_hela_flodet_0162_till_handlingar_fungerar vid xdist-spawn pa Python 3.14.4) kvarstar som 741:s forslag anger. Lampligt att ta i egen ko: lagg till conftest.py-stub som satter os.environ.setdefault('PROJ_DATA', ...) eller kalla pyproj.datadir.set_data_dir() tidigt.

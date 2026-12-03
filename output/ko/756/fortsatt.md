@@ -1,0 +1,1 @@
+Fortsatt session 756 dar den slutade: las output/spec/756_fasC_diff.md, output/ko/756/prompt.md och output/korningar/756/ samt output/kartlaggning_756/. Gor inget dubbelt. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

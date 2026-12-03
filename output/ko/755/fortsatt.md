@@ -1,0 +1,1 @@
+Fortsatt session 755 dar den slutade: las output/spec/755_taktackning_gavel.md, output/ko/755/prompt.md och output/korningar/755/. Kontrollera git status och git log forst; gor inget dubbelt. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

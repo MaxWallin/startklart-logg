@@ -1,0 +1,1 @@
+Fortsatt session 749 dar den slutade: las output/spec/749_fasB_komplettering.md och output/korningar/749/. Kor ett svit.sh 749-anrop om och bara om /tmp/svit_749.log saknar SVIT RESULTAT och ingen svit kor (ls /tmp/startklart_svit.pid). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

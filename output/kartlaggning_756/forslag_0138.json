@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "datum": "2026-12-02",
+    "kalla": "kartlaggning_0138_2026-12-02.md (Max BankID) + session 756 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0138.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": ["situationsplan", "planritning", "sektionsritning", "fasadritning", "produktinformation", "ovrigt", "kontrollplan", "ovriga"],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "sektionsritning", "etikett": "Sektionsritning", "dokument": [], "lage": "valfri", "skalor": [100], "kalla": "kartlaggning 2026-12-02 - kommunens sida kraver sektionsritning 1:100, men ingen * i e-tjansten"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_ny_skorsten", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "produktinformation", "etikett": "Produktinformation", "dokument": ["dop_eldstad", "dop_skorsten", "monteringsanvisning_eldstad", "monteringsanvisning_skorsten"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - produktbladsregel: DoP eldstad+skorsten i Produktinformation"},
+        {"id": "ovrigt", "etikett": "\u00d6vrigt", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "kontrollplan", "etikett": "F\u00f6rslag till kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "ovriga", "etikett": "\u00d6vriga filtyper", "dokument": ["konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"}
+      ],
+      "filtyper": ["pdf", "gif", "jpeg", "jpg", "png", "tif", "tiff", "doc", "docx"],
+      "kalla": {"beskrivning": "Tyreso e-tjanst BankID-kartlaggning 2026-12-02 (kartlaggning_0138)", "datum": "2026-12-02", "url": "https://minut.tyreso.se/TYR-BYGG-PBL"},
+      "max_mb": null,
+      "notering": "Sokigo ByggR. Kommunens sida kraver sektionsritning (rokkanalens strackning); e-tjansten har faltet men inget tvingande. Inget separat DoP-falt - DoP eldstad+skorsten i Produktinformation."
+    },
+    "dop_skorsten": {"kalla": {"beskrivning": "StartKlart produktbladsregel", "typ": "intern"}, "niva": "valfri"},
+    "fasad_paverkas": {"mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}},
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "fasad_text": "fasadritning som redovisar skorstenens placering",
+    "kundguide_noter": [
+      "Fasadfr\u00e5gan heter 'P\u00e5verkas fasad av installationen eller \u00e4ndringen? *' (Ja/Nej).",
+      "Alla sex eldstadsf\u00e4lt \u00e4r FRIVILLIGA i Tyres\u00f6 (ingen *).",
+      "Byggnadstyper: Enbostadshus / Tv\u00e5bostadshus / Fritidshus / Flerbostadshus / Annan byggnad.",
+      "Kartpunkten \u00e4r F\u00d6RVALD (koordinat visas) - ingen klickning beh\u00f6vs.",
+      "Kommunens sida beg\u00e4r sektionsritning f\u00f6r r\u00f6kkanalens str\u00e4ckning genom byggnaden; e-tj\u00e4nsten har f\u00e4ltet men inget tvingande - samma k\u00e4nda lucka som 0114 (del b ritmotor).",
+      "Fakturamottagare och Meds\u00f6kande fr\u00e5gas (* obligatoriskt). Telefon* (Mobil frivillig).",
+      "Adress / Postnummer / Ort \u00e4r INTE f\u00f6rifyllda (bara Personnummer / F\u00f6rnamn / Efternamn)."
+    ],
+    "etjanst_svar": {
+      "falt": [
+        {"etikett": "M\u00e4rke och modell p\u00e5 eldstaden eller r\u00f6kkanalen", "obligatorisk": false, "kalla": "marke_modell"},
+        {"etikett": "Vikt p\u00e5 eldstaden", "obligatorisk": false, "kalla": "vikt"},
+        {"etikett": "Vilken slags konstruktion eldstaden placeras p\u00e5", "obligatorisk": false, "kalla": "underlag"},
+        {"etikett": "Vem eller vilket f\u00f6retag som utf\u00f6r installationen", "obligatorisk": false, "kalla": "installator"},
+        {"etikett": "Hur f\u00f6rbr\u00e4nningsluft tillf\u00f6rs eldstaden", "obligatorisk": false, "kalla": "forbranningsluft"},
+        {"etikett": "Om det finns n\u00e5gra tilluftsintag p\u00e5 grannhus som kan st\u00f6ras av r\u00f6ken", "obligatorisk": false, "kalla": "tilluft_grannar"}
+      ],
+      "fritext_falt": {"etikett": "Beskriv \u00e4ndring i fritext", "obligatorisk": false},
+      "fasadfraga": "P\u00e5verkas fasad av installationen eller \u00e4ndringen? *",
+      "byggnadstyp": {"etikett": "P\u00e5 vilken typ av byggnad ska \u00e4ndringen utf\u00f6ras? *", "alternativ": ["Enbostadshus", "Tv\u00e5bostadshus", "Fritidshus", "Flerbostadshus", "Annan byggnad"], "val_enbostadshus": "Enbostadshus"},
+      "arendetyp": {"etikett": "Ange \u00e4rendetyp *", "val": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd"},
+      "atgard": {"etikett": "V\u00e4lj en \u00e5tg\u00e4rd *", "val": "Eldstad"},
+      "vad_vill_du_gora": {"etikett": "Vad vill du g\u00f6ra? *", "val": "Installation av eldstad eller r\u00f6kkanal"},
+      "byggstart": {"etikett": "Ange \u00f6nskat datum f\u00f6r byggstart", "tvingande": false, "format": null, "steg": "\u00d6vrig information", "kalla": "kartlaggning 2026-12-02 - Steg 9 \u00d6vrig information (91 %)"},
+      "sista_knapp": "Slutf\u00f6r",
+      "kartpunkt_forvald": true,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": true,
+      "telefon_tvingande": true,
+      "adress_forifylld": false,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0138",
+  "namn": "Tyres\u00f6",
+  "niva": 2,
+  "officiellt_namn": "Tyres\u00f6 kommun",
+  "pilot": false
+}

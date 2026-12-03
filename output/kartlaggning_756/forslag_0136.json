@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "datum": "2026-12-02",
+    "kalla": "kartlaggning_0136_2026-12-02.md (Max BankID) + session 756 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0136.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": ["situationsplan", "kontrollplan", "planritning", "fasadritning", "sektionsritning", "markplaneringsritning", "ritning_1", "ritning_2"],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "kontrollplan", "etikett": "F\u00f6rslag till kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - kommunens sida kraver kontrollplan (mallar: Kontrollplan tom mall, Kontrollplan eldstad rokkanal)"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "valfri", "skalor": [100], "kalla": "kartlaggning 2026-12-02 - kommunens sida anger 1:100"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_ny_skorsten", "skalor": [100], "kalla": "kartlaggning 2026-12-02 - kommunens sida anger 1:100, vid andring/installation av rokkanal"},
+        {"id": "sektionsritning", "etikett": "Sektionsritning", "dokument": [], "lage": "kravs_om_ny_rokkanal", "skalor": [100], "kalla": "kartlaggning 2026-12-02 - kommunens sida kraver sektionsritning 1:100 vid andring/installation av rokkanal (rokkanalens dragning + skorstenens hojd)"},
+        {"id": "markplaneringsritning", "etikett": "Markplaneringsritning", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "ritning_1", "etikett": "Ritning 1", "dokument": ["dop_eldstad", "monteringsanvisning_eldstad"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - inget eget falt for prestandadeklaration/produktblad (-> Ritning 1/2)"},
+        {"id": "ritning_2", "etikett": "Ritning 2", "dokument": ["dop_skorsten", "monteringsanvisning_skorsten"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - inget eget falt for prestandadeklaration/produktblad (-> Ritning 1/2)"}
+      ],
+      "filtyper": ["pdf"],
+      "kalla": {"beskrivning": "Haninge e-tjanst BankID-kartlaggning 2026-12-02 (kartlaggning_0136)", "datum": "2026-12-02", "url": "https://metjanster.haninge.se"},
+      "max_mb": null,
+      "max_mb_totalt": 200,
+      "notering": "Sokigo Medborgarservice (aldre granssnitt, som Sundbyberg 0183/Upplands-Bro 0139/Vaxholm 0187). 8 bilagerubriker. Inget separat DoP/produktbladsfalt - DoP eldstad+skorsten laggs i Ritning 1/2. Kommunens sida kraver sektionsritning med skorstenshojd over taktackning/nock - samma kanda lucka som 0114 (del b ritmotor)."
+    },
+    "dop_skorsten": {"kalla": {"beskrivning": "StartKlart produktbladsregel", "typ": "intern"}, "niva": "valfri"},
+    "fasad_paverkas": {"mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}},
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "fasad_text": "fasadritning som visar skorstenens placering vid ny r\u00f6kkanal",
+    "kundguide_noter": [
+      "Sokigo Medborgarservice (\u00e4ldre gr\u00e4nssnitt) - samma deklarationssida som Sundbyberg 0183, Upplands-Bro 0139 och Vaxholm 0187.",
+      "Inga eldstadsf\u00e4lt (m\u00e4rke, vikt m.m.) och ingen fasadfr\u00e5ga.",
+      "Anm\u00e4lan avser: Installation \u2192 kryssa Eldstad + R\u00f6kkanal.",
+      "Typ av byggnad: Enbostadshus \u2192 \u00c4gander\u00e4tt (standard).",
+      "Kommunen beg\u00e4r sektionsritning med r\u00f6kkanalens dragning + skorstenens h\u00f6jd \u00f6ver takt\u00e4ckning/nock - samma k\u00e4nda lucka som 0114 (del b ritmotor).",
+      "Sidbyten \u00e4r L\u00c5NGSAMMA (10-20 s) - v\u00e4nta p\u00e5 n\u00e4sta sida, klicka inte om.",
+      "Sl\u00e4ng inte r\u00e4tt fastighet vid f\u00f6rsta s\u00f6kning: en bred s\u00f6kning kan h\u00e4nga; s\u00f6k p\u00e5 exakt adress.",
+      "P\u00e5 sista steget Personuppgifter: Namn, Personnummer, Adress f\u00f6rifyllda; Telefon och E-postadress frivilliga (fyll \u00e4nd\u00e5 i).",
+      "Endast pdf, max 200 MB totalt."
+    ],
+    "etjanst_svar": {
+      "falt": [],
+      "fritext_falt": {"etikett": "Beskriv vad du vill g\u00f6ra?", "obligatorisk": false},
+      "fasadfraga": null,
+      "byggnadstyp": {"etikett": "Typ av byggnad", "alternativ": ["Enbostadshus", "Tv\u00e5bostadshus", "Parhus", "Fritidshus", "Flerbostadshus", "Rad- / kedjehus", "Verksamhet", "Ekonomibyggnad", "Garage", "Carport", "G\u00e4ststuga", "F\u00f6rr\u00e5d", "Annan byggnad / anl\u00e4ggning"], "val_enbostadshus": "Enbostadshus", "under_enbostadshus": ["\u00c4gander\u00e4tt", "Hyresr\u00e4tt", "Bostadsr\u00e4tt"], "val_agande": "\u00c4gander\u00e4tt"},
+      "anmalan_avser": {"huvudgrupp": "Installation", "underval": ["Eldstad", "R\u00f6kkanal"]},
+      "byggstart": null,
+      "byggstart_kalla": "kartlaggning 2026-12-02 - INGET byggstartsfalt syntes vid Installation -> Eldstad + Rokkanal",
+      "kontrollansvarig_fraga": "Certifierad kontrollansvarig anm\u00e4ls",
+      "kontrollansvarig_svar_default": "ej_kryssad",
+      "sista_knapp": "Ans\u00f6k",
+      "personuppgifter_steg": {"rubrik": "Personuppgifter", "forifyllda": ["Namn", "Personnummer", "Adress"], "frivilliga": ["Telefon", "E-postadress"], "kalla": "kartlaggning 2026-12-02 - Steg 4 Personuppgifter"},
+      "kartpunkt_forvald": null,
+      "plattform": "sokigo_medborgarservice"
+    }
+  },
+  "kod": "0136",
+  "namn": "Haninge",
+  "niva": 2,
+  "officiellt_namn": "Haninge kommun",
+  "pilot": false
+}

@@ -1,0 +1,1 @@
+Fortsatt session 745 dar den slutade: las output/spec/745_fasB_profil_0114.md och output/korningar/745/. Kor ett svit.sh 745-anrop om och bara om /tmp/svit_745.log saknar SVIT RESULTAT och ingen svit kor (ls /tmp/startklart_svit.pid). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

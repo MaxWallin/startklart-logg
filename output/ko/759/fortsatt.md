@@ -1,0 +1,1 @@
+Fortsatt session 759 dar den slutade: las output/spec/759_icloud_natt.md och output/korningar/759/. Kor backup_icloud.sh igen bara om output/backup_logg/icloud.log saknar en ny rad 'BACKUP_ICLOUD OK' fran i dag och inget skript kor (ps). Doda aldrig processer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

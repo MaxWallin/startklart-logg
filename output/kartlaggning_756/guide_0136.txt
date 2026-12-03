@@ -1,0 +1,23 @@
+# Kundguide (standardfall ny braskamin + ny invandig skorsten)
+Kommun: Haninge (0136)
+E-tjanst: 
+Undertext: Anmälan om eldstad / rökkanal | Haninge kommun
+
+## Bilagor (upload_rader)
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Sökanderoll
+   Välj Privatperson när du får frågan. Fyll i dina uppgifter och klicka Nästa.
+3. Granska och skicka in
+   Kontrollera uppgifterna och klicka Skicka in.
+
+## Noter
+- Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+- Elda inte förrän du har fått slutbesked.
+
+## Ej verifierade
+- Bilagor (kommunen ej kartlagd)
+- Sökanderoll

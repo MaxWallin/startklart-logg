@@ -1,0 +1,1 @@
+Fortsatt session 753 dar den slutade: las output/spec/753_0114_ej_pilot.md, output/ko/753/prompt.md och output/korningar/753/. Kontrollera git status och git log forst; gor inget dubbelt. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

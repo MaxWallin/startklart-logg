@@ -1,0 +1,45 @@
+# Kundguide (standardfall ny braskamin + ny invandig skorsten)
+Kommun: Sundbyberg (0183)
+E-tjanst: https://bygglov.sundbyberg.se/Bygg/Eservices
+Undertext: Anmälan om eldstad / rökkanal | Sundbybergs stad
+
+## Bilagor (upload_rader)
+- id=? etikett=Situationsplan lage=valfri filer=situationsplan
+- id=? etikett=Planritning lage=valfri filer=planritning
+- id=? etikett=Förslag till kontrollplan lage=kravs filer=kontrollplan
+- id=? etikett=Prestandadeklaration lage=valfri filer=dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Sök fastighet
+   Ange din fastighetsbeteckning (t.ex. LÖVSÅNGAREN 6) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
+3. Fyll i så här i e-tjänsten
+   Fyll i fälten så här:
+    Huvud: Fält i e-tjänsten | Svara så här
+    - Anmälan avser: Installation → kryssa Eldstad + Rökkanal
+    - Ange tidpunkt för planerad byggstart: Datum efter startbesked (MM/DD/ÅÅÅÅ)
+    - Typ av byggnad: Enbostadshus → Äganderatt
+    - Beskriv vad du vill göra?: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
+    - Certifierad kontrollansvarig anmäls: Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
+4. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - Situationsplan: situationsplan
+    - Planritning: planritning
+    - Förslag till kontrollplan: kontrollplan
+    - Prestandadeklaration: dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+5. Klicka Ansök
+   Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
+
+## Noter
+- Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+- Elda inte förrän du har fått slutbesked.
+- Sokigo Medborgarservice (äldre gränssnitt) - samma formulär som Upplands-Bro och Vaxholm.
+- Inga eldstadsfält (märke, vikt m.m.) och ingen fasadfråga.
+- Datum för byggstart finns (datumväljare, format MM/DD/ÅÅÅÅ i fältet).
+- Anmälan avser: Installation → kryssa Eldstad + Rökkanal.
+- Typ av byggnad: Enbostadshus → Äganderatt (standard).
+- Sista knappen heter 'Ansök' och skickar in anmälan direkt - det finns ingen granskningssida.
+- Endast pdf, max 200 MB totalt.

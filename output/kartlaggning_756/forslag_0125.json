@@ -1,0 +1,68 @@
+{
+  "_meta": {
+    "datum": "2026-12-02",
+    "kalla": "kartlaggning_0125_2026-12-02.md (Max BankID) + session 756 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0125.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": ["situationsplan", "planritning", "fasadritning", "kontrollplan", "fullmakt", "ovriga"],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_ny_skorsten", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "kontrollplan", "etikett": "Kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "fullmakt", "etikett": "Fullmakt", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "ovriga", "etikett": "\u00d6vriga filtyper", "dokument": ["dop_eldstad", "dop_skorsten", "monteringsanvisning_eldstad", "monteringsanvisning_skorsten", "konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - inget DoP/produktfalt, DoP+produktblad laggs i \u00d6vriga filtyper"}
+      ],
+      "filtyper": ["pdf", "gif", "jpeg", "jpg", "png", "tif", "tiff", "doc", "docx"],
+      "kalla": {"beskrivning": "Ekero e-tjanst BankID-kartlaggning 2026-12-02 (kartlaggning_0125)", "datum": "2026-12-02", "url": "https://etjanster.ekero.se/EKE-BYGG-PBL"},
+      "max_mb": null,
+      "notering": "Sokigo ByggR. Inget DoP- eller produktfalt - DoP eldstad+skorsten och monteringsanvisningar laggs under \u00d6vriga filtyper (eller ritningsgeneratorns produktblad bakas in)."
+    },
+    "dop_skorsten": {"kalla": {"beskrivning": "StartKlart produktbladsregel", "typ": "intern"}, "niva": "valfri"},
+    "fasad_paverkas": {"mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}},
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "fasad_text": "fasadritning som redovisar skorstenens placering",
+    "kundguide_noter": [
+      "Fasadfr\u00e5gan heter 'P\u00e5verkas fasad av installationen eller \u00e4ndringen? *' (Ja/Nej).",
+      "Alla sex eldstadsf\u00e4lt \u00e4r FRIVILLIGA i Eker\u00f6 (ingen *).",
+      "Byggnadstyper: Enbostadshus / Flerbostadshus / Tv\u00e5bostadshus / Annat (inget 'Annan byggnad').",
+      "INGEN byggstartsfr\u00e5ga i e-tj\u00e4nsten.",
+      "Intygan-steg (Steg 10): 'Jag \u00e4r medveten om att min ans\u00f6kan medf\u00f6r en kostnad.' och 'Jag \u00e4r medveten om att det \u00e4r jag som ans\u00f6ker som ansvarar f\u00f6r att fakturan betalas.' - kryssas av kunden i det sista steget.",
+      "Fakturamottagare och Meds\u00f6kande fr\u00e5gas (* obligatoriskt). Telefon* (Mobil frivillig).",
+      "Inget DoP-f\u00e4lt - DoP och produktblad l\u00e4ggs i \u00d6vriga filtyper."
+    ],
+    "etjanst_svar": {
+      "falt": [
+        {"etikett": "M\u00e4rke och modell p\u00e5 eldstaden eller r\u00f6kkanalen", "obligatorisk": false, "kalla": "marke_modell"},
+        {"etikett": "Vikt p\u00e5 eldstaden", "obligatorisk": false, "kalla": "vikt"},
+        {"etikett": "Vilken slags konstruktion eldstaden placeras p\u00e5", "obligatorisk": false, "kalla": "underlag"},
+        {"etikett": "Vem eller vilket f\u00f6retag som utf\u00f6r installationen", "obligatorisk": false, "kalla": "installator"},
+        {"etikett": "Hur f\u00f6rbr\u00e4nningsluft tillf\u00f6rs eldstaden", "obligatorisk": false, "kalla": "forbranningsluft"},
+        {"etikett": "Om det finns n\u00e5gra tilluftsintag p\u00e5 grannhus som kan st\u00f6ras av r\u00f6ken", "obligatorisk": false, "kalla": "tilluft_grannar"}
+      ],
+      "fritext_falt": {"etikett": "Beskriv \u00e4ndring i fritext", "obligatorisk": false},
+      "fasadfraga": "P\u00e5verkas fasad av installationen eller \u00e4ndringen? *",
+      "byggnadstyp": {"etikett": "P\u00e5 vilken typ av byggnad ska \u00e4ndringen utf\u00f6ras? *", "alternativ": ["Enbostadshus", "Flerbostadshus", "Tv\u00e5bostadshus", "Annat"], "val_enbostadshus": "Enbostadshus"},
+      "arendetyp": {"etikett": "Ange \u00e4rendetyp *", "val": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd"},
+      "atgard": {"etikett": "V\u00e4lj en \u00e5tg\u00e4rd *", "val": "Eldstad"},
+      "vad_vill_du_gora": {"etikett": "Vad vill du g\u00f6ra? *", "val": "Installation av eldstad eller r\u00f6kkanal"},
+      "byggstart": null,
+      "sista_knapp": "Slutf\u00f6r",
+      "intygan_steg": {"rubrik": "Intygan", "kryss": ["Jag \u00e4r medveten om att min ans\u00f6kan medf\u00f6r en kostnad.", "Jag \u00e4r medveten om att det \u00e4r jag som ans\u00f6ker som ansvarar f\u00f6r att fakturan betalas."], "tvingande": true, "kalla": "kartlaggning 2026-12-02 - Steg 10 Intygan (94 %)"},
+      "kartpunkt_forvald": false,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": true,
+      "telefon_tvingande": true,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0125",
+  "namn": "Eker\u00f6",
+  "niva": 2,
+  "officiellt_namn": "Eker\u00f6 kommun",
+  "pilot": false
+}

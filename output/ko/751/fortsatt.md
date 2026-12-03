@@ -1,0 +1,1 @@
+Fortsatt session 751 dar den slutade: las output/spec/751_mejlpaket_fasB.md och output/korningar/751/. Inga andringar i kod/tester/data. Doda aldrig processer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

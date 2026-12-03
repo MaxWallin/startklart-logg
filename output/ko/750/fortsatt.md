@@ -1,0 +1,1 @@
+Fortsatt session 750 dar den slutade: las output/spec/750_utredning_sektion_gavel.md och output/korningar/750/. Inga andringar i kod/tester/data. Doda aldrig processer. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

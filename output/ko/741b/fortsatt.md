@@ -1,0 +1,1 @@
+Fortsatt session 741b dar den slutade: las output/spec/741b_commit_stabila.md och output/korningar/741b/. Kontrollera git log -1 och git status forst; ar committen redan gjord, pusha bara om origin saknar den. Doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

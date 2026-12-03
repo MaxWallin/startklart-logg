@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "datum": "2026-12-02",
+    "kalla": "kartlaggning_0120_2026-12-02.md (Max BankID) + session 756 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0120.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": ["situationsplan", "planritning", "prestandadeklaration_eldstad", "prestandadeklaration_rokkanal", "kontrollplan", "fasadritning", "sektionsritning", "firmatecknare"],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - validering: 'Det saknas filtyper. Du behoever bifoga ... Situationsplan' vid ny eldstad + ny invandig rokkanal"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - validering kraver Planritning"},
+        {"id": "prestandadeklaration_eldstad", "etikett": "Prestandadeklaration f\u00f6r eldstad", "dokument": ["dop_eldstad"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - validering kraver Prestandadeklaration foer eldstad"},
+        {"id": "prestandadeklaration_rokkanal", "etikett": "Prestandadeklaration f\u00f6r r\u00f6kkanal", "dokument": ["dop_skorsten"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - validering kraver Prestandadeklaration foer rokkanal"},
+        {"id": "kontrollplan", "etikett": "F\u00f6rslag till kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - kommunens mall Kontrollplan Eldstad och rokkanal; validering kraver Forslag till kontrollplan"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_utanpa_fasad", "skalor": null, "kalla": "kartlaggning 2026-12-02 - fasadritning kraevdes INTE naer rokkanalen inte aer utanpaa fasaden"},
+        {"id": "sektionsritning", "etikett": "Sektionsritning", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - finns i filtyp-listan men ej tvingande"},
+        {"id": "firmatecknare", "etikett": "Firmatecknare", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"}
+      ],
+      "filtyper": ["pdf"],
+      "kalla": {"beskrivning": "Varmdo egen e-tjanst 'Anmalan av ny eller andring i eldstad/rokkanal' BankID-kartlaggning 2026-12-02 (kartlaggning_0120)", "datum": "2026-12-02", "url": "https://service.varmdo.se/ELDSTAD"},
+      "max_mb": null,
+      "max_mb_totalt": 45,
+      "en_pdf_per_kategori": true,
+      "notering": "EGEN e-tjanst 'service.varmdo.se/ELDSTAD' (Sokigo-motor). AUTOMATISKT BESLUT inom ett dygn utom vid utanpaliggande rokkanal. INGEN komplettering i efterhand - paketet MASTE vara komplett. 5 obligatoriska bilagetyper vid ny eldstad + ny invandig rokkanal (validering): Foerslag till kontrollplan, Planritning, Prestandadeklaration foer eldstad, Prestandadeklaration foer rokkanal, Situationsplan. Fasadritning kravs bara vid utanpaliggande rokkanal. Max 45 MB totalt, endast PDF, en PDF per kategori."
+    },
+    "dop_skorsten": {"kalla": {"beskrivning": "StartKlart produktbladsregel + kartlaggning 2026-12-02", "typ": "intern"}, "niva": "kravs"},
+    "fasad_paverkas": {"mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}},
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "fasad_text": "fasadritning som redovisar skorstenens placering (kraevs endast vid utanpaaliggande roekkanal)",
+    "kundguide_noter": [
+      "EGEN e-tj\u00e4nst service.varmdo.se/ELDSTAD - 'Observera att du endast kan anm\u00e4la en eldstad per \u00e4rende.'",
+      "AUTOMATISKT BESLUT inom ett dygn utom vid utanp\u00e5liggande r\u00f6kkanal. INGEN komplettering i efterhand - paketet M\u00c5STE vara komplett.",
+      "5 obligatoriska bilagetyper vid ny eldstad + ny inv\u00e4ndig r\u00f6kkanal: F\u00f6rslag till kontrollplan, Planritning, Prestandadeklaration f\u00f6r eldstad, Prestandadeklaration f\u00f6r r\u00f6kkanal, Situationsplan. Fasadritning beh\u00f6vs ENDAST vid utanp\u00e5liggande r\u00f6kkanal.",
+      "Max 45 MB totalt, endast PDF, en PDF per kategori. Varje ritning separat.",
+      "Byggstartsdatum \u00e4r OBLIGATORISKT ('Ange datum d\u00e5 arbetet ber\u00e4knas starta *').",
+      "Intygan-steg (Steg 9): 3 obligatoriska kryss - att uppgifter \u00e4r korrekta, att \u00e5tg\u00e4rden \u00e4r f\u00f6renlig med PBL/PBF, och att avgift 4215 kr faktureras i efterhand.",
+      "Kommunens kontrollplan: 'Kontrollplan enligt Plan- och bygglagen Eldstad och r\u00f6kkanal' - fyll i byggherrens namn, kontaktuppgifter, datum.",
+      "Fakturamottagare fr\u00e5gas (* obligatoriskt), inget Meds\u00f6kande-f\u00e4lt. Telefon* + E-postadress* obligatoriska.",
+      "Fastighetsbetecking m\u00e5ste s\u00f6kas exakt - ingen autocomplete (t.ex. Oesby 1:90).",
+      "Beslut Max 756: hur ska kundguiden reda ut 'en eldstad per \u00e4rende' om ritningspaketet omfattar flera eldst\u00e4der?"
+    ],
+    "etjanst_svar": {
+      "falt": [
+        {"etikett": "Vilken typ av byggnad ska eldstaden placeras i? *", "obligatorisk": true, "kalla": "byggnadstyp_eldstad", "alternativ": ["Enbostadshus", "Radhus/kedjehus", "Komplementbyggnad", "Tv\u00e5bostadshus", "Flerbostadshus", "Annan byggnad"]},
+        {"etikett": "Vilken v\u00e5ning ska eldstaden placeras p\u00e5? *", "obligatorisk": true, "kalla": "vaning", "alternativ": ["Entr\u00e9plan", "K\u00e4llarplan", "Annat plan"]},
+        {"etikett": "V\u00e4lj typ av eldstad *", "obligatorisk": true, "kalla": "typ_av_eldstad", "alternativ": ["Bastuaggregat", "Kamin", "Vedspis", "Kakelugn", "Spisinsats", "Annan"]},
+        {"etikett": "Vilken typ av byggnad ska r\u00f6kkanalen installeras i? *", "obligatorisk": true, "kalla": "byggnadstyp_rokkanal", "alternativ": ["Enbostadshus", "Radhus/kedjehus", "Komplentbyggnad", "Tv\u00e5bostadshus", "Flerbostadshus", "Annan byggnad"], "notering": "stavning 'Komplentbyggnad' i e-tjansten"},
+        {"etikett": "Ange typ av kanal *", "obligatorisk": true, "kalla": "typ_av_kanal", "alternativ": ["Ny kanal som ska muras", "Ny kanal av st\u00e5l", "Annan kanal"]}
+      ],
+      "fritext_falt": null,
+      "fasadfraga": "Kommer ny r\u00f6kkanal (skorsten) att installeras utanp\u00e5 byggnadens fasad? *",
+      "fasadfraga_villkor": "vid ny r\u00f6kkanal",
+      "typ_av_anmalan": {"etikett": "Jag vill g\u00f6ra f\u00f6ljande *", "alternativ_kryss": ["Installera en ny eldstad", "Installera en ny r\u00f6kkanal (skorsten)", "V\u00e4sentligt \u00e4ndra en befintlig eldstad", "V\u00e4sentligt \u00e4ndra en befintlig r\u00f6kkanal (skorsten)"], "val_default": ["Installera en ny eldstad", "Installera en ny r\u00f6kkanal (skorsten)"]},
+      "byggstart": {"etikett": "Ange datum d\u00e5 arbetet ber\u00e4knas starta *", "tvingande": true, "format": null, "steg": "Typ av anm\u00e4lan", "kalla": "kartlaggning 2026-12-02 - Steg 5 Typ av anm\u00e4lan (43 %)"},
+      "intygan_steg": {"rubrik": "Intygan", "kryss": ["Jag intygar att uppgifterna som jag har l\u00e4mnat i anm\u00e4lan \u00e4r korrekta.", "Jag intygar \u00e4ven att den anm\u00e4lda \u00e5tg\u00e4rden \u00e4r f\u00f6renlig ... med de best\u00e4mmelser om eldst\u00e4der och r\u00f6kkanaler som finns i texten ovan", "Jag \u00e4r ocks\u00e5 medveten att en avgift om 4215 kronor kommer att faktureras mig i efterhand."], "tvingande": true, "kalla": "kartlaggning 2026-12-02 - Steg 9 Intygan (81 %)"},
+      "sista_knapp": "Slutf\u00f6r",
+      "kartpunkt_forvald": false,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": false,
+      "epost_tvingande": true,
+      "telefon_tvingande": true,
+      "plattform": "sokigo_varmdo_eldstad",
+      "avgift_kr": 4215,
+      "avgift_kalla": "kartlaggning 2026-12-02 - avgift 4215 kr (start- och slutbesked)"
+    }
+  },
+  "kod": "0120",
+  "namn": "V\u00e4rmd\u00f6",
+  "niva": 2,
+  "officiellt_namn": "V\u00e4rmd\u00f6 kommun",
+  "pilot": false
+}

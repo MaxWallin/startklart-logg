@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "datum": "2026-12-02",
+    "kalla": "kartlaggning_0127_2026-12-02.md (Max BankID) + session 756 jamforelse",
+    "status": "utkast - skrivs ej in i startklart/data/kommuner/ denna session"
+  },
+  "byggr": "0127.json",
+  "eldstad": {
+    "bilagor": {
+      "_ordning": ["situationsplan", "kontrollplan", "planritning", "fasadritning", "fotografi", "produktbeskrivning", "ovriga"],
+      "falt": [
+        {"id": "situationsplan", "etikett": "Situationsplan", "dokument": ["situationsplan"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "kontrollplan", "etikett": "Kontrollplan", "dokument": ["kontrollplan"], "lage": "kravs", "skalor": null, "kalla": "kartlaggning 2026-12-02 - Kontrollplan finns i e-tjansten"},
+        {"id": "planritning", "etikett": "Planritning", "dokument": ["planritning"], "lage": "valfri", "skalor": [100], "kalla": "kartlaggning 2026-12-02 - kommunens sida anger 1:100"},
+        {"id": "fasadritning", "etikett": "Fasadritning", "dokument": ["fasad"], "lage": "kravs_om_ny_skorsten", "skalor": [100], "kalla": "kartlaggning 2026-12-02 - kommunens sida anger 1:100, mattsatt skorstenens bredd och hojd"},
+        {"id": "fotografi", "etikett": "Fotografi", "dokument": [], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"},
+        {"id": "produktbeskrivning", "etikett": "Produktbeskrivning", "dokument": ["dop_eldstad", "dop_skorsten", "monteringsanvisning_eldstad", "monteringsanvisning_skorsten"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02 - produktbladsregel: DoP eldstad+skorsten laggs i Produktbeskrivning (inget separat DoP-falt)"},
+        {"id": "ovriga", "etikett": "\u00d6vriga filtyper", "dokument": ["konstruktionshandling"], "lage": "valfri", "skalor": null, "kalla": "kartlaggning 2026-12-02"}
+      ],
+      "filtyper": ["pdf", "gif", "jpeg", "jpg", "png", "tif", "tiff", "doc", "docx"],
+      "kalla": {"beskrivning": "Botkyrka e-tjanst BankID-kartlaggning 2026-12-02 (kartlaggning_0127)", "datum": "2026-12-02", "url": "https://service.botkyrka.se/BYGGPBL"},
+      "max_mb": null,
+      "notering": "Sokigo ByggR (samma motor som Solna 0184/Tyreso 0138/Eker\u00f6 0125). Inget separat DoP-f\u00e4lt - produktbladsregel: DoP eldstad+skorsten l\u00e4ggs under Produktbeskrivning."
+    },
+    "dop_skorsten": {"kalla": {"beskrivning": "StartKlart produktbladsregel", "typ": "intern"}, "niva": "valfri"},
+    "fasad_paverkas": {"mappning": {"befintlig": "Nej", "invandig": "Nej", "utanpaliggande": "Ja"}},
+    "fasad_rokkanal_typer": ["invandig", "utanpaliggande", "befintlig"],
+    "fasad_text": "fasadritning som redovisar skorstenens placering, m\u00e5ttsatt bredd och h\u00f6jd",
+    "kundguide_noter": [
+      "Fasadfr\u00e5gan heter 'P\u00e5verkas fasad av installationen eller \u00e4ndringen? *' (Ja/Nej).",
+      "Alla sex eldstadsf\u00e4lt \u00e4r FRIVILLIGA i Botkyrka (ingen *).",
+      "Byggnadstyper: Enbostadshus / Tv\u00e5bostadshus / Flerbostadshus / Fritidshus / Komplementbyggnad / Lokal / Annan byggnad.",
+      "Kommunen beg\u00e4r m\u00e5ttsatt skorstenens bredd och h\u00f6jd p\u00e5 fasadritningen.",
+      "Fakturamottagare och Meds\u00f6kande fr\u00e5gas (* obligatoriskt). Telefon* (inte Mobil*).",
+      "Produktbeskrivning: DoP eldstad och DoP skorsten l\u00e4ggs h\u00e4r (inget separat DoP-f\u00e4lt)."
+    ],
+    "etjanst_svar": {
+      "falt": [
+        {"etikett": "M\u00e4rke och modell p\u00e5 eldstaden eller r\u00f6kkanalen", "obligatorisk": false, "kalla": "marke_modell"},
+        {"etikett": "Vikt p\u00e5 eldstaden", "obligatorisk": false, "kalla": "vikt"},
+        {"etikett": "Vilken slags konstruktion eldstaden placeras p\u00e5", "obligatorisk": false, "kalla": "underlag"},
+        {"etikett": "Vem eller vilket f\u00f6retag som utf\u00f6r installationen", "obligatorisk": false, "kalla": "installator"},
+        {"etikett": "Hur f\u00f6rbr\u00e4nningsluft tillf\u00f6rs eldstaden", "obligatorisk": false, "kalla": "forbranningsluft"},
+        {"etikett": "Om det finns n\u00e5gra tilluftsintag p\u00e5 grannhus som kan st\u00f6ras av r\u00f6ken", "obligatorisk": false, "kalla": "tilluft_grannar"}
+      ],
+      "fritext_falt": {"etikett": "Beskriv \u00e4ndring i fritext", "obligatorisk": false},
+      "fasadfraga": "P\u00e5verkas fasad av installationen eller \u00e4ndringen? *",
+      "byggnadstyp": {"etikett": "P\u00e5 vilken typ av byggnad ska \u00e4ndringen utf\u00f6ras? *", "alternativ": ["Enbostadshus", "Tv\u00e5bostadshus", "Flerbostadshus", "Fritidshus", "Komplementbyggnad", "Lokal", "Annan byggnad"], "val_enbostadshus": "Enbostadshus"},
+      "arendetyp": {"etikett": "Ange \u00e4rendetyp *", "val": "Lov- eller anm\u00e4lningspliktig \u00e5tg\u00e4rd"},
+      "atgard": {"etikett": "V\u00e4lj en \u00e5tg\u00e4rd *", "val": "Eldstad"},
+      "vad_vill_du_gora": {"etikett": "Vad vill du g\u00f6ra? *", "val": "Installation av eldstad eller r\u00f6kkanal"},
+      "byggstart": {"etikett": "Ange \u00f6nskat datum f\u00f6r byggstart", "tvingande": false, "format": null, "steg": "\u00d6vrig information", "kalla": "kartlaggning 2026-12-02 - Steg 9 \u00d6vrig information (92 %)"},
+      "sista_knapp": "Slutf\u00f6r",
+      "kartpunkt_forvald": false,
+      "sok_fastighet_kryss": true,
+      "fakturamottagare_tvingande": true,
+      "medsokande_tvingande": true,
+      "telefon_tvingande": true,
+      "plattform": "sokigo_byggr"
+    }
+  },
+  "kod": "0127",
+  "namn": "Botkyrka",
+  "niva": 2,
+  "officiellt_namn": "Botkyrka kommun",
+  "pilot": false
+}

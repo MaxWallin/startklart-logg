@@ -1,0 +1,531 @@
+=== DIFF 0184 ===
+--- output/kartlaggning_749/guide_0184_748.txt	2026-12-02 20:19:15
++++ output/kartlaggning_749/guide_0184.txt	2026-12-02 20:19:06
+@@ -1,98 +1,38 @@
+-StartKlart
+-Så lämnar du in din anmälan
+-Anmälan om eldstad / rökkanal  ·  Solna stad  ·  TEST 1:1
+-Tar cirka 10–15 minuter
+-Du behöver eget BankID
+-6 filer att ladda upp
+-Det här finns i zip-filen du laddade ner
+-1_Situationsplan.pdf
+-2_Planritning.pdf
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-4_Kontrollplan.pdf
+-5_Fasadritning.pdf
+-Frågor? Kontakta Testfirma AB
+-Testfirma AB
+-Öppna e-tjänsten och logga in
+-Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+-Öppna e-tjänsten  ·  stadsbyggnad.solna.se
+-Skanna med mobilen
+-Fyll i så här i e-tjänsten
+-Fyll i fälten så här:
+-Fält i e-tjänsten
+-Svara så här
+-Märke och modell på eldstaden eller rökkanalen
+-Fyll i
+-Vikt på eldstaden
+-Fyll i eldstadens vikt i kg (står i produktbladet eller monteringsanvisningen)
+-Vilken slags konstruktion eldstaden placeras på
+-Fyll i
+-Vem eller vilket företag som utför installationen
+-Fyll i
+-Hur förbränningsluft tillförs eldstaden
+-Kontrollera: Via befintliga tilluftsventiler i rummet
+-Om det finns några tilluftsintag på grannhus som kan störas av röken
+-Kontrollera: Nej, inga kända tilluftsintag i närheten
+-Beskriv ändring i fritext
+-Installation av eldstaden med invändig ny skorsten i enbostadshus. Se
+-bifogade handlingar.
+-Påverkas fasad av installationen eller ändringen? *
+-Nej
+-På vilken typ av byggnad ska ändringen utföras? *
+-Enbostadshus
+-Ladda upp handlingar
+-Ladda upp filerna i rätt bilagefält i e-tjänsten:
+-Fält i e-tjänsten
+-Fil i zip-filen
+-Situationsplan
+-1_Situationsplan.pdf
+-Planritning
+-2_Planritning.pdf
+-Fasadritning
+-5_Fasadritning.pdf
+-Kontrollplan
+-4_Kontrollplan.pdf
+-Produktinformation
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-Sökanderoll och dina uppgifter
+-Välj Privatperson. Namn, personnummer och förnamn/efternamn är förifyllda från BankID. Fyll i Adress *, Postnummer *, Ort *, E-post * och
+-Telefon * (ej förifyllda). Under Fakturamottagare: Samma person och adress som ovan. Under Medsökande: Nej. Klicka Nästa.
+-Granska och skicka in
+-Kontrollera uppgifterna och klicka Skicka in.
+-1
+-2
+-3
+-4
+-5
+-Bra att veta
+-Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till Testfirma AB.
+-Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+-Elda inte förrän du har fått slutbesked.
+-Fasadfrågan heter 'Påverkas fasad av installationen eller ändringen? *' (Ja/Nej).
+-Alla sex eldstadsfält är FRIVILLIGA i Solna (ingen *).
+-Byggnadstyper: Enbostadshus / Flerbostadshus / Tvåbostadshus (ingen 'Annan byggnad' i Solnas lista).
+-Fakturamottagare och Medsökande frågas (* obligatoriskt).
+-Efter startbeskedet
+-1
+-Nu får eldstaden installeras.
+-2
+-Installatören fyller i kontrollplanen när installationen är klar.
+-3
+-Boka besiktning hos sotaren (brandskyddskontroll).
+-4
+-Skicka in kontrollplanen och sotarens intyg till kommunen i e-tjänsten.
+-5
+-Vänta på slutbeskedet innan du eldar.
+-Vad händer sen?
+-Anmälan inlämnad
+-2
+-Startbesked
+-3
+-Testfirma AB installerar
+-4
+-Sotaren besiktar
+-5
+-Slutbesked
+-Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+-Sida 1 av 1
++# kundguide 0184 Solna
++
++1. Öppna e-tjänsten och logga in
++   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
++
++2. Fyll i så här i e-tjänsten
++   Fyll i fälten så här:
++   [Fält i e-tjänsten | Svara så här]
++   - Märke och modell på eldstaden eller rökkanalen: Fyll i
++   - Vikt på eldstaden: Fyll i eldstadens vikt i kg (står i produktbladet eller monteringsanvisningen)
++   - Vilken slags konstruktion eldstaden placeras på: Fyll i
++   - Vem eller vilket företag som utför installationen: Fyll i
++   - Hur förbränningsluft tillförs eldstaden: Kontrollera: Via befintliga tilluftsventiler i rummet
++   - Om det finns några tilluftsintag på grannhus som kan störas av röken: Kontrollera: Nej, inga kända tilluftsintag i närheten
++   - Beskriv ändring i fritext: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
++   - Påverkas fasad av installationen eller ändringen? *: Nej
++   - På vilken typ av byggnad ska ändringen utföras? *: Enbostadshus
++
++3. Ladda upp handlingar
++   Ladda upp filerna i rätt bilagefält i e-tjänsten:
++   [Fält i e-tjänsten | Fil i zip-filen]
++   - Situationsplan: 1_Situationsplan.pdf
++   - Planritning: 2_Planritning.pdf
++   - Fasadritning: 5_Fasadritning.pdf
++   - Kontrollplan: 4_Kontrollplan.pdf
++   - Produktinformation: 3_Prestandadeklaration_eldstad.pdf, 3b_Prestandadeklaration_skorsten.pdf
++
++4. Sökanderoll och dina uppgifter
++   Välj Privatperson. Namn, personnummer och förnamn/efternamn är förifyllda från BankID. Fyll i Adress *, Postnummer *, Ort *, E-post * och Telefon * (ej förifyllda). Under Fakturamottagare: Samma person och adress som ovan. Under Medsökande: Nej. Klicka Nästa.
++
++5. Övrig information
++   Fältet Ange önskat datum för byggstart är frivilligt (ingen *). Lämna tömt eller ange datum. Arbetet får inte påbörjas förrän kommunen gett startbesked. Klicka Nästa.
++
++6. Sammanfattningssida
++   Kontrollera sammanfattningen per steg. Om frågan Vill du hämta företag från Bolagsverkets tjänst Mina ombud för byggärenden? visas: svara Nej.
++
++7. Granska och klicka Slutför
++   Kontrollera uppgifterna och klicka Slutför.
+
+=== DIFF 0183 ===
+--- output/kartlaggning_749/guide_0183_748.txt	2026-12-02 20:19:15
++++ output/kartlaggning_749/guide_0183.txt	2026-12-02 20:19:06
+@@ -1,91 +1,31 @@
+-StartKlart
+-Så lämnar du in din anmälan
+-Anmälan om eldstad / rökkanal  ·  Sundbybergs stad  ·  TEST 1:1
+-Tar cirka 10–15 minuter
+-Du behöver eget BankID
+-6 filer att ladda upp
+-Det här finns i zip-filen du laddade ner
+-1_Situationsplan.pdf
+-2_Planritning.pdf
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-4_Kontrollplan.pdf
+-5_Fasadritning.pdf
+-Frågor? Kontakta Testfirma AB
+-Testfirma AB
+-Öppna e-tjänsten och logga in
+-Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+-Öppna e-tjänsten  ·  bygglov.sundbyberg.se
+-Skanna med mobilen
+-Sök fastighet
+-Ange din fastighetsbeteckning (t.ex. LÖVSÅNGAREN 6) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
+-Fyll i så här i e-tjänsten
+-Fyll i fälten så här:
+-Fält i e-tjänsten
+-Svara så här
+-Anmälan avser
+-Installation → kryssa Eldstad + Rökkanal
+-Ange tidpunkt för planerad byggstart
+-Datum efter startbesked (MM/DD/ÅÅÅÅ)
+-Typ av byggnad
+-Enbostadshus → Äganderätt
+-Beskriv vad du vill göra?
+-Installation av eldstaden med invändig ny skorsten i enbostadshus. Se
+-bifogade handlingar.
+-Certifierad kontrollansvarig anmäls
+-Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
+-Ladda upp handlingar
+-Ladda upp filerna i rätt bilagefält i e-tjänsten:
+-Fält i e-tjänsten
+-Fil i zip-filen
+-Situationsplan
+-1_Situationsplan.pdf
+-Planritning
+-2_Planritning.pdf
+-Fasadritning
+-5_Fasadritning.pdf
+-Förslag till kontrollplan
+-4_Kontrollplan.pdf
+-Prestandadeklaration
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-Granska och skicka in
+-Kontrollera uppgifterna och skicka in anmälan enligt e-tjänstens instruktion.
+-1
+-2
+-3
+-4
+-5
+-Bra att veta
+-Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till Testfirma AB.
+-Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+-Elda inte förrän du har fått slutbesked.
+-Sokigo Medborgarservice (äldre gränssnitt) - samma formulär som Upplands-Bro och Vaxholm.
+-Inga eldstadsfält (märke, vikt m.m.) och ingen fasadfråga.
+-Anmälan avser: Installation → kryssa Eldstad + Rökkanal.
+-Typ av byggnad: Enbostadshus → Äganderätt (standard).
+-Bygglov kan behövas för ny/ändrad skorsten (fasadändring) — kontakta kommunen om den nya skorstenen ändrar byggnadens yttre utseende.
+-Endast pdf, max 200 MB totalt.
+-Efter startbeskedet
+-1
+-Nu får eldstaden installeras.
+-2
+-Installatören fyller i kontrollplanen när installationen är klar.
+-3
+-Boka besiktning hos sotaren (brandskyddskontroll).
+-4
+-Skicka in kontrollplanen och sotarens intyg till kommunen i e-tjänsten.
+-5
+-Vänta på slutbeskedet innan du eldar.
+-Vad händer sen?
+-Anmälan inlämnad
+-2
+-Startbesked
+-3
+-Testfirma AB installerar
+-4
+-Sotaren besiktar
+-5
+-Slutbesked
+-Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+-Sida 1 av 1
++# kundguide 0183 Sundbyberg
++
++1. Öppna e-tjänsten och logga in
++   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
++
++2. Sök fastighet
++   Ange din fastighetsbeteckning (t.ex. LÖVSÅNGAREN 6) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
++
++3. Fyll i så här i e-tjänsten
++   Fyll i fälten så här:
++   [Fält i e-tjänsten | Svara så här]
++   - Anmälan avser: Installation → kryssa Eldstad + Rökkanal
++   - Ange tidpunkt för planerad byggstart: Om fältet "Datum för byggstart" visas på sidan Anmälan: ange planerat startdatum (MM/DD/ÅÅÅÅ). Fältet är inte obligatoriskt. Arbetet får inte påbörjas förrän kommunen gett startbesked.
++   - Typ av byggnad: Enbostadshus → Äganderätt
++   - Beskriv vad du vill göra?: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
++   - Certifierad kontrollansvarig anmäls: Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
++
++4. Ladda upp handlingar
++   Ladda upp filerna i rätt bilagefält i e-tjänsten:
++   [Fält i e-tjänsten | Fil i zip-filen]
++   - Situationsplan: 1_Situationsplan.pdf
++   - Planritning: 2_Planritning.pdf
++   - Fasadritning: 5_Fasadritning.pdf
++   - Förslag till kontrollplan: 4_Kontrollplan.pdf
++   - Prestandadeklaration: 3_Prestandadeklaration_eldstad.pdf, 3b_Prestandadeklaration_skorsten.pdf
++
++5. Personuppgifter
++   Namn, personnummer och adress är förifyllda från folkbokföringen. Fyll i Telefon och E-postadress — fälten är frivilliga, men vi rekommenderar att du fyller i dem så kommunen kan kontakta dig.
++
++6. Klicka Ansök
++   Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
+
+=== DIFF 0139 ===
+--- output/kartlaggning_749/guide_0139_748.txt	2026-12-02 20:19:15
++++ output/kartlaggning_749/guide_0139.txt	2026-12-02 20:19:06
+@@ -1,94 +1,31 @@
+-StartKlart
+-Så lämnar du in din anmälan
+-Anmälan om eldstad / rökkanal  ·  Upplands-Bro kommun  ·  TEST 1:1
+-Tar cirka 10–15 minuter
+-Du behöver eget BankID
+-6 filer att ladda upp
+-Det här finns i zip-filen du laddade ner
+-1_Situationsplan.pdf
+-2_Planritning.pdf
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-4_Kontrollplan.pdf
+-5_Fasadritning.pdf
+-Frågor? Kontakta Testfirma AB
+-Testfirma AB
+-Öppna e-tjänsten och logga in
+-Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+-Öppna e-tjänsten  ·  metjanster.upplands-bro.se
+-Skanna med mobilen
+-Sök fastighet
+-Ange din fastighetsbeteckning (t.ex. FINNSTA 1:232) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
+-Fyll i så här i e-tjänsten
+-Fyll i fälten så här:
+-Fält i e-tjänsten
+-Svara så här
+-Anmälan avser
+-Installation → kryssa Eldstad + Rökkanal
+-Ange tidpunkt för planerad byggstart
+-Datum efter startbesked (MM/DD/ÅÅÅÅ)
+-Typ av byggnad
+-Enbostadshus → Äganderätt
+-Beskriv vad du vill göra?
+-Installation av eldstaden med invändig ny skorsten i enbostadshus. Se
+-bifogade handlingar.
+-Certifierad kontrollansvarig anmäls
+-Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
+-Ladda upp handlingar
+-Ladda upp filerna i rätt bilagefält i e-tjänsten:
+-Fält i e-tjänsten
+-Fil i zip-filen
+-Planritning
+-2_Planritning.pdf
+-Fasadritning
+-5_Fasadritning.pdf
+-Situationsplan
+-1_Situationsplan.pdf
+-Förslag till kontrollplan
+-4_Kontrollplan.pdf
+-Prestandadeklaration
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-Granska och skicka in
+-Kontrollera uppgifterna och skicka in anmälan enligt e-tjänstens instruktion.
+-1
+-2
+-3
+-4
+-5
+-Bra att veta
+-Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till Testfirma AB.
+-Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+-Elda inte förrän du har fått slutbesked.
+-Sokigo Medborgarservice - samma formulär som Sundbyberg och Vaxholm.
+-Inga eldstadsfält (märke, vikt m.m.) och ingen fasadfråga.
+-Kommunen kräver alltid korrekt kontrollplan - obligatorisk att bifoga.
+-Kommunen kräver alltid prestandadeklaration för eldstad och skorsten.
+-Väntetid 15-25 s mellan stegen - ha tålamod.
+-Anmälan avser: Installation → kryssa Eldstad + Rökkanal.
+-Typ av byggnad: Enbostadshus → Äganderätt (standard).
+-Endast pdf, max 200 MB totalt.
+-Kontaktcenter Kungsängen och Bro accepterar även inlämning på blankett.
+-Efter startbeskedet
+-1
+-Nu får eldstaden installeras.
+-2
+-Installatören fyller i kontrollplanen när installationen är klar.
+-3
+-Boka besiktning hos sotaren (brandskyddskontroll).
+-4
+-Skicka in kontrollplanen och sotarens intyg till kommunen i e-tjänsten.
+-5
+-Vänta på slutbeskedet innan du eldar.
+-Vad händer sen?
+-Anmälan inlämnad
+-2
+-Startbesked
+-3
+-Testfirma AB installerar
+-4
+-Sotaren besiktar
+-5
+-Slutbesked
+-Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+-Sida 1 av 1
++# kundguide 0139 Upplands-Bro
++
++1. Öppna e-tjänsten och logga in
++   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
++
++2. Sök fastighet
++   Ange din fastighetsbeteckning (t.ex. FINNSTA 1:232) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
++
++3. Fyll i så här i e-tjänsten
++   Fyll i fälten så här:
++   [Fält i e-tjänsten | Svara så här]
++   - Anmälan avser: Installation → kryssa Eldstad + Rökkanal
++   - Ange tidpunkt för planerad byggstart: Om fältet "Datum för byggstart" visas på sidan Anmälan: ange planerat startdatum (MM/DD/ÅÅÅÅ). Fältet är inte obligatoriskt. Arbetet får inte påbörjas förrän kommunen gett startbesked.
++   - Typ av byggnad: Enbostadshus → Äganderätt
++   - Beskriv vad du vill göra?: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
++   - Certifierad kontrollansvarig anmäls: Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
++
++4. Ladda upp handlingar
++   Ladda upp filerna i rätt bilagefält i e-tjänsten:
++   [Fält i e-tjänsten | Fil i zip-filen]
++   - Planritning: 2_Planritning.pdf
++   - Fasadritning: 5_Fasadritning.pdf
++   - Situationsplan: 1_Situationsplan.pdf
++   - Förslag till kontrollplan: 4_Kontrollplan.pdf
++   - Prestandadeklaration: 3_Prestandadeklaration_eldstad.pdf, 3b_Prestandadeklaration_skorsten.pdf
++
++5. Personuppgifter
++   Namn, personnummer och adress är förifyllda från folkbokföringen. Fyll i Telefon och E-postadress — fälten är frivilliga, men vi rekommenderar att du fyller i dem så kommunen kan kontakta dig.
++
++6. Klicka Ansök
++   Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
+
+=== DIFF 0187 ===
+--- output/kartlaggning_749/guide_0187_748.txt	2026-12-02 20:19:15
++++ output/kartlaggning_749/guide_0187.txt	2026-12-02 20:19:06
+@@ -1,97 +1,31 @@
+-StartKlart
+-Så lämnar du in din anmälan
+-Anmälan om eldstad / rökkanal  ·  Vaxholms stad  ·  TEST 1:1
+-Tar cirka 10–15 minuter
+-Du behöver eget BankID
+-6 filer att ladda upp
+-Det här finns i zip-filen du laddade ner
+-1_Situationsplan.pdf
+-2_Planritning.pdf
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-4_Kontrollplan.pdf
+-5_Fasadritning.pdf
+-Frågor? Kontakta Testfirma AB
+-Testfirma AB
+-Öppna e-tjänsten och logga in
+-Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+-Öppna e-tjänsten  ·  metjanster.vaxholm.se
+-Skanna med mobilen
+-Sök fastighet
+-Ange din fastighetsbeteckning (t.ex. SKARPÖ 1:86) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
+-Fyll i så här i e-tjänsten
+-Fyll i fälten så här:
+-Fält i e-tjänsten
+-Svara så här
+-Anmälan avser
+-Installation → kryssa Eldstad + Rökkanal
+-Ange tidpunkt för planerad byggstart
+-Datum efter startbesked (MM/DD/ÅÅÅÅ)
+-Typ av byggnad
+-Enbostadshus → Äganderätt
+-Beskriv vad du vill göra?
+-Installation av eldstaden med invändig ny skorsten i enbostadshus. Se
+-bifogade handlingar.
+-Certifierad kontrollansvarig anmäls
+-Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
+-Ladda upp handlingar
+-Ladda upp filerna i rätt bilagefält i e-tjänsten:
+-Fält i e-tjänsten
+-Fil i zip-filen
+-Fasadritning
+-5_Fasadritning.pdf
+-Förslag till kontrollplan
+-4_Kontrollplan.pdf
+-Planritning
+-2_Planritning.pdf
+-Prestandadeklaration
+-3_Prestandadeklaration_eldstad.pdf
+-3b_Prestandadeklaration_skorsten.pdf
+-Situationsplan
+-1_Situationsplan.pdf
+-Personuppgifter
+-Namn, personnummer och adress är låsta (från BankID). Fyll i Telefon och E-postadress.
+-Klicka Ansök
+-Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
+-1
+-2
+-3
+-4
+-5
+-6
+-Bra att veta
+-Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till Testfirma AB.
+-Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+-Elda inte förrän du har fått slutbesked.
+-Sokigo Medborgarservice - samma formulär som Sundbyberg och Upplands-Bro.
+-Inga eldstadsfält (märke, vikt m.m.) och ingen fasadfråga.
+-Sista steget 'Personuppgifter': Namn, Personnummer och adress är låsta (från BankID). Fyll i Telefon och E-postadress.
+-Sista knappen heter 'Ansök' och skickar in anmälan direkt - det finns ingen granskningssida.
+-Kommunens egna dokument 'Höjdberäkning' och 'Kontrollplan eldstad' finns på vaxholm.se.
+-Flera slotar för plan-/fasad-/sektion-/övrigt dokument (x2).
+-Anmälan avser: Installation → kryssa Eldstad + Rökkanal.
+-Typ av byggnad: Enbostadshus → Äganderätt (standard).
+-Endast pdf, max 200 MB totalt.
+-Efter startbeskedet
+-1
+-Nu får eldstaden installeras.
+-2
+-Installatören fyller i kontrollplanen när installationen är klar.
+-3
+-Boka besiktning hos sotaren (brandskyddskontroll).
+-4
+-Skicka in kontrollplanen och sotarens intyg till kommunen i e-tjänsten.
+-5
+-Vänta på slutbeskedet innan du eldar.
+-Vad händer sen?
+-Anmälan inlämnad
+-2
+-Startbesked
+-3
+-Testfirma AB installerar
+-4
+-Sotaren besiktar
+-5
+-Slutbesked
+-Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+-Sida 1 av 1
++# kundguide 0187 Vaxholm
++
++1. Öppna e-tjänsten och logga in
++   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
++
++2. Sök fastighet
++   Ange din fastighetsbeteckning (t.ex. SKARPÖ 1:86) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
++
++3. Fyll i så här i e-tjänsten
++   Fyll i fälten så här:
++   [Fält i e-tjänsten | Svara så här]
++   - Anmälan avser: Installation → kryssa Eldstad + Rökkanal
++   - Ange tidpunkt för planerad byggstart: Om fältet "Datum för byggstart" visas på sidan Anmälan: ange planerat startdatum (MM/DD/ÅÅÅÅ). Fältet är inte obligatoriskt. Arbetet får inte påbörjas förrän kommunen gett startbesked.
++   - Typ av byggnad: Enbostadshus → Äganderätt
++   - Beskriv vad du vill göra?: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
++   - Certifierad kontrollansvarig anmäls: Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
++
++4. Ladda upp handlingar
++   Ladda upp filerna i rätt bilagefält i e-tjänsten:
++   [Fält i e-tjänsten | Fil i zip-filen]
++   - Fasadritning: 5_Fasadritning.pdf
++   - Förslag till kontrollplan: 4_Kontrollplan.pdf
++   - Planritning: 2_Planritning.pdf
++   - Prestandadeklaration: 3_Prestandadeklaration_eldstad.pdf, 3b_Prestandadeklaration_skorsten.pdf
++   - Situationsplan: 1_Situationsplan.pdf
++
++5. Personuppgifter
++   Namn, personnummer och adress är låsta (från BankID). Fyll i Telefon och E-postadress.
++
++6. Klicka Ansök
++   Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
+

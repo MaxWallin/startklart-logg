@@ -1,0 +1,1 @@
+Fortsatt session 748 dar den slutade: las output/spec/748_fasB_rattning_granskning.md och output/korningar/748/. Kor ett svit.sh 748-anrop om och bara om /tmp/svit_748.log saknar SVIT RESULTAT och ingen svit kor (ls /tmp/startklart_svit.pid). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.

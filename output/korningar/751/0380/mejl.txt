@@ -1,0 +1,67 @@
+Till: SAKNAS (ej i config/kommun_register.csv eller profil 2026-12-02; Claude slar upp)
+Amne: StartKlart – underlag för anmälan om eldstad (till bygglovsenheten)
+Bilagor: 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+
+Hej!
+
+Jag heter Max och håller på att grunda StartKlart – en tjänst som delvis
+automatiserar framtagandet av de handlingar som behövs för anmälan om ny
+eldstad (och fler ärendetyper längre fram).
+
+Underlaget som StartKlart tar fram bygger på tolkning av gällande regelverk
+kombinerat med fastighetsdata från Lantmäteriet och produktdata. Jag har
+grundat tjänsten i övertygelsen om att ett standardiserat ansökningspaket
+gynnar både branschen och kommunerna.
+
+Inom kort kommer ni förhoppningsvis att få underlag från StartKlart via
+några firmor jag testar med. Jag vill därför passa på att informera er om
+tjänsten innan den första anmälan landar hos er.
+
+Jag förstår att ni inte kan lämna några förhandsbesked, men jag skulle
+uppskatta om ni kunde motivera eventuella avslag eller
+kompletteringsbegäranden med tydliga referenser till lagkrav eller praxis.
+Det skulle hjälpa mig att förbättra tjänsten, särskilt om ni har krav på
+underlag som går längre än lagkraven.
+
+Underlaget i korthet (bifogat för mitt eget hus i Täby som exempel – en ny
+eldstad med ny invändig rökkanal rakt upp genom taket):
+
+- Planritning utifrån Lantmäteriets byggnadsdata: ytterväggar i skala,
+eldstadens placering och avstånd till väggar. Innerväggar inom en meter
+ritas in i det markerade området och avståndet anges.
+Motivering: för brandskyddet är det eldstadens placering i byggnaden och
+avstånden till väggar och brännbart material som är avgörande. Därför
+redovisas placering och avstånd – en fullständig planritning över hela
+huset bedömer jag inte som nödvändig. innerväggar närmare eldstaden än en
+meter redovisas.
+
+- Schematisk fasadritning: byggnadens faktiska mått, takets form och
+lutning, skorstenens läge och höjd över taktäckning och nock. Skorstenen
+mynnar minst 1,0 m över taktäckningen (BFS 2024:7 4 kap. 16 §), och höjden
+över nock följer tillverkarnas anvisningar.
+Motivering: det avgörande är skorstenens placering och höjd i förhållande
+till tak och nock. En exakt fasadritning tillför inget för den bedömningen,
+så länge skorstenen inte är utanpåliggande på fasaden.
+
+- Tillverkarens prestandadeklaration för eldstad
+- Tillverkarens prestandadeklaration för rökkanal
+- Situationsplan
+- Förslag till kontrollplan
+
+Paketet anpassas efter er e-tjänst: situationsplanen läggs under
+"Situationsplan" (1:400), planritningen under "Planritning" (1:100),
+fasadritningen under "Fasadritning" (1:100), kontrollplanen under
+"Kontrollplan" och tillverkarens prestandadeklaration för eldstad under
+"EU-försäkran". Prestandadeklarationen för rökkanalen samt
+monteringsanvisningar läggs under "Övriga filtyper". Rubriken "Fullmakt"
+lämnas tom eftersom kunden lämnar in anmälan själv med eget BankID. Alla
+filer laddas upp som ensidiga pdf, max 40 MB per fil och 100 MB totalt
+enligt er anvisning.
+
+Hör gärna av er om ni vill att jag visar tjänsten, gärna digitalt. Jag har
+gärna en dialog kring hur anmälningar kan effektiviseras.
+
+Max
+StartKlart
+info@startklart.ai
+0722 505 545

@@ -1,0 +1,2 @@
+Pyproj/PROJ_DATA-flaken (test_hela_flodet_0162_till_handlingar_fungerar) uppstar bara ibland under xdist-spawn pa Python 3.14.4. Permanent fix: lagg till conftest.py-stub som satter os.environ.setdefault('PROJ_DATA', '<pyproj-interndata>') innan importer, eller kall pyproj.datadir.set_data_dir() tidigt. Utanfor denna sessions andringsomrade.
+Aterkom gärna med "committa 741-anddringarna" om du vill att jag ska sla ihop och pusha trots r1-flaken; stabiliseringsintentionen (varumarken-mock, ag2-wait) ar motsvarande gron i r2/r3/r1b och i full svit.

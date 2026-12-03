@@ -1,0 +1,65 @@
+# Kundguide (standardfall ny braskamin + ny invandig skorsten)
+Kommun: Upplands Väsby (0114)
+E-tjanst: https://ekontoret.upplandsvasby.se/UVK-BYGG-PBL
+Undertext: Anmälan om eldstad / rökkanal | Upplands Väsby kommun
+
+## Bilagor (upload_rader)
+- id=? etikett=Fasadritning lage=kravs
+- id=? etikett=Planritning lage=kravs filer=2_Planritning.pdf
+- id=? etikett=Sektionsritning lage=kravs
+- id=? etikett=Situationsplan lage=valfri filer=1_Situationsplan.pdf
+- id=? etikett=Förslag till kontrollplan lage=kravs filer=4_Kontrollplan.pdf
+- id=? etikett=Prestandadeklaration lage=kravs filer=3_Prestandadeklaration_eldstad.pdf; 3b_Prestandadeklaration_skorsten.pdf
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Typ av ansökan/anmälan
+   Välj Lov- eller anmälningspliktig åtgärd. Klicka Nästa.
+3. Välj fastighet
+   Ange 1 i "Hur många fastigheter gäller ärendet? *". Välj om du vill söka på adress eller fastighetsbeteckning och välj din fastighet i listan. Klicka Nästa.
+4. Information om fastigheten
+   Adressen är förkryssad. Kartpunkten är förvald — kontrollera att punkten ligger på rätt byggnad och flytta den annars. Klicka Nästa.
+5. Välj en åtgärd
+   Välj Eldstad i listan. Klicka Nästa.
+6. Fyll i så här i e-tjänsten
+   Fyll i fälten så här:
+    Huvud: Fält i e-tjänsten | Svara så här
+    - Märke och modell på eldstaden eller rökkanalen: Fyll i
+    - Vikt på eldstaden: Se prestandadeklarationen (bifogad)
+    - Vilken slags konstruktion eldstaden placeras på: Fyll i
+    - Vem eller vilket företag som utför installationen: Fyll i
+    - Hur förbränningsluft tillförs eldstaden: Kontrollera: Via befintliga tilluftsventiler i rummet
+    - Om det finns några tilluftsintag på grannhus som kan störas av röken: Kontrollera: Nej, inga kända tilluftsintag i närheten
+    - Beskriv ändring i fritext: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
+    - Påverkas fasad av installationen eller ändringen? *: Nej
+    - På vilken typ av byggnad ska ändringen utföras? *: Enbostadshus
+7. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - Fasadritning: [Saknas — du behöver ta fram en fasadritning. Fråga din montör om du behöver hjälp.]
+    - Planritning: 2_Planritning.pdf
+    - Sektionsritning: [Saknas — kontakta din montör]
+    - Situationsplan: 1_Situationsplan.pdf
+    - Förslag till kontrollplan: 4_Kontrollplan.pdf
+    - Prestandadeklaration: 3_Prestandadeklaration_eldstad.pdf; 3b_Prestandadeklaration_skorsten.pdf
+8. Sökanderoll och dina uppgifter
+   Välj Privatperson. Namn, personnummer och adress är förifyllda från folkbokföringen. Fyll i E-post * och Telefon * (ej förifyllda). Under Fakturamottagare: Samma person och adress som ovan. Under Medsökande: Nej. Klicka Nästa.
+9. Övrig information
+   På frågan Planerar ni att anlita certifierade byggbedömare i byggprocessen? *: svara Nej om ni inte anlitar certifierad byggbedömare, annars Vet inte. Övriga fält (byggstart, övrig information) är frivilliga. Klicka Nästa.
+10. Granska och skicka in
+   Kontrollera uppgifterna och klicka Skicka in.
+
+## Noter
+- Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+- Elda inte förrän du har fått slutbesked.
+- Fasadfrågan heter 'Påverkas fasad av installationen eller ändringen? *' (Ja/Nej).
+- Alla sex eldstadsfält är FRIVILLIGA (ingen *).
+- Byggnadstyper: Enbostadshus / Flerbostadshus / Tvåbostadshus / Annan byggnad.
+- Kartpunkten är FÖRVALD (koordinat visas) — kontrollera att punkten ligger på rätt byggnad och flytta den annars.
+- Adresskryss är FÖRKRYSSAD i Information om fastigheten.
+- NYTT obligatoriskt fält i Övrig information: 'Planerar ni att anlita certifierade byggbedömare i byggprocessen? *' Ja | Nej | Vet inte. Svara Nej om ni inte anlitar certifierad byggbedömare, annars Vet inte.
+- Kommunen begär plan-, fasad- och sektionsritning med eldstadens placering samt en gavelfasad som visar skorstenens höjd över taknock och taktäckningsmaterial. Sektionsritning och gavelfasad genereras ej av StartKlart och tas fram av entreprenören/kunden.
+- E-post och Telefon är obligatoriska i Sökande-steget och är inte förifyllda — fyll i dem.
+- Steg visas som 'Steg N av 35' i e-tjänsten.

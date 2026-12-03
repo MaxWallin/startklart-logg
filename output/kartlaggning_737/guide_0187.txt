@@ -1,23 +1,40 @@
 # Kundguide (standardfall ny braskamin + ny invandig skorsten)
 Kommun: Vaxholm (0187)
-E-tjanst: 
-Undertext: Anmälan om eldstad / rökkanal | Vaxholm kommun
+E-tjanst: https://metjanster.vaxholm.se
+Undertext: Anmälan om eldstad / rökkanal | Vaxholms stad
 
 ## Bilagor (upload_rader)
+- id=? etikett=Förslag till kontrollplan lage=kravs filer=kontrollplan
+- id=? etikett=Planritning lage=valfri filer=planritning
+- id=? etikett=Prestandadeklaration lage=kravs filer=dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+- id=? etikett=Situationsplan lage=valfri filer=situationsplan
 
 ## Steg
 1. Öppna e-tjänsten och logga in
    Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
-2. Sökanderoll
-   Välj Privatperson när du får frågan. Fyll i dina uppgifter och klicka Nästa.
-3. Granska och skicka in
-   Kontrollera uppgifterna och klicka Skicka in. Du får en bekräftelse via e-post från kommunen.
+2. Sök fastighet
+   Ange din fastighetsbeteckning (t.ex. SKARPÖ 1:86) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
+3. Fyll i så här i e-tjänsten
+   Fyll i fälten så här:
+    Huvud: Fält i e-tjänsten | Svara så här
+    - Anmälan avser: Installation → kryssa Eldstad + Rökkanal
+    - Ange tidpunkt för planerad byggstart: Datum efter startbesked (MM/DD/ÅÅÅÅ)
+    - Typ av byggnad: Enbostadshus → Äganderatt
+    - Beskriv vad du vill göra?: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
+    - Certifierad kontrollansvarig anmäls: Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
+4. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - Förslag till kontrollplan: kontrollplan
+    - Planritning: planritning
+    - Prestandadeklaration: dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+    - Situationsplan: situationsplan
+5. Personuppgifter
+   Namn, personnummer och adress är låsta (från BankID). Fyll i Telefon och E-postadress.
+6. Klicka Ansök
+   Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
 
 ## Noter
 - Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
 - Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
 - Elda inte förrän du har fått slutbesked.
-
-## Ej verifierade
-- Bilagor (kommunen ej kartlagd)
-- Sökanderoll

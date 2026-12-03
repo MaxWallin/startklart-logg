@@ -1,0 +1,1 @@
+Fortsatt session 757 dar den slutade: las output/spec/757_fasC_profiler_0127_0138.md, output/ko/757/prompt.md och output/korningar/757/. Kontrollera git status och git log forst; gor inget dubbelt. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

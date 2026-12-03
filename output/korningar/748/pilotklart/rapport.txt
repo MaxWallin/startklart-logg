@@ -1,0 +1,48 @@
+Pilot-kontroll 2026-12-02
+=========================
+
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+| Kod    | Namn           | Fastighet            | Fält OK  | Bilagor OK | Fasad OK  | HTTP  | Resultat  |
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+| 0160   | Täby           | LAHÄLL 12:9          | JA       | JA         | JA        | 200   | PASS      |
+| 0188   | Norrtälje      | MARUM 8:32           | JA       | JA         | JA        | 200   | PASS      |
+| 0162   | Danderyd       | MENJA 6              | JA       | JA         | JA        | 200   | PASS      |
+| 0117   | Österåker      | MARGRETELUND 13:4    | JA       | JA         | JA        | 200   | PASS      |
+| 0115   | Vallentuna     | HACKSTA 1:14         | JA       | JA         | JA        | 200   | PASS      |
+| 0163   | Sollentuna     | EREMITEN 20          | JA       | JA         | JA        | 200   | PASS      |
+| 0123   | Järfälla       | VIKSJÖ 5:43          | JA       | JA         | JA        | 200   | PASS      |
+| 0186   | Lidingö        | JÄRVEN 3             | JA       | JA         | JA        | 200   | PASS      |
+| 2380   | Östersund      | MÅSEN 6              | JA       | JA         | JA        | 200   | PASS      |
+| 2580   | Luleå          | ERSNÄS 18:22         | JA       | JA         | JA        | 200   | PASS      |
+| 2321   | Åre            | LIEN 3:18            | JA       | JA         | JA        | 200   | PASS      |
+| 0191   | Sigtuna        | SJUDARGÅRDEN 1:102   | JA       | JA         | JA        | 200   | PASS      |
+| 0139   | Upplands-Bro   | FINNSTA 1:232        | JA       | JA         | JA        | 200   | PASS      |
+| 0184   | Solna          | PRÄSTKRAGEN 2        | JA       | JA         | JA        | 200   | PASS      |
+| 0183   | Sundbyberg     | LÖVSÅNGAREN 6        | JA       | JA         | JA        | 200   | PASS      |
+| 0114   | Upplands Väsby | GRIMSTA 26:6         | JA       | JA         | JA        | 0     | KAND LUCKA |
+| 0187   | Vaxholm        | SKARPÖ 1:86          | JA       | JA         | JA        | 200   | PASS      |
+| 0380   | Uppsala        | STORVRETA 56:2       | JA       | JA         | JA        | 200   | PASS      |
++--------+----------------+----------------------+----------+------------+-----------+-------+-----------+
+
+Totalt: 17/18 PASS, 0 FAIL, 1 KAND LUCKA
+
+Kanda luckor:
+  0114 Upplands Väsby: sektionsritning och gavelfasad genereras ej av StartKlart (ritningsgap, kartlaggning_0114 2026-12-01)
+
+ZIP 0160 (Täby): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0188 (Norrtälje): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0162 (Danderyd): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Kontrollplan.pdf, 4_Prestandadeklaration_eldstad.pdf
+ZIP 0117 (Österåker): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Prestandadeklaration_eldstad.pdf, 4_Situationsplan.pdf, 5_Kontrollplan.pdf
+ZIP 0115 (Vallentuna): kundguide.pdf, 1_Fasadritning.pdf, 2_Planritning.pdf, 3_Situationsplan.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0163 (Sollentuna): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Kontrollplan.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Situationsplan.pdf
+ZIP 0123 (Järfälla): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 0186 (Lidingö): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 2380 (Östersund): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Situationsplan.pdf, 4_Prestandadeklaration_eldstad.pdf
+ZIP 2580 (Luleå): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Prestandadeklaration_eldstad.pdf
+ZIP 2321 (Åre): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf
+ZIP 0191 (Sigtuna): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Kontrollplan.pdf
+ZIP 0139 (Upplands-Bro): kundguide.pdf, 1_Planritning.pdf, 2_Fasadritning.pdf, 3_Situationsplan.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 0184 (Solna): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 0183 (Sundbyberg): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf
+ZIP 0187 (Vaxholm): kundguide.pdf, 1_Fasadritning.pdf, 2_Kontrollplan.pdf, 3_Planritning.pdf, 4_Prestandadeklaration_eldstad.pdf, 5_Situationsplan.pdf
+ZIP 0380 (Uppsala): kundguide.pdf, 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf, 4_Kontrollplan.pdf, 5_Prestandadeklaration_eldstad.pdf

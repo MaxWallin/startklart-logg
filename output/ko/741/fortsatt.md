@@ -1,0 +1,1 @@
+Fortsatt session 741 dar den slutade: las output/spec/741_stabila_284_ag2.md och output/korningar/741/. Kor ett svit.sh 741-anrop om och bara om /tmp/svit_741.log saknar SVIT RESULTAT och ingen svit kor (ls /tmp/startklart_svit.pid). Doda aldrig processer. Aldrig cd i Bash, aldrig git stash/reset/clean. Avsluta aldrig turen medan nagot kors.
