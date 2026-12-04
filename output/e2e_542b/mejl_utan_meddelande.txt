@@ -5,8 +5,8 @@ Subject: Handlingar för anmälan — LAHÄLL 12:9
 Bilagor: 7 st
   - kundguide.pdf (50901 bytes)
   - 1_Situationsplan.pdf (22232 bytes)
-  - 2_Planritning.pdf (39276 bytes)
-  - 3_Fasadritning.pdf (30899 bytes)
+  - 2_Planritning.pdf (39487 bytes)
+  - 3_Fasadritning.pdf (30970 bytes)
   - 4_Prestandadeklaration_eldstad.pdf (537334 bytes)
   - 5_Prestandadeklaration_skorsten.pdf (114247 bytes)
   - 6_Kontrollplan.pdf (44339 bytes)

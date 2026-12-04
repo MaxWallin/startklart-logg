@@ -1,0 +1,1 @@
+Fortsatt session 766 dar den slutade: las output/spec/766_sektion_kartlaggning.md, output/ko/766/prompt.md och output/korningar/766/. Inga kodandringar. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

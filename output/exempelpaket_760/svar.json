@@ -1,0 +1,123 @@
+{
+  "run_id": "eldstad_taby_lahall_12_9_3ac6db05",
+  "files": [
+    "eldstad_taby_lahall_12_9_3ac6db05/situationsplan.pdf",
+    "eldstad_taby_lahall_12_9_3ac6db05/kontrollplan_eldstad.pdf",
+    "eldstad_taby_lahall_12_9_3ac6db05/planritning_inomhus.pdf",
+    "eldstad_taby_lahall_12_9_3ac6db05/fasadritning_1.pdf",
+    "eldstad_taby_lahall_12_9_3ac6db05/prestandadeklaration_eldstad.pdf",
+    "eldstad_taby_lahall_12_9_3ac6db05/prestandadeklaration_skorsten.pdf"
+  ],
+  "zip": "eldstad_taby_lahall_12_9_3ac6db05/taby_lahall_12_9_eldstad.zip",
+  "zip_bytes": 717069,
+  "zip_count": 7,
+  "warnings": [],
+  "saknade": [],
+  "etjanst": {
+    "falt": [
+      {
+        "etikett": "Vad vill du göra?",
+        "varde": "Installation av eldstad eller rökkanal",
+        "falt_id": "TAB-BYGG-PBL_409_field"
+      },
+      {
+        "etikett": "På vilken typ av byggnad ska ändringen utföras?",
+        "varde": "Enbostadshus",
+        "falt_id": "TAB-BYGG-PBL_411_field"
+      },
+      {
+        "etikett": "Märke och modell på eldstaden eller rökkanalen",
+        "varde": "Contura i8",
+        "falt_id": "TAB-BYGG-PBL_482_field"
+      },
+      {
+        "etikett": "Märke och modell på rökkanalen",
+        "varde": "Näldens Värmeindustri AB NVI 3000"
+      },
+      {
+        "etikett": "Vikt på eldstaden",
+        "varde": "100 kg",
+        "falt_id": "TAB-BYGG-PBL_483_field"
+      },
+      {
+        "etikett": "Vilken slags konstruktion eldstaden placeras på",
+        "varde": "Betongplatta på mark",
+        "falt_id": "TAB-BYGG-PBL_484_field"
+      },
+      {
+        "etikett": "Vem eller vilket företag som utför installationen",
+        "varde": "Testfirma AB",
+        "falt_id": "TAB-BYGG-PBL_485_field"
+      },
+      {
+        "etikett": "Hur förbränningsluft tillförs eldstaden",
+        "varde": "Rumsluft (ingen separat tilluft)",
+        "falt_id": "TAB-BYGG-PBL_486_field"
+      },
+      {
+        "etikett": "Om det finns några tilluftsintag på grannhus som kan störas av röken",
+        "varde": "Nej – ingen bostadsbyggnad inom 10 m enligt Lantmäteriets byggnadsdata (beräknat avstånd 13,8 m)",
+        "falt_id": "TAB-BYGG-PBL_487_field"
+      },
+      {
+        "etikett": "Påverkas fasad av installationen eller ändringen?",
+        "varde": "Nej",
+        "falt_id": "TAB-BYGG-PBL_425_field"
+      }
+    ],
+    "bilagor": [
+      {
+        "alternativ": "separata",
+        "falt": [
+          {
+            "id": "splan",
+            "etikett": "Situationsplan",
+            "filer": [
+              "eldstad_taby_lahall_12_9_3ac6db05/situationsplan.pdf"
+            ]
+          },
+          {
+            "id": "plan",
+            "etikett": "Planritning i skala 1:100",
+            "filer": [
+              "eldstad_taby_lahall_12_9_3ac6db05/planritning_inomhus.pdf"
+            ]
+          },
+          {
+            "id": "fasad",
+            "etikett": "Fasadritning i skala 1:100",
+            "filer": [
+              "eldstad_taby_lahall_12_9_3ac6db05/fasadritning_1.pdf"
+            ]
+          },
+          {
+            "id": "marksek",
+            "etikett": "Marksektionsritning",
+            "filer": []
+          },
+          {
+            "id": "ovriga",
+            "etikett": "Övriga bilagor",
+            "filer": [
+              "eldstad_taby_lahall_12_9_3ac6db05/prestandadeklaration_eldstad.pdf",
+              "eldstad_taby_lahall_12_9_3ac6db05/prestandadeklaration_skorsten.pdf",
+              "eldstad_taby_lahall_12_9_3ac6db05/kontrollplan_eldstad.pdf"
+            ]
+          }
+        ]
+      }
+    ],
+    "varningar": [],
+    "notering": "Marksektionsritning (fält 4) genereras ej av StartKlart — ladda upp manuellt om tillänglig"
+  },
+  "etjanst_underlag": "eldstad_taby_lahall_12_9_3ac6db05/etjanst_underlag.pdf",
+  "kundguide": "eldstad_taby_lahall_12_9_3ac6db05/kundguide.pdf",
+  "kundguide_ej_verifierade": [],
+  "dop_meta": {
+    "varumarke": "Contura",
+    "modell": "i8",
+    "en_standard": "EN 16510-2-2:2022",
+    "en_standard_kort": "EN 16510",
+    "dop_datum": "2025-10-15"
+  }
+}

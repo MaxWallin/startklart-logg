@@ -1,0 +1,1 @@
+Fortsatt session 764 dar den slutade: las output/spec/764_taktackning_gavel.md, output/ko/764/prompt.md och output/korningar/764/. Kontrollera git status och git log forst; gor inget dubbelt. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

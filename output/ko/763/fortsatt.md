@@ -1,0 +1,1 @@
+Fortsatt session 763 dar den slutade: las output/spec/763_fasC_profiler_0127_0138.md, output/ko/763/prompt.md och output/korningar/763/. Kontrollera git status och git log forst; gor inget dubbelt. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

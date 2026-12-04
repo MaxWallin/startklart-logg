@@ -1,0 +1,50 @@
+{
+  "fastighet": "TABY LAHALL 12:9",
+  "kommun_kod": "0160",
+  "byggnad_langd_bredd_m": [
+    12.4,
+    8.7
+  ],
+  "obb_vinkel_grad": 101.3,
+  "obb_origin_sweref": [
+    674214.52,
+    6591242.95
+  ],
+  "lang_dir_enhet": [
+    0.196521,
+    -0.9805
+  ],
+  "kort_dir_enhet": [
+    -0.9805,
+    -0.196521
+  ],
+  "bounds_sweref": [
+    674206.34,
+    6591229.24,
+    674216.95,
+    6591242.91
+  ],
+  "gammal_placement_lokal": [
+    5.31,
+    6.84
+  ],
+  "ny_placement_lokal": [
+    7.2647,
+    7.2085
+  ],
+  "ny_obb": {
+    "sxm_langd_mitt_m": 6.2,
+    "sym_fran_langsida_m": 2.175,
+    "cc_skorsten_nock_m": 2.175
+  },
+  "indata_11_23": {
+    "vagghojd_m": 2.6,
+    "taklutning_grader": 27.0,
+    "takform": "sadeltak",
+    "eldstad": "Contura i8",
+    "skorsten": "NVI 3000",
+    "rokkanal_typ": "invandig",
+    "rokror_diameter_mm": 150,
+    "kontrollplan": "eldstad - standard"
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "0160": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0115": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Fasadritning.pdf",
+      "2_Planritning.pdf",
+      "3_Situationsplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0188": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0117": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Prestandadeklaration_eldstad.pdf",
+      "4_Prestandadeklaration_skorsten.pdf",
+      "5_Situationsplan.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0162": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": true,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Kontrollplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0123": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": true,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0163": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": true,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Kontrollplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Situationsplan.pdf"
+    ]
+  },
+  "0186": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": true,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "2380": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": true,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Situationsplan.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "2580": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Signera och skicka in",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Prestandadeklaration_eldstad.pdf",
+      "4_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "2321": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": null,
+    "har_fyll_i": false,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0184": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0380": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Slutför",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": true,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0183": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Ansök",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": true,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0139": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Ansök",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": true,
+    "filer": [
+      "kundguide.pdf",
+      "1_Planritning.pdf",
+      "2_Fasadritning.pdf",
+      "3_Situationsplan.pdf",
+      "4_Kontrollplan.pdf",
+      "5_Prestandadeklaration_eldstad.pdf",
+      "6_Prestandadeklaration_skorsten.pdf"
+    ]
+  },
+  "0187": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Ansök",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": true,
+    "filer": [
+      "kundguide.pdf",
+      "1_Fasadritning.pdf",
+      "2_Kontrollplan.pdf",
+      "3_Planritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Situationsplan.pdf"
+    ]
+  },
+  "0191": {
+    "kundguide_fil": "kundguide.pdf",
+    "sidor": 1,
+    "sista_knapp_profil": "Gå till signering",
+    "har_fyll_i": true,
+    "har_sista_knapp": true,
+    "har_DoP": false,
+    "har_bekraftelse_mejl": false,
+    "har_se_prestanda": false,
+    "har_obs_direkt": false,
+    "filer": [
+      "kundguide.pdf",
+      "1_Situationsplan.pdf",
+      "2_Planritning.pdf",
+      "3_Fasadritning.pdf",
+      "4_Prestandadeklaration_eldstad.pdf",
+      "5_Prestandadeklaration_skorsten.pdf",
+      "6_Kontrollplan.pdf"
+    ]
+  },
+  "0114": {
+    "status": 422,
+    "body": "{\"detail\":\"StartKlart finns i piloten bara för Danderyd, Järfälla, Lidingö, Luleå, Norrtälje, Sigtuna, Sollentuna, Solna, Sundbyberg, Täby, Upplands-Bro, Uppsala, Vallentuna, Vaxholm, Åre, Östersund o"
+  }
+}

@@ -1,0 +1,1 @@
+Fortsatt session 760 dar den slutade: las output/spec/760_eldstad_flytt_exempelpaket.md, output/ko/760/prompt.md och output/korningar/760/. Inga kodandringar, inga commits. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

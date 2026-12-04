@@ -1,0 +1,94 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Solna stad  ·  Prästkragen 2
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Situationsplan.pdf
+2_Planritning.pdf
+3_Fasadritning.pdf
+4_Kontrollplan.pdf
+5_Prestandadeklaration_eldstad.pdf
+6_Prestandadeklaration_skorsten.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  stadsbyggnad.solna.se
+Skanna med mobilen
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Märke och modell på eldstaden eller rökkanalen
+Fyll i
+Vikt på eldstaden
+Fyll i eldstadens vikt i kg (står i produktbladet eller monteringsanvisningen)
+Vilken slags konstruktion eldstaden placeras på
+Fyll i
+Vem eller vilket företag som utför installationen
+Fyll i
+Hur förbränningsluft tillförs eldstaden
+Kontrollera: Via befintliga tilluftsventiler i rummet
+Om det finns några tilluftsintag på grannhus som kan störas av röken
+Närmaste bostadshus på annan fastighet ligger ca 9 m från byggnaden.
+Beskriv ändring i fritext
+Installation av eldstaden med invändig ny skorsten (Näldens Värmeindustri AB
+NVI 3000) i enbostadshus.
+Påverkas fasad av installationen eller ändringen? *
+Nej
+På vilken typ av byggnad ska ändringen utföras? *
+Enbostadshus
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+Situationsplan
+1_Situationsplan.pdf
+Planritning
+2_Planritning.pdf
+Fasadritning
+3_Fasadritning.pdf
+Kontrollplan
+4_Kontrollplan.pdf
+Produktinformation
+5_Prestandadeklaration_eldstad.pdf
+6_Prestandadeklaration_skorsten.pdf
+Sökanderoll och dina uppgifter
+Välj Privatperson. Namn, personnummer och förnamn/efternamn är förifyllda från BankID. Fyll i Adress *, Postnummer *, Ort *, E-post * och
+Telefon * (ej förifyllda). Under Fakturamottagare: Samma person och adress som ovan. Under Medsökande: Nej. Klicka Nästa.
+Övrig information
+Fältet Ange önskat datum för byggstart är frivilligt (ingen *). Lämna tömt eller ange datum. Arbetet får inte påbörjas förrän kommunen gett
+startbesked. Klicka Nästa.
+Sammanfattningssida
+Kontrollera sammanfattningen per steg. Om frågan Vill du hämta företag från Bolagsverkets tjänst Mina ombud för byggärenden? visas: svara
+Nej.
+Granska och klicka Slutför
+Kontrollera uppgifterna och klicka Slutför.
+1
+2
+3
+4
+5
+6
+7
+Bra att veta
+Vänta med installationen tills du fått startbesked (besked inom fyra veckor). Elda inte förrän du har fått slutbesked. Avgift enligt kommunens taxa.
+Fasadfrågan heter 'Påverkas fasad av installationen eller ändringen? *' (Ja/Nej).
+Alla sex eldstadsfält är FRIVILLIGA i Solna (ingen *).
+Byggnadstyper: Enbostadshus / Flerbostadshus / Tvåbostadshus (ingen 'Annan byggnad' i Solnas lista).
+Fakturamottagare och Medsökande frågas (* obligatoriskt).
+Om frågan 'Vill du hämta företag från Bolagsverkets tjänst Mina ombud för byggärenden?' visas på Sammanfattningssidan: svara Nej.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

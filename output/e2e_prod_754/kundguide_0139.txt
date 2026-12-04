@@ -1,0 +1,89 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Upplands-Bro kommun  ·  Finnsta 1:232
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Planritning.pdf
+2_Fasadritning.pdf
+3_Situationsplan.pdf
+4_Kontrollplan.pdf
+5_Prestandadeklaration_eldstad.pdf
+6_Prestandadeklaration_skorsten.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  metjanster.upplands-bro.se
+Skanna med mobilen
+Sök fastighet
+Ange din fastighetsbeteckning (t.ex. FINNSTA 1:232) och välj din fastighet i listan när förslagen visas. Klicka Nästa.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Anmälan avser
+Installation → kryssa Eldstad + Rökkanal
+Ange tidpunkt för planerad byggstart
+Om fältet "Datum för byggstart" visas på sidan Anmälan: ange planerat
+startdatum (MM/DD/ÅÅÅÅ). Fältet är inte obligatoriskt. Arbetet får inte
+påbörjas förrän kommunen gett startbesked.
+Typ av byggnad
+Enbostadshus → Äganderätt
+Beskriv vad du vill göra?
+Installation av eldstaden med invändig ny skorsten (Näldens Värmeindustri
+AB NVI 3000) i enbostadshus.
+Certifierad kontrollansvarig anmäls
+Lämna okryssad (ingen kontrollansvarig krävs för eldstadsanmälan)
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+Planritning
+1_Planritning.pdf
+Fasadritning
+2_Fasadritning.pdf
+Situationsplan
+3_Situationsplan.pdf
+Förslag till kontrollplan
+4_Kontrollplan.pdf
+Prestandadeklaration
+5_Prestandadeklaration_eldstad.pdf
+6_Prestandadeklaration_skorsten.pdf
+Personuppgifter
+Namn, personnummer och adress är förifyllda från folkbokföringen. Fyll i Telefon och E-postadress — fälten är frivilliga, men vi rekommenderar
+att du fyller i dem så kommunen kan kontakta dig.
+Klicka Ansök
+Klicka Ansök. OBS: anmälan skickas direkt — det finns ingen granskningssida.
+1
+2
+3
+4
+5
+6
+Bra att veta
+Vänta med installationen tills du fått startbesked (besked inom fyra veckor). Elda inte förrän du har fått slutbesked. Avgift enligt kommunens taxa.
+Sokigo Medborgarservice - samma formulär som Sundbyberg och Vaxholm.
+Inga eldstadsfält (märke, vikt m.m.) och ingen fasadfråga.
+Kommunen kräver alltid korrekt kontrollplan - obligatorisk att bifoga.
+Kommunen kräver alltid prestandadeklaration för eldstad och skorsten.
+Väntetid 15-25 s mellan stegen - ha tålamod.
+Anmälan avser: Installation → kryssa Eldstad + Rökkanal.
+Typ av byggnad: Enbostadshus → Äganderätt (standard).
+På sista steget Personuppgifter: Namn, Personnummer och Adress är förifyllda från folkbokföringen. Telefon och E-postadress är frivilliga - vi rekommenderar
+ändå att du fyller i dem så kommunen kan kontakta dig.
+Endast pdf, max 200 MB totalt.
+Kontaktcenter Kungsängen och Bro accepterar även inlämning på blankett.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

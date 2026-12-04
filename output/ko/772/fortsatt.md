@@ -1,0 +1,1 @@
+Fortsatt session 772 dar den slutade: las output/spec/772_sektion_nyckelplan.md, output/ko/772/prompt.md och output/korningar/772/. Kontrollera git branch --show-current och git log forst - committa aldrig tva ganger, aldrig pa main. Aldrig cd i Bash, aldrig git stash. output/ko/ rors inte. Avsluta aldrig turen medan nagot kors.

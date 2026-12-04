@@ -1,0 +1,1 @@
+Ingen kundpaverkan; generatorn ar fortfarande fristaende (ej kopplad till routes/eldstad.py, byggr eller mejl). Nasta steg: granskning av PNG mot takskraniga fastigheter (icke-rektangulara polygoner) innan koppling till flodet.

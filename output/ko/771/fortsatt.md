@@ -1,0 +1,1 @@
+Fortsatt session 771 dar den slutade: las output/spec/771_sektion_rattningar2.md, output/ko/771/prompt.md och output/korningar/771/. Kontrollera git log forst - committa aldrig tva ganger. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

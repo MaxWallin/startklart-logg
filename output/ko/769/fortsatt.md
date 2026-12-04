@@ -1,0 +1,1 @@
+Fortsatt session 769 dar den slutade: las output/spec/769_sektion_generator.md, output/ko/769/prompt.md och output/korningar/769/. Kontrollera git log forst - committa aldrig tva ganger. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

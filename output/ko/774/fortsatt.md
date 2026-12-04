@@ -1,0 +1,1 @@
+Fortsatt session 774 dar den slutade: las output/spec/774_icloud_natt.md och output/korningar/774/. Kontrollera sista raden i output/backup_logg/icloud.log forst; kor inte skriptet dubbelt om en korning pagar. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

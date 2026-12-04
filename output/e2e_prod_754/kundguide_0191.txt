@@ -1,0 +1,87 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Sigtuna kommun  ·  Sjudargården 1:102
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Situationsplan.pdf
+2_Planritning.pdf
+3_Fasadritning.pdf
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+6_Kontrollplan.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  e-bmf.sigtuna.se
+Skanna med mobilen
+Ange adress
+Sök på gatuadress (fastighetsbeteckning ger inga träffar) och välj din adress i listan. Vald adress visas med fastighetsbeteckning.
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Anmälan avser
+Kryssa “Installation eller väsentlig ändring av eldstad och/eller rökkanal”
+Byggnadstyp
+En- och tvåbostadshus
+Gäller ärendet eldstad, rökkanal eller båda två?
+Båda
+Har du förslag på kontrollansvarig? *
+Nej
+Övriga upplysningar
+Förslag till kontrollplan finns som egen fil (4_Kontrollplan.pdf) under
+Prestandadeklaration.
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+Situationsplan
+1_Situationsplan.pdf
+Planritning
+2_Planritning.pdf
+Fasadritningar
+3_Fasadritning.pdf
+Prestandadeklaration
+4_Prestandadeklaration_eldstad.pdf
+5_Prestandadeklaration_skorsten.pdf
+6_Kontrollplan.pdf
+Kontaktuppgifter
+Namn, personnummer och adress är förifyllda från folkbokföringen. Svara Ja på "Är du som anmäler också fastighetsägare? *" och Ja på "Är
+fakturaadress densamma som utdelningsadress? *" (justera om annat gäller). Klicka Nästa.
+Medanmälare
+Svara Nej på "Har anmälan någon medanmälare?". Klicka Nästa.
+Granska och klicka Gå till signering
+Kontrollera uppgifterna på Förhandsgranska. Klicka Gå till signering, signera sedan med BankID och klicka Signera och skicka in.
+1
+2
+3
+4
+5
+6
+7
+Bra att veta
+Vänta med installationen tills du fått startbesked (besked inom fyra veckor). Elda inte förrän du har fått slutbesked. Avgift enligt kommunens taxa.
+Open ePlatform (samma plattform som Luleå 2580).
+Adressen söks på gatuadress (fastighetsbeteckning ger inga träffar).
+Inga eldstadsfält (märke, vikt m.m.) - kundguiden frågar inte om dem.
+Alla bilagor laddas upp redan på första sidan 'Ditt ärende'.
+Kontrollplan saknar eget fält - laddas upp som egen fil i Prestandadeklaration-fältet; notera i 'Ovriga upplysningar' att filen ligger där. Kommunen kan begära
+komplettering; kontrollplanen krävs för startbesked.
+Fotografi krävs endast vid insats i befintlig öppen spis (jpg eller pdf).
+Sista knappen på Förhandsgranska: 'Gå till signering', sedan signera med BankID ('Signera och skicka in').
+Endast pdf (Fotografi även jpg), max 100 MB per fil.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

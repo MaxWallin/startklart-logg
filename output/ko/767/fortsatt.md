@@ -1,0 +1,1 @@
+Fortsatt session 767 dar den slutade: las output/spec/767_sektion_regel.md, output/ko/767/prompt.md och output/korningar/767/. Kontrollera git log forst - committa aldrig tva ganger. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

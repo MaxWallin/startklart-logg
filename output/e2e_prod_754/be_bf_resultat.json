@@ -1,0 +1,84 @@
+{
+  "be": {
+    "status": 200,
+    "radbrytningar": 1,
+    "bytes": 127423,
+    "kall_bytes": 184162,
+    "kvot": 0.6919071252484226,
+    "har_eldUpdateRokkanal": true,
+    "har_startEldstad": true,
+    "har_eldFetchKommunkrav": true
+  },
+  "bf": {
+    "admin_dop.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 34457
+    },
+    "api.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 25
+    },
+    "attefall.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 5641
+    },
+    "byggval.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 3088
+    },
+    "eldstad.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 127423
+    },
+    "kommuner.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 9794
+    },
+    "map.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 10360
+    },
+    "pilot.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 1812
+    },
+    "pilotkoder.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 3060
+    },
+    "rivning.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 17454
+    },
+    "solceller.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 13035
+    },
+    "ui.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 10784
+    },
+    "wizard.js": {
+      "status": 200,
+      "radbrytningar": 1,
+      "bytes": 5526
+    }
+  },
+  "index": {
+    "status": 200,
+    "har_ny_v": true,
+    "har_gammal_v": false
+  }
+}

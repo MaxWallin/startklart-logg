@@ -1,0 +1,1 @@
+Fortsatt session 761 dar den slutade: las output/spec/761_ihopslagning_natt_2026-12-03.md, output/ko/761/prompt.md och output/korningar/761/. Kontrollera git log forst - gor aldrig cherry-pick eller push tva ganger. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

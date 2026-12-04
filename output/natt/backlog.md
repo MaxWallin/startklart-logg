@@ -8,6 +8,12 @@ Regler för nattarbete: gren natt/<datum> (aldrig main), ingen deploy, inga mejl
 Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): ca 370 rader -> 37. Allt aldre ligger i output/arkiv/backlog_klara.md (avsnitt Arkiverat 2026-11-25); klassning med bevis i output/backlog_634/klassning.json. Samma lista visas i StartKlart OS (fliken Backlog).
 
 ## Aktiv
+- [1 HOGST UPP 2026-12-03 (Max 1B), Claude, Ritmotor] Ritmotor del b: sektionsritning for eldstad - regelrunda BBR/NVI forst, sedan 3-4 sessioner; laser upp 0114 Upplands Vasby, 0136 Haninge, 0138 Tyreso och Nacka-intyget (Max 5 Godkanns: Nacka vantar pa del b) — 2026-12-03
+- [KLAR 2026-12-03] 760 exempelpaket (eldstad mitt emellan nock och yttervagg) + 7 nya Gmail-utkast, gamla raderade; utkast demo till Eldabutiken Stockholm — 2026-12-03
+- [KLAR 2026-12-03] 754c PRODUKTION 78e2d5f; 761 88ba5cb; 763 Fas C 0127/0138 33a4619 (pilot false); 764 taktackning + regelpost 0114 05fd818. Pagar: 765b ratta test 746 (forsvagat av 763) — 2026-12-03
+- [1 HOGST UPP, Claude, Ritmotor] Ritmotor del b sektionsritning: regelrunda KLAR (output/spec/regelrunda_sektion_eldstad_2026-12-03.md); Max B: behall NVI 3000-regeln; nasta = spec + regelexpert + ko. Kvar Fas C: 0136, 0125, 0126 (Huddinge auto-beslut Ja), 0182, 0120 (Varmdo en eldstad/arende utelamnas) — 2026-12-03
+- [2, Claude, Kundguide] 0380 Uppsala: ordet DoP i guiden (EU-forsakran) flaggat av 754c (bj); Migration 006 okord sedan 730 — 2026-12-03
+- [2, Claude, Kommunprofiler] Fas C resten: 0136, 0125, 0126, 0182, 0120. Max 2026-12-03: Huddinge auto-beslut visas i guiden (Ja); Varmdo 'en eldstad per arende' utelamnas (B) — 2026-12-03
 - [1 HOGST UPP 2026-12-02 (Max 1A, ordning Godkanns), Claude, Kommunprofiler] (742 KLAR b1861ff 0184+0380; 743 KLAR 3d31e8a 0183/0139/0187; 744 KLAR ce7caf8 0191; 745 KLAR 35d528c 0114 = ALLA 7 PROFILER KLARA; 746 KLAR 6b87438 pilotkontroll 11/18 PASS + 7 kand lucka (Fas B ej pilot -> generering oprovad); Max 4A: de 7 valbara -> 747/748 KLAR a521acf (17/18 PASS riktig generering) efter regelgranskning (fasadritning 0380/0139, citat, vikt-text) efter 747; 0184/0183/0139 KARTLAGDA till sista sidan 18:10 -> 749/749b KLAR fac9d6c; sedan rattning + deploy med Max Godkanns; sedan 0183/0139/0187 -> 0191 -> 0114, pilotkontroll MATRIS, deploy med Max) (737 natt KLAR: diff + profilutkast i output/kartlaggning_737/, forslag ordning 0184 -> 0380 -> 0183/0139/0187 -> 0191 -> 0114; kvar genomforande dag) Fas B: profiler + kundguide for 0380, 0191, 0184, 0183, 0139, 0187, 0114 ur kartlaggningarna 2026-12-01 (som 716/717: diff forst, sedan profiler, pilotkontroll MATRIS, deploy med Max). Kontrollera skalor (Uppsala sit 1:400, Sigtuna 1:500/1:1000), sektionsritning (Vasby), kontrollplan-falt saknas (Sigtuna), sista knappar (Slutfor / Ga till signering / Ansok) — 2026-12-01
 - [1 HOGST UPP 2026-12-01 (Max 1A), Claude] (726b KLAR, PRODUKTION 422daa2; 727 efterkontroll KLAR OK; 728 ihopslagning KLAR main 91ecfd6; 729b KLAR 1c779ba men faltnamn forkortade -> Max 13:00 A: 729c KLAR c56428e (alla 10 en sida, exakta faltnamn); KLAR deploy 730, PRODUKTION c56428e) -> 731 KLAR -> 732 KLAR (server 4729/1: bara test 463 bild inom 5 s) -> 734 KLAR 2df5d6c (test 463 mockar renderingen) -> 736 KLAR: svit gron pa servern 4735/0 (15 min) = ETAPP 1 KLAR; nasta etapp 2 (Max /login, systemd, GitHub-skrivratt - Max beslutar) -> sedan server: 444/507/timeout gront, etapp 2 — 2026-12-01
 - [1, Max + Claude, Kö och arbetssätt] (2026-12-02 Max Godkanns forslag etapp 2: output/spec/plan_ko_server_etapp2.md; steg 1 ssh-prompt efter Fas B) (Max 2026-11-29; 2026-11-30 1a hogst upp; bestalld, startklart-ko 37.27.46.167; 711c etapp 1a KLAR: server installerad, Python 3.12, test 63/63; 714: svit pa servern 4585/3 pa ca 14 min; 715 testsokvagar KLAR 6648d08; kvar 444/507/timeout, sedan etapp 2 kon pa servern) Kon och testerna pa egen server: Hetzner CCX13 (A, Godkanns), hemligheter far kopieras (Godkanns). Plan output/spec/plan_ko_server.md. 2026-11-30: Max bestaller servern, Claude etapp 1 — 2026-11-29
@@ -62,10 +68,13 @@ Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): c
 - [2, Claude, Server och drift] Mat fasadforhandsvisningens svarstid i produktion (riktig rendering 1,3 s Mac, >5 s ko-servern; test 463 mockar nu) — 2026-12-01
 - [2, Claude, Ko och arbetssatt] (KLAR 741/741b, main 9487b52) (738 rotorsak: /api/produkter/eldstad/varumarken omockad -> Neon under xdist; forslag mocka i _mock, testandring = dag) test_ordning_steg3_284 instabilt under parallellism (ELD_VARUMARKEN 30 s) — 2026-12-01
 - [2, Claude, Ko och arbetssatt] (KLAR 741/741b, main 9487b52) (738 rotorsak: wait_for_timeout(400) rad 77; forslag wait_for_function pa eld-pilot-info, testandring = dag) test_ag2_pilotrutan foll i 729c-sviten (Playwright, pilotrutan steg 1) - granska stabilitet — 2026-12-01
-- [3, Claude, natt, Skördare 290] omprova_pass2.py provar flyttad kod tva ganger (sedda-mangd); 0163 bilaga_rader (forslag 725) — 2026-12-01
+- [3, Claude, natt, Skördare 290] 0163 bilaga_rader (forslag 725); shutil.move i omprova_pass2 kraschar om namnet redan finns i .avvisad/ (forslag 757) — 2026-12-01
 - [3, Claude, Kommunprofiler] Nya plattformsvarden sokigo_medborgarservice (0183/0139/0187) och open_eplatform (0191) i innehall.py::steg_lista - overvag plattform-dispatch (forslag 737) — 2026-12-02
 - [3, Claude, Ritmotor] 0114 Upplands Vasby: sektionsritning + gavelfasad med skorstenens hojd (N) och 0114 saknas i kommun_register.csv (737) — 2026-12-02
-- [3, Claude, natt, Ko och arbetssatt] svit.sh lamnar logs/server.pid otrackad efter SVIT_FILER-korning (738) — 2026-12-02
+
+- [1, Claude, Ko och arbetssatt] KONUMMERKOLLISION 2026-12-03: dagchattens Fas C-jobb (spec 757_fasC_profiler_0127_0138.md) skrevs over ko/757 medan nattens 757 korde; KLAR i ko/757 = nattens. Lagg Fas C-jobbet under nytt nummer (760+). Regel: kontrollera att ko/<NNN>/ inte finns innan prompt skrivs — 2026-12-03
+- [3, Claude, natt, Backup] backup_icloud.sh: veckozip saknas 11-30 och 12-01 (759) - kontrollera veckologiken mot 'spegel varje natt + veckozip, 4 veckor' — 2026-12-03
+- [3, Claude, natt, Ko och arbetssatt] server.sh: rensa gammal logs/server.pid* vid start (forslag 757) — 2026-12-03
 
 ## Kraver Max
 - [KLAR Max 2026-12-01: igang, enstaka anmalningar] Pilotstart: två firmor (Täby, Norrtälje) börjar använda tjänsten — Användningen i loggen visar bara våra egna tester. Utan riktiga användare vet vi inte vad som saknas. — 2026-11-25
@@ -76,6 +85,11 @@ Stadad 2026-11-25 (Max Godkanns i StartKlart OS, beslut b-2026-11-25-backlog): c
 - [2, Du, Produktregister] Lidingö: måttskisser som produktblad + databasändring — Du sa vänta 2026-11-24. — 2026-11-25
 - [3, Du: BankID, Kommunprofiler] Åre: kontrollera e-tjänstens steg inloggat — 2026-11-25
 - [3, Du, Formulär] Kartbakgrund från Lantmäteriet i stället för OpenStreetMap — Du sa avvakta 2026-11-11. — 2026-11-25
+
+## Klart 2026-12-03
+- [KLAR 757, natt/2026-12-03 16993a4, ej ihopslagen - efter 754] logs/server.pid* i .gitignore + omprova_pass2 sedda-mangd
+- [KLAR 756, granskad natt] Fas C diff (output/kartlaggning_756/diff.md)
+- [KLAR 758/759] Nattlig backup: startklart-logg 05ca18f, iCloud-spegel 9,1 GB + veckozip
 
 ## Klart 2026-12-02
 - [KLAR 737] Fas B diff + profilutkast (output/kartlaggning_737/), inga andringar

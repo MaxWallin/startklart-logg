@@ -1,0 +1,3 @@
+Spara Upplands Väsbys eldstadssida under `docs/regler/kallor/upplandsvasby_eldstad.html` + rad i `kallor_metadata.json` vid nästa källhämtning så citatet kan verifieras utan WebFetch. (Känt rest från regelgranskning 764.)
+Varning "Upplands Väsby kräver att taktäckningsmaterial anges på gavelfasaden" när 0114 öppnas som valbar kommun (del b, backlog enligt 755.md). 0114 är inte valbar efter 753 så varningen behövs inte nu.
+`test_mejl_kund_542.py` visade sig kräva `MEJL_TRANSPORT=mock` när det körs utanför sviten — sviten sätter det redan, men lokala utvecklare som provar enskilda tester kan nu missförstå. Dokumentera i `tests/README` eller fallback-beteende i mejl-routen vore värt en session.

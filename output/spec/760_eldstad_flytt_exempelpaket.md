@@ -1,0 +1,9 @@
+# 760 - Exempelpaket Lahall 12:9: eldstaden flyttad (Max 2026-12-03)
+
+Bakgrund: Gmail-utkasten till Fas B-kommunerna har bilagor ur Max skickade mejl (paket 2026-11-23, Taby kommun 0160, Lahall 12:9). Skorstenen ligger cc 0,18 m fran nock. Max 2026-12-03: flytta eldstaden (och rokkanal/skorsten rakt ovanfor) sa att den ligger MITT EMELLAN nocklinjen och narmaste langsida (ytterväggens utsida), i gavelns riktning. Gavelbredd 8,7 m -> ca 2,2 m fran nock (rakna exakt ur byggnadsdatan).
+
+Uppgift (inga kodandringar, inga commits, ingen produktion):
+BNU. Las hur paketet genereras (startklart/generators/, scripts/pilotklart.py) och hur 2026-11-23-paketet togs fram. Anvand RIKTIG Lantmaterietdata for Lahall 12:9 (som produktionen, aldrig mock-LM) och kommun 0160 Taby (aldrig annan kommun - lardom 751). Samma indata som 2026-11-23: vagghojd 2,60 m, taklutning 27 grader, samma eldstad, samma rokkanal/skorsten, samma kontrollplan. Ar indata inte spardes: hamta ur befintliga PDF:er (output/utkast_fasB/ eller motsvarande) och redovisa.
+BNV. Generera om hela paketet med eldstadens lage flyttat enligt ovan. Skorstenens hojd raknas av regelmotorn (minst 1,0 m over taktackningen, BFS 2024:7 4 kap. 16 §; over nock enligt tillverkaren). Ingen manuell overstyrning av hojden. Kraver flytten kodandring: STOPP och redovisa.
+BNW. Spara i output/exempelpaket_760/: 1_Situationsplan.pdf, 2_Planritning.pdf, 3_Fasadritning.pdf (2 blad), 3a_Fasadritning_langsida.pdf + 3b_Fasadritning_gavel.pdf (ensidiga, Uppsala), 4_Kontrollplan.pdf. PNG 100 dpi av varje sida. Jamfor mot gamla: vilka filer andrades, nya matt (avstand till vaggar i plan, cc skorsten-nock, skorsten over taktackning/nock, skorstenens topp).
+BNX. Kontroll: kommunnamn Taby och Lahall 12:9 i alla titelfalt, inga platshallar-PDF (varje PDF > 5 kB), ritningarna en sida per blad.

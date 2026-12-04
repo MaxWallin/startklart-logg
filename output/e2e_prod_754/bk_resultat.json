@@ -1,0 +1,38 @@
+{
+  "0184": {
+    "status": 200,
+    "namn": null,
+    "har_fasad": false,
+    "bytes": 2
+  },
+  "0380": {
+    "status": 200,
+    "namn": null,
+    "har_fasad": false,
+    "bytes": 2
+  },
+  "0183": {
+    "status": 200,
+    "namn": null,
+    "har_fasad": false,
+    "bytes": 2
+  },
+  "0139": {
+    "status": 200,
+    "namn": null,
+    "har_fasad": false,
+    "bytes": 2
+  },
+  "0187": {
+    "status": 200,
+    "namn": null,
+    "har_fasad": false,
+    "bytes": 2
+  },
+  "0191": {
+    "status": 200,
+    "namn": null,
+    "har_fasad": false,
+    "bytes": 2
+  }
+}

@@ -1,0 +1,45 @@
+# Kundguide (standardfall ny braskamin + ny invandig skorsten)
+Kommun: Botkyrka (0127)
+E-tjanst: https://service.botkyrka.se/BYGGPBL
+Undertext: Anmälan om eldstad / rökkanal | Botkyrka kommun
+
+## Bilagor (upload_rader)
+- id=? etikett=Situationsplan lage=kravs filer=situationsplan
+- id=? etikett=Kontrollplan lage=kravs filer=kontrollplan
+- id=? etikett=Planritning lage=kravs filer=planritning
+- id=? etikett=Produktbeskrivning lage=valfri filer=dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+
+## Steg
+1. Öppna e-tjänsten och logga in
+   Enklast på en dator, eftersom filerna ska laddas upp. Logga in med BankID.
+2. Fyll i så här i e-tjänsten
+   Fyll i fälten så här:
+    Huvud: Fält i e-tjänsten | Svara så här
+    - Märke och modell på eldstaden eller rökkanalen: Fyll i
+    - Vikt på eldstaden: Fyll i eldstadens vikt i kg (står i produktbladet eller monteringsanvisningen)
+    - Vilken slags konstruktion eldstaden placeras på: Fyll i
+    - Vem eller vilket företag som utför installationen: Fyll i
+    - Hur förbränningsluft tillförs eldstaden: Kontrollera: Via befintliga tilluftsventiler i rummet
+    - Om det finns några tilluftsintag på grannhus som kan störas av röken: Kontrollera: Nej, inga kända tilluftsintag i närheten
+    - Beskriv ändring i fritext: Installation av eldstaden med invändig ny skorsten i enbostadshus. Se bifogade handlingar.
+    - Påverkas fasad av installationen eller ändringen? *: Nej
+    - På vilken typ av byggnad ska ändringen utföras? *: Enbostadshus
+3. Ladda upp handlingar
+   Ladda upp filerna i rätt bilagefält i e-tjänsten:
+    Huvud: Fält i e-tjänsten | Fil i zip-filen
+    - Situationsplan: situationsplan
+    - Kontrollplan: kontrollplan
+    - Planritning: planritning
+    - Produktbeskrivning: dop_eldstad; 3b_Prestandadeklaration_skorsten.pdf
+4. Sökanderoll
+   Välj Privatperson när du får frågan. Fyll i dina uppgifter och klicka Nästa.
+5. Granska och klicka Slutför
+   Kontrollera uppgifterna och klicka Slutför.
+
+## Noter
+- Vänta tills kommunen har gett startbesked. Skicka startbeskedet vidare till din montör.
+- Besked inom fyra veckor från komplett anmälan. Avgift enligt kommunens taxa.
+- Elda inte förrän du har fått slutbesked.
+
+## Ej verifierade
+- Sökanderoll

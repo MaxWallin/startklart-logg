@@ -1,0 +1,96 @@
+StartKlart
+Så lämnar du in din anmälan
+Anmälan om eldstad / rökkanal  ·  Uppsala kommun  ·  Storvreta 56:2
+Tar cirka 10–15 minuter
+Du behöver eget BankID
+6 filer att ladda upp
+Det här finns i zip-filen du laddade ner
+1_Situationsplan.pdf
+2_Planritning.pdf
+3_Fasadritning.pdf
+4_Kontrollplan.pdf
+5_Prestandadeklaration_eldstad.pdf
+6_Prestandadeklaration_skorsten.pdf
+Öppna e-tjänsten och logga in
+Dator rekommenderas (filer ska laddas upp). Logga in med BankID.
+Öppna e-tjänsten  ·  minut.uppsala.se
+Skanna med mobilen
+Fyll i så här i e-tjänsten
+Fyll i fälten så här:
+Fält i e-tjänsten
+Svara så här
+Vilket märke och modell är det på eldstaden/rökkanalen? *
+Fyll i
+Hur mycket väger eldstaden?
+Fyll i eldstadens vikt i kg (står i produktbladet eller monteringsanvisningen)
+Vilken slags konstruktion ska eldstaden placeras på?
+Fyll i
+Vem ska utföra installationen?
+Fyll i
+Hur tillförs förbränningsluft till eldstaden?
+Kontrollera: Via befintliga tilluftsventiler i rummet
+Finns det tilluftsventiler eller fönster i närheten som kan innebära att rök
+från din eldstad stör grannar eller andra?
+Nej – ingen bostadsbyggnad inom 10 m enligt Lantmäteriets byggnadsdata
+(beräknat avstånd 16,9 m)
+Beskriv vad du ska göra i fritext:
+Installation av eldstaden med invändig ny skorsten (Näldens Värmeindustri AB
+NVI 3000) i enbostadshus.
+Kommer byggnadens yttre utseende att påverkas? *
+Nej
+I vilken typ av byggnad ska du installera/ändra en eldstad eller rökkanal? *
+Enbostadshus
+Ladda upp handlingar
+Ladda upp i rätt bilagefält:
+Fält i e-tjänsten
+Fil i zip-filen
+Situationsplan
+1_Situationsplan.pdf
+Planritning
+2_Planritning.pdf
+Fasadritning
+3_Fasadritning.pdf
+Kontrollplan
+4_Kontrollplan.pdf
+EU-försäkran
+5_Prestandadeklaration_eldstad.pdf
+Övriga filtyper
+6_Prestandadeklaration_skorsten.pdf
+Ange vem som ska stå för ansökan
+Välj Mig själv som privatperson. Klicka Nästa.
+Kontaktuppgifter
+Personnummer, förnamn och efternamn är förifyllda från BankID. Fyll i Adress *, Postnummer *, Ort *, E-post * och Telefon * (ej förifyllda). Klicka
+Nästa.
+Övrig information
+Ange önskat datum för byggstart * (ÅÅÅÅ-MM-DD). Klicka Nästa.
+Granska och klicka Slutför
+Kontrollera uppgifterna och klicka Slutför.
+1
+2
+3
+4
+5
+6
+7
+Bra att veta
+Vänta med installationen tills du fått startbesked (besked inom fyra veckor). Elda inte förrän du har fått slutbesked. Avgift enligt kommunens taxa.
+Fasadfrågan heter 'Kommer byggnadens yttre utseende att påverkas? *' (OBS annan formulering).
+DoP eldstad läggs under EU-försäkran; DoP skorsten under Övriga filtyper.
+Skala på situationsplanen: 1:400 enligt kommunens sida.
+Fasadritning kan ersättas av foto på hela fasaden vid befintlig skorsten.
+Situationsplan, ritningar och foton laddas upp som ensidiga filer, en i taget.
+Max 40 MB per fil, 100 MB totalt.
+Flera skorstenstillverkare (bl.a. NVI 3000, Premodul) anger att mynningen ska nå över nock. Kontrollera monteringsanvisningen för den skorsten du monterar.
+Efter startbeskedet
+1
+Nu får eldstaden installeras.
+2
+Installatören fyller i kontrollplanen.
+3
+Boka sotarens brandskyddskontroll.
+4
+Skicka in kontrollplanen och sotarintyget via e-tjänsten.
+5
+Vänta på slutbesked innan du eldar.
+Guiden är ett hjälpmedel från StartKlart. Kommunernas e-tjänster kan ändras — StartKlart garanterar inte att e-tjänsten ser ut exakt så här.
+Sida 1 av 1

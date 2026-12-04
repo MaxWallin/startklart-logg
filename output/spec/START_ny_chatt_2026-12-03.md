@@ -1,31 +1,27 @@
-StartKlart — startfil for ny chatt (skriven 2026-12-03 01:15 av Claude, dagchatten 2026-12-02 som fortsatte i natt; ersatter START_ny_chatt_2026-12-02.md)
+StartKlart — startfil for ny chatt (skriven 2026-12-03 17:55 av Claude, dagchatten 2026-12-03; ersatter 01:15-versionen)
 
 DU AR
 Som i START_ny_chatt_2026-11-16.md och 2026-11-25.md (roll, regler, PRIO = ordningen i backloggen). Spara tokens. Max vill bara ha STORA beslut. Testmandat (2026-11-27) galler. Inloggad kartlaggning: aldrig skicka in. PRODUKTBLAD- och DEPLOYPROMPT-regler i LAGE.md. Regelexpert (433) fore kon for allt som ror regler/kundtext/handlingar.
-RATTELSE: ko-prompt maste BORJA med "Session NNN —" (bevakaren avvisar annars, 754). Deploy-ordet star efter, som 730: "Session 730 — Deploy av ...". ssh-jobb kraver DEPLOY_GODKAND (sha256 av prompt.md) + ordagranna kommandon.
-OBS: koade sessioner skriver ibland tillbaka beslutslogg.md/backlog.md fran gammal kopia -> skriv loggarna bara nar ingen PAGAR ar aktiv och kontrollera efterat.
+KO-REGLER (lardomar i dag): prompt borjar "Session NNN —". AVVISAD kan inte raderas utan terminal -> nytt nummer NNNb (bevakaren tar \d+[b-z]?), forsta raden "Session NNNb —", ny sha -> nytt Max Godkanns. Regelfiler kraver raden "Regeländring godkänd: <id>" i prompten (borjar raden). Koade sessioner skriver over beslutslogg.md/backlog.md fran gammal kopia - skriv loggarna bara utan PAGAR och kontrollera efterat (hande 2 ganger i dag).
+Gmail: bilagor kan laggas via create_draft med filreferens sha256:<hex>:<sokvag>; update_draft tar bort bilagor.
 
-MINA BESLUT 2026-12-02 kvall (i beslutsloggen med 'Angras')
-- Fas B: profiler + valbara (747-749b, fac9d6c). 0114 Upplands Vasby "Vanta pa ritmotor" -> 753 pilot false (78e2d5f, 17 pilotkommuner).
-- Max Godkanns deploy 754 (sha d8554a5a) - AVVISAD av bevakaren pga forsta raden (mitt fel). Rattad prompt output/spec/754_prompt_rattad.md sha c854531b... -> MAX MASTE GODKANNA IGEN.
-- 750 utredning: gavelfasad med skorsten over nock finns (fasad blad 2). (a) taktackningsmaterial = 755 klar att koa efter 754. (b) sektionsritning for eldstad 3-4 sessioner (regelrunda forst) - blockerar 0114, 0136 Haninge, 0138 Tyreso.
-- 751 mejlpaket underkant (platshallar-PDF, fel kommunnamn). 7 Gmail-UTKAST skapade med Max riktiga bilagor (Ostersund/Danderyd-mejlen), texter regelgranskade, EJ skickade. Solna saknar e-post -> utkastet till info@, Max byter mottagare.
-- Fas C (Sthlms lan, 7 kommuner) kartlagd; 756 diff klar; 757 profiler 0127+0138 (pilot false) skriven + regelgranskad.
+NATTEN / DAGEN 2026-12-03
+- PRODUKTION 78e2d5f (deploy 754c, Fas B 17 pilotkommuner, Max Godkanns). Serverns HEAD 6294507 (docs).
+- main = origin = 05fd818: 761 (natt-grenen 88ba5cb), 763 Fas C profiler 0127/0138 (pilot false, 33a4619), 764 taktackningsmaterial gavelfasad + regelpost kommunkrav_0114_eldstad (05fd818). Inte deployat.
+- 760: exempelpaket Lahall 12:9 med eldstad mitt emellan nock och vagg (output/exempelpaket_760). 6 kommunmejl SKICKADE av Max 11:46; Solna kvar (kontaktformular). Utkast demo till stockholm@eldabutiken.se (ej skickat).
+- Regelrunda sektionsritning klar: output/spec/regelrunda_sektion_eldstad_2026-12-03.md.
 
-LAGE 2026-12-03 01:15
-- PRODUKTION c56428e (deploy 730). main 78e2d5f. Ko: 754 AVVISAD (KOR kvar, ny prompt inte inlagd), 755 och 757 forberedda utan KOR. Nasta nummer 758, beteckning BNT.
-- Ordning: Max Godkanns 754 rattad -> lagg rattad prompt i output/ko/754 (ta bort AVVISAD/KOR forst, eller nytt nummer 758 om bevakaren inte tar om) + DEPLOY_GODKAND -> KOR -> 755 -> 757.
+MAX BESLUT 2026-12-03
+- 1B: ritmotor del b (sektionsritning) hogst upp. Huddinge auto-beslut i guiden: Ja. Varmdo 'en eldstad per arende': utelamnas. Nacka vantar pa ritmotor del b.
+- Godkanns 754c-deploy, regelandring kommunkrav_0114_eldstad, nya Gmail-utkast.
+- Mynning under nock: B = behall NVI 3000-regeln (fall 1/2/3).
 
-PIPELINE (output/natt/backlog.md)
-1. [Max] Godkann rattad deployprompt 754 (sha c854531b).
-2. [Max] Skicka/justera 7 Gmail-utkast (Solna: byt mottagare).
-3. [Max] Fas C-fragor: Huddinge auto-beslut i guiden ja/nej; Varmdo 'en eldstad per arende'; Nacka-intyget (skorsten >=1 m over taktackning + over nock) - vanta pa ritmotor b?
-4. [Claude] 755 taktackning -> 757 Fas C profiler -> 0136/0125/0126/0182/0120.
-5. [Claude] Ritmotor del b: sektionsritning eldstad (regelrunda forst).
-6. [Claude] Skalor per kommun (Uppsala sit 1:400/fasad 1:100).
-7. [Max + Claude] Ko-servern etapp 2 steg 1.
-
-LARDOMAR
-- Ko-promptens forsta rad: "Session NNN —" forst, alltid (754).
-- Exempelpaket till kommuner ska tas ur riktig generering for ratt fastighet/kommun, aldrig pilotklart-mock (751).
-- Kommunmejl: inga skalor/krav som inte stammer med bilagorna (fasad 1:50, sit 1:500).
+PIPELINE
+1. KLAR 769-771 (ed3d698): sektion.py fristaende, svit 4946/0. Max tittar pa sektionen (skickad i chatten). Forslag 772 (output/spec/772_sektion_nyckelplan_forslag.md): nyckelplan + text, EJ koad. Sedan Max: valja kommuner (krav/valfri), koppla in (BD), fasadens mattlinjer, deploy av 763-772.
+2. [Claude] Ritmotor del b: spec sektionsritning (1:100, golv/bjalklag/tak/skorsten, dragning, mynning over taktackning + avstand nock, NVI 3000-regeln) -> regelexpert -> ko (3-4 sessioner).
+3. [Claude -> Max deploy] Deploy av 763+764(+765b) - fraga Max Godkanns.
+4. [Claude] Fas C resten: 0136, 0125, 0126, 0182, 0120.
+5. [Claude] 0380 Uppsala: ordet DoP i guiden (754c bj). Migration 006 okord sedan 730.
+6. [Max] Solna (kontaktformular). Paraplybolagsnamn: kolla Plotdata/Grundkod hos Bolagsverket/PRV/doman.
+7. [Max + Claude] FREDAG 2026-12-04 + HELG (Max 20:2x): ko-servern etapp 2 (plan_ko_server_etapp2.md) steg 1-6 - borja med ssh-prompt steg 1 + fraga inloggning lank/API-nyckel.
+Nasta nummer 771, beteckning BPB.

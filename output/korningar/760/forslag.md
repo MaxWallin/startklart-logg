@@ -1,0 +1,3 @@
+Spara `scripts/paket_lahall_760.py` som variant av `paket_lahall_615c.py` med `sym = bredd/4`-placering som referens för fler exempelpaket (BFS-rimliga skorstenshöjder vid asymmetrisk placering).
+Komplettera `output/utskick_2026-11-23/lahall/sammanfattning.json` med ett fält `cc_skorsten_nock_m` så framtida sessioner slipper leta måttet i PDF-texten.
+Lägg till ett regressionstest som matar två placement-värden (nära nock + mitt mellan nock och långsida) och bekräftar att `Skorsten över takbeläggning` höjs när takytan sjunker — skulle fånga om regelmotorn någon gång slutar räkna om skorstenshöjden efter flytt.

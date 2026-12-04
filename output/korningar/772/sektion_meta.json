@@ -1,0 +1,187 @@
+{
+  "sidformat": "A3",
+  "skala": 50,
+  "nockhojd_m": 4.82,
+  "taklutning_grader": 27.0,
+  "vagghojd_m": 2.6,
+  "bredd_m": 8.7,
+  "skorsten_x_i_sektion_m": 2.17,
+  "skorsten_topp_m": 5.27,
+  "skorsten_over_nock_m": 0.45,
+  "skorsten_over_takbelaggning_m": 1.5,
+  "takbelaggning_hojd_m": 3.77,
+  "avstand_cc_nock_m": 2.17,
+  "rokror_diameter_mm": 150.0,
+  "vaningar": 1,
+  "bjalklag_m": [
+    0.2
+  ],
+  "takkonstruktion": "kallvind",
+  "takisolering_m": 0.4,
+  "antaganden": [
+    "Antal v\u00e5ningar ej tillg\u00e4ngligt i LM; antog 1 plan.",
+    "Bj\u00e4lklag 200 mm per v\u00e5ning (antagande).",
+    "Kallvind antagen \u2013 kontrollera f\u00f6r inredd vind.",
+    "Takisolering 400 mm (antagande)."
+  ],
+  "genomforing_y_lista_m": [
+    2.6,
+    3.77
+  ],
+  "rokkanal_typ": "invandig",
+  "nvi_fall": 1,
+  "nvi_min_over_taktackning_m": 1.446,
+  "nvi_min_over_nock_m": 0.4,
+  "nvi_kalla": {
+    "dokument": "docs/regler/skorstenshojd_nvi3000.md",
+    "citat": "NVI Skorstenssystem \u2014 NVI 3000-dokumentet, avsnitt Skorstensh\u00f6jd \u00f6ver tak (fall 1-3 samt utanf\u00f6r fasad). Fotodokumentation 2026-11-05.",
+    "utgivare": "NVI Industrier AB (NVI 3000)"
+  },
+  "nvi_text": "Skorstenen ska mynna minst 1,0 meter ovan takt\u00e4ckningen och minst 0,4 meter \u00f6ver nock.",
+  "uppfyllt": true,
+  "marginal_m": 0.05,
+  "mattlinjer": [
+    {
+      "typ": "takfot",
+      "x_m": -0.8,
+      "y0_m": 0.0,
+      "y1_m": 2.6,
+      "har_linje": true
+    },
+    {
+      "typ": "nock",
+      "x_m": -1.8,
+      "y0_m": 0.0,
+      "y1_m": 4.82,
+      "har_linje": true
+    },
+    {
+      "typ": "skorstenens_topp",
+      "x_m": 9.6,
+      "y0_m": 0.0,
+      "y1_m": 5.27,
+      "har_linje": true
+    },
+    {
+      "typ": "skorsten_over_nock",
+      "x_m": 2.67,
+      "y0_m": 4.82,
+      "y1_m": 5.27,
+      "har_linje": true
+    },
+    {
+      "typ": "skorsten_over_taktackning",
+      "x_m": 3.57,
+      "y0_m": 3.77,
+      "y1_m": 5.27,
+      "har_linje": true
+    }
+  ],
+  "skorsten_rektangel": {
+    "xl_m": 2.05,
+    "xr_m": 2.3,
+    "y_bot_m": 3.774,
+    "y_topp_m": 5.27,
+    "bredd_m": 0.25,
+    "solid": true
+  },
+  "isolering_inom_takpolygon": true,
+  "isolering_y_m": [
+    2.8,
+    3.2
+  ],
+  "isoleringsband_x_range_m": [
+    0,
+    8.7
+  ],
+  "isoleringspolygon": [
+    [
+      8.308,
+      2.8
+    ],
+    [
+      0.392,
+      2.8
+    ],
+    [
+      1.176,
+      3.2
+    ],
+    [
+      7.524,
+      3.2
+    ],
+    [
+      8.308,
+      2.8
+    ]
+  ],
+  "takpolygon_sektion": [
+    [
+      0,
+      2.6
+    ],
+    [
+      8.7,
+      2.6
+    ],
+    [
+      4.35,
+      4.82
+    ]
+  ],
+  "taktackningsrader_sektion": 0,
+  "genomforing_bjalklag": {
+    "y_m": 2.8,
+    "etikett": "Genomf\u00f6ring bj\u00e4lklag"
+  },
+  "skorsten_text_bboxes": {
+    "skorsten_over_nock": [
+      453.47430797954394,
+      786.9382134558409,
+      463.55731579204394,
+      893.1413384558409
+    ],
+    "skorsten_over_taktackning": [
+      517.0346619043755,
+      850.3451534469116,
+      527.1176697168755,
+      986.7357784469116
+    ]
+  },
+  "snittlinje_nyckelplan": true,
+  "eldstad_markering_nyckelplan": true,
+  "nyckelplan_polygon": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      12.4,
+      0.0
+    ],
+    [
+      12.4,
+      8.7
+    ],
+    [
+      0.0,
+      8.7
+    ]
+  ],
+  "takpolygon_sektion_display": [
+    [
+      251.84674080688373,
+      667.367481126715
+    ],
+    [
+      866.263495413589,
+      667.367481126715
+    ],
+    [
+      559.0551181102363,
+      824.149687474633
+    ]
+  ],
+  "snittlinje_vinkel_grader": 90.0
+}

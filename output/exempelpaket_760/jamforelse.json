@@ -1,0 +1,175 @@
+[
+  {
+    "namn": "1_Situationsplan.pdf",
+    "storlek_ny": 22234,
+    "sha1_ny": "0e7e6e9d2b11ce6a82514d10183a585985666e2d",
+    "sidor": 1,
+    "png": [
+      "png/1_Situationsplan.png"
+    ],
+    "planritning_avstand_text": [],
+    "cc_skorsten_nock_text": [],
+    "skorsten_over_taktackning_text": [],
+    "skorsten_hojd_rader": [],
+    "storlek_gammal": 15285,
+    "sha1_gammal": "c86a8b5181ef7ce056f0b19cbad3e9fdc50af9b5",
+    "andrad": true,
+    "planritning_avstand_text_gammal": [],
+    "cc_skorsten_nock_text_gammal": [],
+    "skorsten_over_taktackning_text_gammal": [],
+    "skorsten_hojd_rader_gammal": []
+  },
+  {
+    "namn": "2_Planritning.pdf",
+    "storlek_ny": 39724,
+    "sha1_ny": "3ee453794f22ff3d6abf2fa2c4902aaa09a53e86",
+    "sidor": 1,
+    "png": [
+      "png/2_Planritning.png"
+    ],
+    "planritning_avstand_text": [],
+    "cc_skorsten_nock_text": [],
+    "skorsten_over_taktackning_text": [],
+    "skorsten_hojd_rader": [],
+    "storlek_gammal": 20846,
+    "sha1_gammal": "fd97a3f2a97dfa347302f658a94d33efc9dc48c2",
+    "andrad": true,
+    "planritning_avstand_text_gammal": [],
+    "cc_skorsten_nock_text_gammal": [],
+    "skorsten_over_taktackning_text_gammal": [],
+    "skorsten_hojd_rader_gammal": []
+  },
+  {
+    "namn": "3_Fasadritning.pdf",
+    "storlek_ny": 30919,
+    "sha1_ny": "f8ad1e8e5b971c9dc6601864274f37e228ca68b9",
+    "sidor": 2,
+    "png": [
+      "png/3_Fasadritning_blad1.png",
+      "png/3_Fasadritning_blad2.png"
+    ],
+    "planritning_avstand_text": [],
+    "cc_skorsten_nock_text": [
+      "cc skorsten–nock",
+      "cc skorsten–nock 2,18 m"
+    ],
+    "skorsten_over_taktackning_text": [
+      "Skorsten över nock 0,44 m",
+      "Skorsten över takbeläggning 1,50 m",
+      "Skorstenen mynnar minst 1,0 m över taktäckningen (BFS 2024:7 4"
+    ],
+    "skorsten_hojd_rader": [
+      "topp 5,26 m",
+      "Höjden över nock",
+      "höjder i meter.",
+      "Höjder från färdig mark",
+      "höjd och taklutning",
+      "Höjden över nock följer tillverkarnas anvisningar",
+      "höjder i meter. Höjder från färdig mark (±0,00).",
+      "höjd och"
+    ],
+    "storlek_gammal": 31054,
+    "sha1_gammal": "a3a2ffbd8e9937c9140147855ec12881a5bb375b",
+    "andrad": true,
+    "planritning_avstand_text_gammal": [],
+    "cc_skorsten_nock_text_gammal": [
+      "cc skorsten–nock",
+      "cc skorsten–nock 0,18 m"
+    ],
+    "skorsten_over_taktackning_text_gammal": [
+      "Skorsten över nock 0,97 m",
+      "Skorsten över takbeläggning 1,00 m",
+      "Skorstenen mynnar minst 1,0 m över taktäckningen (BFS 2024:7 4"
+    ],
+    "skorsten_hojd_rader_gammal": [
+      "topp 5,79 m",
+      "Höjden över nock",
+      "höjder i meter.",
+      "Höjder från färdig mark",
+      "höjd och taklutning",
+      "Höjden över nock följer tillverkarnas anvisningar",
+      "höjder i meter. Höjder från färdig mark (±0,00).",
+      "höjd och"
+    ]
+  },
+  {
+    "namn": "4_Prestandadeklaration_eldstad.pdf",
+    "storlek_ny": 537334,
+    "sha1_ny": "ad9f54abc4634cb37bced7129e30a8b116cbc161",
+    "sidor": 1,
+    "png": [
+      "png/4_Prestandadeklaration_eldstad.png"
+    ],
+    "planritning_avstand_text": [],
+    "cc_skorsten_nock_text": [],
+    "skorsten_over_taktackning_text": [],
+    "skorsten_hojd_rader": [],
+    "storlek_gammal": 537334,
+    "sha1_gammal": "ad9f54abc4634cb37bced7129e30a8b116cbc161",
+    "andrad": false,
+    "planritning_avstand_text_gammal": [],
+    "cc_skorsten_nock_text_gammal": [],
+    "skorsten_over_taktackning_text_gammal": [],
+    "skorsten_hojd_rader_gammal": []
+  },
+  {
+    "namn": "5_Prestandadeklaration_skorsten.pdf",
+    "storlek_ny": 114247,
+    "sha1_ny": "d000fe6e5e6821bce9b20ac699d0df807970c6b5",
+    "sidor": 1,
+    "png": [
+      "png/5_Prestandadeklaration_skorsten.png"
+    ],
+    "planritning_avstand_text": [],
+    "cc_skorsten_nock_text": [],
+    "skorsten_over_taktackning_text": [],
+    "skorsten_hojd_rader": [],
+    "storlek_gammal": 114247,
+    "sha1_gammal": "d000fe6e5e6821bce9b20ac699d0df807970c6b5",
+    "andrad": false,
+    "planritning_avstand_text_gammal": [],
+    "cc_skorsten_nock_text_gammal": [],
+    "skorsten_over_taktackning_text_gammal": [],
+    "skorsten_hojd_rader_gammal": []
+  },
+  {
+    "namn": "6_Kontrollplan.pdf",
+    "storlek_ny": 44339,
+    "sha1_ny": "3e20346b95b10ca8a8907866be53fd215f18f573",
+    "sidor": 1,
+    "png": [
+      "png/6_Kontrollplan.png"
+    ],
+    "planritning_avstand_text": [],
+    "cc_skorsten_nock_text": [],
+    "skorsten_over_taktackning_text": [],
+    "skorsten_hojd_rader": [],
+    "storlek_gammal": 44339,
+    "sha1_gammal": "7ff5302b2dbb1f1e3beb6662fd3cecefb045598f",
+    "andrad": true,
+    "planritning_avstand_text_gammal": [],
+    "cc_skorsten_nock_text_gammal": [],
+    "skorsten_over_taktackning_text_gammal": [],
+    "skorsten_hojd_rader_gammal": []
+  },
+  {
+    "namn": "kundguide.pdf",
+    "storlek_ny": 50200,
+    "sha1_ny": "20ae3782508639ac8a84fdcfb9013cbe055a30b6",
+    "sidor": 1,
+    "png": [
+      "png/kundguide.png"
+    ],
+    "planritning_avstand_text": [],
+    "cc_skorsten_nock_text": [],
+    "skorsten_over_taktackning_text": [],
+    "skorsten_hojd_rader": [],
+    "storlek_gammal": 50792,
+    "sha1_gammal": "0f0d182496861f9d10aa975af839f54852c5a3de",
+    "andrad": true,
+    "planritning_avstand_text_gammal": [],
+    "cc_skorsten_nock_text_gammal": [],
+    "skorsten_over_taktackning_text_gammal": [],
+    "skorsten_hojd_rader_gammal": []
+  }
+]

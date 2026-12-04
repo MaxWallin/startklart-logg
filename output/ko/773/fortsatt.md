@@ -1,0 +1,1 @@
+Fortsatt session 773 dar den slutade: las output/spec/mall_backup_natt.md och output/korningar/773/. Kontrollera git -C /Users/max/startklart-logg status och log -1 forst; gor inget dubbelt, push hogst EN gang. Aldrig cd i Bash. Avsluta aldrig turen medan nagot kors.

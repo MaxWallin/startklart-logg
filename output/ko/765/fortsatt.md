@@ -1,0 +1,1 @@
+Fortsatt session 765 dar den slutade: las output/spec/765_matris_fasC.md, output/ko/765/prompt.md och output/korningar/765/. Kontrollera git log forst - committa aldrig tva ganger. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.

@@ -1,0 +1,1 @@
+Fortsatt session 768 dar den slutade: las output/spec/768_matris_svit_767commit.md, output/ko/768/prompt.md och output/korningar/768/. Kontrollera git log forst - committa aldrig tva ganger. Aldrig cd i Bash, aldrig git stash. Avsluta aldrig turen medan nagot kors.
